@@ -28,3 +28,21 @@ Cartridge files use:
 ```text
 https://raw.githubusercontent.com/autonom-no-y/ipod-json/main/cartridges/<output_name>.json
 ```
+
+## Generate a single playlist locally
+
+The existing Actions workflow expects a channel Releases URL. For a single YouTube
+playlist, run the local playlist generator instead:
+
+```powershell
+yt-dlp --version
+pwsh ./scripts/export-playlist.ps1 `
+  -PlaylistUrl "https://www.youtube.com/playlist?list=PLAYLIST_ID" `
+  -OutputPath "cartridges/playlist-name.json"
+pwsh ./scripts/update-catalog.ps1 `
+  -CartridgePath "cartridges/playlist-name.json" `
+  -OutputName "playlist-name"
+```
+
+The local generator requires `yt-dlp` on PATH. Commit and push the generated
+cartridge and catalog when you are ready.

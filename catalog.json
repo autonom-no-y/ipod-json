@@ -1,3 +1,9 @@
-{
-  "cartridges": []
+﻿{
+    "cartridges":  [
+                       {
+                           "title":  "1920s Music  - Roaring 20s, Jazz Age cartridge",
+                           "artist":  "ClassyOldMusic",
+                           "file":  "cartridges/1920s-swing.json"
+                       }
+                   ]
 }

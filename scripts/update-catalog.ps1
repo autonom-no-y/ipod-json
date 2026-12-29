@@ -21,9 +21,10 @@ $entry = [PSCustomObject]@{
     file = $file
 }
 
-$catalog.cartridges = @(
+$entries = @(
     @($catalog.cartridges | Where-Object { $_.file -ne $file })
     $entry
-) | Sort-Object -Property title
+)
+$catalog.cartridges = [object[]]($entries | Sort-Object -Property title)
 
 $catalog | ConvertTo-Json -Depth 6 | Set-Content -Path $CatalogPath -Encoding UTF8
