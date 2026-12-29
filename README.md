@@ -46,3 +46,18 @@ pwsh ./scripts/update-catalog.ps1 `
 
 The local generator requires `yt-dlp` on PATH. Commit and push the generated
 cartridge and catalog when you are ready.
+
+## Enrich album artwork locally
+
+The artwork enrichment script preserves existing `artwork_url` values and tries
+iTunes first, then MusicBrainz plus Cover Art Archive:
+
+```powershell
+pwsh ./scripts/enrich-artwork.ps1 `
+  -CartridgePath "cartridges/1920s-swing.json" `
+  -OutputPath "artwork-test/1920s-swing.json" `
+  -ReportPath "artwork-test/1920s-swing-report.json"
+```
+
+Review the report before copying the enriched output over the repository
+cartridge. The script does not commit or push anything.
