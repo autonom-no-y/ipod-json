@@ -106,11 +106,6 @@
                            "file":  "cartridges/aretha-discography.json"
                        },
                        {
-                           "title":  "Aretha Franklin discography",
-                           "artist":  "Aretha Franklin",
-                           "file":  "cartridges/aretha-franklin-discography.json"
-                       },
-                       {
                            "title":  "Ariana Grande discography",
                            "artist":  "Ariana Grande",
                            "file":  "cartridges/ariana-grande-discography.json"
@@ -179,11 +174,6 @@
                            "title":  "Billie Holiday discography",
                            "artist":  "Billie Holiday",
                            "file":  "cartridges/billieholidayofficial-discography.json"
-                       },
-                       {
-                           "title":  "Billie Holiday discography",
-                           "artist":  "Billie Holiday",
-                           "file":  "cartridges/billie-holiday-discography.json"
                        },
                        {
                            "title":  "Billy Joel discography",
@@ -261,19 +251,9 @@
                            "file":  "cartridges/bruno-mars-discography.json"
                        },
                        {
-                           "title":  "Buddy Holly discography",
-                           "artist":  "Buddy Holly",
-                           "file":  "cartridges/buddy-holly-discography.json"
-                       },
-                       {
                            "title":  "Bush discography",
                            "artist":  "Bush",
                            "file":  "cartridges/bushofficial-discography.json"
-                       },
-                       {
-                           "title":  "Bush discography",
-                           "artist":  "Bush",
-                           "file":  "cartridges/bush-discography.json"
                        },
                        {
                            "title":  "Busta Rhymes discography",
@@ -334,11 +314,6 @@
                            "title":  "Chuck Berry discography",
                            "artist":  "Chuck Berry",
                            "file":  "cartridges/chuckberryofficial-discography.json"
-                       },
-                       {
-                           "title":  "Chuck Berry discography",
-                           "artist":  "Chuck Berry",
-                           "file":  "cartridges/chuck-berry-discography.json"
                        },
                        {
                            "title":  "Coldplay discography",
@@ -474,11 +449,6 @@
                            "title":  "Donna Summer discography",
                            "artist":  "Donna Summer",
                            "file":  "cartridges/realdonnasummer-discography.json"
-                       },
-                       {
-                           "title":  "Dr Dre discography",
-                           "artist":  "Dr Dre",
-                           "file":  "cartridges/dr-dre-discography.json"
                        },
                        {
                            "title":  "Dr Dre discography",
@@ -728,11 +698,6 @@
                        {
                            "title":  "James Brown discography",
                            "artist":  "James Brown",
-                           "file":  "cartridges/james-brown-discography.json"
-                       },
-                       {
-                           "title":  "James Brown discography",
-                           "artist":  "James Brown",
                            "file":  "cartridges/jamesbrownofficial-discography.json"
                        },
                        {
@@ -789,11 +754,6 @@
                            "title":  "Johnny Cash discography",
                            "artist":  "Johnny Cash",
                            "file":  "cartridges/johnnycashofficial-discography.json"
-                       },
-                       {
-                           "title":  "Johnny Cash discography",
-                           "artist":  "Johnny Cash",
-                           "file":  "cartridges/johnny-cash-discography.json"
                        },
                        {
                            "title":  "Journey discography",
@@ -918,11 +878,6 @@
                        {
                            "title":  "Little Richard discography",
                            "artist":  "Little Richard",
-                           "file":  "cartridges/little-richard-discography.json"
-                       },
-                       {
-                           "title":  "Little Richard discography",
-                           "artist":  "Little Richard",
                            "file":  "cartridges/littlerichardofficial-discography.json"
                        },
                        {
@@ -944,11 +899,6 @@
                            "title":  "Louis Armstrong discography",
                            "artist":  "Louis Armstrong",
                            "file":  "cartridges/louisarmstrongofficial-discography.json"
-                       },
-                       {
-                           "title":  "Louis Armstrong discography",
-                           "artist":  "Louis Armstrong",
-                           "file":  "cartridges/louis-armstrong-discography.json"
                        },
                        {
                            "title":  "Ludacris discography",
@@ -1059,11 +1009,6 @@
                            "title":  "Motorhead discography",
                            "artist":  "Motorhead",
                            "file":  "cartridges/motorhead-discography.json"
-                       },
-                       {
-                           "title":  "Muddy Waters discography",
-                           "artist":  "Muddy Waters",
-                           "file":  "cartridges/muddy-waters-discography.json"
                        },
                        {
                            "title":  "Muse discography",
@@ -1251,11 +1196,6 @@
                            "file":  "cartridges/raycharlestv-discography.json"
                        },
                        {
-                           "title":  "Ray Charles discography",
-                           "artist":  "Ray Charles",
-                           "file":  "cartridges/ray-charles-discography.json"
-                       },
-                       {
                            "title":  "Red Hot Chili Peppers discography",
                            "artist":  "Red Hot Chili Peppers",
                            "file":  "cartridges/red-hot-chili-peppers-discography.json"
@@ -1319,11 +1259,6 @@
                            "title":  "Sam Cooke discography",
                            "artist":  "Sam Cooke",
                            "file":  "cartridges/samcookeofficial-discography.json"
-                       },
-                       {
-                           "title":  "Sam Cooke discography",
-                           "artist":  "Sam Cooke",
-                           "file":  "cartridges/sam-cooke-discography.json"
                        },
                        {
                            "title":  "Santana discography",
@@ -1409,11 +1344,6 @@
                            "title":  "Stevie Wonder discography",
                            "artist":  "Stevie Wonder",
                            "file":  "cartridges/stevie-wonder-discography.json"
-                       },
-                       {
-                           "title":  "Stone Temple Pilots discography",
-                           "artist":  "Stone Temple Pilots",
-                           "file":  "cartridges/stptv-discography.json"
                        },
                        {
                            "title":  "Styx discography",
