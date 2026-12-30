@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Beck discography",
+    "artist":  "Beck",
     "albums":  [
                    {
                        "album_title":  "Ride Lonesome",
                        "album_id":  "OLAK5uy_lwUGKID9UPyeLSwoHU_b1EwfDyVuKL4SU",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -96,7 +96,7 @@
                    {
                        "album_title":  "Everybody\u0027s Gotta Learn Sometime",
                        "album_id":  "OLAK5uy_ltvFwnGpiBJm8pBsHMziVxmsWHnUyctqU",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -159,7 +159,7 @@
                    {
                        "album_title":  "Hyperspace",
                        "album_id":  "OLAK5uy_k327a64gO14aExv1CLtFB1zb6fUebBLDc",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -243,7 +243,7 @@
                    {
                        "album_title":  "Colors",
                        "album_id":  "OLAK5uy_lJ-VUNukxow6KCLUYJkiBqKXXIi4TqNyo",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -327,7 +327,7 @@
                    {
                        "album_title":  "Morning Phase",
                        "album_id":  "OLAK5uy_mLGPyNfLTJrsZFGwV_vuS9YKEl4hB9Hjs",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -425,7 +425,7 @@
                    {
                        "album_title":  "One Foot in the Grave (Deluxe Reissue)",
                        "album_id":  "OLAK5uy_mCixQqNJl8OblvsDG9dcy-Ux5_nmG4CLM",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -656,7 +656,7 @@
                    {
                        "album_title":  "Modern Guilt",
                        "album_id":  "OLAK5uy_lUMUqc9yL2Rb2sifEdM2uhKii4vLGssyk",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -733,7 +733,7 @@
                    {
                        "album_title":  "The Information",
                        "album_id":  "OLAK5uy_klWaftzmbpEN92KVU8hs4AMNxUI1J7SKM",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -845,7 +845,7 @@
                    {
                        "album_title":  "Guerolito",
                        "album_id":  "OLAK5uy_nhg5Ql2kTklFFyKvQJk7YU8MXqsaMme_o",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -964,7 +964,7 @@
                    {
                        "album_title":  "Guero",
                        "album_id":  "OLAK5uy_m6B7x5vCV-0qoqSYeDw9d3eSfAVgzgWnA",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1062,7 +1062,7 @@
                    {
                        "album_title":  "Sea Change",
                        "album_id":  "OLAK5uy_kfT9JyHrarCayBl3nO1QFqTbnvngrqgs0",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1153,7 +1153,7 @@
                    {
                        "album_title":  "Midnite Vultures",
                        "album_id":  "OLAK5uy_nc6oJD-9dtTtbXhBxm7EJz7KyESTELf9I",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1258,7 +1258,7 @@
                    {
                        "album_title":  "Mutations",
                        "album_id":  "OLAK5uy_nZ5kLujyjeIP-4mu1fvEyrrkhY8GZsuB0",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1342,7 +1342,7 @@
                    {
                        "album_title":  "Odelay",
                        "album_id":  "OLAK5uy_msqE7SnQagEUphN4aLMfXu-QaIYNGDXVk",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1447,7 +1447,7 @@
                    {
                        "album_title":  "Odelay (Deluxe Edition)",
                        "album_id":  "OLAK5uy_kcQI1FojWLWtalmyz9_cV9eQWMdcIIuqY",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1685,7 +1685,7 @@
                    {
                        "album_title":  "Mellow Gold",
                        "album_id":  "OLAK5uy_nYskBtt7NANu5otbOcvxplb9_Pq9Q0L7k",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1783,7 +1783,7 @@
                    {
                        "album_title":  "Stereopathetic Soulmanure",
                        "album_id":  "OLAK5uy_lLQaWh537CfOFk67cNevemB4qwAlaghow",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1979,7 +1979,7 @@
                    {
                        "album_title":  "Live In The Studio - Kaos Olympia Community Radio, Olympia WA 1994",
                        "album_id":  "OLAK5uy_nYK4c-vjH4qj0vDBW52oVTDU8h_7UsKEQ",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2056,7 +2056,7 @@
                    {
                        "album_title":  "Burning Barns",
                        "album_id":  "OLAK5uy_l9JrhznsseNjOBJkIQpohzoc1q7IO_2ds",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2133,7 +2133,7 @@
                    {
                        "album_title":  "Guerolito",
                        "album_id":  "OLAK5uy_kvzo8Ya-LgemBieykOEYRKu6Ypoa7jVis",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2238,7 +2238,7 @@
                    {
                        "album_title":  "Where It\u0027s At",
                        "album_id":  "OLAK5uy_mlOCfLnD1BS6BcEuyGKGKSkdfv98a2b8g",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2287,7 +2287,7 @@
                    {
                        "album_title":  "Beercan",
                        "album_id":  "OLAK5uy_m04wi7tlP9NPwuYfiYA9wszrGuXATzcE4",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2336,7 +2336,7 @@
                    {
                        "album_title":  "Pay No Mind (Snoozer)",
                        "album_id":  "OLAK5uy_lWSZXfjKI8eitn40miN76CFhDm4Lpq3CY",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2371,7 +2371,7 @@
                    {
                        "album_title":  "Disappearing Act",
                        "album_id":  "OLAK5uy_l2DH6uzxJhZmaI92LK6vUXSJSxobzJ7qE",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2399,7 +2399,7 @@
                    {
                        "album_title":  "In The Night",
                        "album_id":  "OLAK5uy_nBUkjIs_ftcPjag7KNYyHN4zhWjq98tQk",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2420,7 +2420,7 @@
                    {
                        "album_title":  "Ride Lonesome",
                        "album_id":  "OLAK5uy_nral3Ad99fL1NcgjXKnNY4BBD6bBA5Vkk",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2434,7 +2434,7 @@
                    {
                        "album_title":  "Be Here Now",
                        "album_id":  "OLAK5uy_nPBmlmp4apK_XBE2jLV_u86Jx0wz56u0g",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2448,7 +2448,7 @@
                    {
                        "album_title":  "Death Valley High",
                        "album_id":  "OLAK5uy_nIWFbMcJcXyh7xHXsMapuBqC_KeDOD9Yo",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2462,7 +2462,7 @@
                    {
                        "album_title":  "Boom Boom Back",
                        "album_id":  "OLAK5uy_moukmOjE-9I0xd49aH9Lo0iy20Wujw9DA",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2483,7 +2483,7 @@
                    {
                        "album_title":  "Odyssey",
                        "album_id":  "OLAK5uy_mvkcxfhPLnpn2GU5T6qGsq4oWX6DZSJug",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2504,7 +2504,7 @@
                    {
                        "album_title":  "Thinking About You",
                        "album_id":  "OLAK5uy_kOQIM9XMmr9yM56oozr0i7EDkbMzT0e70",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2518,7 +2518,7 @@
                    {
                        "album_title":  "Old Man",
                        "album_id":  "OLAK5uy_moxWO6Rg2URE8jQNalVcfPAGa9jJEhgzk",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2532,7 +2532,7 @@
                    {
                        "album_title":  "take it back",
                        "album_id":  "OLAK5uy_lD1g_LmMvUj1Y1Cx1NxSfu-lHCf2ZkrOw",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2546,7 +2546,7 @@
                    {
                        "album_title":  "Paisley Park Sessions",
                        "album_id":  "OLAK5uy_n_-wgSmBIuTH2xLP9IMK5GBUlTPAHUdKM",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2574,7 +2574,7 @@
                    {
                        "album_title":  "Find My Way",
                        "album_id":  "OLAK5uy_ngeFELw5ZDPxVLQJQ6qlvtaoVBwF1hQMA",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2588,7 +2588,7 @@
                    {
                        "album_title":  "Everlasting Nothing",
                        "album_id":  "OLAK5uy_kFPCFBiTP9Y32A79Ui6HN082-q3OdY-Xk",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2602,7 +2602,7 @@
                    {
                        "album_title":  "Dark Places",
                        "album_id":  "OLAK5uy_lsunMI5xCmR6Svmj5-oDXA-X_ZE55h2tc",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2616,7 +2616,7 @@
                    {
                        "album_title":  "Hyperlife",
                        "album_id":  "OLAK5uy_kjCCs_1fzxmVHrcPIpG0b37jMubDKIfMo",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2630,7 +2630,7 @@
                    {
                        "album_title":  "Uneventful Days",
                        "album_id":  "OLAK5uy_lCLSxm3C7wz75ddU0PHmtJxM3Y5f1HGE0",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2644,7 +2644,7 @@
                    {
                        "album_title":  "Saw Lightning",
                        "album_id":  "OLAK5uy_mhPyWjIYYBWL-MzoJX4PEXXXSSB9P65gA",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2658,7 +2658,7 @@
                    {
                        "album_title":  "Night Running",
                        "album_id":  "OLAK5uy_kSkTTzFKQaTO5EncqZZUNDZjYyg5lKR4o",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2672,7 +2672,7 @@
                    {
                        "album_title":  "The Little Drum Machine Boy",
                        "album_id":  "OLAK5uy_lI7avmZG5sD5tfJBO96aDLQYZNPjuYbLM",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2686,7 +2686,7 @@
                    {
                        "album_title":  "I\u0027m Waiting For The Man",
                        "album_id":  "OLAK5uy_n4U7-QS_ZoxN-A2oKBoY-XLZSpJystbXk",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2700,7 +2700,7 @@
                    {
                        "album_title":  "Let\u0027s Get Lost",
                        "album_id":  "OLAK5uy_kIIGVP1MZ-w2eUm59zsStnvzUZKAAUB5o",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2714,7 +2714,7 @@
                    {
                        "album_title":  "Looking for a Sign",
                        "album_id":  "OLAK5uy_m3cTWbmU8RMgg7NYVff0vFArzpfTA0mWY",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2728,7 +2728,7 @@
                    {
                        "album_title":  "Summertime",
                        "album_id":  "OLAK5uy_naTyqsamkleFZCcM46AAKRvUj_zUyjEic",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2742,7 +2742,7 @@
                    {
                        "album_title":  "Timebomb",
                        "album_id":  "OLAK5uy_nK8PW5F4TqUpuXJ1mHi-fh59fgqEWVIZM",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2756,7 +2756,7 @@
                    {
                        "album_title":  "Girl",
                        "album_id":  "OLAK5uy_kX1wjNjWL5qhAU0YGBGwBzEnnCxllFWjY",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2784,7 +2784,7 @@
                    {
                        "album_title":  "Epro",
                        "album_id":  "OLAK5uy_ldGOxhqdUUUCxwLBW9lRJqoFnho5oS33M",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2798,7 +2798,7 @@
                    {
                        "album_title":  "True Love Will Find You in the End",
                        "album_id":  "OLAK5uy_mm54D-865PWlneXPy0JBMEK8ZvkmNVkxk",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2812,7 +2812,7 @@
                    {
                        "album_title":  "Everybody\u0027s Gotta Learn Sometime",
                        "album_id":  "OLAK5uy_ln8QSBtbt1pMu5DPqL7Vqq5R4kzpraL8E",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2826,7 +2826,7 @@
                    {
                        "album_title":  "Frontin\u0027 On Debra (DJ Reset Mash Up)",
                        "album_id":  "OLAK5uy_nw7wjgj2wUo1dCEenktbVL16rJnkAmLRQ",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2840,7 +2840,7 @@
                    {
                        "album_title":  "Loser",
                        "album_id":  "OLAK5uy_lx8gH7jBsfL_8CeQRj470bonH5wNW_V_E",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2882,7 +2882,7 @@
                    {
                        "album_title":  "Chemical (Chloé Caillet Remix)",
                        "album_id":  "OLAK5uy_kBGd9pV3xWrdD-c5mOSM1Q0cv48h2Uzng",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2896,7 +2896,7 @@
                    {
                        "album_title":  "No Distraction (Khruangbin Remix)",
                        "album_id":  "OLAK5uy_m5amGYSDdtlBrm7PSbwox3eHfqUdsdk2s",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2910,7 +2910,7 @@
                    {
                        "album_title":  "Uneventful Days (St. Vincent Remix)",
                        "album_id":  "OLAK5uy_mUchyWqS1O_VaCEldqG3JOzjOo38vSkg4",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2924,7 +2924,7 @@
                    {
                        "album_title":  "E-Pro (CapeLion Remix V2)",
                        "album_id":  "OLAK5uy_lhP7bW6FEV8x-S3NBIB3QSuD_35-Z3VCY",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2938,7 +2938,7 @@
                    {
                        "album_title":  "Colors (Picard Brothers Remix)",
                        "album_id":  "OLAK5uy_nWbAJgmW2EQFBQdx1T8vATmgFmflE4Z2E",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2952,7 +2952,7 @@
                    {
                        "album_title":  "Up All Night (Oliver Remix)",
                        "album_id":  "OLAK5uy_lie96JBRwxDOZQF-mP8i2KyNqyP0Dr3po",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2966,7 +2966,7 @@
                    {
                        "album_title":  "Wow (TOKiMONSTA Remix)",
                        "album_id":  "OLAK5uy_ltTSiG6JJilBp3IbDcpgki9iIQiwIJpAo",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2980,7 +2980,7 @@
                    {
                        "album_title":  "Wow (GUAU! Mexican Institute of Sound Remix)",
                        "album_id":  "OLAK5uy_kLNp1Sg-_ykB8Nr3Q5gwbesfqozQddiC0",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2994,7 +2994,7 @@
                    {
                        "album_title":  "E-Pro",
                        "album_id":  "OLAK5uy_nfxzwGo_ZyLNK68sPZQkSGuIGtabGZa-w",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3022,7 +3022,7 @@
                    {
                        "album_title":  "GameBoy Variations (Hell Yes Remix EP)",
                        "album_id":  "OLAK5uy_m3tYfnvFgB-m2omWTzU3J14vzIR5NaTNE",
-                       "artist":  null,
+                       "artist":  "Beck",
                        "tracks":  [
                                       {
                                           "track_number":  null,

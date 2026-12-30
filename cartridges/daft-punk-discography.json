@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Daft Punk discography",
+    "artist":  "Daft Punk",
     "albums":  [
                    {
                        "album_title":  "Veridis Quo",
                        "album_id":  "OLAK5uy_mn9U2w_602dvM2QUcbw7cfsmIKZeeD8qw",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -26,7 +26,7 @@
                    {
                        "album_title":  "Random Access Memories (Drumless Edition)",
                        "album_id":  "OLAK5uy_neuzTO2KMn_6ilgyHagsib6AXTq8Wv13o",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -124,7 +124,7 @@
                    {
                        "album_title":  "Random Access Memories",
                        "album_id":  "OLAK5uy_nZZjkBu_E4olFSb5Ey-fQ-4a0ZCqJICdQ",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -222,7 +222,7 @@
                    {
                        "album_title":  "Human After All",
                        "album_id":  "OLAK5uy_msPNeRpnTCKJlHBEhn3MAiR_hJ28_emHg",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -299,7 +299,7 @@
                    {
                        "album_title":  "Discovery",
                        "album_id":  "OLAK5uy_lMA_iEf3aqk5YSDsnrPKojXegOiecSF94",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -404,7 +404,7 @@
                    {
                        "album_title":  "Homework (25th Anniversary Edition)",
                        "album_id":  "OLAK5uy_mEsIguFz_qxWaG4BoK1NAR2lhytSdyoEU",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -628,7 +628,7 @@
                    {
                        "album_title":  "Alive 2007",
                        "album_id":  "OLAK5uy_ndzMGozj4WUls-asc1dYQ_srOAacIY4yM",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -726,7 +726,7 @@
                    {
                        "album_title":  "TRON: Legacy Reconfigured",
                        "album_id":  "OLAK5uy_kz9Brj8gmLAVi9Whaqoec5alD-m6N0tks",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -838,7 +838,7 @@
                    {
                        "album_title":  "Daft Club",
                        "album_id":  "OLAK5uy_nRu4UGOPvrTUNie4OzCkypG-DpGd5KxP0",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -943,7 +943,7 @@
                    {
                        "album_title":  "Human After All (Remixes)",
                        "album_id":  "OLAK5uy_mXjb4Tnr6_lJutzAO_F6TzYPq57f5VYeQ",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1055,7 +1055,7 @@
                    {
                        "album_title":  "Musique, Vol. 1",
                        "album_id":  "OLAK5uy_krTIHEnMJVDSL3ywQiMm4l9IlsKdM9m4U",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1167,7 +1167,7 @@
                    {
                        "album_title":  "TRON: Legacy",
                        "album_id":  "OLAK5uy_mQpLBz0N6mCebSVw7xfyf_x7UZKoVHm_Q",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1328,7 +1328,7 @@
                    {
                        "album_title":  "Around the World",
                        "album_id":  "OLAK5uy_lJra1oZHshbY5PG3WuNunENxB9FQF38ys",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1363,7 +1363,7 @@
                    {
                        "album_title":  "GLBTM (Studio Outtakes)",
                        "album_id":  "OLAK5uy_lww1LTibMUQ9MRsHw--W2bkVYYkFWgdyE",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1391,7 +1391,7 @@
                    {
                        "album_title":  "The Writing of Fragments of Time",
                        "album_id":  "OLAK5uy_kztzxnBCSCBdYEr-cEeOStFg0VZo8BQ6w",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1412,7 +1412,7 @@
                    {
                        "album_title":  "prime time of your life",
                        "album_id":  "OLAK5uy_l88x8jACSShk1PJDZOmgnw3k_coxBnOC8",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1433,7 +1433,7 @@
                    {
                        "album_title":  "Human After All",
                        "album_id":  "OLAK5uy_l93ulOtImEYzEWrJwcgMUNbZFdOPFxuVg",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1447,7 +1447,7 @@
                    {
                        "album_title":  "Technologic",
                        "album_id":  "OLAK5uy_kpoAxH4kRfQVHqIn0Wgc-qE-7s7J93ydA",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1461,7 +1461,7 @@
                    {
                        "album_title":  "Robot Rock",
                        "album_id":  "OLAK5uy_lxqnXqkoiPKEWLLGU_4k3EDOKM_fktnQw",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1496,7 +1496,7 @@
                    {
                        "album_title":  "Robot Rock (Edit)",
                        "album_id":  "OLAK5uy_myx-dSVfDd5lorORvb97tcN2bSerf5RKI",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1510,7 +1510,7 @@
                    {
                        "album_title":  "Something About Us (Love Theme from Interstella)",
                        "album_id":  "OLAK5uy_ljvue0TO7Qu_qjkTXvAo0WAxlReFvbX0A",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1545,7 +1545,7 @@
                    {
                        "album_title":  "Digital Love",
                        "album_id":  "OLAK5uy_lKiskT4nBkUBuqgXR6iOiUlkAk27CbXIc",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1573,7 +1573,7 @@
                    {
                        "album_title":  "One More Time",
                        "album_id":  "OLAK5uy_ka5CKyFIc_HAKHEc4Ljl1H4ik6GU6405o",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1601,7 +1601,7 @@
                    {
                        "album_title":  "Revolution 909",
                        "album_id":  "OLAK5uy_mbEluL7Gxgzlln_s0FCl7lMquZoh_bSRY",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1636,7 +1636,7 @@
                    {
                        "album_title":  "Burnin\u0027",
                        "album_id":  "OLAK5uy_myesRdItDkJ3G8YpjfmCngXQ5SmPqxMuA",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1671,7 +1671,7 @@
                    {
                        "album_title":  "Da Funk",
                        "album_id":  "OLAK5uy_mO0MfJBBIK7oDGPcvfjsZE-RP85HfG3Bk",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1699,7 +1699,7 @@
                    {
                        "album_title":  "Alive 1997",
                        "album_id":  "OLAK5uy_mPZC_JzZZw-eOfEpYrK4PACchxT606QJc",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1713,7 +1713,7 @@
                    {
                        "album_title":  "Derezzed ((From “TRON: Legacy”) [Avicii \"So Amazing Mix\"] )",
                        "album_id":  "OLAK5uy_nLxGqWVEKxspjSM8WoRjJpp6XyIhWjgkY",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1727,7 +1727,7 @@
                    {
                        "album_title":  "Get Lucky",
                        "album_id":  "OLAK5uy_mVfu0157fyvxF27hwO3wftXZ-BFHa152s",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1741,7 +1741,7 @@
                    {
                        "album_title":  "Human After All",
                        "album_id":  "OLAK5uy_lSK2nXjEzUdnt81WR1y6A19tuRoZj9KmY",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1755,7 +1755,7 @@
                    {
                        "album_title":  "Human After All",
                        "album_id":  "OLAK5uy_k3mTFA_tx0TNScbT2criSNJ6RFQKsra1g",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1769,7 +1769,7 @@
                    {
                        "album_title":  "Human After All",
                        "album_id":  "OLAK5uy_lVcXbtYoTdDrD865TjfhuIu1I3xTPcK-Y",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1783,7 +1783,7 @@
                    {
                        "album_title":  "Human After All",
                        "album_id":  "OLAK5uy_mDRN3QYgUFnUSD1xKYRKMqiQt-IGP6vss",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1797,7 +1797,7 @@
                    {
                        "album_title":  "Technologic (Vitalic Remix)",
                        "album_id":  "OLAK5uy_ldwOQg1ZpziCwaU-n6f4U-nZr65cR078s",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1811,7 +1811,7 @@
                    {
                        "album_title":  "Aerodynamic (Slum Village Remix)",
                        "album_id":  "OLAK5uy_k0s-PgggkDwLYLA6xqbTPU2x-TEVXMNwk",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1825,7 +1825,7 @@
                    {
                        "album_title":  "Phoenix (Basement Jaxx Remix)",
                        "album_id":  "OLAK5uy_koAvfwq3iqcT36HFWTV9qJX3A-qI9UoCc",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1839,7 +1839,7 @@
                    {
                        "album_title":  "Harder, Better, Faster, Stronger (The Neptunes Remix)",
                        "album_id":  "OLAK5uy_nblTCTSwdkRPFCLqAOwpYcghv2Wvn-C0o",
-                       "artist":  null,
+                       "artist":  "Daft Punk",
                        "tracks":  [
                                       {
                                           "track_number":  null,

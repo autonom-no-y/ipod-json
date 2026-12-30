@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Panic At The Disco discography",
+    "artist":  "Panic At The Disco",
     "albums":  [
                    {
                        "album_title":  "Lying Is the Most Fun a Girl Can Have Without Taking Her Clothes Off (Demo)",
                        "album_id":  "OLAK5uy_mcm5ffgWozXFfI7qUY94CQKzPG-K1I2T8",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -19,7 +19,7 @@
                    {
                        "album_title":  "Viva Las Vengeance",
                        "album_id":  "OLAK5uy_nZ_MyTFcHR0vAwk-3gB39ixCfoD0wM7bc",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -110,7 +110,7 @@
                    {
                        "album_title":  "Pray for the Wicked",
                        "album_id":  "OLAK5uy_nxMCsNCpIcKOv5HGsDc1vGcnaZgh2tXMM",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -194,7 +194,7 @@
                    {
                        "album_title":  "Death of a Bachelor",
                        "album_id":  "OLAK5uy_n4kiDuy362kHzSmkr3Bs8aGSWSsTvdYOc",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -278,7 +278,7 @@
                    {
                        "album_title":  "Too Weird to Live, Too Rare to Die!",
                        "album_id":  "OLAK5uy_l5mcXvqgSRp2FdUMAGvqaM-GGgiWHiMXU",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -355,7 +355,7 @@
                    {
                        "album_title":  "Vices \u0026 Virtues",
                        "album_id":  "OLAK5uy_n08V2otkrqt-ytTq9XCgzOa5lQGCo6Lbg",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -432,7 +432,7 @@
                    {
                        "album_title":  "Pretty. Odd.",
                        "album_id":  "OLAK5uy_mlp42msS6mfqxGHCtap0jEPGaDV_7AOOo",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -544,7 +544,7 @@
                    {
                        "album_title":  "A Fever You Can\u0027t Sweat Out",
                        "album_id":  "OLAK5uy_mHw0m4VSaOIEtJcIOna5VcPZYU9R-p_yU",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -642,7 +642,7 @@
                    {
                        "album_title":  "All My Friends We\u0027re Glorious: Death of a Bachelor Tour Live",
                        "album_id":  "OLAK5uy_lxhOS3jodntpNxt-yZTRnn8OvHNUormFw",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -796,7 +796,7 @@
                    {
                        "album_title":  "Live in Chicago",
                        "album_id":  "OLAK5uy_n4Vz2oY6puqu_9wFgnoy2H3gEL3WjpsEU",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -950,7 +950,7 @@
                    {
                        "album_title":  "Live In Denver",
                        "album_id":  "OLAK5uy_nt8IiA1LpWmyQ-yDBLuuNYR8-tNEEJgcw",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1055,7 +1055,7 @@
                    {
                        "album_title":  "House Of Memories",
                        "album_id":  "OLAK5uy_mqUYuITXBNY32xkEh0yepDMf-9OGmcbbQ",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1083,7 +1083,7 @@
                    {
                        "album_title":  "Don’t Let The Light Go Out",
                        "album_id":  "OLAK5uy_ljoIMm9suBJKc4QxkdVfF7S7Y7JQjzsfg",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1097,7 +1097,7 @@
                    {
                        "album_title":  "Local God",
                        "album_id":  "OLAK5uy_mhfDKKQE-1bUmCXCfpPa4W0AY8zQ6pvSk",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1111,7 +1111,7 @@
                    {
                        "album_title":  "Middle Of A Breakup",
                        "album_id":  "OLAK5uy_n0vWdK8uMadyyWoQ8GPm7q2xiUbjR-1VE",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1125,7 +1125,7 @@
                    {
                        "album_title":  "Viva Las Vengeance",
                        "album_id":  "OLAK5uy_kPZioRL6MHdbqfR2l6-SSX0vSUBAWfDvM",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1139,7 +1139,7 @@
                    {
                        "album_title":  "King of the Clouds",
                        "album_id":  "OLAK5uy_lag6bxJO0efodsqDeD5_rpVVs8zxmBhTY",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1153,7 +1153,7 @@
                    {
                        "album_title":  "High Hopes",
                        "album_id":  "OLAK5uy_lOhdUAdXmB6uVWiZrYv-ai0NM0TkXfSSI",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1167,7 +1167,7 @@
                    {
                        "album_title":  "Say Amen (Saturday Night)",
                        "album_id":  "OLAK5uy_kw487qWl2SXY01y6P4vFEvB7rWcNydF6k",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1181,7 +1181,7 @@
                    {
                        "album_title":  "(Fuck A) Silver Lining",
                        "album_id":  "OLAK5uy_mTvRodP8bU6LyUp-gfGCQqKHrqhf2fx-s",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1195,7 +1195,7 @@
                    {
                        "album_title":  "LA Devotee",
                        "album_id":  "OLAK5uy_mbMNXbm1izLk60sP7mTB6eip4UDDSdke4",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1209,7 +1209,7 @@
                    {
                        "album_title":  "Emperor\u0027s New Clothes",
                        "album_id":  "OLAK5uy_mkbQZdhttoYRjNMjrgjfeehsm754K4XsI",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1223,7 +1223,7 @@
                    {
                        "album_title":  "Hallelujah",
                        "album_id":  "OLAK5uy_njd2DjjgqljeZ4JWRxu2JK13N5mo_gS-E",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1237,7 +1237,7 @@
                    {
                        "album_title":  "This Is Gospel",
                        "album_id":  "OLAK5uy_nW-_f4_L2UGc2ZmVistvWrGdSrvybYBTs",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1251,7 +1251,7 @@
                    {
                        "album_title":  "Miss Jackson",
                        "album_id":  "OLAK5uy_mrv0E4vvPfo_jtO2Ei1W02GM0lYKMnxD8",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1265,7 +1265,7 @@
                    {
                        "album_title":  "C\u0027mon",
                        "album_id":  "OLAK5uy_m1S7SKu_lNppa6i16RcWqeIosVTRDF-E4",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1279,7 +1279,7 @@
                    {
                        "album_title":  "But It\u0027s Better If You Do",
                        "album_id":  "OLAK5uy_nQSWkN_4_V6ezydfoG6v-H6Bc1BPsedcw",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1300,7 +1300,7 @@
                    {
                        "album_title":  "High Hopes (Don Diablo Remix)",
                        "album_id":  "OLAK5uy_lkNY8c4PYEzI_mZtpSH2v6Dm5rt6Mpx_w",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1314,7 +1314,7 @@
                    {
                        "album_title":  "High Hopes (White Panda Remix)",
                        "album_id":  "OLAK5uy_lUK9yHFaHDJg-jnBCukMNUdQJC3Hh_kCI",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1328,7 +1328,7 @@
                    {
                        "album_title":  "Say Amen (Saturday Night) (Sweater Beats Remix)",
                        "album_id":  "OLAK5uy_mCH4A5QBbmN1-Jv_SxsIuIJK4F1-AuCTQ",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1342,7 +1342,7 @@
                    {
                        "album_title":  "Victorious (RAC Mix)",
                        "album_id":  "OLAK5uy_kN3_iHBbAdA2z_pVQa2qDjJ0hpUOkdUxA",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1356,7 +1356,7 @@
                    {
                        "album_title":  "The Greatest Show",
                        "album_id":  "OLAK5uy_naKHWQQM9Nz3aJWEEDcUSpuKKuZddyKcQ",
-                       "artist":  null,
+                       "artist":  "Panic At The Disco",
                        "tracks":  [
                                       {
                                           "track_number":  null,

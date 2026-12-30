@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Foo Fighters discography",
+    "artist":  "Foo Fighters",
     "albums":  [
                    {
                        "album_title":  "Your Favorite Toy",
                        "album_id":  "OLAK5uy_ns5L8296mS3ZPpLZ3NOLAWsbemym2h71M",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -82,7 +82,7 @@
                    {
                        "album_title":  "But Here We Are",
                        "album_id":  "OLAK5uy_nrq5oPVaPOhMRGmXwlXi2k21RkUpbpm-w",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -159,7 +159,7 @@
                    {
                        "album_title":  "Dream Widow",
                        "album_id":  "OLAK5uy_m90yBWGA4hkEtUnkos-0BG11C2CIMYddY",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -222,7 +222,7 @@
                    {
                        "album_title":  "Dee Gees: Hail Satin / Foo Fighters: Live",
                        "album_id":  "OLAK5uy_ljmDfWPD1gfnVsvX4OdZApPcY5N0wSlag",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -299,7 +299,7 @@
                    {
                        "album_title":  "Medicine At Midnight",
                        "album_id":  "OLAK5uy_nLVnf6bCOc7SV_vBvapxv-oYxHaAIGvaU",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -369,7 +369,7 @@
                    {
                        "album_title":  "01050525",
                        "album_id":  "OLAK5uy_kjVmqqk1PWCc2H7qB-7akSyR2qQ1pfcKU",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -453,7 +453,7 @@
                    {
                        "album_title":  "Concrete and Gold",
                        "album_id":  "OLAK5uy_n4Aoxx5AvW0q8DwdDLTa_MaeJPSsNwF5M",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -537,7 +537,7 @@
                    {
                        "album_title":  "Sonic Highways",
                        "album_id":  "OLAK5uy_l7pBjR7cdCtvIP5ZTWqb0rSCIug_9Tukg",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -600,7 +600,7 @@
                    {
                        "album_title":  "Wasting Light",
                        "album_id":  "OLAK5uy_mb30iJFvuOb8_h5telqo_ZAw_QQe-bx9U",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -684,7 +684,7 @@
                    {
                        "album_title":  "Echoes, Silence, Patience \u0026 Grace",
                        "album_id":  "OLAK5uy_nWok7ZiMA9l2nQdtOM7EX--blI0jRIduo",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -775,7 +775,7 @@
                    {
                        "album_title":  "In Your Honor",
                        "album_id":  "OLAK5uy_lLkkchR6V5VW9udXktPPQV0ifvK_gvI8M",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -922,7 +922,7 @@
                    {
                        "album_title":  "One By One (Expanded Edition)",
                        "album_id":  "OLAK5uy_lmgu1QtJALWmIrCz2ice4sJf0CU5wG2ZA",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1048,7 +1048,7 @@
                    {
                        "album_title":  "There Is Nothing Left To Lose",
                        "album_id":  "OLAK5uy_nXW11ek7ewhIPdMu0xD2eA7C6jTRs-pwM",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1132,7 +1132,7 @@
                    {
                        "album_title":  "The Colour And The Shape",
                        "album_id":  "OLAK5uy_lWN3Uv4VpZfY7hRvGa1ycXbyBFRB_-pyg",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1237,7 +1237,7 @@
                    {
                        "album_title":  "Foo Fighters",
                        "album_id":  "OLAK5uy_k2BVAy-41IEGyXZ6vayuM5_nfWMGWNy-s",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1328,7 +1328,7 @@
                    {
                        "album_title":  "Skin And Bones (Live)",
                        "album_id":  "OLAK5uy_mki1extIggmT1upWbz0Gko0uXl5JXj8cM",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1440,7 +1440,7 @@
                    {
                        "album_title":  "00999925",
                        "album_id":  "OLAK5uy_l_B--WmwU_5N7H1P7K-kNFxh5Wn5KZTNA",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1517,7 +1517,7 @@
                    {
                        "album_title":  "00050525 Live in Roswell",
                        "album_id":  "OLAK5uy_ko7WLc8xBxj71mX5c8p0Dig6_6ugXEGQE",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1573,7 +1573,7 @@
                    {
                        "album_title":  "00111125 - Live In London",
                        "album_id":  "OLAK5uy_kWfDE5EgTPCMW_PImruQVfO1QkFgCVpG0",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1622,7 +1622,7 @@
                    {
                        "album_title":  "The Essential Foo Fighters",
                        "album_id":  "OLAK5uy_m-8LS9gqScY0ZuhIAq8E9IywkOTwDIdt4",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1776,7 +1776,7 @@
                    {
                        "album_title":  "00020225",
                        "album_id":  "OLAK5uy_kbNbDWmk08kUEXcVgAcHv7ZUK9eGJWydM",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1839,7 +1839,7 @@
                    {
                        "album_title":  "Greatest Hits",
                        "album_id":  "OLAK5uy_lCWfXZwyg7DiLTSVOJus_r9URmfF5Scjk",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1958,7 +1958,7 @@
                    {
                        "album_title":  "Of All People",
                        "album_id":  "OLAK5uy_lDnVI-DbYs-8Osbf8EjGHLBfa5j7qJhl4",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1993,7 +1993,7 @@
                    {
                        "album_title":  "00959525",
                        "album_id":  "OLAK5uy_kA9pIxtDhpxd36hlEz3yhAR7DUSdtjNXc",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2042,7 +2042,7 @@
                    {
                        "album_title":  "00979725",
                        "album_id":  "OLAK5uy_n8FmCPg4AY2JGPE9VK4bzSB2b-P59p6MI",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2091,7 +2091,7 @@
                    {
                        "album_title":  "01070725",
                        "album_id":  "OLAK5uy_mXDT_--GzdbTPlJhX7OhxhBQ4M_XKVshw",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2133,7 +2133,7 @@
                    {
                        "album_title":  "00070725 Live At Studio 606",
                        "album_id":  "OLAK5uy_njqTuJXuAi-v9RQDsP_y4m3CtUnJFfBic",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2175,7 +2175,7 @@
                    {
                        "album_title":  "Saint Cecilia EP",
                        "album_id":  "OLAK5uy_nGCmf0_VxbO-IRWbqVLdbRRzMrbAUKUAc",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2217,7 +2217,7 @@
                    {
                        "album_title":  "Songs From The Laundry Room",
                        "album_id":  "OLAK5uy_kd1M-z7YZWsHyTtN-R1roqpofDrEoUo2M",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2252,7 +2252,7 @@
                    {
                        "album_title":  "Caught In The Echo",
                        "album_id":  "OLAK5uy_k3A-usgYiZazNxo93-0V3fJkBKuq1pmP4",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2266,7 +2266,7 @@
                    {
                        "album_title":  "Your Favorite Toy",
                        "album_id":  "OLAK5uy_lnoV3mztppnIxEbgPA36BIESj8w2QQ5Z4",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2280,7 +2280,7 @@
                    {
                        "album_title":  "Asking For A Friend",
                        "album_id":  "OLAK5uy_nwcsUReK1F0lmT9j9wPiBksT8x_WN0tfk",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2294,7 +2294,7 @@
                    {
                        "album_title":  "Today\u0027s Song",
                        "album_id":  "OLAK5uy_m9glkvjnSxu_Kp1y4Q6qUGzckIoK5gGno",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2308,7 +2308,7 @@
                    {
                        "album_title":  "The Glass",
                        "album_id":  "OLAK5uy_kpbPtQ33s99TJK_N0GCIXBz5Lxxg_IY_E",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2329,7 +2329,7 @@
                    {
                        "album_title":  "The Teacher",
                        "album_id":  "OLAK5uy_nJOnOfIxD99S9cFdGqVQKMjsu57wIBhWM",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2343,7 +2343,7 @@
                    {
                        "album_title":  "Show Me How",
                        "album_id":  "OLAK5uy_mITdI4ql6cB5gZn1wIsW_jwk93WRAdW90",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2357,7 +2357,7 @@
                    {
                        "album_title":  "Under You",
                        "album_id":  "OLAK5uy_mGHi-UFyrgAiY9HLfOv-JBPnYAEspE_n4",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2371,7 +2371,7 @@
                    {
                        "album_title":  "Rescued",
                        "album_id":  "OLAK5uy_lkyRlU4u7GtVIIU6j88gliKlU7RhaAX9E",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2385,7 +2385,7 @@
                    {
                        "album_title":  "Chasing Birds (Preservation Hall Jazz Band Re-Version)",
                        "album_id":  "OLAK5uy_njIszO-W5ENIagvapORFLcgzgiAoyDBXk",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2399,7 +2399,7 @@
                    {
                        "album_title":  "Run Rudolph Run",
                        "album_id":  "OLAK5uy_l0QRPri2Ik06dUrYvlnDXTY01n0cjpp1Y",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2413,7 +2413,7 @@
                    {
                        "album_title":  "Wasting Light (Bonus Tracks)",
                        "album_id":  "OLAK5uy_nrX0SWNe_3kdv7rP5Z9X2x-s7mAMFcses",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2434,7 +2434,7 @@
                    {
                        "album_title":  "Baker Street",
                        "album_id":  "OLAK5uy_n21v87x1pHF9L_PMJw4fTS34a24SH-rr0",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2448,7 +2448,7 @@
                    {
                        "album_title":  "00950025",
                        "album_id":  "OLAK5uy_nqzlyRbcAgGYNrKyueXnkkp0VYsIoszm8",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2476,7 +2476,7 @@
                    {
                        "album_title":  "Making a Fire (Mark Ronson Re-Version)",
                        "album_id":  "OLAK5uy_lZ_bMiK5CYDQdPQ63k9Ou-SB1sYi_3vTA",
-                       "artist":  null,
+                       "artist":  "Foo Fighters",
                        "tracks":  [
                                       {
                                           "track_number":  null,

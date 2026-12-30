@@ -1,0 +1,818 @@
+﻿{
+    "cartridge_title":  "MGMT discography",
+    "artist":  "MGMT",
+    "albums":  [
+                   {
+                       "album_title":  "11•11•11",
+                       "album_id":  "OLAK5uy_l8tpp-0qB7429-lI1aIzROfDD_SirJC3U",
+                       "artist":  "MGMT",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Introduction",
+                                          "youtube_id":  "gGRAC4DS3Pc",
+                                          "url":  "https://www.youtube.com/watch?v=gGRAC4DS3Pc",
+                                          "duration_sec":  149
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Invocation",
+                                          "youtube_id":  "HnPtS_ng8oE",
+                                          "url":  "https://www.youtube.com/watch?v=HnPtS_ng8oE",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Whistling Through the Graveyard",
+                                          "youtube_id":  "3pAeohj3KCs",
+                                          "url":  "https://www.youtube.com/watch?v=3pAeohj3KCs",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Forest Elf",
+                                          "youtube_id":  "ZOplUbr5QpA",
+                                          "url":  "https://www.youtube.com/watch?v=ZOplUbr5QpA",
+                                          "duration_sec":  154
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tell It to Me Like It Is",
+                                          "youtube_id":  "5Ui5-9poJaA",
+                                          "url":  "https://www.youtube.com/watch?v=5Ui5-9poJaA",
+                                          "duration_sec":  553
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Am Not Your Home",
+                                          "youtube_id":  "T4Hd-2OYgH0",
+                                          "url":  "https://www.youtube.com/watch?v=T4Hd-2OYgH0",
+                                          "duration_sec":  317
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Unfriend",
+                                          "youtube_id":  "3_WkR1lwgXM",
+                                          "url":  "https://www.youtube.com/watch?v=3_WkR1lwgXM",
+                                          "duration_sec":  312
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Who\u0027s Counting",
+                                          "youtube_id":  "evZAxqPgLmE",
+                                          "url":  "https://www.youtube.com/watch?v=evZAxqPgLmE",
+                                          "duration_sec":  242
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Interlude",
+                                          "youtube_id":  "H4GxJHuA8nY",
+                                          "url":  "https://www.youtube.com/watch?v=H4GxJHuA8nY",
+                                          "duration_sec":  27
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Whistling Past the Graveyard",
+                                          "youtube_id":  "b5k91YKEwWs",
+                                          "url":  "https://www.youtube.com/watch?v=b5k91YKEwWs",
+                                          "duration_sec":  31
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Under the Porch",
+                                          "youtube_id":  "hVPY-zmzO04",
+                                          "url":  "https://www.youtube.com/watch?v=hVPY-zmzO04",
+                                          "duration_sec":  399
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Little Dark Age",
+                       "album_id":  "OLAK5uy_kBFHQWSR3V3RPeRDSA1JKl_HpHDVgYYEA",
+                       "artist":  "MGMT",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "She Works Out Too Much",
+                                          "youtube_id":  "e0QT4N-5PA4",
+                                          "url":  "https://www.youtube.com/watch?v=e0QT4N-5PA4",
+                                          "duration_sec":  279
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - Little Dark Age (Official Video)",
+                                          "youtube_id":  "rtL5oMyBHPs",
+                                          "url":  "https://www.youtube.com/watch?v=rtL5oMyBHPs",
+                                          "duration_sec":  311
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - When You Die (Official Video)",
+                                          "youtube_id":  "tmozGmGoJuw",
+                                          "url":  "https://www.youtube.com/watch?v=tmozGmGoJuw",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - Me and Michael (Official Video)",
+                                          "youtube_id":  "OTHHeIAYfuU",
+                                          "url":  "https://www.youtube.com/watch?v=OTHHeIAYfuU",
+                                          "duration_sec":  407
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TSLAMP",
+                                          "youtube_id":  "T8EL51jlrJA",
+                                          "url":  "https://www.youtube.com/watch?v=T8EL51jlrJA",
+                                          "duration_sec":  271
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "James",
+                                          "youtube_id":  "elFDoNlj2XI",
+                                          "url":  "https://www.youtube.com/watch?v=elFDoNlj2XI",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Days That Got Away",
+                                          "youtube_id":  "xBFd6w3KnAI",
+                                          "url":  "https://www.youtube.com/watch?v=xBFd6w3KnAI",
+                                          "duration_sec":  285
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "One Thing Left to Try",
+                                          "youtube_id":  "AriwjiWyxsM",
+                                          "url":  "https://www.youtube.com/watch?v=AriwjiWyxsM",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "When You\u0027re Small",
+                                          "youtube_id":  "5Li-LgF73fI",
+                                          "url":  "https://www.youtube.com/watch?v=5Li-LgF73fI",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - Hand It Over (Lyric Video)",
+                                          "youtube_id":  "DGMXOfpdgF8",
+                                          "url":  "https://www.youtube.com/watch?v=DGMXOfpdgF8",
+                                          "duration_sec":  255
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "MGMT",
+                       "album_id":  "OLAK5uy_nqwuY4w5_wiYYfu-HllFRXnqybOCV-lf4",
+                       "artist":  "MGMT",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - Alien Days (Official Video)",
+                                          "youtube_id":  "FbK5idPn1mc",
+                                          "url":  "https://www.youtube.com/watch?v=FbK5idPn1mc",
+                                          "duration_sec":  311
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - Cool Song No. 2 (Official Video)",
+                                          "youtube_id":  "Zg2IcEHWXWo",
+                                          "url":  "https://www.youtube.com/watch?v=Zg2IcEHWXWo",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mystery Disease",
+                                          "youtube_id":  "aPLF3JyKess",
+                                          "url":  "https://www.youtube.com/watch?v=aPLF3JyKess",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Introspection",
+                                          "youtube_id":  "8gp7xk665ys",
+                                          "url":  "https://www.youtube.com/watch?v=8gp7xk665ys",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - Your Life Is a Lie (Official Video)",
+                                          "youtube_id":  "Cye-1RP5jso",
+                                          "url":  "https://www.youtube.com/watch?v=Cye-1RP5jso",
+                                          "duration_sec":  126
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "A Good Sadness",
+                                          "youtube_id":  "-Pk8lkj_e3o",
+                                          "url":  "https://www.youtube.com/watch?v=-Pk8lkj_e3o",
+                                          "duration_sec":  289
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Astro-Mancy",
+                                          "youtube_id":  "ph8rZHPGbFg",
+                                          "url":  "https://www.youtube.com/watch?v=ph8rZHPGbFg",
+                                          "duration_sec":  312
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Love You Too, Death",
+                                          "youtube_id":  "MV06cSt2MTM",
+                                          "url":  "https://www.youtube.com/watch?v=MV06cSt2MTM",
+                                          "duration_sec":  351
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Plenty Of Girls In The Sea",
+                                          "youtube_id":  "0Uzc4h5cPbY",
+                                          "url":  "https://www.youtube.com/watch?v=0Uzc4h5cPbY",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "An Orphan Of Fortune",
+                                          "youtube_id":  "7cly6aNO7Nc",
+                                          "url":  "https://www.youtube.com/watch?v=7cly6aNO7Nc",
+                                          "duration_sec":  332
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Late Night Tales: Mgmt",
+                       "album_id":  "OLAK5uy_m7hbi4G52bcnWkHZuejhAp6rfGnlC-568",
+                       "artist":  "MGMT",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stop \u0026 Smell the Roses",
+                                          "youtube_id":  "L_u9lTLqepk",
+                                          "url":  "https://www.youtube.com/watch?v=L_u9lTLqepk",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mound of Clay",
+                                          "youtube_id":  "XOO-p0tSmrg",
+                                          "url":  "https://www.youtube.com/watch?v=XOO-p0tSmrg",
+                                          "duration_sec":  149
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Song for Wilde",
+                                          "youtube_id":  "kkh7vmcqXXQ",
+                                          "url":  "https://www.youtube.com/watch?v=kkh7vmcqXXQ",
+                                          "duration_sec":  154
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All We Ever Wanted Was Everything",
+                                          "youtube_id":  "ARcEpefk3Oo",
+                                          "url":  "https://www.youtube.com/watch?v=ARcEpefk3Oo",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Troubled Mind",
+                                          "youtube_id":  "RXD280V6z8s",
+                                          "url":  "https://www.youtube.com/watch?v=RXD280V6z8s",
+                                          "duration_sec":  347
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dave Bixby – Drug Song | Ode to Quetzalcoatl (1969) Dark Spiritual Folk",
+                                          "youtube_id":  "aHiJKSgGIkA",
+                                          "url":  "https://www.youtube.com/watch?v=aHiJKSgGIkA",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Chills - Pink Frost",
+                                          "youtube_id":  "vIdORV4nLrc",
+                                          "url":  "https://www.youtube.com/watch?v=vIdORV4nLrc",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sparks",
+                                          "youtube_id":  "ibpViMd_xTM",
+                                          "url":  "https://www.youtube.com/watch?v=ibpViMd_xTM",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Melancholy Man",
+                                          "youtube_id":  "mnuW8c3uq3Q",
+                                          "url":  "https://www.youtube.com/watch?v=mnuW8c3uq3Q",
+                                          "duration_sec":  443
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lord Can You Hear Me?",
+                                          "youtube_id":  "e92tttFPTqQ",
+                                          "url":  "https://www.youtube.com/watch?v=e92tttFPTqQ",
+                                          "duration_sec":  274
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Morning Splendour",
+                                          "youtube_id":  "LICWr9r6YS8",
+                                          "url":  "https://www.youtube.com/watch?v=LICWr9r6YS8",
+                                          "duration_sec":  360
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lost for Words, Pt. 2",
+                                          "youtube_id":  "1MjZciqDfPc",
+                                          "url":  "https://www.youtube.com/watch?v=1MjZciqDfPc",
+                                          "duration_sec":  204
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Congratulations",
+                       "album_id":  "OLAK5uy_mNfD53HBTYuapq652oAfddJWchjr-kMtA",
+                       "artist":  "MGMT",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - It\u0027s Working (Official Video)",
+                                          "youtube_id":  "JyaDTiXH3R4",
+                                          "url":  "https://www.youtube.com/watch?v=JyaDTiXH3R4",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Song for Dan Treacy",
+                                          "youtube_id":  "qICsQ8lT4Ko",
+                                          "url":  "https://www.youtube.com/watch?v=qICsQ8lT4Ko",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Someone\u0027s Missing",
+                                          "youtube_id":  "udnt8YX0jlQ",
+                                          "url":  "https://www.youtube.com/watch?v=udnt8YX0jlQ",
+                                          "duration_sec":  150
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - Flash Delirium",
+                                          "youtube_id":  "QvSMp7T2Kes",
+                                          "url":  "https://www.youtube.com/watch?v=QvSMp7T2Kes",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Found a Whistle",
+                                          "youtube_id":  "5QE2J1yRhmA",
+                                          "url":  "https://www.youtube.com/watch?v=5QE2J1yRhmA",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Siberian Breaks",
+                                          "youtube_id":  "Cfg4SYjc9cg",
+                                          "url":  "https://www.youtube.com/watch?v=Cfg4SYjc9cg",
+                                          "duration_sec":  730
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Brian Eno",
+                                          "youtube_id":  "_f_jaqLLPTU",
+                                          "url":  "https://www.youtube.com/watch?v=_f_jaqLLPTU",
+                                          "duration_sec":  272
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lady Dada\u0027s Nightmare",
+                                          "youtube_id":  "m-C4zBR6EBE",
+                                          "url":  "https://www.youtube.com/watch?v=m-C4zBR6EBE",
+                                          "duration_sec":  272
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - Congratulations (Official Video)",
+                                          "youtube_id":  "cB7IAXrCkO8",
+                                          "url":  "https://www.youtube.com/watch?v=cB7IAXrCkO8",
+                                          "duration_sec":  233
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Oracular Spectacular",
+                       "album_id":  "OLAK5uy_kN24ZHnMBZNDvKNvFIE-WUYPZt1zdxW1Q",
+                       "artist":  "MGMT",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - Time to Pretend (Official HD Video)",
+                                          "youtube_id":  "B9dSYgd5Elk",
+                                          "url":  "https://www.youtube.com/watch?v=B9dSYgd5Elk",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Weekend Wars",
+                                          "youtube_id":  "6QJeqwhWWHI",
+                                          "url":  "https://www.youtube.com/watch?v=6QJeqwhWWHI",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Youth",
+                                          "youtube_id":  "jgTrAfS0BD0",
+                                          "url":  "https://www.youtube.com/watch?v=jgTrAfS0BD0",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - Electric Feel (Official HD Video)",
+                                          "youtube_id":  "MmZexg8sxyk",
+                                          "url":  "https://www.youtube.com/watch?v=MmZexg8sxyk",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - Kids (Official HD Video)",
+                                          "youtube_id":  "fe4EK4HSPkI",
+                                          "url":  "https://www.youtube.com/watch?v=fe4EK4HSPkI",
+                                          "duration_sec":  367
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "4th Dimensional Transition",
+                                          "youtube_id":  "UVadPWNLiZs",
+                                          "url":  "https://www.youtube.com/watch?v=UVadPWNLiZs",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pieces of What",
+                                          "youtube_id":  "H9EFlFavYEE",
+                                          "url":  "https://www.youtube.com/watch?v=H9EFlFavYEE",
+                                          "duration_sec":  164
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Of Moons, Birds \u0026 Monsters",
+                                          "youtube_id":  "4GrnA0aciTg",
+                                          "url":  "https://www.youtube.com/watch?v=4GrnA0aciTg",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Handshake",
+                                          "youtube_id":  "Nhy6MQ6Yh0c",
+                                          "url":  "https://www.youtube.com/watch?v=Nhy6MQ6Yh0c",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Future Reflections",
+                                          "youtube_id":  "KFKsoIdhkpQ",
+                                          "url":  "https://www.youtube.com/watch?v=KFKsoIdhkpQ",
+                                          "duration_sec":  241
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Little Dark Age (Matthew Dear Album Remix)",
+                       "album_id":  "OLAK5uy_mSTt4hCHK4ZOF8kF392ZUhf75Bru2e3p0",
+                       "artist":  "MGMT",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - She Works Out Too Much (Matthew Dear Remix - Official Audio)",
+                                          "youtube_id":  "-qby8jdzeMg",
+                                          "url":  "https://www.youtube.com/watch?v=-qby8jdzeMg",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - Little Dark Age (Matthew Dear Remix - Official Audio)",
+                                          "youtube_id":  "d9u6AHJm2is",
+                                          "url":  "https://www.youtube.com/watch?v=d9u6AHJm2is",
+                                          "duration_sec":  140
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - When You Die (Matthew Dear Remix - Official Audio)",
+                                          "youtube_id":  "Jr5Uh865RQo",
+                                          "url":  "https://www.youtube.com/watch?v=Jr5Uh865RQo",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - Me and Michael (Matthew Dear Remix - Official Audio)",
+                                          "youtube_id":  "cQkC8lLGsXQ",
+                                          "url":  "https://www.youtube.com/watch?v=cQkC8lLGsXQ",
+                                          "duration_sec":  509
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - TSLAMP (Matthew Dear Remix - Official Audio)",
+                                          "youtube_id":  "g6qowT3OQnw",
+                                          "url":  "https://www.youtube.com/watch?v=g6qowT3OQnw",
+                                          "duration_sec":  368
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - James (Matthew Dear Remix - Official Audio)",
+                                          "youtube_id":  "verrcM_KPUk",
+                                          "url":  "https://www.youtube.com/watch?v=verrcM_KPUk",
+                                          "duration_sec":  142
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - Days That Got Away (Matthew Dear Remix - Official Audio)",
+                                          "youtube_id":  "J3jhjOd0ap8",
+                                          "url":  "https://www.youtube.com/watch?v=J3jhjOd0ap8",
+                                          "duration_sec":  140
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - One Thing Left to Try (Matthew Dear Remix - Official Audio)",
+                                          "youtube_id":  "nHno2aXQCJw",
+                                          "url":  "https://www.youtube.com/watch?v=nHno2aXQCJw",
+                                          "duration_sec":  149
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - When You\u0027re Small (Matthew Dear Remix - Official Audio)",
+                                          "youtube_id":  "CaWShYAj-XE",
+                                          "url":  "https://www.youtube.com/watch?v=CaWShYAj-XE",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - Hand It Over (Matthew Dear Remix - Official Audio)",
+                                          "youtube_id":  "3B_58BpECJA",
+                                          "url":  "https://www.youtube.com/watch?v=3B_58BpECJA",
+                                          "duration_sec":  324
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Time to Pretend",
+                       "album_id":  "OLAK5uy_lINuMZ432kJ1NCL1sfhnShpi_fNAcjG3M",
+                       "artist":  "MGMT",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Time to Pretend",
+                                          "youtube_id":  "vQp9Ps_nleQ",
+                                          "url":  "https://www.youtube.com/watch?v=vQp9Ps_nleQ",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT // \"Boogie Down\"",
+                                          "youtube_id":  "6adGxFXmfgM",
+                                          "url":  "https://www.youtube.com/watch?v=6adGxFXmfgM",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - Destrokk",
+                                          "youtube_id":  "vD5GPM9Tfyc",
+                                          "url":  "https://www.youtube.com/watch?v=vD5GPM9Tfyc",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love Always Remains",
+                                          "youtube_id":  "KcZ90cdJZEE",
+                                          "url":  "https://www.youtube.com/watch?v=KcZ90cdJZEE",
+                                          "duration_sec":  341
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Indie Rokkers",
+                                          "youtube_id":  "o9z7t5hqvBw",
+                                          "url":  "https://www.youtube.com/watch?v=o9z7t5hqvBw",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kids",
+                                          "youtube_id":  "DngxJlZSpPo",
+                                          "url":  "https://www.youtube.com/watch?v=DngxJlZSpPo",
+                                          "duration_sec":  332
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Congratulations Remixes",
+                       "album_id":  "OLAK5uy_m9h_a8sR5byB5S_8leDMYMcvL_7cbYOn0",
+                       "artist":  "MGMT",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Congratulations (Erol Alkan Remix)",
+                                          "youtube_id":  "ok5Cw-fpFKQ",
+                                          "url":  "https://www.youtube.com/watch?v=ok5Cw-fpFKQ",
+                                          "duration_sec":  398
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Siberian Breaks (Ed Banger All-Stars Remix)",
+                                          "youtube_id":  "aX94juu-0-0",
+                                          "url":  "https://www.youtube.com/watch?v=aX94juu-0-0",
+                                          "duration_sec":  621
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Brian Eno (Cornelius Mix)",
+                                          "youtube_id":  "GMGj3Z9lW_s",
+                                          "url":  "https://www.youtube.com/watch?v=GMGj3Z9lW_s",
+                                          "duration_sec":  253
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "As You Move Through The World",
+                       "album_id":  "OLAK5uy_mAiGubBMGZDLBeO5_NYDrvuzqaQ8vAjHo",
+                       "artist":  "MGMT",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "As You Move Through The World",
+                                          "youtube_id":  "4-a-Q_UEncY",
+                                          "url":  "https://www.youtube.com/watch?v=4-a-Q_UEncY",
+                                          "duration_sec":  456
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "In The Afternoon",
+                       "album_id":  "OLAK5uy_li_dwe-LlOmLTlDiU1vxp0mR-i-aaDrhY",
+                       "artist":  "MGMT",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - In the Afternoon (Official Video)",
+                                          "youtube_id":  "ABtQrFn7zQs",
+                                          "url":  "https://www.youtube.com/watch?v=ABtQrFn7zQs",
+                                          "duration_sec":  229
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Your Life Is a Lie",
+                       "album_id":  "OLAK5uy_mEJxTr69HHHQWutH8IGyZ83zRHD6A4i8I",
+                       "artist":  "MGMT",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - Your Life Is a Lie (Official Video)",
+                                          "youtube_id":  "Cye-1RP5jso",
+                                          "url":  "https://www.youtube.com/watch?v=Cye-1RP5jso",
+                                          "duration_sec":  126
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Flash Delirium",
+                       "album_id":  "OLAK5uy_m6qdnAq_kRhAN26OVowwd2nCdJl9i5M7A",
+                       "artist":  "MGMT",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - Flash Delirium",
+                                          "youtube_id":  "QvSMp7T2Kes",
+                                          "url":  "https://www.youtube.com/watch?v=QvSMp7T2Kes",
+                                          "duration_sec":  264
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Metanoia",
+                       "album_id":  "OLAK5uy_kIIajWNRS69f-XSC-CO6mONTm0f1Dn1Wk",
+                       "artist":  "MGMT",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Metanoia",
+                                          "youtube_id":  "rIoDpdql_nk",
+                                          "url":  "https://www.youtube.com/watch?v=rIoDpdql_nk",
+                                          "duration_sec":  830
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Kids (Thodoris Triantafillou \u0026 Mångata Projekt Remix)",
+                       "album_id":  "OLAK5uy_lu-q5JivHhSJpQ8PveP7Xs8ICeH9KftWc",
+                       "artist":  "MGMT",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kids (Thodoris Triantafillou \u0026 Mångata Projekt Remix)",
+                                          "youtube_id":  "OrVtjsGR8vA",
+                                          "url":  "https://www.youtube.com/watch?v=OrVtjsGR8vA",
+                                          "duration_sec":  383
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "One Thing Left to Try (Matthew Dear Remix)",
+                       "album_id":  "OLAK5uy_njUWcTIz9aSR-qsR8hNLoRMX_ZYsRbs_A",
+                       "artist":  "MGMT",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - One Thing Left to Try (Matthew Dear Remix - Official Audio)",
+                                          "youtube_id":  "nHno2aXQCJw",
+                                          "url":  "https://www.youtube.com/watch?v=nHno2aXQCJw",
+                                          "duration_sec":  149
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Me and Michael (OMMA Remix)",
+                       "album_id":  "OLAK5uy_kVGFk_Sf9cFr6MJPYuv2MpOXs1I8mirn8",
+                       "artist":  "MGMT",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - Me and Michael (OMMA Remix - Official Audio)",
+                                          "youtube_id":  "fwLSYDOW7-Y",
+                                          "url":  "https://www.youtube.com/watch?v=fwLSYDOW7-Y",
+                                          "duration_sec":  306
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "James (Sonic Boom Remix)",
+                       "album_id":  "OLAK5uy_lIud3040L4PWeIBHSbW2nVrryA5R25ZPA",
+                       "artist":  "MGMT",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MGMT - James (Sonic Boom Remix - Official Audio)",
+                                          "youtube_id":  "f7XD60Q95jM",
+                                          "url":  "https://www.youtube.com/watch?v=f7XD60Q95jM",
+                                          "duration_sec":  234
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Little Dark Age (Ghost Vision Remix)",
+                       "album_id":  "OLAK5uy_ntKybMk9c2nqpEoEg7eoFRbokzDIRXk1c",
+                       "artist":  "MGMT",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Little Dark Age (Ghost Vision Remix)",
+                                          "youtube_id":  "4xWWP-rkpmQ",
+                                          "url":  "https://www.youtube.com/watch?v=4xWWP-rkpmQ",
+                                          "duration_sec":  459
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Congratulations (Erol Alkan Remix)",
+                       "album_id":  "OLAK5uy_n4frYLgrEnJWILUOJuLruBtGMbl0Eo9dg",
+                       "artist":  "MGMT",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Congratulations (Erol Alkan Remix)",
+                                          "youtube_id":  "IeTKxKAzfi0",
+                                          "url":  "https://www.youtube.com/watch?v=IeTKxKAzfi0",
+                                          "duration_sec":  398
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Kids (Soulwax Mix)",
+                       "album_id":  "OLAK5uy_nrL0IUnnWdgOqN-KfMJce1s5wWtHOUk3Q",
+                       "artist":  "MGMT",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kids (Soulwax Mix)",
+                                          "youtube_id":  "tUNwIsXkNWY",
+                                          "url":  "https://www.youtube.com/watch?v=tUNwIsXkNWY",
+                                          "duration_sec":  339
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Electric Feel (Justice Remix)",
+                       "album_id":  "OLAK5uy_l7ygjbl3Sze17jL13cBCyCgygxxcTGRFc",
+                       "artist":  "MGMT",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Electric Feel (Justice Remix)",
+                                          "youtube_id":  "6QL_bUCuhvo",
+                                          "url":  "https://www.youtube.com/watch?v=6QL_bUCuhvo",
+                                          "duration_sec":  328
+                                      }
+                                  ]
+                   }
+               ]
+}

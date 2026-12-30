@@ -1,0 +1,2680 @@
+﻿{
+    "cartridge_title":  "Sly \u0026 The Family Stone discography",
+    "artist":  "Sly \u0026 The Family Stone",
+    "albums":  [
+                   {
+                       "album_title":  "SLY LIVES! (Aka The Burden Of Black Genius)",
+                       "album_id":  "OLAK5uy_lXPhFI2_FGJU90w2phTGwtS3KApLJ4miA",
+                       "artist":  "Sly \u0026 The Family Stone",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Sing a Simple Song (Alternate Mix)",
+                                          "youtube_id":  "nPA15aPEzAg",
+                                          "url":  "https://www.youtube.com/watch?v=nPA15aPEzAg",
+                                          "duration_sec":  356
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Underdog",
+                                          "youtube_id":  "YBL9K4Ml0JU",
+                                          "url":  "https://www.youtube.com/watch?v=YBL9K4Ml0JU",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Trip to Your Heart (Alternate Mix)",
+                                          "youtube_id":  "k4r1XLmusgE",
+                                          "url":  "https://www.youtube.com/watch?v=k4r1XLmusgE",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Dance to the Music (J.PERIOD Edit)",
+                                          "youtube_id":  "BfLzhJ6SN3E",
+                                          "url":  "https://www.youtube.com/watch?v=BfLzhJ6SN3E",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - M\u0027Lady",
+                                          "youtube_id":  "0IIOhHZePEA",
+                                          "url":  "https://www.youtube.com/watch?v=0IIOhHZePEA",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Everyday People (J.PERIOD Edit)",
+                                          "youtube_id":  "ITTMRepQTO8",
+                                          "url":  "https://www.youtube.com/watch?v=ITTMRepQTO8",
+                                          "duration_sec":  167
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hot Fun in the Summertime (Interlude)",
+                                          "youtube_id":  "4tTYYxlEOq4",
+                                          "url":  "https://www.youtube.com/watch?v=4tTYYxlEOq4",
+                                          "duration_sec":  51
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Hot Fun in the Summertime (Mono Single Master)",
+                                          "youtube_id":  "x2tH2H6iLAo",
+                                          "url":  "https://www.youtube.com/watch?v=x2tH2H6iLAo",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Everybody Is a Star (Mono Single Master)",
+                                          "youtube_id":  "GABEHMlhfVU",
+                                          "url":  "https://www.youtube.com/watch?v=GABEHMlhfVU",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Thank You (Falettinme Be Mice Elf Agin)",
+                                          "youtube_id":  "-T9vmaTI2LE",
+                                          "url":  "https://www.youtube.com/watch?v=-T9vmaTI2LE",
+                                          "duration_sec":  361
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Thank You for Talkin\u0027 to Me, Africa (Alternate Mix)",
+                                          "youtube_id":  "NeLeoDcvHxQ",
+                                          "url":  "https://www.youtube.com/watch?v=NeLeoDcvHxQ",
+                                          "duration_sec":  289
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Family Affair (Questlove Rhythm King Edit)",
+                                          "youtube_id":  "5FR-whUUnXA",
+                                          "url":  "https://www.youtube.com/watch?v=5FR-whUUnXA",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Runnin\u0027 Away (Alternate Mix)",
+                                          "youtube_id":  "qa1g5uk_ubU",
+                                          "url":  "https://www.youtube.com/watch?v=qa1g5uk_ubU",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Just Like a Baby",
+                                          "youtube_id":  "_3635O-2B0g",
+                                          "url":  "https://www.youtube.com/watch?v=_3635O-2B0g",
+                                          "duration_sec":  312
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Babies Makin\u0027 Babies (Interlude)",
+                                          "youtube_id":  "g6qbMKQZf50",
+                                          "url":  "https://www.youtube.com/watch?v=g6qbMKQZf50",
+                                          "duration_sec":  56
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - If You Want Me to Stay (Alternate Version)",
+                                          "youtube_id":  "ogq9cGPo-5E",
+                                          "url":  "https://www.youtube.com/watch?v=ogq9cGPo-5E",
+                                          "duration_sec":  162
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Thankful n\u0027 Thoughtful (Alternate Version)",
+                                          "youtube_id":  "qR8hK6ckoyc",
+                                          "url":  "https://www.youtube.com/watch?v=qR8hK6ckoyc",
+                                          "duration_sec":  293
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Family Affair (Wedding Band Interlude)",
+                                          "youtube_id":  "eOMFtTMJ138",
+                                          "url":  "https://www.youtube.com/watch?v=eOMFtTMJ138",
+                                          "duration_sec":  39
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Can\u0027t Strain My Brain",
+                                          "youtube_id":  "OTG4V3XwdwE",
+                                          "url":  "https://www.youtube.com/watch?v=OTG4V3XwdwE",
+                                          "duration_sec":  248
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Stand! (Take 1)",
+                                          "youtube_id":  "F3naph2KFGo",
+                                          "url":  "https://www.youtube.com/watch?v=F3naph2KFGo",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Que Sera, Sera (Whatever Will Be, Will Be)",
+                                          "youtube_id":  "8TcFmAebIxQ",
+                                          "url":  "https://www.youtube.com/watch?v=8TcFmAebIxQ",
+                                          "duration_sec":  324
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Ain\u0027t But The One Way",
+                       "album_id":  "OLAK5uy_m4KdEJFP6k4rCvfunwYSv8juZzkEPcnZ0",
+                       "artist":  "Sly \u0026 The Family Stone",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "L.O.V.I.N.U.",
+                                          "youtube_id":  "mPTMCTPOsBM",
+                                          "url":  "https://www.youtube.com/watch?v=mPTMCTPOsBM",
+                                          "duration_sec":  281
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "One Way",
+                                          "youtube_id":  "x8cwLHnwpJY",
+                                          "url":  "https://www.youtube.com/watch?v=x8cwLHnwpJY",
+                                          "duration_sec":  267
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ha Ha, Hee Hee",
+                                          "youtube_id":  "LX2iFKOvj-0",
+                                          "url":  "https://www.youtube.com/watch?v=LX2iFKOvj-0",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hobo Ken",
+                                          "youtube_id":  "PRKadm_8-18",
+                                          "url":  "https://www.youtube.com/watch?v=PRKadm_8-18",
+                                          "duration_sec":  161
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Who in the Funk Do You Think You Are",
+                                          "youtube_id":  "AsGk3ySxjqM",
+                                          "url":  "https://www.youtube.com/watch?v=AsGk3ySxjqM",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Really Got Me",
+                                          "youtube_id":  "MHWLQs2JNNk",
+                                          "url":  "https://www.youtube.com/watch?v=MHWLQs2JNNk",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sylvester",
+                                          "youtube_id":  "ovrdVeSrZj0",
+                                          "url":  "https://www.youtube.com/watch?v=ovrdVeSrZj0",
+                                          "duration_sec":  45
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "We Can Do It",
+                                          "youtube_id":  "Z1KcH5m0YlQ",
+                                          "url":  "https://www.youtube.com/watch?v=Z1KcH5m0YlQ",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "High, Y\u0027all",
+                                          "youtube_id":  "MLCp0SUqZy0",
+                                          "url":  "https://www.youtube.com/watch?v=MLCp0SUqZy0",
+                                          "duration_sec":  346
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Back On The Right Track",
+                       "album_id":  "OLAK5uy_kizKipo_SyLISIcHKxYACxRgru7uDBUaw",
+                       "artist":  "Sly \u0026 The Family Stone",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Remember Who You Are",
+                                          "youtube_id":  "1WJOw6vZNwU",
+                                          "url":  "https://www.youtube.com/watch?v=1WJOw6vZNwU",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Back on the Right Track",
+                                          "youtube_id":  "oQZT0yuMHJE",
+                                          "url":  "https://www.youtube.com/watch?v=oQZT0yuMHJE",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "If It\u0027s Not Addin\u0027 Up",
+                                          "youtube_id":  "Ir1bHmxF714",
+                                          "url":  "https://www.youtube.com/watch?v=Ir1bHmxF714",
+                                          "duration_sec":  164
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Same Thing (Makes You Laugh, Makes You Cry)",
+                                          "youtube_id":  "9Y_A0_spHfI",
+                                          "url":  "https://www.youtube.com/watch?v=9Y_A0_spHfI",
+                                          "duration_sec":  163
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Shine It On",
+                                          "youtube_id":  "ZDmuHy6pGXg",
+                                          "url":  "https://www.youtube.com/watch?v=ZDmuHy6pGXg",
+                                          "duration_sec":  293
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It Takes All Kinds",
+                                          "youtube_id":  "eYis-jr7IZ4",
+                                          "url":  "https://www.youtube.com/watch?v=eYis-jr7IZ4",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Who\u0027s to Say?",
+                                          "youtube_id":  "-3Ro5c9-kv4",
+                                          "url":  "https://www.youtube.com/watch?v=-3Ro5c9-kv4",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sheer Energy",
+                                          "youtube_id":  "YRmR_LeKtv4",
+                                          "url":  "https://www.youtube.com/watch?v=YRmR_LeKtv4",
+                                          "duration_sec":  215
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Heard Ya Missed Me, Well I\u0027m Back",
+                       "album_id":  "OLAK5uy_nY_Jkiuy9f19g_covXuBC8jpXJsitAXy8",
+                       "artist":  "Sly \u0026 The Family Stone",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Heard Ya Missed Me, Well I\u0027m Back",
+                                          "youtube_id":  "960bhrExDW0",
+                                          "url":  "https://www.youtube.com/watch?v=960bhrExDW0",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "What Was I Thinkin\u0027 In My head",
+                                          "youtube_id":  "8tav3rbdC2o",
+                                          "url":  "https://www.youtube.com/watch?v=8tav3rbdC2o",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Nothing Less Than Happiness",
+                                          "youtube_id":  "fdIlyhj-dB0",
+                                          "url":  "https://www.youtube.com/watch?v=fdIlyhj-dB0",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sexy Situation",
+                                          "youtube_id":  "VFXUQ61YPq0",
+                                          "url":  "https://www.youtube.com/watch?v=VFXUQ61YPq0",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blessing In Disguise",
+                                          "youtube_id":  "kP6JMqtVI88",
+                                          "url":  "https://www.youtube.com/watch?v=kP6JMqtVI88",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Everything In You",
+                                          "youtube_id":  "kkgP-1IqVuE",
+                                          "url":  "https://www.youtube.com/watch?v=kkgP-1IqVuE",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mother Is a Hippie",
+                                          "youtube_id":  "dLwBG-V2F5Q",
+                                          "url":  "https://www.youtube.com/watch?v=dLwBG-V2F5Q",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Let\u0027s Be Together",
+                                          "youtube_id":  "ODQu3LnSfk4",
+                                          "url":  "https://www.youtube.com/watch?v=ODQu3LnSfk4",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Thing",
+                                          "youtube_id":  "ENZt1eAjmWM",
+                                          "url":  "https://www.youtube.com/watch?v=ENZt1eAjmWM",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Family Again",
+                                          "youtube_id":  "6jg4rPwJcBE",
+                                          "url":  "https://www.youtube.com/watch?v=6jg4rPwJcBE",
+                                          "duration_sec":  168
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Small Talk",
+                       "album_id":  "OLAK5uy_mV_EkwqHs8IEY-c95fWCJWB8Qh1fCDss8",
+                       "artist":  "Sly \u0026 The Family Stone",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Small Talk",
+                                          "youtube_id":  "4dZJHyr09ek",
+                                          "url":  "https://www.youtube.com/watch?v=4dZJHyr09ek",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Say You Will",
+                                          "youtube_id":  "sVa-giTp3zQ",
+                                          "url":  "https://www.youtube.com/watch?v=sVa-giTp3zQ",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mother Beautiful",
+                                          "youtube_id":  "GzKdA_Xxfuc",
+                                          "url":  "https://www.youtube.com/watch?v=GzKdA_Xxfuc",
+                                          "duration_sec":  120
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Time For Livin\u0027",
+                                          "youtube_id":  "lBt9Fb5B858",
+                                          "url":  "https://www.youtube.com/watch?v=lBt9Fb5B858",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Can\u0027t Strain My Brain",
+                                          "youtube_id":  "OTG4V3XwdwE",
+                                          "url":  "https://www.youtube.com/watch?v=OTG4V3XwdwE",
+                                          "duration_sec":  248
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Loose Booty",
+                                          "youtube_id":  "A_Z7HwDnuNI",
+                                          "url":  "https://www.youtube.com/watch?v=A_Z7HwDnuNI",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Holdin\u0027 On",
+                                          "youtube_id":  "thKRFsuOjrw",
+                                          "url":  "https://www.youtube.com/watch?v=thKRFsuOjrw",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wishful Thinkin\u0027",
+                                          "youtube_id":  "HUICXLAKUX4",
+                                          "url":  "https://www.youtube.com/watch?v=HUICXLAKUX4",
+                                          "duration_sec":  265
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Better Thee Than Me",
+                                          "youtube_id":  "UoKCre7bL3c",
+                                          "url":  "https://www.youtube.com/watch?v=UoKCre7bL3c",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Livin\u0027 While I\u0027m Livin\u0027",
+                                          "youtube_id":  "06BwZjBtr60",
+                                          "url":  "https://www.youtube.com/watch?v=06BwZjBtr60",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "This Is Love",
+                                          "youtube_id":  "pakgPb0xejo",
+                                          "url":  "https://www.youtube.com/watch?v=pakgPb0xejo",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Crossword Puzzle (Alternate version)",
+                                          "youtube_id":  "Ebtf1V51Qc8",
+                                          "url":  "https://www.youtube.com/watch?v=Ebtf1V51Qc8",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Time For Livin\u0027 (Alternate Version)",
+                                          "youtube_id":  "bDb6Q9z3t7o",
+                                          "url":  "https://www.youtube.com/watch?v=bDb6Q9z3t7o",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Loose Booty (Alternate Version)",
+                                          "youtube_id":  "FLuUNvvi_Jo",
+                                          "url":  "https://www.youtube.com/watch?v=FLuUNvvi_Jo",
+                                          "duration_sec":  126
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Positive (Instrumental)",
+                                          "youtube_id":  "084fBRQPz80",
+                                          "url":  "https://www.youtube.com/watch?v=084fBRQPz80",
+                                          "duration_sec":  135
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Fresh",
+                       "album_id":  "OLAK5uy_ke9rB2vByFYQ0X8DiVWC-2g3OxJc0sk9w",
+                       "artist":  "Sly \u0026 The Family Stone",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "In Time",
+                                          "youtube_id":  "g6xhSqz_4m8",
+                                          "url":  "https://www.youtube.com/watch?v=g6xhSqz_4m8",
+                                          "duration_sec":  348
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - If You Want Me To Stay (Audio)",
+                                          "youtube_id":  "gZFabOuF4Ps",
+                                          "url":  "https://www.youtube.com/watch?v=gZFabOuF4Ps",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Let Me Have It All",
+                                          "youtube_id":  "CGumgIIq7d4",
+                                          "url":  "https://www.youtube.com/watch?v=CGumgIIq7d4",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Frisky",
+                                          "youtube_id":  "Nnr3SMeckGg",
+                                          "url":  "https://www.youtube.com/watch?v=Nnr3SMeckGg",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Thankful n\u0027 Thoughtful",
+                                          "youtube_id":  "kLOH6w4jMpA",
+                                          "url":  "https://www.youtube.com/watch?v=kLOH6w4jMpA",
+                                          "duration_sec":  281
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Skin I\u0027m In",
+                                          "youtube_id":  "Ruq2HJGs31g",
+                                          "url":  "https://www.youtube.com/watch?v=Ruq2HJGs31g",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Don\u0027t Know (Satisfaction)",
+                                          "youtube_id":  "VmXQBtdPZIA",
+                                          "url":  "https://www.youtube.com/watch?v=VmXQBtdPZIA",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Keep On Dancin\u0027",
+                                          "youtube_id":  "TwGt12ywrZs",
+                                          "url":  "https://www.youtube.com/watch?v=TwGt12ywrZs",
+                                          "duration_sec":  143
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Que Sera, Sera (Whatever Will Be, Will Be)",
+                                          "youtube_id":  "8TcFmAebIxQ",
+                                          "url":  "https://www.youtube.com/watch?v=8TcFmAebIxQ",
+                                          "duration_sec":  324
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "If It Were Left Up to Me (Single Master)",
+                                          "youtube_id":  "SUkfZCSCQOU",
+                                          "url":  "https://www.youtube.com/watch?v=SUkfZCSCQOU",
+                                          "duration_sec":  119
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Babies Makin\u0027 Babies",
+                                          "youtube_id":  "Jn35vo1PYbo",
+                                          "url":  "https://www.youtube.com/watch?v=Jn35vo1PYbo",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Let Me Have It All (Alternate Mix)",
+                                          "youtube_id":  "G01IGBUJdFU",
+                                          "url":  "https://www.youtube.com/watch?v=G01IGBUJdFU",
+                                          "duration_sec":  139
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Frisky (Alternate Mix)",
+                                          "youtube_id":  "nzdClG364Y0",
+                                          "url":  "https://www.youtube.com/watch?v=nzdClG364Y0",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Skin I\u0027m In (Alternate Mix)",
+                                          "youtube_id":  "hc9phzbh4Ls",
+                                          "url":  "https://www.youtube.com/watch?v=hc9phzbh4Ls",
+                                          "duration_sec":  167
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Keep On Dancin\u0027 (Alternate Mix)",
+                                          "youtube_id":  "QPzTGXEtI4A",
+                                          "url":  "https://www.youtube.com/watch?v=QPzTGXEtI4A",
+                                          "duration_sec":  163
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Babies Makin\u0027 Babies (Alternate Version)",
+                                          "youtube_id":  "0SecjdhHr_E",
+                                          "url":  "https://www.youtube.com/watch?v=0SecjdhHr_E",
+                                          "duration_sec":  261
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "There\u0027s a Riot Goin\u0027 On",
+                       "album_id":  "OLAK5uy_ljOlZQvimZY2rrMvjp-XEOOUJyPwC_Hkk",
+                       "artist":  "Sly \u0026 The Family Stone",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Luv N\u0027 Haight (Single Version)",
+                                          "youtube_id":  "hoPJZ4UMm7E",
+                                          "url":  "https://www.youtube.com/watch?v=hoPJZ4UMm7E",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Just Like a Baby",
+                                          "youtube_id":  "_3635O-2B0g",
+                                          "url":  "https://www.youtube.com/watch?v=_3635O-2B0g",
+                                          "duration_sec":  312
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Poet",
+                                          "youtube_id":  "4iHZ9vAp6a4",
+                                          "url":  "https://www.youtube.com/watch?v=4iHZ9vAp6a4",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Family Affair (Single Version)",
+                                          "youtube_id":  "5ssaRBcaMmI",
+                                          "url":  "https://www.youtube.com/watch?v=5ssaRBcaMmI",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Africa Talks to You (\"The Asphalt Jungle\")",
+                                          "youtube_id":  "Xp2vQkBXiPI",
+                                          "url":  "https://www.youtube.com/watch?v=Xp2vQkBXiPI",
+                                          "duration_sec":  526
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "There\u0027s a Riot Goin\u0027 On (silent)",
+                                          "youtube_id":  "aBPgdzY-SFA",
+                                          "url":  "https://www.youtube.com/watch?v=aBPgdzY-SFA",
+                                          "duration_sec":  4
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Brave \u0026 Strong (Single Version)",
+                                          "youtube_id":  "DD7443z6Xog",
+                                          "url":  "https://www.youtube.com/watch?v=DD7443z6Xog",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "(You Caught Me) Smilin\u0027 (Single Version)",
+                                          "youtube_id":  "cfljDrx9Tho",
+                                          "url":  "https://www.youtube.com/watch?v=cfljDrx9Tho",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Time",
+                                          "youtube_id":  "u9Eq8hacV9c",
+                                          "url":  "https://www.youtube.com/watch?v=u9Eq8hacV9c",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Spaced Cowboy",
+                                          "youtube_id":  "XcQV0YK_mkc",
+                                          "url":  "https://www.youtube.com/watch?v=XcQV0YK_mkc",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Runnin\u0027 Away (Official Audio)",
+                                          "youtube_id":  "b7bvIIgQIJU",
+                                          "url":  "https://www.youtube.com/watch?v=b7bvIIgQIJU",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Thank You for Talkin\u0027 to Me, Africa",
+                                          "youtube_id":  "uOlRX_MibFw",
+                                          "url":  "https://www.youtube.com/watch?v=uOlRX_MibFw",
+                                          "duration_sec":  436
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Stand",
+                       "album_id":  "OLAK5uy_lds6SNiYAmfPYFaJyoLweNn4tdfja-wZE",
+                       "artist":  "Sly \u0026 The Family Stone",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Stand! (Official Audio)",
+                                          "youtube_id":  "Q49vjFN6Fsw",
+                                          "url":  "https://www.youtube.com/watch?v=Q49vjFN6Fsw",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Call Me Nigger, Whitey",
+                                          "youtube_id":  "9G-2U-qPsZU",
+                                          "url":  "https://www.youtube.com/watch?v=9G-2U-qPsZU",
+                                          "duration_sec":  358
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - I Want to Take You Higher (Official Audio)",
+                                          "youtube_id":  "BqWQzOzK3kw",
+                                          "url":  "https://www.youtube.com/watch?v=BqWQzOzK3kw",
+                                          "duration_sec":  322
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Somebody\u0027s Watching You",
+                                          "youtube_id":  "eyCuIBDjehg",
+                                          "url":  "https://www.youtube.com/watch?v=eyCuIBDjehg",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Sing a Simple Song (Alternate Mix)",
+                                          "youtube_id":  "nPA15aPEzAg",
+                                          "url":  "https://www.youtube.com/watch?v=nPA15aPEzAg",
+                                          "duration_sec":  356
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Everyday People (Official Video)",
+                                          "youtube_id":  "YUUhDoCx8zc",
+                                          "url":  "https://www.youtube.com/watch?v=YUUhDoCx8zc",
+                                          "duration_sec":  144
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sex Machine",
+                                          "youtube_id":  "ex3NJqRgNho",
+                                          "url":  "https://www.youtube.com/watch?v=ex3NJqRgNho",
+                                          "duration_sec":  827
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Can Make It If You Try",
+                                          "youtube_id":  "v-5F8-rm8cY",
+                                          "url":  "https://www.youtube.com/watch?v=v-5F8-rm8cY",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Stand! (Official Audio)",
+                                          "youtube_id":  "Q49vjFN6Fsw",
+                                          "url":  "https://www.youtube.com/watch?v=Q49vjFN6Fsw",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - I Want to Take You Higher (Official Audio)",
+                                          "youtube_id":  "BqWQzOzK3kw",
+                                          "url":  "https://www.youtube.com/watch?v=BqWQzOzK3kw",
+                                          "duration_sec":  322
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Can Make It If You Try",
+                                          "youtube_id":  "mVvmesTcQ3k",
+                                          "url":  "https://www.youtube.com/watch?v=mVvmesTcQ3k",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Soul Clappin\u0027 II",
+                                          "youtube_id":  "u8i0F9usQcY",
+                                          "url":  "https://www.youtube.com/watch?v=u8i0F9usQcY",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Brain (Zig-Zag) (Instrumental)",
+                                          "youtube_id":  "V0VitAXrxiM",
+                                          "url":  "https://www.youtube.com/watch?v=V0VitAXrxiM",
+                                          "duration_sec":  199
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Life",
+                       "album_id":  "OLAK5uy_lFp_53X5ysQW25GDk-uzX_L-YTkngKLxo",
+                       "artist":  "Sly \u0026 The Family Stone",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dynamite!",
+                                          "youtube_id":  "gxfRj2TO0O4",
+                                          "url":  "https://www.youtube.com/watch?v=gxfRj2TO0O4",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Chicken",
+                                          "youtube_id":  "Gb-8-2D8kdw",
+                                          "url":  "https://www.youtube.com/watch?v=Gb-8-2D8kdw",
+                                          "duration_sec":  133
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Plastic Jim",
+                                          "youtube_id":  "mFr8w8QPI9E",
+                                          "url":  "https://www.youtube.com/watch?v=mFr8w8QPI9E",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fun",
+                                          "youtube_id":  "yLBZBv-J8w0",
+                                          "url":  "https://www.youtube.com/watch?v=yLBZBv-J8w0",
+                                          "duration_sec":  143
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Into My Own Thing",
+                                          "youtube_id":  "9-gt5fRWH6c",
+                                          "url":  "https://www.youtube.com/watch?v=9-gt5fRWH6c",
+                                          "duration_sec":  133
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Harmony",
+                                          "youtube_id":  "SwoSHG4tnlk",
+                                          "url":  "https://www.youtube.com/watch?v=SwoSHG4tnlk",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Life",
+                                          "youtube_id":  "D71VV30MYog",
+                                          "url":  "https://www.youtube.com/watch?v=D71VV30MYog",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love City",
+                                          "youtube_id":  "TvaICINNHkY",
+                                          "url":  "https://www.youtube.com/watch?v=TvaICINNHkY",
+                                          "duration_sec":  164
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027m an Animal",
+                                          "youtube_id":  "iCDc711Wd7k",
+                                          "url":  "https://www.youtube.com/watch?v=iCDc711Wd7k",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - M\u0027Lady",
+                                          "youtube_id":  "0IIOhHZePEA",
+                                          "url":  "https://www.youtube.com/watch?v=0IIOhHZePEA",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Jane is a Groupee",
+                                          "youtube_id":  "Ee2Nj5YRlOE",
+                                          "url":  "https://www.youtube.com/watch?v=Ee2Nj5YRlOE",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dynamite!",
+                                          "youtube_id":  "eTE3oWPRZaU",
+                                          "url":  "https://www.youtube.com/watch?v=eTE3oWPRZaU",
+                                          "duration_sec":  128
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Seven More Days",
+                                          "youtube_id":  "6jXCXKpAxcs",
+                                          "url":  "https://www.youtube.com/watch?v=6jXCXKpAxcs",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pressure",
+                                          "youtube_id":  "SMT0efm6MmQ",
+                                          "url":  "https://www.youtube.com/watch?v=SMT0efm6MmQ",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sorrow (Instrumental)",
+                                          "youtube_id":  "MgzWb841ufA",
+                                          "url":  "https://www.youtube.com/watch?v=MgzWb841ufA",
+                                          "duration_sec":  200
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Dance To The Music",
+                       "album_id":  "OLAK5uy_kK8dBp2AKYQADnKftDBSodklS9NmxMWuo",
+                       "artist":  "Sly \u0026 The Family Stone",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Dance to the Music (J.PERIOD Edit)",
+                                          "youtube_id":  "BfLzhJ6SN3E",
+                                          "url":  "https://www.youtube.com/watch?v=BfLzhJ6SN3E",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Higher (Official Audio)",
+                                          "youtube_id":  "VLWireCuqoo",
+                                          "url":  "https://www.youtube.com/watch?v=VLWireCuqoo",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Ain\u0027t Got Nobody (For Real)",
+                                          "youtube_id":  "X7h_mjRfhQ8",
+                                          "url":  "https://www.youtube.com/watch?v=X7h_mjRfhQ8",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dance To The Medley:",
+                                          "youtube_id":  "GNwS82EtDcE",
+                                          "url":  "https://www.youtube.com/watch?v=GNwS82EtDcE",
+                                          "duration_sec":  731
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ride the Rhythm",
+                                          "youtube_id":  "TDLiUjQju6g",
+                                          "url":  "https://www.youtube.com/watch?v=TDLiUjQju6g",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Color Me True",
+                                          "youtube_id":  "C_SwgcmO5O0",
+                                          "url":  "https://www.youtube.com/watch?v=C_SwgcmO5O0",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Are You Ready",
+                                          "youtube_id":  "y3tA75qmCxs",
+                                          "url":  "https://www.youtube.com/watch?v=y3tA75qmCxs",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Burn Baby",
+                                          "youtube_id":  "cUHdRAjpZA4",
+                                          "url":  "https://www.youtube.com/watch?v=cUHdRAjpZA4",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027ll Never Fall in Love Again",
+                                          "youtube_id":  "pdqoeQfUclM",
+                                          "url":  "https://www.youtube.com/watch?v=pdqoeQfUclM",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dance to the Music (7\" Version)",
+                                          "youtube_id":  "w3cpWvmw8gI",
+                                          "url":  "https://www.youtube.com/watch?v=w3cpWvmw8gI",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Higher (Official Audio)",
+                                          "youtube_id":  "VLWireCuqoo",
+                                          "url":  "https://www.youtube.com/watch?v=VLWireCuqoo",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Soul Clappin\u0027",
+                                          "youtube_id":  "u9_mTVTHZCQ",
+                                          "url":  "https://www.youtube.com/watch?v=u9_mTVTHZCQ",
+                                          "duration_sec":  158
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "We Love All",
+                                          "youtube_id":  "AnfOEHe2FSA",
+                                          "url":  "https://www.youtube.com/watch?v=AnfOEHe2FSA",
+                                          "duration_sec":  271
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Can\u0027t Turn You Loose",
+                                          "youtube_id":  "se8GWUXzW_4",
+                                          "url":  "https://www.youtube.com/watch?v=se8GWUXzW_4",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Never Do Your Woman Wrong (Instrumental)",
+                                          "youtube_id":  "Kc6asiCw2gc",
+                                          "url":  "https://www.youtube.com/watch?v=Kc6asiCw2gc",
+                                          "duration_sec":  214
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "A Whole New Thing",
+                       "album_id":  "OLAK5uy_kk6BjX8R8vcFsEDshnR5c-aMAhCUohyBc",
+                       "artist":  "Sly \u0026 The Family Stone",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Underdog",
+                                          "youtube_id":  "YBL9K4Ml0JU",
+                                          "url":  "https://www.youtube.com/watch?v=YBL9K4Ml0JU",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "If This Room Could Talk",
+                                          "youtube_id":  "2lA9dy-BAnM",
+                                          "url":  "https://www.youtube.com/watch?v=2lA9dy-BAnM",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Run, Run, Run",
+                                          "youtube_id":  "SiLWrU-JX08",
+                                          "url":  "https://www.youtube.com/watch?v=SiLWrU-JX08",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turn Me Loose",
+                                          "youtube_id":  "DpWL60Z5txs",
+                                          "url":  "https://www.youtube.com/watch?v=DpWL60Z5txs",
+                                          "duration_sec":  116
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Let Me Hear It From You",
+                                          "youtube_id":  "KsVY87NdXqw",
+                                          "url":  "https://www.youtube.com/watch?v=KsVY87NdXqw",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Advice",
+                                          "youtube_id":  "5sFOSiSr9l8",
+                                          "url":  "https://www.youtube.com/watch?v=5sFOSiSr9l8",
+                                          "duration_sec":  141
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Cannot Make It",
+                                          "youtube_id":  "UGPsvHd6mbo",
+                                          "url":  "https://www.youtube.com/watch?v=UGPsvHd6mbo",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Trip to Your Heart",
+                                          "youtube_id":  "XgmvPNef4Lk",
+                                          "url":  "https://www.youtube.com/watch?v=XgmvPNef4Lk",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Hate to Love Her",
+                                          "youtube_id":  "CDszqzpMbqY",
+                                          "url":  "https://www.youtube.com/watch?v=CDszqzpMbqY",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bad Risk (single master)",
+                                          "youtube_id":  "DqYXLz7vrOE",
+                                          "url":  "https://www.youtube.com/watch?v=DqYXLz7vrOE",
+                                          "duration_sec":  184
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "That Kind of Person",
+                                          "youtube_id":  "e7o1rQXOQ3E",
+                                          "url":  "https://www.youtube.com/watch?v=e7o1rQXOQ3E",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dog",
+                                          "youtube_id":  "jZq9mTqAOCA",
+                                          "url":  "https://www.youtube.com/watch?v=jZq9mTqAOCA",
+                                          "duration_sec":  183
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Underdog",
+                                          "youtube_id":  "YBL9K4Ml0JU",
+                                          "url":  "https://www.youtube.com/watch?v=YBL9K4Ml0JU",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Let Me Hear It From You (single master)",
+                                          "youtube_id":  "N3-q9CLJNnk",
+                                          "url":  "https://www.youtube.com/watch?v=N3-q9CLJNnk",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Only One Way Out of This Mess",
+                                          "youtube_id":  "vvBZpC_mNZ4",
+                                          "url":  "https://www.youtube.com/watch?v=vvBZpC_mNZ4",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "What Would I Do",
+                                          "youtube_id":  "Bc249ZIWgHA",
+                                          "url":  "https://www.youtube.com/watch?v=Bc249ZIWgHA",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Better Help Yourself (Instrumental)",
+                                          "youtube_id":  "FSl10a4Rfa4",
+                                          "url":  "https://www.youtube.com/watch?v=FSl10a4Rfa4",
+                                          "duration_sec":  139
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Sly \u0026 The Family Stone: The Woodstock Experience",
+                       "album_id":  "OLAK5uy_lVtYlVJlmBMnv3eZ0e-ae7ICNaZybT5mE",
+                       "artist":  "Sly \u0026 The Family Stone",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "M\u0027Lady (Live at The Woodstock Music \u0026 Art Fair, August 17, 1969)",
+                                          "youtube_id":  "8AjuykMALrA",
+                                          "url":  "https://www.youtube.com/watch?v=8AjuykMALrA",
+                                          "duration_sec":  467
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sing A Simple Song (Live at The Woodstock Music \u0026 Art Fair, August 17, 1969)",
+                                          "youtube_id":  "4C9Z4RE1KrQ",
+                                          "url":  "https://www.youtube.com/watch?v=4C9Z4RE1KrQ",
+                                          "duration_sec":  314
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Can Make It If You Try (Live at The Woodstock Music \u0026 Art Fair, August 17, 1969)",
+                                          "youtube_id":  "3eDEy5HhGU0",
+                                          "url":  "https://www.youtube.com/watch?v=3eDEy5HhGU0",
+                                          "duration_sec":  337
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Everyday People (Live at The Woodstock Music \u0026 Art Fair, August 17, 1969)",
+                                          "youtube_id":  "lkFjRk4jKOo",
+                                          "url":  "https://www.youtube.com/watch?v=lkFjRk4jKOo",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dance To The Music (Live at The Woodstock Music \u0026 Art Fair, August 17, 1969)",
+                                          "youtube_id":  "uTVJQQ2Q9cs",
+                                          "url":  "https://www.youtube.com/watch?v=uTVJQQ2Q9cs",
+                                          "duration_sec":  269
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Medley: Higher/Music Lover (Live at The Woodstock Music \u0026 Art Fair, August 17, 1969)",
+                                          "youtube_id":  "4bqtd9nTICA",
+                                          "url":  "https://www.youtube.com/watch?v=4bqtd9nTICA",
+                                          "duration_sec":  471
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Want To Take You Higher (Live at The Woodstock Music \u0026 Art Fair, August 17, 1969)",
+                                          "youtube_id":  "JHddaGurot8",
+                                          "url":  "https://www.youtube.com/watch?v=JHddaGurot8",
+                                          "duration_sec":  404
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love City (Live at The Woodstock Music \u0026 Art Fair, August 17, 1969)",
+                                          "youtube_id":  "MHYkneNVkOA",
+                                          "url":  "https://www.youtube.com/watch?v=MHYkneNVkOA",
+                                          "duration_sec":  364
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stand! (Live at The Woodstock Music \u0026 Art Fair, August 17, 1969)",
+                                          "youtube_id":  "4Im1Fiz5T6M",
+                                          "url":  "https://www.youtube.com/watch?v=4Im1Fiz5T6M",
+                                          "duration_sec":  201
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The First Family: Live At Winchester Cathedral 1967",
+                       "album_id":  "OLAK5uy_mlGRKqP75wSSwVeDvGmz-sn2T7ugUQec0",
+                       "artist":  "Sly \u0026 The Family Stone",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Ain\u0027t Got Nobody (For Real) (Live At Winchester Cathedral 1967)",
+                                          "youtube_id":  "9HNlXTaRDjk",
+                                          "url":  "https://www.youtube.com/watch?v=9HNlXTaRDjk",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Skate Now (Live At Winchester Cathedral 1967)",
+                                          "youtube_id":  "Igs1Yqhbl7c",
+                                          "url":  "https://www.youtube.com/watch?v=Igs1Yqhbl7c",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Show Me (Live At Winchester Cathedral 1967)",
+                                          "youtube_id":  "x8cl8J3E7k4",
+                                          "url":  "https://www.youtube.com/watch?v=x8cl8J3E7k4",
+                                          "duration_sec":  299
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "What Is Soul? (Live At Winchester Cathedral 1967)",
+                                          "youtube_id":  "buU5I0U1_D8",
+                                          "url":  "https://www.youtube.com/watch?v=buU5I0U1_D8",
+                                          "duration_sec":  363
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Can\u0027t Turn You Loose (Live At Winchester Cathedral 1967)",
+                                          "youtube_id":  "3LfXTqlEnE0",
+                                          "url":  "https://www.youtube.com/watch?v=3LfXTqlEnE0",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Try A Little Tenderness (Live At Winchester Cathedral 1967)",
+                                          "youtube_id":  "hlBylLL53yE",
+                                          "url":  "https://www.youtube.com/watch?v=hlBylLL53yE",
+                                          "duration_sec":  364
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Baby I Need Your Lovin\u0027 (Live At Winchester Cathedral 1967)",
+                                          "youtube_id":  "Uhay_dPxwSo",
+                                          "url":  "https://www.youtube.com/watch?v=Uhay_dPxwSo",
+                                          "duration_sec":  477
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pucker Up Buttercup (Live At Winchester Cathedral 1967)",
+                                          "youtube_id":  "vi6aWTE0iAY",
+                                          "url":  "https://www.youtube.com/watch?v=vi6aWTE0iAY",
+                                          "duration_sec":  114
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Saint James Infirmary (Live At Winchester Cathedral 1967)",
+                                          "youtube_id":  "gn68nlOe7iA",
+                                          "url":  "https://www.youtube.com/watch?v=gn68nlOe7iA",
+                                          "duration_sec":  429
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Gotta Go Now (Up On The Floor) / Funky Broadway (Live At Winchester Cathedral 1967)",
+                                          "youtube_id":  "U-Pqinlq1Xs",
+                                          "url":  "https://www.youtube.com/watch?v=U-Pqinlq1Xs",
+                                          "duration_sec":  169
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Woodstock Sunday August 17, 1969 (Live)",
+                       "album_id":  "OLAK5uy_mlSiX0A69SDKK-LSJh_sYo4aMoAI2_9CQ",
+                       "artist":  "Sly \u0026 The Family Stone",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "M\u0027Lady (Live at The Woodstock Music \u0026 Art Fair, August 17, 1969)",
+                                          "youtube_id":  "GuKF-bJ69zg",
+                                          "url":  "https://www.youtube.com/watch?v=GuKF-bJ69zg",
+                                          "duration_sec":  467
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sing A Simple Song (Live at The Woodstock Music \u0026 Art Fair, August 17, 1969)",
+                                          "youtube_id":  "7oB3k8-4tNE",
+                                          "url":  "https://www.youtube.com/watch?v=7oB3k8-4tNE",
+                                          "duration_sec":  314
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Can Make It If You Try (Live at The Woodstock Music \u0026 Art Fair, August 17, 1969)",
+                                          "youtube_id":  "ZrNKxlJRC1o",
+                                          "url":  "https://www.youtube.com/watch?v=ZrNKxlJRC1o",
+                                          "duration_sec":  337
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Everyday People (Live at The Woodstock Music \u0026 Art Fair, August 17, 1969)",
+                                          "youtube_id":  "mjeGFK62FOE",
+                                          "url":  "https://www.youtube.com/watch?v=mjeGFK62FOE",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dance To The Music (Live at The Woodstock Music \u0026 Art Fair, August 17, 1969)",
+                                          "youtube_id":  "cjfheD_c29w",
+                                          "url":  "https://www.youtube.com/watch?v=cjfheD_c29w",
+                                          "duration_sec":  269
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Medley: Higher/Music Lover (Live at The Woodstock Music \u0026 Art Fair, August 17, 1969)",
+                                          "youtube_id":  "M4dvNMK2B2c",
+                                          "url":  "https://www.youtube.com/watch?v=M4dvNMK2B2c",
+                                          "duration_sec":  471
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Want To Take You Higher (Live at The Woodstock Music \u0026 Art Fair, August 17, 1969)",
+                                          "youtube_id":  "ksqQ1rGk7dY",
+                                          "url":  "https://www.youtube.com/watch?v=ksqQ1rGk7dY",
+                                          "duration_sec":  404
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love City (Live at The Woodstock Music \u0026 Art Fair, August 17, 1969)",
+                                          "youtube_id":  "Es0oFxzbtD8",
+                                          "url":  "https://www.youtube.com/watch?v=Es0oFxzbtD8",
+                                          "duration_sec":  364
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stand! (Live at The Woodstock Music \u0026 Art Fair, August 17, 1969)",
+                                          "youtube_id":  "0Zg8lFADvwA",
+                                          "url":  "https://www.youtube.com/watch?v=0Zg8lFADvwA",
+                                          "duration_sec":  201
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Live at the Fillmore East October 4th \u0026 5th 1968",
+                       "album_id":  "OLAK5uy_m3ZQ_vM5RjqO8vibB4LcumHoAh4nPUKWs",
+                       "artist":  "Sly \u0026 The Family Stone",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Are You Ready (Live at the Fillmore East, New York, NY [Show 1] - October 4, 1968)",
+                                          "youtube_id":  "D79oqR5C6oE",
+                                          "url":  "https://www.youtube.com/watch?v=D79oqR5C6oE",
+                                          "duration_sec":  298
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Color Me True (Live at the Fillmore East 1968 - Audio)",
+                                          "youtube_id":  "9ryWjORqEPg",
+                                          "url":  "https://www.youtube.com/watch?v=9ryWjORqEPg",
+                                          "duration_sec":  299
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Won\u0027t Be Long (Live at the Fillmore East, New York, NY [Show 1] - October 4, 1968)",
+                                          "youtube_id":  "T7du3qUwUx4",
+                                          "url":  "https://www.youtube.com/watch?v=T7du3qUwUx4",
+                                          "duration_sec":  416
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "We Love All (Freedom) (Live at the Fillmore East, New York, NY [Show 1] - October 4, 1968)",
+                                          "youtube_id":  "QK9enKCz5mg",
+                                          "url":  "https://www.youtube.com/watch?v=QK9enKCz5mg",
+                                          "duration_sec":  505
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Medley: Turn Me Loose / I Can\u0027t Turn You Loose (Live at the Fillmore East, New York, NY [Show...",
+                                          "youtube_id":  "g3h4SdQoWAA",
+                                          "url":  "https://www.youtube.com/watch?v=g3h4SdQoWAA",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Chicken (Live at the Fillmore East, New York, NY [Show 1] - October 4, 1968)",
+                                          "youtube_id":  "WJJQJtp1fxo",
+                                          "url":  "https://www.youtube.com/watch?v=WJJQJtp1fxo",
+                                          "duration_sec":  563
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love City (Live at the Fillmore East, New York, NY [Show 1] - October 4, 1968)",
+                                          "youtube_id":  "1K2RpGIwae8",
+                                          "url":  "https://www.youtube.com/watch?v=1K2RpGIwae8",
+                                          "duration_sec":  533
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "M\u0027 Lady (Live at the Fillmore East, New York, NY [Show 2] - October 4, 1968)",
+                                          "youtube_id":  "eNn4x42KniQ",
+                                          "url":  "https://www.youtube.com/watch?v=eNn4x42KniQ",
+                                          "duration_sec":  313
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Burn Baby (Live at the Fillmore East, New York, NY [Show 2] - October 4, 1968)",
+                                          "youtube_id":  "tMIHbWlkwOQ",
+                                          "url":  "https://www.youtube.com/watch?v=tMIHbWlkwOQ",
+                                          "duration_sec":  279
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Color Me True (Live at the Fillmore East, New York, NY [Show 2] - October 4, 1968)",
+                                          "youtube_id":  "Ws93gKPnSnQ",
+                                          "url":  "https://www.youtube.com/watch?v=Ws93gKPnSnQ",
+                                          "duration_sec":  364
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Won\u0027t Be Long (Live at the Fillmore East, New York, NY [Show 2] - October 4, 1968)",
+                                          "youtube_id":  "cNaQeaUdOFA",
+                                          "url":  "https://www.youtube.com/watch?v=cNaQeaUdOFA",
+                                          "duration_sec":  402
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - St. James Infirmary (Live Show 2 - Audio)",
+                                          "youtube_id":  "aarRlJFIDr4",
+                                          "url":  "https://www.youtube.com/watch?v=aarRlJFIDr4",
+                                          "duration_sec":  462
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Medley: Turn Me Loose / I Can\u0027t Turn You Loose (Live Show 2 - Audio)",
+                                          "youtube_id":  "4j1vcGG7-po",
+                                          "url":  "https://www.youtube.com/watch?v=4j1vcGG7-po",
+                                          "duration_sec":  350
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Are You Ready (Live at the Fillmore East, New York, NY [Show 2] - October 4, 1968)",
+                                          "youtube_id":  "GmWGs6oLNJE",
+                                          "url":  "https://www.youtube.com/watch?v=GmWGs6oLNJE",
+                                          "duration_sec":  346
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Dance to the Music (Live at the Fillmore East 1968 - Audio)",
+                                          "youtube_id":  "nUa-yLjI294",
+                                          "url":  "https://www.youtube.com/watch?v=nUa-yLjI294",
+                                          "duration_sec":  321
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Music Lover (Live at the Fillmore East, New York, NY [Show 2] - October 4, 1968)",
+                                          "youtube_id":  "IoLzGw3nSc8",
+                                          "url":  "https://www.youtube.com/watch?v=IoLzGw3nSc8",
+                                          "duration_sec":  488
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Medley: Life / Music Lover (Live at the Fillmore East, New York, NY [Show 2] - October 4, 1968)",
+                                          "youtube_id":  "HFoQoyevbVs",
+                                          "url":  "https://www.youtube.com/watch?v=HFoQoyevbVs",
+                                          "duration_sec":  552
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Life (Live at the Fillmore East, New York, NY [Show 3] - October 5, 1968)",
+                                          "youtube_id":  "IY777iUKIM0",
+                                          "url":  "https://www.youtube.com/watch?v=IY777iUKIM0",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Color Me True (Live at the Fillmore East, New York, NY [Show 3] - October 5, 1968)",
+                                          "youtube_id":  "uN3swmFSXB4",
+                                          "url":  "https://www.youtube.com/watch?v=uN3swmFSXB4",
+                                          "duration_sec":  364
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Won\u0027t Be Long (Live at the Fillmore East, New York, NY [Show 3] - October 5, 1968)",
+                                          "youtube_id":  "d6VFdBf47X4",
+                                          "url":  "https://www.youtube.com/watch?v=d6VFdBf47X4",
+                                          "duration_sec":  435
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Are You Ready (Live at the Fillmore East, New York, NY [Show 3] - October 5, 1968)",
+                                          "youtube_id":  "DO3R3_qb6pY",
+                                          "url":  "https://www.youtube.com/watch?v=DO3R3_qb6pY",
+                                          "duration_sec":  381
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dance to the Music (Live at the Fillmore East, New York, NY [Show 3] - October 5, 1968)",
+                                          "youtube_id":  "yK0naHMkt8Q",
+                                          "url":  "https://www.youtube.com/watch?v=yK0naHMkt8Q",
+                                          "duration_sec":  325
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Music Lover (Live at the Fillmore East 1968 - Audio)",
+                                          "youtube_id":  "0yZ4PV-u3Bw",
+                                          "url":  "https://www.youtube.com/watch?v=0yZ4PV-u3Bw",
+                                          "duration_sec":  360
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - M\u0027 Lady (Audio)",
+                                          "youtube_id":  "1rl-ga9fzFM",
+                                          "url":  "https://www.youtube.com/watch?v=1rl-ga9fzFM",
+                                          "duration_sec":  345
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "M\u0027 Lady (Live at the Fillmore East, New York, NY [Show 4] - October 5, 1968)",
+                                          "youtube_id":  "PTki8WlsKvw",
+                                          "url":  "https://www.youtube.com/watch?v=PTki8WlsKvw",
+                                          "duration_sec":  324
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Life (Live at the Fillmore East 1968 - Audio)",
+                                          "youtube_id":  "19kFgJ3ngK0",
+                                          "url":  "https://www.youtube.com/watch?v=19kFgJ3ngK0",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Are You Ready (Live at the Fillmore East, New York, NY [Show 4] - October 5, 1968)",
+                                          "youtube_id":  "E7zYHKnwsKI",
+                                          "url":  "https://www.youtube.com/watch?v=E7zYHKnwsKI",
+                                          "duration_sec":  480
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Won\u0027t Be Long (Live at the Fillmore East, New York, NY [Show 4] - October 5, 1968)",
+                                          "youtube_id":  "jAHjTxGsnm0",
+                                          "url":  "https://www.youtube.com/watch?v=jAHjTxGsnm0",
+                                          "duration_sec":  473
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Color Me True (Live at the Fillmore East, New York, NY [Show 4] - October 5, 1968)",
+                                          "youtube_id":  "reZgWO57qY8",
+                                          "url":  "https://www.youtube.com/watch?v=reZgWO57qY8",
+                                          "duration_sec":  386
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dance to the Music (Live at the Fillmore East, New York, NY [Show 4] - October 5, 1968)",
+                                          "youtube_id":  "0eH-Nyd3zus",
+                                          "url":  "https://www.youtube.com/watch?v=0eH-Nyd3zus",
+                                          "duration_sec":  331
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Music Lover (Live at the Fillmore East, New York, NY [Show 4] - October 5, 1968)",
+                                          "youtube_id":  "c5JcmLXkwoE",
+                                          "url":  "https://www.youtube.com/watch?v=c5JcmLXkwoE",
+                                          "duration_sec":  352
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love City (Live at the Fillmore East, New York, NY [Show 4] - October 5, 1968)",
+                                          "youtube_id":  "HRJz1JXhBeM",
+                                          "url":  "https://www.youtube.com/watch?v=HRJz1JXhBeM",
+                                          "duration_sec":  334
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Medley: Turn Me Loose / I Can\u0027t Turn You Loose (Live Show 1 - Audio)",
+                                          "youtube_id":  "QjbWIEswW_8",
+                                          "url":  "https://www.youtube.com/watch?v=QjbWIEswW_8",
+                                          "duration_sec":  328
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Riffs (Live at the Fillmore East, New York, NY [Show 4] - October 5, 1968)",
+                                          "youtube_id":  "VgepKk0f3IA",
+                                          "url":  "https://www.youtube.com/watch?v=VgepKk0f3IA",
+                                          "duration_sec":  109
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Higher!",
+                       "album_id":  "OLAK5uy_lRSyY5exSLiBW9yNjowLnbavBaL74S5ak",
+                       "artist":  "Sly \u0026 The Family Stone",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Just Learned How to Swim",
+                                          "youtube_id":  "ejUCB5rdnbw",
+                                          "url":  "https://www.youtube.com/watch?v=ejUCB5rdnbw",
+                                          "duration_sec":  150
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Scat Swim",
+                                          "youtube_id":  "al_fKdMtAuU",
+                                          "url":  "https://www.youtube.com/watch?v=al_fKdMtAuU",
+                                          "duration_sec":  146
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Buttermilk, Pt. 1",
+                                          "youtube_id":  "TfJ_9DggJNk",
+                                          "url":  "https://www.youtube.com/watch?v=TfJ_9DggJNk",
+                                          "duration_sec":  131
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dance All Night",
+                                          "youtube_id":  "6Izv_czSSlU",
+                                          "url":  "https://www.youtube.com/watch?v=6Izv_czSSlU",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Temptation Walk",
+                                          "youtube_id":  "3IbyscdW0pI",
+                                          "url":  "https://www.youtube.com/watch?v=3IbyscdW0pI",
+                                          "duration_sec":  145
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Ain\u0027t Got Nobody (For Real)",
+                                          "youtube_id":  "juC62iLjMT4",
+                                          "url":  "https://www.youtube.com/watch?v=juC62iLjMT4",
+                                          "duration_sec":  173
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Can\u0027t Turn You Loose",
+                                          "youtube_id":  "j6fwBg3ki5U",
+                                          "url":  "https://www.youtube.com/watch?v=j6fwBg3ki5U",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Higher (Single Master)",
+                                          "youtube_id":  "ei12RYm8Ukg",
+                                          "url":  "https://www.youtube.com/watch?v=ei12RYm8Ukg",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Underdog (single master)",
+                                          "youtube_id":  "OXZXOMNS8lA",
+                                          "url":  "https://www.youtube.com/watch?v=OXZXOMNS8lA",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bad Risk (single master)",
+                                          "youtube_id":  "roGLKZM06F8",
+                                          "url":  "https://www.youtube.com/watch?v=roGLKZM06F8",
+                                          "duration_sec":  184
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Let Me Hear It From You (single master)",
+                                          "youtube_id":  "h5-2GtyomhI",
+                                          "url":  "https://www.youtube.com/watch?v=h5-2GtyomhI",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Advice",
+                                          "youtube_id":  "4Gdf0AapnUM",
+                                          "url":  "https://www.youtube.com/watch?v=4Gdf0AapnUM",
+                                          "duration_sec":  142
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "If This Room Could Talk",
+                                          "youtube_id":  "mbjX2ZuCQQI",
+                                          "url":  "https://www.youtube.com/watch?v=mbjX2ZuCQQI",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Cannot Make It",
+                                          "youtube_id":  "Tekrq4jMlQU",
+                                          "url":  "https://www.youtube.com/watch?v=Tekrq4jMlQU",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Trip to Your Heart",
+                                          "youtube_id":  "7kRlU1xpl38",
+                                          "url":  "https://www.youtube.com/watch?v=7kRlU1xpl38",
+                                          "duration_sec":  152
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Hate to Love Her",
+                                          "youtube_id":  "C3egPccmAlA",
+                                          "url":  "https://www.youtube.com/watch?v=C3egPccmAlA",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Silent Communications",
+                                          "youtube_id":  "lswP-LR2muE",
+                                          "url":  "https://www.youtube.com/watch?v=lswP-LR2muE",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Get High on You",
+                                          "youtube_id":  "YYP3gumwNnM",
+                                          "url":  "https://www.youtube.com/watch?v=YYP3gumwNnM",
+                                          "duration_sec":  353
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Remember",
+                                          "youtube_id":  "63j5Ch7IXvM",
+                                          "url":  "https://www.youtube.com/watch?v=63j5Ch7IXvM",
+                                          "duration_sec":  326
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Woman\u0027s Head (instrumental)",
+                                          "youtube_id":  "3NtZGFyEGxI",
+                                          "url":  "https://www.youtube.com/watch?v=3NtZGFyEGxI",
+                                          "duration_sec":  167
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "What\u0027s That Got to Do with Me",
+                                          "youtube_id":  "1QGUWCOYGZc",
+                                          "url":  "https://www.youtube.com/watch?v=1QGUWCOYGZc",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fortune and Fame",
+                                          "youtube_id":  "UK_f8qBe_Bw",
+                                          "url":  "https://www.youtube.com/watch?v=UK_f8qBe_Bw",
+                                          "duration_sec":  336
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "What Would I Do",
+                                          "youtube_id":  "uGOXEJPRxks",
+                                          "url":  "https://www.youtube.com/watch?v=uGOXEJPRxks",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Only One Way Out of This Mess",
+                                          "youtube_id":  "q0plYkMvEbw",
+                                          "url":  "https://www.youtube.com/watch?v=q0plYkMvEbw",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Know What You Came to Say",
+                                          "youtube_id":  "L8iYQjQ9zp8",
+                                          "url":  "https://www.youtube.com/watch?v=L8iYQjQ9zp8",
+                                          "duration_sec":  334
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dance to the Music (7\" Version)",
+                                          "youtube_id":  "dSqxykC1A-I",
+                                          "url":  "https://www.youtube.com/watch?v=dSqxykC1A-I",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ride the Rhythm",
+                                          "youtube_id":  "CcdIjVDg6TI",
+                                          "url":  "https://www.youtube.com/watch?v=CcdIjVDg6TI",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Color Me True",
+                                          "youtube_id":  "vlTS-byNSbs",
+                                          "url":  "https://www.youtube.com/watch?v=vlTS-byNSbs",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Are You Ready",
+                                          "youtube_id":  "1CQNStdPMa0",
+                                          "url":  "https://www.youtube.com/watch?v=1CQNStdPMa0",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Burn Baby",
+                                          "youtube_id":  "Qtq9Ngav1AI",
+                                          "url":  "https://www.youtube.com/watch?v=Qtq9Ngav1AI",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "We Love All",
+                                          "youtube_id":  "LLvBH2zt0rM",
+                                          "url":  "https://www.youtube.com/watch?v=LLvBH2zt0rM",
+                                          "duration_sec":  271
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Danse A La Musique",
+                                          "youtube_id":  "rlpSOkcfRtU",
+                                          "url":  "https://www.youtube.com/watch?v=rlpSOkcfRtU",
+                                          "duration_sec":  184
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Small Fries",
+                                          "youtube_id":  "yeYJL9TXilI",
+                                          "url":  "https://www.youtube.com/watch?v=yeYJL9TXilI",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Chicken (single master)",
+                                          "youtube_id":  "fJnVl7NoBfU",
+                                          "url":  "https://www.youtube.com/watch?v=fJnVl7NoBfU",
+                                          "duration_sec":  132
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Into My Own Thing",
+                                          "youtube_id":  "F9lhujpYM68",
+                                          "url":  "https://www.youtube.com/watch?v=F9lhujpYM68",
+                                          "duration_sec":  133
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Life",
+                                          "youtube_id":  "5f4sJvuiUdc",
+                                          "url":  "https://www.youtube.com/watch?v=5f4sJvuiUdc",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love City",
+                                          "youtube_id":  "aaPmS4K_ixk",
+                                          "url":  "https://www.youtube.com/watch?v=aaPmS4K_ixk",
+                                          "duration_sec":  162
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "M\u0027Lady",
+                                          "youtube_id":  "V_Y1x6GxX6E",
+                                          "url":  "https://www.youtube.com/watch?v=V_Y1x6GxX6E",
+                                          "duration_sec":  164
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dynamite! (stereo)",
+                                          "youtube_id":  "qDLnKmWLVHw",
+                                          "url":  "https://www.youtube.com/watch?v=qDLnKmWLVHw",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Undercat (instrumental)",
+                                          "youtube_id":  "yX4YOTCYSDY",
+                                          "url":  "https://www.youtube.com/watch?v=yX4YOTCYSDY",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Everyday People (Official Video)",
+                                          "youtube_id":  "YUUhDoCx8zc",
+                                          "url":  "https://www.youtube.com/watch?v=YUUhDoCx8zc",
+                                          "duration_sec":  144
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Sing a Simple Song (Alternate Mix)",
+                                          "youtube_id":  "nPA15aPEzAg",
+                                          "url":  "https://www.youtube.com/watch?v=nPA15aPEzAg",
+                                          "duration_sec":  356
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Get High on You (version two)",
+                                          "youtube_id":  "ey8O1stT04Q",
+                                          "url":  "https://www.youtube.com/watch?v=ey8O1stT04Q",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wonderful World of Color (instrumental)",
+                                          "youtube_id":  "w8p-5cflVzg",
+                                          "url":  "https://www.youtube.com/watch?v=w8p-5cflVzg",
+                                          "duration_sec":  299
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pressure",
+                                          "youtube_id":  "zWmjpHnWOwY",
+                                          "url":  "https://www.youtube.com/watch?v=zWmjpHnWOwY",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Want to Take You Higher (Single Version)",
+                                          "youtube_id":  "ZJTS7rxzbZM",
+                                          "url":  "https://www.youtube.com/watch?v=ZJTS7rxzbZM",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Seven More Days",
+                                          "youtube_id":  "anEYYUf3k1E",
+                                          "url":  "https://www.youtube.com/watch?v=anEYYUf3k1E",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Feathers (instrumental)",
+                                          "youtube_id":  "zvLe8NTWRaI",
+                                          "url":  "https://www.youtube.com/watch?v=zvLe8NTWRaI",
+                                          "duration_sec":  149
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Somebody\u0027s Watching You",
+                                          "youtube_id":  "XfAkuPqi1vo",
+                                          "url":  "https://www.youtube.com/watch?v=XfAkuPqi1vo",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sex Machine",
+                                          "youtube_id":  "WN8uhDJSrJs",
+                                          "url":  "https://www.youtube.com/watch?v=WN8uhDJSrJs",
+                                          "duration_sec":  827
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Hot Fun in the Summertime (Mono Single Master)",
+                                          "youtube_id":  "x2tH2H6iLAo",
+                                          "url":  "https://www.youtube.com/watch?v=x2tH2H6iLAo",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Everybody Is a Star (Mono Single Master)",
+                                          "youtube_id":  "GABEHMlhfVU",
+                                          "url":  "https://www.youtube.com/watch?v=GABEHMlhfVU",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Thank You (Falettinme Be Mice Elf Agin)",
+                                          "youtube_id":  "-T9vmaTI2LE",
+                                          "url":  "https://www.youtube.com/watch?v=-T9vmaTI2LE",
+                                          "duration_sec":  361
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stand! (LIVE)",
+                                          "youtube_id":  "E6F7wZeA2jk",
+                                          "url":  "https://www.youtube.com/watch?v=E6F7wZeA2jk",
+                                          "duration_sec":  309
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Can Make It If You Try (LIVE)",
+                                          "youtube_id":  "FgxBNUXEVZ8",
+                                          "url":  "https://www.youtube.com/watch?v=FgxBNUXEVZ8",
+                                          "duration_sec":  363
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dance to the Music (LIVE)",
+                                          "youtube_id":  "oqUlbgrncSU",
+                                          "url":  "https://www.youtube.com/watch?v=oqUlbgrncSU",
+                                          "duration_sec":  302
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Medley: Music Lover / I Want to Take You Higher / Music Lover (LIVE)",
+                                          "youtube_id":  "1dQ690d4IXU",
+                                          "url":  "https://www.youtube.com/watch?v=1dQ690d4IXU",
+                                          "duration_sec":  377
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Luv N\u0027 Haight (Single Version)",
+                                          "youtube_id":  "RweTknV5SPo",
+                                          "url":  "https://www.youtube.com/watch?v=RweTknV5SPo",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Family Affair (Single Version)",
+                                          "youtube_id":  "bd9hy_6aoyI",
+                                          "url":  "https://www.youtube.com/watch?v=bd9hy_6aoyI",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Brave \u0026 Strong (Single Version)",
+                                          "youtube_id":  "FU622tYA0R8",
+                                          "url":  "https://www.youtube.com/watch?v=FU622tYA0R8",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Runnin\u0027 Away (single master)",
+                                          "youtube_id":  "_fd3938bAfQ",
+                                          "url":  "https://www.youtube.com/watch?v=_fd3938bAfQ",
+                                          "duration_sec":  163
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "(You Caught Me) Smilin\u0027 (Single Version)",
+                                          "youtube_id":  "CxsrgD8THm4",
+                                          "url":  "https://www.youtube.com/watch?v=CxsrgD8THm4",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Spaced Cowboy",
+                                          "youtube_id":  "lEPJ0wC48w4",
+                                          "url":  "https://www.youtube.com/watch?v=lEPJ0wC48w4",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You\u0027re the One (Live)",
+                                          "youtube_id":  "WmIYGjJSDGg",
+                                          "url":  "https://www.youtube.com/watch?v=WmIYGjJSDGg",
+                                          "duration_sec":  386
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "In Time",
+                                          "youtube_id":  "8rEGT9Zz7XQ",
+                                          "url":  "https://www.youtube.com/watch?v=8rEGT9Zz7XQ",
+                                          "duration_sec":  348
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - If You Want Me To Stay (Audio)",
+                                          "youtube_id":  "gZFabOuF4Ps",
+                                          "url":  "https://www.youtube.com/watch?v=gZFabOuF4Ps",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Frisky (single master)",
+                                          "youtube_id":  "sHgxSHO3wV8",
+                                          "url":  "https://www.youtube.com/watch?v=sHgxSHO3wV8",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Skin I\u0027m In",
+                                          "youtube_id":  "A0m5dwmjC6k",
+                                          "url":  "https://www.youtube.com/watch?v=A0m5dwmjC6k",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "If It Were Left Up to Me (Single Master)",
+                                          "youtube_id":  "xcd2MlpJK-0",
+                                          "url":  "https://www.youtube.com/watch?v=xcd2MlpJK-0",
+                                          "duration_sec":  118
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Time For Livin\u0027 (single master)",
+                                          "youtube_id":  "nzoEE9Bn83c",
+                                          "url":  "https://www.youtube.com/watch?v=nzoEE9Bn83c",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Can\u0027t Strain My Brain",
+                                          "youtube_id":  "OTG4V3XwdwE",
+                                          "url":  "https://www.youtube.com/watch?v=OTG4V3XwdwE",
+                                          "duration_sec":  248
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Loose Booty",
+                                          "youtube_id":  "diMCF6QKLis",
+                                          "url":  "https://www.youtube.com/watch?v=diMCF6QKLis",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Le Lo Li",
+                                          "youtube_id":  "4jYKI3fhwuo",
+                                          "url":  "https://www.youtube.com/watch?v=4jYKI3fhwuo",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Crossword Puzzle",
+                                          "youtube_id":  "47Y12MtZrFs",
+                                          "url":  "https://www.youtube.com/watch?v=47Y12MtZrFs",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Family Again",
+                                          "youtube_id":  "Sr2pLgD4r3w",
+                                          "url":  "https://www.youtube.com/watch?v=Sr2pLgD4r3w",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hoboken",
+                                          "youtube_id":  "0OLiZX4jMwI",
+                                          "url":  "https://www.youtube.com/watch?v=0OLiZX4jMwI",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "High",
+                                          "youtube_id":  "61nUIygClCs",
+                                          "url":  "https://www.youtube.com/watch?v=61nUIygClCs",
+                                          "duration_sec":  312
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Essential Sly \u0026 The Family Stone",
+                       "album_id":  "OLAK5uy_kJdw7nP2znKIBh9OkP4Xtz3qWJSD5phqc",
+                       "artist":  "Sly \u0026 The Family Stone",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Underdog",
+                                          "youtube_id":  "YBL9K4Ml0JU",
+                                          "url":  "https://www.youtube.com/watch?v=YBL9K4Ml0JU",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Cannot Make It",
+                                          "youtube_id":  "TpksBy7dWUo",
+                                          "url":  "https://www.youtube.com/watch?v=TpksBy7dWUo",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Dance to the Music (J.PERIOD Edit)",
+                                          "youtube_id":  "BfLzhJ6SN3E",
+                                          "url":  "https://www.youtube.com/watch?v=BfLzhJ6SN3E",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Are You Ready? (Album Version)",
+                                          "youtube_id":  "kN7WzkbVndk",
+                                          "url":  "https://www.youtube.com/watch?v=kN7WzkbVndk",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fun (Album Version)",
+                                          "youtube_id":  "d6G2pUJPWRI",
+                                          "url":  "https://www.youtube.com/watch?v=d6G2pUJPWRI",
+                                          "duration_sec":  142
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - M\u0027Lady",
+                                          "youtube_id":  "0IIOhHZePEA",
+                                          "url":  "https://www.youtube.com/watch?v=0IIOhHZePEA",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Life (Album Version)",
+                                          "youtube_id":  "ZJ6r7H3h6TE",
+                                          "url":  "https://www.youtube.com/watch?v=ZJ6r7H3h6TE",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love City (Album Version)",
+                                          "youtube_id":  "N0Ox22thOsg",
+                                          "url":  "https://www.youtube.com/watch?v=N0Ox22thOsg",
+                                          "duration_sec":  163
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Stand! (Official Audio)",
+                                          "youtube_id":  "Q49vjFN6Fsw",
+                                          "url":  "https://www.youtube.com/watch?v=Q49vjFN6Fsw",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Call Me Nigger, Whitey (Album Version)",
+                                          "youtube_id":  "pJ_5LQuHh6k",
+                                          "url":  "https://www.youtube.com/watch?v=pJ_5LQuHh6k",
+                                          "duration_sec":  360
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - I Want to Take You Higher (Official Audio)",
+                                          "youtube_id":  "BqWQzOzK3kw",
+                                          "url":  "https://www.youtube.com/watch?v=BqWQzOzK3kw",
+                                          "duration_sec":  322
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Somebody\u0027s Watching You (Album Version)",
+                                          "youtube_id":  "bNeu-zvuQzQ",
+                                          "url":  "https://www.youtube.com/watch?v=bNeu-zvuQzQ",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Sing a Simple Song (Alternate Mix)",
+                                          "youtube_id":  "nPA15aPEzAg",
+                                          "url":  "https://www.youtube.com/watch?v=nPA15aPEzAg",
+                                          "duration_sec":  356
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Everyday People (Official Video)",
+                                          "youtube_id":  "YUUhDoCx8zc",
+                                          "url":  "https://www.youtube.com/watch?v=YUUhDoCx8zc",
+                                          "duration_sec":  144
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Can Make It If You Try",
+                                          "youtube_id":  "BDTKNyLrTjY",
+                                          "url":  "https://www.youtube.com/watch?v=BDTKNyLrTjY",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Hot Fun in the Summertime (Official Audio)",
+                                          "youtube_id":  "Bg0tFRea0wA",
+                                          "url":  "https://www.youtube.com/watch?v=Bg0tFRea0wA",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Everybody Is a Star (Official Audio)",
+                                          "youtube_id":  "3-1s2gqDs_U",
+                                          "url":  "https://www.youtube.com/watch?v=3-1s2gqDs_U",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Thank You (Falettinme Be Mice Elf Agin)",
+                                          "youtube_id":  "-T9vmaTI2LE",
+                                          "url":  "https://www.youtube.com/watch?v=-T9vmaTI2LE",
+                                          "duration_sec":  361
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Family Affair (Single Version)",
+                                          "youtube_id":  "z9w51n0hxTU",
+                                          "url":  "https://www.youtube.com/watch?v=z9w51n0hxTU",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Luv N\u0027 Haight (Single Version)",
+                                          "youtube_id":  "j3XRO7QHwO8",
+                                          "url":  "https://www.youtube.com/watch?v=j3XRO7QHwO8",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Poet",
+                                          "youtube_id":  "vj1cDsAAeew",
+                                          "url":  "https://www.youtube.com/watch?v=vj1cDsAAeew",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "(You Caught Me) Smilin\u0027 (Single Version)",
+                                          "youtube_id":  "5HLfsvErIC0",
+                                          "url":  "https://www.youtube.com/watch?v=5HLfsvErIC0",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Runnin\u0027 Away (Official Audio)",
+                                          "youtube_id":  "b7bvIIgQIJU",
+                                          "url":  "https://www.youtube.com/watch?v=b7bvIIgQIJU",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Brave \u0026 Strong (Single Version)",
+                                          "youtube_id":  "0FyrHHtgwyM",
+                                          "url":  "https://www.youtube.com/watch?v=0FyrHHtgwyM",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Just Like a Baby",
+                                          "youtube_id":  "_3635O-2B0g",
+                                          "url":  "https://www.youtube.com/watch?v=_3635O-2B0g",
+                                          "duration_sec":  312
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Thank You for Talkin\u0027 to Me, Africa",
+                                          "youtube_id":  "Vt-p1JFnCPE",
+                                          "url":  "https://www.youtube.com/watch?v=Vt-p1JFnCPE",
+                                          "duration_sec":  435
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "In Time",
+                                          "youtube_id":  "h8sJUQJ3hmk",
+                                          "url":  "https://www.youtube.com/watch?v=h8sJUQJ3hmk",
+                                          "duration_sec":  350
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - If You Want Me To Stay (Audio)",
+                                          "youtube_id":  "gZFabOuF4Ps",
+                                          "url":  "https://www.youtube.com/watch?v=gZFabOuF4Ps",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Frisky",
+                                          "youtube_id":  "0_ptFw7NwK4",
+                                          "url":  "https://www.youtube.com/watch?v=0_ptFw7NwK4",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Skin I\u0027m In",
+                                          "youtube_id":  "kXqgn_0Mics",
+                                          "url":  "https://www.youtube.com/watch?v=kXqgn_0Mics",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Babies Makin\u0027 Babies",
+                                          "youtube_id":  "LAREkflgpyo",
+                                          "url":  "https://www.youtube.com/watch?v=LAREkflgpyo",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "If It Were Left Up to Me (Single Master)",
+                                          "youtube_id":  "pVG25wzIFBo",
+                                          "url":  "https://www.youtube.com/watch?v=pVG25wzIFBo",
+                                          "duration_sec":  118
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Time For Livin\u0027",
+                                          "youtube_id":  "-XOCQnw6yWQ",
+                                          "url":  "https://www.youtube.com/watch?v=-XOCQnw6yWQ",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Loose Booty",
+                                          "youtube_id":  "ul00VNII4Jc",
+                                          "url":  "https://www.youtube.com/watch?v=ul00VNII4Jc",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Get High On You",
+                                          "youtube_id":  "-CBV93sLxWA",
+                                          "url":  "https://www.youtube.com/watch?v=-CBV93sLxWA",
+                                          "duration_sec":  193
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Who In The Funk Do You Think You Are: The Warner Bros. Recordings",
+                       "album_id":  "OLAK5uy_kVHJtJG6Xky3dCRyshD4m8_yrCYlTcNlY",
+                       "artist":  "Sly \u0026 The Family Stone",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Remember Who You Are",
+                                          "youtube_id":  "7cmqzqYWOl4",
+                                          "url":  "https://www.youtube.com/watch?v=7cmqzqYWOl4",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Back on the Right Track",
+                                          "youtube_id":  "VGHglbo_8NQ",
+                                          "url":  "https://www.youtube.com/watch?v=VGHglbo_8NQ",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "If It\u0027s Not Addin\u0027 Up",
+                                          "youtube_id":  "SLg8Ws66-v0",
+                                          "url":  "https://www.youtube.com/watch?v=SLg8Ws66-v0",
+                                          "duration_sec":  164
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Same Thing (Makes You Laugh, Makes You Cry)",
+                                          "youtube_id":  "ka1G2sX2iVU",
+                                          "url":  "https://www.youtube.com/watch?v=ka1G2sX2iVU",
+                                          "duration_sec":  163
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Shine It On",
+                                          "youtube_id":  "F0nQpVpopmE",
+                                          "url":  "https://www.youtube.com/watch?v=F0nQpVpopmE",
+                                          "duration_sec":  293
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It Takes All Kinds",
+                                          "youtube_id":  "Bq3cpTqJKxo",
+                                          "url":  "https://www.youtube.com/watch?v=Bq3cpTqJKxo",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Who\u0027s to Say?",
+                                          "youtube_id":  "_k0-8cRQRrQ",
+                                          "url":  "https://www.youtube.com/watch?v=_k0-8cRQRrQ",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sheer Energy",
+                                          "youtube_id":  "NeOJfY6gUqw",
+                                          "url":  "https://www.youtube.com/watch?v=NeOJfY6gUqw",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "L.O.V.I.N.U.",
+                                          "youtube_id":  "MkDQEvP4KWs",
+                                          "url":  "https://www.youtube.com/watch?v=MkDQEvP4KWs",
+                                          "duration_sec":  281
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "One Way",
+                                          "youtube_id":  "mHmvvDLZjso",
+                                          "url":  "https://www.youtube.com/watch?v=mHmvvDLZjso",
+                                          "duration_sec":  267
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ha Ha, Hee Hee",
+                                          "youtube_id":  "ZfZdI82HK9A",
+                                          "url":  "https://www.youtube.com/watch?v=ZfZdI82HK9A",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hobo Ken",
+                                          "youtube_id":  "c0NCPdKeZE8",
+                                          "url":  "https://www.youtube.com/watch?v=c0NCPdKeZE8",
+                                          "duration_sec":  161
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Who in the Funk Do You Think You Are",
+                                          "youtube_id":  "Qg_imttMpqg",
+                                          "url":  "https://www.youtube.com/watch?v=Qg_imttMpqg",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Really Got Me",
+                                          "youtube_id":  "0nAIaYbt-H4",
+                                          "url":  "https://www.youtube.com/watch?v=0nAIaYbt-H4",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sylvester",
+                                          "youtube_id":  "62BXyYnO7cw",
+                                          "url":  "https://www.youtube.com/watch?v=62BXyYnO7cw",
+                                          "duration_sec":  45
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "We Can Do It",
+                                          "youtube_id":  "gU-3HEvimLg",
+                                          "url":  "https://www.youtube.com/watch?v=gU-3HEvimLg",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "High, Y\u0027all",
+                                          "youtube_id":  "vL1Deg4bUIA",
+                                          "url":  "https://www.youtube.com/watch?v=vL1Deg4bUIA",
+                                          "duration_sec":  346
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You\u0027re the One (Instrumental Demo)",
+                                          "youtube_id":  "MtPGl3yqDGU",
+                                          "url":  "https://www.youtube.com/watch?v=MtPGl3yqDGU",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "In Other Words (Demo Version)",
+                                          "youtube_id":  "cW9rVyiXkQE",
+                                          "url":  "https://www.youtube.com/watch?v=cW9rVyiXkQE",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hand of Love (Demo Version)",
+                                          "youtube_id":  "TmCMmWCneqU",
+                                          "url":  "https://www.youtube.com/watch?v=TmCMmWCneqU",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Let\u0027s Be Together (Demo Version)",
+                                          "youtube_id":  "jAvPrv5V07w",
+                                          "url":  "https://www.youtube.com/watch?v=jAvPrv5V07w",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Get Back (Backing Track Takes 2 \u0026 3)",
+                                          "youtube_id":  "KcTlMIqhgxI",
+                                          "url":  "https://www.youtube.com/watch?v=KcTlMIqhgxI",
+                                          "duration_sec":  301
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Greatest Hits",
+                       "album_id":  "OLAK5uy_mlqCp-beiLa02_ULzP2ucm6IjTGTD04kk",
+                       "artist":  "Sly \u0026 The Family Stone",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - I Want to Take You Higher (Official Audio)",
+                                          "youtube_id":  "BqWQzOzK3kw",
+                                          "url":  "https://www.youtube.com/watch?v=BqWQzOzK3kw",
+                                          "duration_sec":  322
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Everybody Is a Star (Official Audio)",
+                                          "youtube_id":  "3-1s2gqDs_U",
+                                          "url":  "https://www.youtube.com/watch?v=3-1s2gqDs_U",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Stand! (Official Audio)",
+                                          "youtube_id":  "Q49vjFN6Fsw",
+                                          "url":  "https://www.youtube.com/watch?v=Q49vjFN6Fsw",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Life",
+                                          "youtube_id":  "dbD1UVjr39s",
+                                          "url":  "https://www.youtube.com/watch?v=dbD1UVjr39s",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fun",
+                                          "youtube_id":  "OHnWdXlLpcQ",
+                                          "url":  "https://www.youtube.com/watch?v=OHnWdXlLpcQ",
+                                          "duration_sec":  142
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Can Make It If You Try",
+                                          "youtube_id":  "tEoF_lS22r0",
+                                          "url":  "https://www.youtube.com/watch?v=tEoF_lS22r0",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Dance to the Music (J.PERIOD Edit)",
+                                          "youtube_id":  "BfLzhJ6SN3E",
+                                          "url":  "https://www.youtube.com/watch?v=BfLzhJ6SN3E",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Everyday People (Official Video)",
+                                          "youtube_id":  "YUUhDoCx8zc",
+                                          "url":  "https://www.youtube.com/watch?v=YUUhDoCx8zc",
+                                          "duration_sec":  144
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Hot Fun in the Summertime (Official Audio)",
+                                          "youtube_id":  "Bg0tFRea0wA",
+                                          "url":  "https://www.youtube.com/watch?v=Bg0tFRea0wA",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - M\u0027Lady",
+                                          "youtube_id":  "0IIOhHZePEA",
+                                          "url":  "https://www.youtube.com/watch?v=0IIOhHZePEA",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Sing a Simple Song (Alternate Mix)",
+                                          "youtube_id":  "nPA15aPEzAg",
+                                          "url":  "https://www.youtube.com/watch?v=nPA15aPEzAg",
+                                          "duration_sec":  356
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sly \u0026 The Family Stone - Thank You (Falettinme Be Mice Elf Agin)",
+                                          "youtube_id":  "-T9vmaTI2LE",
+                                          "url":  "https://www.youtube.com/watch?v=-T9vmaTI2LE",
+                                          "duration_sec":  361
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "I Gotta Go Now (Up On The Floor) / Funky Broadway",
+                       "album_id":  "OLAK5uy_nvI5Jv-nXefHJyYQk5C0o_QhCdrRB69zY",
+                       "artist":  "Sly \u0026 The Family Stone",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Gotta Go Now (Up On The Floor) / Funky Broadway",
+                                          "youtube_id":  "GbtMxzwW5jk",
+                                          "url":  "https://www.youtube.com/watch?v=GbtMxzwW5jk",
+                                          "duration_sec":  169
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "I Can\u0027t Turn You Loose",
+                       "album_id":  "OLAK5uy_lg0rai803lGQQ2dalj1kdcq2dgFtV4Cm0",
+                       "artist":  "Sly \u0026 The Family Stone",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Can\u0027t Turn You Loose",
+                                          "youtube_id":  "sV3nD_KWSL0",
+                                          "url":  "https://www.youtube.com/watch?v=sV3nD_KWSL0",
+                                          "duration_sec":  216
+                                      }
+                                  ]
+                   }
+               ]
+}

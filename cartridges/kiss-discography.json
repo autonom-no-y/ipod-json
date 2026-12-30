@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Kiss discography",
+    "artist":  "Kiss",
     "albums":  [
                    {
                        "album_title":  "KISS: End of The Road (Songs from the Documentary)",
                        "album_id":  "OLAK5uy_nzh14aj7vnfTHhV9ZjpVb1ELwuHHiTN70",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -145,7 +145,7 @@
                    {
                        "album_title":  "Rock And Roll Over (50th Anniversary Super Deluxe)",
                        "album_id":  "OLAK5uy_knOmxm3RonHprkH-DudUSZxqt53rfV0IA",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -572,7 +572,7 @@
                    {
                        "album_title":  "Creatures Of The Night (40th Anniversary / Super Deluxe)",
                        "album_id":  "OLAK5uy_kz0WA3cSOhcEgHj2DSFNaabPzFwoaXQIk",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1111,7 +1111,7 @@
                    {
                        "album_title":  "KISS Off The Soundboard: Tokyo 2001",
                        "album_id":  "OLAK5uy_kKLF4mLkjaMRepRVn_4LwOyqKA3b6Cvp0",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1265,7 +1265,7 @@
                    {
                        "album_title":  "Monster",
                        "album_id":  "OLAK5uy_mAFi7s2ys5q5Vhhn3CQ5gu9CE5qcmbZUY",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1356,7 +1356,7 @@
                    {
                        "album_title":  "Sonic Boom",
                        "album_id":  "OLAK5uy_mO8H8QnjzEInXog5EWVEymZNSfVPy4f5g",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1440,7 +1440,7 @@
                    {
                        "album_title":  "Lick It Up Millenium Tribute To Kiss",
                        "album_id":  "OLAK5uy_kOkrqZ66FYOhDnlFqKnoSzTOldtezS4i4",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1573,7 +1573,7 @@
                    {
                        "album_title":  "Alive! 1975-2000",
                        "album_id":  "OLAK5uy_mHPkVLeU4f2KJGEFYRGrJmHkUpTSRohdo",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2070,7 +2070,7 @@
                    {
                        "album_title":  "Symphony: Alive IV",
                        "album_id":  "OLAK5uy_mWjWQEd2JvHbkZme74MKMjppqzHI3LcuE",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2224,7 +2224,7 @@
                    {
                        "album_title":  "Psycho Circus",
                        "album_id":  "OLAK5uy_nSFkyMihP-7VKMCmTOouxL13BQs-f6ggY",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2301,7 +2301,7 @@
                    {
                        "album_title":  "Carnival Of Souls: The Final Sessions",
                        "album_id":  "OLAK5uy_mFEg5LqBze0SFZ9bx_prcl3xI14LlPRzc",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2392,7 +2392,7 @@
                    {
                        "album_title":  "Revenge",
                        "album_id":  "OLAK5uy_k7-cDb-vyn43TdqOspSbpkhbvAndJqrRE",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2483,7 +2483,7 @@
                    {
                        "album_title":  "Hot In The Shade",
                        "album_id":  "OLAK5uy_mIiIPckeDjwI2vKsUtToCi3zZRCN9kKZc",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2595,7 +2595,7 @@
                    {
                        "album_title":  "Crazy Nights",
                        "album_id":  "OLAK5uy_lu1DyKDDrcpfYh16a54KulcEfHPDYjyKQ",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2679,7 +2679,7 @@
                    {
                        "album_title":  "Asylum",
                        "album_id":  "OLAK5uy_lTKZVX3bV97NqI8AHC5UlZ78myf1G_js4",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2756,7 +2756,7 @@
                    {
                        "album_title":  "Animalize",
                        "album_id":  "OLAK5uy_nPY7aamMx-s8FHEdqIIMfbiJp7_AMSz2Q",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2826,7 +2826,7 @@
                    {
                        "album_title":  "Lick It Up",
                        "album_id":  "OLAK5uy_lvoCntkgRBgcm5FiWiYKfvnCcN7YE2Ug4",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2903,7 +2903,7 @@
                    {
                        "album_title":  "Creatures Of The Night",
                        "album_id":  "OLAK5uy_li4dm9aa4yDhQ185EQmsqYT1UXOhE_G4o",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2973,7 +2973,7 @@
                    {
                        "album_title":  "Music From \"The Elder\"",
                        "album_id":  "OLAK5uy_m8t1jOYvdiUXatAkD8iWAaUKFz8FcIp8A",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3057,7 +3057,7 @@
                    {
                        "album_title":  "Unmasked",
                        "album_id":  "OLAK5uy_kGNea0cae7YLNxTZYgXQ_5FPLkfAa63tQ",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3141,7 +3141,7 @@
                    {
                        "album_title":  "Dynasty",
                        "album_id":  "OLAK5uy_ncFcM8wAcCeUwKP1VqooIYZan7yN49mW4",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3211,7 +3211,7 @@
                    {
                        "album_title":  "Double Platinum",
                        "album_id":  "OLAK5uy_mZqIBazg2zmpZ9-2qVoM3ZZCNcE0Y7lgc",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3358,7 +3358,7 @@
                    {
                        "album_title":  "Love Gun",
                        "album_id":  "OLAK5uy_maCuninaOyavBAc6xeaUcT6IaJC5MfCUI",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3435,7 +3435,7 @@
                    {
                        "album_title":  "Rock And Roll Over (2026 Remaster)",
                        "album_id":  "OLAK5uy_kYbLPEbKr8xg7P_694i3sNhxYXyPI6qqA",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3512,7 +3512,7 @@
                    {
                        "album_title":  "Destroyer",
                        "album_id":  "OLAK5uy_kV6ZyKwFB0PYaeNuoZKBKAgN9fuBaCYw0",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3589,7 +3589,7 @@
                    {
                        "album_title":  "Destroyer (45th Anniversary Super Deluxe)",
                        "album_id":  "OLAK5uy_kmJKLO-N-K6od-Z5lr3pwct4TwcWgqrXQ",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4023,7 +4023,7 @@
                    {
                        "album_title":  "Dressed To Kill (50th Anniversary Super Deluxe)",
                        "album_id":  "OLAK5uy_nbCPjDW-AlAg2cg8QDog4UdOcgykZo42Q",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4485,7 +4485,7 @@
                    {
                        "album_title":  "Dressed To Kill (2025 Remaster)",
                        "album_id":  "OLAK5uy_mWCrYzeyqrlEwxrr9Lrf1yxFAo-QAqheg",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4562,7 +4562,7 @@
                    {
                        "album_title":  "Hotter Than Hell (Remastered 1997)",
                        "album_id":  "OLAK5uy_mjzp25O8YrbQHE-ZbGw3T8i7N0FmmmE24",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4639,7 +4639,7 @@
                    {
                        "album_title":  "Kiss (Remastered 1997)",
                        "album_id":  "OLAK5uy_kkZUcd687_1lbEM0aojGcQn1CE5tGrqws",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4716,7 +4716,7 @@
                    {
                        "album_title":  "Alive: The Millennium Concert",
                        "album_id":  "OLAK5uy_kkT_6kxX2m5w4HkqD51InlpMzkXzvPSoc",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4842,7 +4842,7 @@
                    {
                        "album_title":  "You Wanted The Best, You Got The Best!!",
                        "album_id":  "OLAK5uy_kL0pfEx5ms2v-cJ1ZijDCpS0S_EiShItk",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4940,7 +4940,7 @@
                    {
                        "album_title":  "MTV Unplugged",
                        "album_id":  "OLAK5uy_lqYgazvEALmFPeJM6Q71saDNumCuAVEx4",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5052,7 +5052,7 @@
                    {
                        "album_title":  "Alive III",
                        "album_id":  "OLAK5uy_lSNI4gWq8oeBIgF1qS7Ypv6d8lC-wna6o",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5171,7 +5171,7 @@
                    {
                        "album_title":  "Alive II (Live)",
                        "album_id":  "OLAK5uy_nV5wehHT_YArkyjQudMKc676bQRwEjVF0",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5318,7 +5318,7 @@
                    {
                        "album_title":  "Destroys Anaheim \u002776 (Live At Anaheim Stadium, Anaheim, California - August 20, 1976)",
                        "album_id":  "OLAK5uy_l_4MFzIh5o8rSLdYpJG4PENdcN4UTlQBc",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5444,7 +5444,7 @@
                    {
                        "album_title":  "Alive! (Live/1975 - 2025 Remaster)",
                        "album_id":  "OLAK5uy_nSwQAbiyOe86n6i_bLEkFRfR4P8Uj0rZ0",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5563,7 +5563,7 @@
                    {
                        "album_title":  "KISS Off The Soundboard: Live in San Antonio (December 3, 1985)",
                        "album_id":  "OLAK5uy_nroa1s7mOf6v4The2t82foxUF_m-Dza9U",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5696,7 +5696,7 @@
                    {
                        "album_title":  "KISS Off The Soundboard: Live In Poughkeepsie",
                        "album_id":  "OLAK5uy_n8yfiP7OLMAH6Pdhkh0nmK-PW2JsaIygk",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5829,7 +5829,7 @@
                    {
                        "album_title":  "KISS Off The Soundboard: Live In Des Moines",
                        "album_id":  "OLAK5uy_lpmxd8GRt3h22njNpEJvAkdCMgU2t5Cso",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5955,7 +5955,7 @@
                    {
                        "album_title":  "KISS Off The Soundboard: Live In Donington",
                        "album_id":  "OLAK5uy_kVFguSG0DBf-9PKIqaSNHzl8qLa0V00so",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6081,7 +6081,7 @@
                    {
                        "album_title":  "KISS Off the Soundboard: Live in Virginia Beach",
                        "album_id":  "OLAK5uy_mveTa6cwYPftPDWXFSsUg6cB8r05J5q2w",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6228,7 +6228,7 @@
                    {
                        "album_title":  "KISSWORLD - The Best Of KISS",
                        "album_id":  "OLAK5uy_n48N7T21AzKo2FWZpcpV8p55r6_BDpHjQ",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6375,7 +6375,7 @@
                    {
                        "album_title":  "KISS 40",
                        "album_id":  "OLAK5uy_mxTrmU-zgKCcx1EiV3DQnph0kVoJJywno",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6662,7 +6662,7 @@
                    {
                        "album_title":  "Ikons",
                        "album_id":  "OLAK5uy_kb6j51rsnjnnsUoWOcA8SVnZuQxM6Rm88",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7061,7 +7061,7 @@
                    {
                        "album_title":  "The Complete Collection",
                        "album_id":  "OLAK5uy_nIYvJJMN6zQs1yrlA_4JN3zu8fINUzpYY",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7383,7 +7383,7 @@
                    {
                        "album_title":  "The Best Of Kiss Vol. 3 20th Century Masters The Millennium Collection",
                        "album_id":  "OLAK5uy_mrNljOHvLcISccAJMCmuQTty2JDCsXfq4",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7474,7 +7474,7 @@
                    {
                        "album_title":  "Gold",
                        "album_id":  "OLAK5uy_l005SzJktbv5XM-2bUQgVWdU4JOblBL7k",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7761,7 +7761,7 @@
                    {
                        "album_title":  "The Best Of KISS - Volume 2  20th Century Masters The Millennium Collection",
                        "album_id":  "OLAK5uy_mOI3HRbOMwcjOnvXiVCh6M8zK9hu4Xe88",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7852,7 +7852,7 @@
                    {
                        "album_title":  "The Best of Kiss 20th Century Masters The Millennium Collection",
                        "album_id":  "OLAK5uy_mZ7VcsWIcVaWrvIo6ec2r-ibXZZGxW6XE",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7943,7 +7943,7 @@
                    {
                        "album_title":  "The Very Best Of Kiss",
                        "album_id":  "OLAK5uy_luhMrJ2ZpkGjzbq5-8ryZSviuMghAm2pM",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8097,7 +8097,7 @@
                    {
                        "album_title":  "KISS Box Set",
                        "album_id":  "OLAK5uy_mjOEFQymV16rf_PzHgxSYXHQWat6d-a3M",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8762,7 +8762,7 @@
                    {
                        "album_title":  "Greatest Kiss",
                        "album_id":  "OLAK5uy_nN5D3APQz2rFTfwkNB0U4rc7gLrP5XQ8A",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8909,7 +8909,7 @@
                    {
                        "album_title":  "Smashes, Thrashes \u0026 Hits",
                        "album_id":  "OLAK5uy_mTnazTQh6vD87VuMgppd5KPPUQP9lJT3A",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9021,7 +9021,7 @@
                    {
                        "album_title":  "Smashes Thrashes \u0026 Hits",
                        "album_id":  "OLAK5uy_nhqzzD1P_KjOIH16L9uVOR6kaa5DMQXp4",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9133,7 +9133,7 @@
                    {
                        "album_title":  "Killers",
                        "album_id":  "OLAK5uy_kleVEc_Hv1GWwlKI0rsHw21BetujlewcE",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9245,7 +9245,7 @@
                    {
                        "album_title":  "Yume no Ukiyo ni Saitemina（KISS Edition）",
                        "album_id":  "OLAK5uy_nO5MI2NoqdpmKRrd5qE0VULe9c1tBNvag",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9294,7 +9294,7 @@
                    {
                        "album_title":  "Yume no Ukiyo ni Saitemina[Momo Clo Ban]",
                        "album_id":  "OLAK5uy_lWqxbotQBkc7H8ASgs5cnF-mCbEA7oQQ0",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9329,7 +9329,7 @@
                    {
                        "album_title":  "Makin\u0027 Love / Mr. Speed / Hard Luck Woman",
                        "album_id":  "OLAK5uy_mnd8WyJT28llDvOgLEgprFka587JC1Xeo",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9357,7 +9357,7 @@
                    {
                        "album_title":  "Mr. Speed / Hard Luck Woman",
                        "album_id":  "OLAK5uy_mgo9pbMwOhZqrkrel1Dl_319-IJl8HtEc",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9378,7 +9378,7 @@
                    {
                        "album_title":  "Mr. Speed (Eddie Kramer 2026 Mix)",
                        "album_id":  "OLAK5uy_k7cWVzheolwLUgvaliVFo4aF99Ec-qcNs",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9392,7 +9392,7 @@
                    {
                        "album_title":  "Hard Luck Woman (Outtake)",
                        "album_id":  "OLAK5uy_mGP9zyCS-0nQi6oRBL1oZUUYloaYNQ0b8",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9406,7 +9406,7 @@
                    {
                        "album_title":  "Burning Up With Fever (Studio Demo)",
                        "album_id":  "OLAK5uy_mCQRii6YziNeX6qWMHn5HQw5FCVi7wQ-Y",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9420,7 +9420,7 @@
                    {
                        "album_title":  "Not For The Innocent",
                        "album_id":  "OLAK5uy_limS_UCO8S4-iYjFcFLVTEokGp_WAc968",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9434,7 +9434,7 @@
                    {
                        "album_title":  "I Love It Loud",
                        "album_id":  "OLAK5uy_l3vOjU6W2mSwaE4oeFDC8eMrPve_UzKFk",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9448,7 +9448,7 @@
                    {
                        "album_title":  "Betrayed (Outtake)",
                        "album_id":  "OLAK5uy_l6Bv0o74jGGy-kmobwnZ-n2Ws8pb7yuvo",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9462,7 +9462,7 @@
                    {
                        "album_title":  "Rock N\u0027 Rolls Royce",
                        "album_id":  "OLAK5uy_mYIhxwquMezwxYLLM-6Mdd9BMyvreDBlM",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9476,7 +9476,7 @@
                    {
                        "album_title":  "Detroit Rock City / Beth",
                        "album_id":  "OLAK5uy_lq0VALFSeVqykOLpWkklRIfhCj9ZsVLZo",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9497,7 +9497,7 @@
                    {
                        "album_title":  "Detroit Rock City",
                        "album_id":  "OLAK5uy_lN0K1oc6dkckKi2giDr6pbeZgSuXPps3A",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9511,7 +9511,7 @@
                    {
                        "album_title":  "Beth (Acoustic)",
                        "album_id":  "OLAK5uy_lvPscFXfRW6jeLBVeqvKxf_Up8cIiRVvQ",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9525,7 +9525,7 @@
                    {
                        "album_title":  "Not For The Innocent (Demo)",
                        "album_id":  "OLAK5uy_ktrpALfO-Ca5az_1gRcmg7uH4YCECdG2w",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9539,7 +9539,7 @@
                    {
                        "album_title":  "Makin\u0027 Love (Live At The Nippon Budokan - April 2, 1977 - Show 1)",
                        "album_id":  "OLAK5uy_nYYHmrdpPD9YicwEFGce4R7bp6BgS-hBE",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9553,7 +9553,7 @@
                    {
                        "album_title":  "Do You Love Me (Live At Anaheim Stadium, Anaheim, California - August 20, 1976)",
                        "album_id":  "OLAK5uy_maaQzR1Cu2m6tk4FCqBnJLFkZdznjPqNk",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9567,7 +9567,7 @@
                    {
                        "album_title":  "Shout It Out Loud (Live At Anaheim Stadium, Anaheim, California - August 20, 1976)",
                        "album_id":  "OLAK5uy_kGL5NzLsN2eRq2tld0WjcBLnrLveGJcI0",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9581,7 +9581,7 @@
                    {
                        "album_title":  "C’mon And Love Me (Live In Davenport, Iowa – Show 2)",
                        "album_id":  "OLAK5uy_mxQyly_ssZs3pcKOsumr8masOm4ywi8eE",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9595,7 +9595,7 @@
                    {
                        "album_title":  "I Love It Loud (Live In Poughkeepsie / 1984)",
                        "album_id":  "OLAK5uy_m131zS6wr4vT3NjZGCA63nKkUBJ3C0iDk",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9609,7 +9609,7 @@
                    {
                        "album_title":  "War Machine (Live In Poughkeepsie / 1984)",
                        "album_id":  "OLAK5uy_l3QMEKWePtyxVIsmDltmHgDscR10bPtiE",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9623,7 +9623,7 @@
                    {
                        "album_title":  "Creatures Of The Night (Live In Poughkeepsie / 1984)",
                        "album_id":  "OLAK5uy_kkMy6u1x3sJYqQzi8LJ-RobbST9hSr0-Q",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9637,7 +9637,7 @@
                    {
                        "album_title":  "I Love It Loud (Live In Rockford, Illinois 12/31/82)",
                        "album_id":  "OLAK5uy_lPUzFJ4APzV1ttpbZ0gFDxyIogAZobcy8",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9651,7 +9651,7 @@
                    {
                        "album_title":  "Beth (Live In Des Moines / 1977)",
                        "album_id":  "OLAK5uy_k_okzlNtzzLWJMR1u7EVZoBvFa_zNlYdI",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9665,7 +9665,7 @@
                    {
                        "album_title":  "Let Me Go, Rock \u0027N Roll (Live)",
                        "album_id":  "OLAK5uy_kjisRlm4blvWVGhUKM50BdQPaUPsst9kg",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9679,7 +9679,7 @@
                    {
                        "album_title":  "Shout It Out Loud / Do You Love Me (Live In Donington / 1996)",
                        "album_id":  "OLAK5uy_kUY0GkBN1UjFvMkNG1mdc9PSfovoDGBSw",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9700,7 +9700,7 @@
                    {
                        "album_title":  "Shout It Out Loud (Live)",
                        "album_id":  "OLAK5uy_kb_z6YUr_7NVe_xL1eSSnVSlvt9VMiT9M",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9714,7 +9714,7 @@
                    {
                        "album_title":  "Do You Love Me (Live In Donington / 1996)",
                        "album_id":  "OLAK5uy_nzBYSITR2yUdPurIIGtVlisw1OJa-w-cE",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9728,7 +9728,7 @@
                    {
                        "album_title":  "I Was Made For Loving You (Live In Virginia Beach, 7/25/2004)",
                        "album_id":  "OLAK5uy_kxkC591Gtje87w7FboC0J4pky1SeYhuuE",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9742,7 +9742,7 @@
                    {
                        "album_title":  "Lick It Up (Live)",
                        "album_id":  "OLAK5uy_kq-5cFLUTNYojwBW_mPqecfqMm0o1WQJY",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9756,7 +9756,7 @@
                    {
                        "album_title":  "Heaven’s On Fire (Live)",
                        "album_id":  "OLAK5uy_mTB58r4cr81VLTk00Dws0iajtGPjT8hsg",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9770,7 +9770,7 @@
                    {
                        "album_title":  "Rock And Roll All Nite (MOONLGHT Remix)",
                        "album_id":  "OLAK5uy_kLpSrdQB655in47QSnsCI-BVW1whgNeSU",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9784,7 +9784,7 @@
                    {
                        "album_title":  "I Was Made For Lovin’ You (Disco Lines Remix)",
                        "album_id":  "OLAK5uy_mXPmyDovLUq8PSux_Ng9hNcQyl7-8n5Gk",
-                       "artist":  null,
+                       "artist":  "Kiss",
                        "tracks":  [
                                       {
                                           "track_number":  null,

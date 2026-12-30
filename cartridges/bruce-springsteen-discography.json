@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Bruce Springsteen discography",
+    "artist":  "Bruce Springsteen",
     "albums":  [
                    {
                        "album_title":  "The Christmas Tracks",
                        "album_id":  "OLAK5uy_nLrA0AafK-qbR-X-zsgBQMZj__tTfgXp0",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -33,7 +33,7 @@
                    {
                        "album_title":  "Nebraska \u002782: Expanded Edition",
                        "album_id":  "OLAK5uy_kXzTF1BOWbYHqtXGZWeXK0Rl1lU4epJpc",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -299,7 +299,7 @@
                    {
                        "album_title":  "Tracks II: The Lost Albums",
                        "album_id":  "OLAK5uy_mFJ5XkE1a9kx_MztcHRqwn0hTNSaklne8",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -887,7 +887,7 @@
                    {
                        "album_title":  "The Live Series: Songs From Around The World, Vol. 2",
                        "album_id":  "OLAK5uy_kxSi91-M6MIkAf9b2Z9gkL4-v3h10uDBY",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -999,7 +999,7 @@
                    {
                        "album_title":  "The Live Series: Songs Of Celebration",
                        "album_id":  "OLAK5uy_mWROvY_Pt2T-W0Nr1q6i_pZx83MnAxc88",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1111,7 +1111,7 @@
                    {
                        "album_title":  "The Live Series: Songs on Keys",
                        "album_id":  "OLAK5uy_lUZp0XEAKCqThWGYY1_zUPOp-eRv-WMI8",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1223,7 +1223,7 @@
                    {
                        "album_title":  "The Live Series: Songs of New Jersey",
                        "album_id":  "OLAK5uy_nUkwlFV0XW5du0g_GBcXTA8NjTs_6sRPc",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1370,7 +1370,7 @@
                    {
                        "album_title":  "The Live Series: Songs of Introspection",
                        "album_id":  "OLAK5uy_lw7c7uAPyuKTkrKO2OnLKC5bhqQqan4B4",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1482,7 +1482,7 @@
                    {
                        "album_title":  "Bruce Springsteen \u0026 The E Street Band - The Darkness Tour \u002778",
                        "album_id":  "OLAK5uy_lOqCQ1ZywnCUPTrhMdb_Qc9wwGe8iI0RM",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1629,7 +1629,7 @@
                    {
                        "album_title":  "The Live Series: Songs Of Character",
                        "album_id":  "OLAK5uy_nKep9MR7FGcsJwdYAlZUuIrvL6cm5cIAY",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1741,7 +1741,7 @@
                    {
                        "album_title":  "Only the Strong Survive",
                        "album_id":  "OLAK5uy_lgCMXVD2MmjZmfVGKTe91EAMBA3VMq1jY",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1853,7 +1853,7 @@
                    {
                        "album_title":  "Letter To You",
                        "album_id":  "OLAK5uy_mRFUEqt8ZfwlGoMadXECt_tR961Se-Etc",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1944,7 +1944,7 @@
                    {
                        "album_title":  "The Live Series: Songs Under Cover",
                        "album_id":  "OLAK5uy_lg-N_PAKtc3ho6yURUskz5-MO-XvQBOAw",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2056,7 +2056,7 @@
                    {
                        "album_title":  "Western Stars",
                        "album_id":  "OLAK5uy_mwNhoBKdiA1feptTN6zNZ7FxFkPpK_gUM",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2154,7 +2154,7 @@
                    {
                        "album_title":  "The Live Series: Songs of Love",
                        "album_id":  "OLAK5uy_lqMRg9oNJ9vmxViSppulWtoeZGAgSaSYM",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2266,7 +2266,7 @@
                    {
                        "album_title":  "The Live Series: Songs of Hope",
                        "album_id":  "OLAK5uy_mkujBQcUetamBvyx6XRVzJ5p5gJEaZGs4",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2378,7 +2378,7 @@
                    {
                        "album_title":  "Chapter and Verse",
                        "album_id":  "OLAK5uy_knar_COIQJmNAfQMAjQ5PLi7SwhH710Xc",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2511,7 +2511,7 @@
                    {
                        "album_title":  "High Hopes",
                        "album_id":  "OLAK5uy_kbLz3tpjFtb1WpZRb5KL6heqhqKuCpuzM",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2602,7 +2602,7 @@
                    {
                        "album_title":  "Wrecking Ball",
                        "album_id":  "OLAK5uy_m9imIkWn-NTaCynnLiLR9Xsrfnhth8sx0",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2686,7 +2686,7 @@
                    {
                        "album_title":  "Working On A Dream",
                        "album_id":  "OLAK5uy_nG4yTMK9hYlvmoaxolM2g24T8T7_YzREQ",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2784,7 +2784,7 @@
                    {
                        "album_title":  "Magic",
                        "album_id":  "OLAK5uy_mWNNoHllpzHWptudju4RNcHwZfkLjY3d8",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2875,7 +2875,7 @@
                    {
                        "album_title":  "We Shall Overcome: The Seeger Sessions (American Land Edition)",
                        "album_id":  "OLAK5uy_kLnnZP0WkflWP_7pxkwgEnpQcwdOoEE1o",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3008,7 +3008,7 @@
                    {
                        "album_title":  "Devils \u0026 Dust",
                        "album_id":  "OLAK5uy_ljJkvfatynKRT3tSQqRz4KwELqrCKqlE8",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3099,7 +3099,7 @@
                    {
                        "album_title":  "The Rising",
                        "album_id":  "OLAK5uy_n9UUWeHA2YKfymVQqETeHazNMUstNmLqY",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3211,7 +3211,7 @@
                    {
                        "album_title":  "The Ghost Of Tom Joad",
                        "album_id":  "OLAK5uy_kJWc11v4XUCaBVwStO3aZtEU58NmRDcD8",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3302,7 +3302,7 @@
                    {
                        "album_title":  "Lucky Town",
                        "album_id":  "OLAK5uy_kklj-fI3LWp4CNV91MbMnWRQfFIssFWj8",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3379,7 +3379,7 @@
                    {
                        "album_title":  "Human Touch",
                        "album_id":  "OLAK5uy_kj6ltm-Txxt5ZVGGFNenYdfGLpTSSpap0",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3484,7 +3484,7 @@
                    {
                        "album_title":  "Tunnel of Love",
                        "album_id":  "OLAK5uy_kzffdY_cJkoCRhUeuDkaEhb5kbWvEC8SU",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3575,7 +3575,7 @@
                    {
                        "album_title":  "Born In The U.S.A.",
                        "album_id":  "OLAK5uy_knulz6rBDTjgdDwskLxzD8g7gAdqRY4T0",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3666,7 +3666,7 @@
                    {
                        "album_title":  "Nebraska",
                        "album_id":  "OLAK5uy_mP8T22kYL-tavvs0Mrd9UeFWZK2kUH1_Y",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3743,7 +3743,7 @@
                    {
                        "album_title":  "The River",
                        "album_id":  "OLAK5uy_nQCRH689dsWcnQUgI1Tv3xx4UqJCzlHA4",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3890,7 +3890,7 @@
                    {
                        "album_title":  "Darkness On the Edge of Town",
                        "album_id":  "OLAK5uy_lDjjM6fhv8UAF1WLd5MyGr39PsIy3DXjs",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3967,7 +3967,7 @@
                    {
                        "album_title":  "Born To Run",
                        "album_id":  "OLAK5uy_nZs0gvllzGn7y9-5OuorN7W37HPrPGrn8",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4030,7 +4030,7 @@
                    {
                        "album_title":  "The Wild, the Innocent \u0026 The E Street Shuffle",
                        "album_id":  "OLAK5uy_kVpI9n-dmnHW7df2Iloxk8nXaya4yEzEw",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4086,7 +4086,7 @@
                    {
                        "album_title":  "Greetings from Asbury Park, N.J.",
                        "album_id":  "OLAK5uy_me8xYcyUK7_zcjX-xFU5znBLMwachuxZ0",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4156,7 +4156,7 @@
                    {
                        "album_title":  "The Live Series: Stripped Down",
                        "album_id":  "OLAK5uy_kKO7MipsVx4Cha7Inp_emRafkhEkkDbCc",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4268,7 +4268,7 @@
                    {
                        "album_title":  "The Live Series: Songs of Summer",
                        "album_id":  "OLAK5uy_kyukCBVr-OleCp4ZX06wYwvJFcVpkhifc",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4380,7 +4380,7 @@
                    {
                        "album_title":  "The Live Series: Songs of Friendship",
                        "album_id":  "OLAK5uy_lkbBx2f_dKFITp0Qcy6k_2I9N1mPq_zFo",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4492,7 +4492,7 @@
                    {
                        "album_title":  "Springsteen on Broadway",
                        "album_id":  "OLAK5uy_nzSdXDtjjfquP68oBjbVMPkmHb1AeCjHQ",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4744,7 +4744,7 @@
                    {
                        "album_title":  "Hammersmith Odeon, London \u002775",
                        "album_id":  "OLAK5uy_m2SqNSNM6Rz54ntt97ITEoy3IaiVe6We0",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4863,7 +4863,7 @@
                    {
                        "album_title":  "In Concert/MTV Plugged (Live)",
                        "album_id":  "OLAK5uy_mOZboxd1vfnJ5CxOKrZdOVdF1WGu6CiBo",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4961,7 +4961,7 @@
                    {
                        "album_title":  "Bruce Springsteen \u0026 The E Street Band Live 1975-85",
                        "album_id":  "OLAK5uy_mrHx1dve8r_KqMzbDiKhgcMG0DUjSOcb4",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5248,7 +5248,7 @@
                    {
                        "album_title":  "Land Of Hope \u0026 Dreams",
                        "album_id":  "OLAK5uy_k7bF3sFueRNNhm2f65RLg646-fnr-lBkE",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5297,7 +5297,7 @@
                    {
                        "album_title":  "The Live Series: Songs Under Cover Vol. 3",
                        "album_id":  "OLAK5uy_lUFXz0QlLkUBGzBdSf5RpTPzwxz-0V3Bo",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5409,7 +5409,7 @@
                    {
                        "album_title":  "Bruce Springsteen \u0026 The E Street Band - Road Diary",
                        "album_id":  "OLAK5uy_nxqvqxOn3iaaGhA9Ov34x3WZ2aTsj8n9w",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5584,7 +5584,7 @@
                    {
                        "album_title":  "The Live Series: Songs Of Conscience",
                        "album_id":  "OLAK5uy_lr8EpElUqCOoTVeO_WrtYj_UU340NCN8Y",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5696,7 +5696,7 @@
                    {
                        "album_title":  "Bruce Springsteen \u0026 The E Street Band - The Reunion Tour \u002799",
                        "album_id":  "OLAK5uy_l1MGIEx1qZ9LAycYlNLidlZLLipfjDcVs",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5843,7 +5843,7 @@
                    {
                        "album_title":  "Bruce Springsteen \u0026 The E Street Band - The Born in the U.S.A. Tour \u002784 - \u002785",
                        "album_id":  "OLAK5uy_kjOB9epKu879jaTJOr6mzcNW8jCb-hIaY",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5955,7 +5955,7 @@
                    {
                        "album_title":  "The Live Series: Songs Of Location",
                        "album_id":  "OLAK5uy_kmXd1hkaL3db8bpjk4kU_fxmai1t3zeC0",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6067,7 +6067,7 @@
                    {
                        "album_title":  "Bruce Springsteen \u0026 The E Street Band - The Legendary 1979 No Nukes Concerts",
                        "album_id":  "OLAK5uy_mcRkV0HWcPlZHbINw0F1Wv8b_yqbZYuI8",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6165,7 +6165,7 @@
                    {
                        "album_title":  "The Live Series: Songs Under Cover Vol. 2",
                        "album_id":  "OLAK5uy_ku9cC6zZTyeahdXbtbgEBjOMycATKami8",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6277,7 +6277,7 @@
                    {
                        "album_title":  "Songs of the Road",
                        "album_id":  "OLAK5uy_k3fxThd_qszBgBIUD38viOTnxuNj7u_Fc",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6389,7 +6389,7 @@
                    {
                        "album_title":  "Live In Dublin",
                        "album_id":  "OLAK5uy_nZtNYwsj9dtE0Ux5AesCO1vOTgy06enr8",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6592,7 +6592,7 @@
                    {
                        "album_title":  "Live in New York City",
                        "album_id":  "OLAK5uy_kqKrAo8RGVN_NzwQM6LpV741IG5ByWebU",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6753,7 +6753,7 @@
                    {
                        "album_title":  "Best of Bruce Springsteen (Expanded Edition)",
                        "album_id":  "OLAK5uy_ltH7Z-E6fJJHrKxVx1xFPZbTK1sXoi6w0",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6977,7 +6977,7 @@
                    {
                        "album_title":  "The Live Series: Songs from Around the World",
                        "album_id":  "OLAK5uy_lic5ljhnTXZE6FFvu42UV_HIt1bYZreqE",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7089,7 +7089,7 @@
                    {
                        "album_title":  "The Live Series Collection",
                        "album_id":  "OLAK5uy_lV4gkRkCbEPpJ5B9K1Q5MTbPw21qsBiLY",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8251,7 +8251,7 @@
                    {
                        "album_title":  "The Ties That Bind: The River Collection",
                        "album_id":  "OLAK5uy_m5ouWRsZUZI6r8xiZfq0gU8kJma0H1PNQ",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8482,7 +8482,7 @@
                    {
                        "album_title":  "The Essential Bruce Springsteen",
                        "album_id":  "OLAK5uy_kdNXgaImWvKTg5WbXPOVwcw_TYPku959g",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8748,7 +8748,7 @@
                    {
                        "album_title":  "The Promise",
                        "album_id":  "OLAK5uy_mCQxEZoH6hfjwIUf-N0BouhY-AR5jONxc",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8902,7 +8902,7 @@
                    {
                        "album_title":  "Tracks",
                        "album_id":  "OLAK5uy_nl9NlTOJdZmxDbvIXOmwPwKD5Pm24xr94",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9392,7 +9392,7 @@
                    {
                        "album_title":  "Greatest Hits",
                        "album_id":  "OLAK5uy_m7idMb3iRK0bBG_3z9EyYNrzQy5bDx9zE",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9525,7 +9525,7 @@
                    {
                        "album_title":  "Western Stars (Original Motion Picture Soundtrack)",
                        "album_id":  "OLAK5uy_kGBDOQRn1JQQ6RhcAIVYBT81TsWG8ujhA",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9630,7 +9630,7 @@
                    {
                        "album_title":  "American Beauty",
                        "album_id":  "OLAK5uy_k70_Le9KRCKkEF_kcPE13iAdPz2NpJER4",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9665,7 +9665,7 @@
                    {
                        "album_title":  "Lonesome Day - EP",
                        "album_id":  "OLAK5uy_lndmj3CrnqY7DFgBZlHKI9AWD-05jn8II",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9693,7 +9693,7 @@
                    {
                        "album_title":  "Blood Brothers",
                        "album_id":  "OLAK5uy_nzsyFNpnXUi7ERNoY8zf3qpiwVxTcFFSU",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9735,7 +9735,7 @@
                    {
                        "album_title":  "The Ghost Of Tom Joad - EP",
                        "album_id":  "OLAK5uy_m4QCKe0JF_upi3UmMimJUgYaGhPooVT2A",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9763,7 +9763,7 @@
                    {
                        "album_title":  "Magic Tour Highlights",
                        "album_id":  "OLAK5uy_lPvBiPi0J7n2v-3zLAgEk-VpKA93lg9FQ",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9798,7 +9798,7 @@
                    {
                        "album_title":  "Live \u0026 Rare",
                        "album_id":  "OLAK5uy_ly_W4rEU10EvKgf1IAzO7VGUUyDCJCYLU",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9833,7 +9833,7 @@
                    {
                        "album_title":  "Missing EP",
                        "album_id":  "OLAK5uy_lEwILjK_JCaraUKN3G819JL4yL8NyMCJk",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9868,7 +9868,7 @@
                    {
                        "album_title":  "Hungry Heart",
                        "album_id":  "OLAK5uy_lFUs10FVy4vEMNMFcJw0b_qghdz7cnVCU",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9903,7 +9903,7 @@
                    {
                        "album_title":  "Chimes of Freedom (Live) - EP",
                        "album_id":  "OLAK5uy_m4rwyRMPcanpdmo2_v_M5zJg9KJzYo27o",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9938,7 +9938,7 @@
                    {
                        "album_title":  "Live 1975-85 EP",
                        "album_id":  "OLAK5uy_mCH4SxgcetMdLG6J96QhaUnvO4roGuVZk",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9973,7 +9973,7 @@
                    {
                        "album_title":  "A Rainy Night in Soho",
                        "album_id":  "OLAK5uy_mQySRqk6a00QV8oFi82S8ifB5jZzvcyXE",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9987,7 +9987,7 @@
                    {
                        "album_title":  "Streets of Minneapolis (Radio Mix)",
                        "album_id":  "OLAK5uy_lUdR_hvKZaJ4cwd25FohstqL9Kw5RMD0s",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10001,7 +10001,7 @@
                    {
                        "album_title":  "Open All Night (Nebraska Live)",
                        "album_id":  "OLAK5uy_mmTXIp0MjUtx_XCZBRDlT06AdTXCsinRo",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10015,7 +10015,7 @@
                    {
                        "album_title":  "Born in the U.S.A. (Electric Nebraska)",
                        "album_id":  "OLAK5uy_kh-n1qa9vSxquA0Tdr53UswW5ihn6j4ck",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10029,7 +10029,7 @@
                    {
                        "album_title":  "Lonely Night In The Park",
                        "album_id":  "OLAK5uy_kc7K1fSYHWr-3SuT0g4O8jCS8rHjxTCl4",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10043,7 +10043,7 @@
                    {
                        "album_title":  "Encore At The Garden",
                        "album_id":  "OLAK5uy_kt7bZZV7HzPSLUc47184LyePelxUQlc5s",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10071,7 +10071,7 @@
                    {
                        "album_title":  "Sunday Love",
                        "album_id":  "OLAK5uy_mwJpnv8c8HOoELX3Uo3m1lOxzprVQDabU",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10085,7 +10085,7 @@
                    {
                        "album_title":  "Adelita",
                        "album_id":  "OLAK5uy_kRitndgtPeZ59EpyZapLBC_TuDVdoc5dQ",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10099,7 +10099,7 @@
                    {
                        "album_title":  "Repo Man",
                        "album_id":  "OLAK5uy_maNq_v9n1Czksl7_KsfR8pS0mxHjScASc",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10113,7 +10113,7 @@
                    {
                        "album_title":  "Faithless",
                        "album_id":  "OLAK5uy_n7H2q1YpUceKt9dqnSeC6CPWOcqKMFV3U",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10127,7 +10127,7 @@
                    {
                        "album_title":  "Blind Spot",
                        "album_id":  "OLAK5uy_nViriUhRdi1kmUSEypk232RjxVctYX8nc",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10141,7 +10141,7 @@
                    {
                        "album_title":  "Rain in the River",
                        "album_id":  "OLAK5uy_lq_o36hsPHA09bHfACmqgWAyKzqYk_dR0",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10155,7 +10155,7 @@
                    {
                        "album_title":  "She Don\u0027t Love Me Now",
                        "album_id":  "OLAK5uy_mBS1BYaJCYNZKGyPfMBOKvj5ElMaQ4eq4",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10169,7 +10169,7 @@
                    {
                        "album_title":  "Don\u0027t Play That Song",
                        "album_id":  "OLAK5uy_n4bF3mQMO0c_vXLHylx7RtceSQocnyI0o",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10183,7 +10183,7 @@
                    {
                        "album_title":  "Nightshift",
                        "album_id":  "OLAK5uy_lOdUgc3N_0RUo16Xa3R2R778RMs3hBnyQ",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10197,7 +10197,7 @@
                    {
                        "album_title":  "Do I Love You (Indeed I Do)",
                        "album_id":  "OLAK5uy_lZE1pVhNwH3dneCaVQaDdg4Ip8S0XkGR0",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10211,7 +10211,7 @@
                    {
                        "album_title":  "Wasted Days",
                        "album_id":  "OLAK5uy_ka7cY7sKzWWgtW6kmCDRFTqvzoXQ-bQPE",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10225,7 +10225,7 @@
                    {
                        "album_title":  "What Love Can Do",
                        "album_id":  "OLAK5uy_m0iZChBIXYpqstU2g6B03kBE0CGkrseHE",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10246,7 +10246,7 @@
                    {
                        "album_title":  "Girls In Their Summer Clothes",
                        "album_id":  "OLAK5uy_nfgAf8hk0GXwWZAu-TDQwVuanf6EATrds",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10267,7 +10267,7 @@
                    {
                        "album_title":  "Dead Man Walkin\u0027",
                        "album_id":  "OLAK5uy_ntuicsBoObl2mWjzYy8NvhsPgw8lI2JBE",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10288,7 +10288,7 @@
                    {
                        "album_title":  "Roll of the Dice",
                        "album_id":  "OLAK5uy_l12tPS3pz1Us9jqI_v3RlL6dF1NLqrkxY",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10316,7 +10316,7 @@
                    {
                        "album_title":  "Rocky Ground",
                        "album_id":  "OLAK5uy_nl2cF71yfp1iPa0cITpAFawoOgy0TnoXQ",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10337,7 +10337,7 @@
                    {
                        "album_title":  "Gotta Get That Feeling / Racing In the Street (\u002778) [Live from The Carousel, Asbury Park]",
                        "album_id":  "OLAK5uy_mVKsM78vmjVhl_b-pYr3KC024Cm7fmyc0",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10358,7 +10358,7 @@
                    {
                        "album_title":  "Wrecking Ball (Live at Giants Stadium, E. Rutherford, NJ - October 2009)",
                        "album_id":  "OLAK5uy_lgi6H2qXMmHWo894cn0SMaa3Js_xIajrk",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10372,7 +10372,7 @@
                    {
                        "album_title":  "Santa Claus Is Comin\u0027 to Town (Live at C.W. Post College, Greenvale, NY - December 1975)",
                        "album_id":  "OLAK5uy_mDEVI6stDZem25-3PmY4gkXt_KlcY4NJI",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10386,7 +10386,7 @@
                    {
                        "album_title":  "Addicted to Romance (from the film \u0027She Came to Me\u0027)",
                        "album_id":  "OLAK5uy_kmc_HmT7K5LbMN1uhS4-w0owYOwS6oJwk",
-                       "artist":  null,
+                       "artist":  "Bruce Springsteen",
                        "tracks":  [
                                       {
                                           "track_number":  null,

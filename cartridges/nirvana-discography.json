@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Nirvana discography",
+    "artist":  "Nirvana",
     "albums":  [
                    {
                        "album_title":  "Pennyroyal Tea (Live)",
                        "album_id":  "OLAK5uy_mPmlUFnN9TM3-pn6kZcLQqATyBzHM1RCY",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -19,7 +19,7 @@
                    {
                        "album_title":  "Choice Is Yours",
                        "album_id":  "OLAK5uy_lR_Hr8M_usfITYAiuYbkwY09zk6RJx_mM",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -166,7 +166,7 @@
                    {
                        "album_title":  "In Utero (20th Anniversary Remaster)",
                        "album_id":  "OLAK5uy_mjIISi65ovtKH354CMEnPtSbktEi-ZCRw",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -257,7 +257,7 @@
                    {
                        "album_title":  "In Utero (30th Anniversary Super Deluxe)",
                        "album_id":  "OLAK5uy_mcmW5qXb47CzT0OyaPcISAoWsK_Trn9q4",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -768,7 +768,7 @@
                    {
                        "album_title":  "Nevermind",
                        "album_id":  "OLAK5uy_nN3UV5AlNbRP9di-cmgC-ACgL8JLK6jGk",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -866,7 +866,7 @@
                    {
                        "album_title":  "Bleach: Deluxe Edition",
                        "album_id":  "OLAK5uy_m41nfVEtvAF4yTcaJwYQLwmpcdZjtQU6A",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1048,7 +1048,7 @@
                    {
                        "album_title":  "Live At The Paramount",
                        "album_id":  "OLAK5uy_npvtOwtSA2e11hVNsu0-dmOyJ_SX7DteY",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1188,7 +1188,7 @@
                    {
                        "album_title":  "From The Muddy Banks Of The Wishkah (Live)",
                        "album_id":  "OLAK5uy_n8Ei2KcLnq-2Ps1KHaMZTe5UBUzfn2MaE",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1314,7 +1314,7 @@
                    {
                        "album_title":  "MTV Unplugged In New York",
                        "album_id":  "OLAK5uy_khF-bYQKOZrX9U1WH0-7z1xzssUd4q4_I",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1419,7 +1419,7 @@
                    {
                        "album_title":  "Live at Reading",
                        "album_id":  "OLAK5uy_mbZZ8bCmIqpQSuXQG0bMYLJBmQn8sSQVM",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1594,7 +1594,7 @@
                    {
                        "album_title":  "MTV Unplugged In New York (25th Anniversary)",
                        "album_id":  "OLAK5uy_mqr6s4doKN76holSkJsKogw20D5UHpjwQ",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1734,7 +1734,7 @@
                    {
                        "album_title":  "Live And Loud",
                        "album_id":  "OLAK5uy_m1Idbs6FOAQq2SZ2Qq-i4_LwWs0fjTSJo",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1860,7 +1860,7 @@
                    {
                        "album_title":  "Sliver - The Best Of The Box",
                        "album_id":  "OLAK5uy_kOKXFZ3EX8gFsSxEAIM-c1dBVUq9V-DzQ",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2021,7 +2021,7 @@
                    {
                        "album_title":  "With The Lights Out - Box Set",
                        "album_id":  "OLAK5uy_lT4oJ3dFTyOKpVSPusUV4IlXKg9tMgOnM",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2455,7 +2455,7 @@
                    {
                        "album_title":  "Nirvana",
                        "album_id":  "OLAK5uy_khJziuMzkM-8qrirzVG2ulNdHylyJrETQ",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2560,7 +2560,7 @@
                    {
                        "album_title":  "Incesticide",
                        "album_id":  "OLAK5uy_kzw9KymY5owU7Wns5X6M2CY5tG7UrymXE",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2672,7 +2672,7 @@
                    {
                        "album_title":  "Smells Like Teen Spirit",
                        "album_id":  "OLAK5uy_n5ERmezYA03y2AL2BeDLXE7xk5ECmPPPU",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2686,7 +2686,7 @@
                    {
                        "album_title":  "In Bloom",
                        "album_id":  "OLAK5uy_kw_X2HZkFQsuy2WIzE74mI0ghlBb_dbpQ",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2700,7 +2700,7 @@
                    {
                        "album_title":  "Lithium",
                        "album_id":  "OLAK5uy_nPmR9v0k35JjYxWYbeL1_y_sasAOAvILQ",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2728,7 +2728,7 @@
                    {
                        "album_title":  "All Apologies (Live)",
                        "album_id":  "OLAK5uy_nmJoOUzf59z-WHD1K6G3cesxJY6OoTirA",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2742,7 +2742,7 @@
                    {
                        "album_title":  "Scentless Apprentice (Live)",
                        "album_id":  "OLAK5uy_lM9iq2IfPSZAvGojkLD-LF9F7ixIOjs0Q",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2756,7 +2756,7 @@
                    {
                        "album_title":  "Frances Farmer Will Have Her Revenge On Seattle (Live)",
                        "album_id":  "OLAK5uy_m7-DEF3y56e9rofsvroPqUqN7GqRwpw78",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2770,7 +2770,7 @@
                    {
                        "album_title":  "On A Plain (Live)",
                        "album_id":  "OLAK5uy_mML57GakcunjM8bnZQpRc-YsJn7yCzamg",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2784,7 +2784,7 @@
                    {
                        "album_title":  "Lithium (Live In Melbourne, Australia For Triple J/1992)",
                        "album_id":  "OLAK5uy_lUGBxAWZu8qs0-o3Tnen8HjCvEGAeyqrE",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2798,7 +2798,7 @@
                    {
                        "album_title":  "Breed (Live In Amsterdam, Netherlands/1991)",
                        "album_id":  "OLAK5uy_mQfdMrGMZIG7rimuA8V30ca-gNgT40dAU",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2812,7 +2812,7 @@
                    {
                        "album_title":  "Polly (Live)",
                        "album_id":  "OLAK5uy_mMGhbDgkNVHsSVWZcC354AGBfSrhIm-0Q",
-                       "artist":  null,
+                       "artist":  "Nirvana",
                        "tracks":  [
                                       {
                                           "track_number":  null,

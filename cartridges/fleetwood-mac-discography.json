@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Fleetwood Mac discography",
+    "artist":  "Fleetwood Mac",
     "albums":  [
                    {
                        "album_title":  "Go Your Own Way / Silver Springs",
                        "album_id":  "OLAK5uy_m6t-obTVpVJpQa9vjaYf9nPXCYMcpqva0",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -26,7 +26,7 @@
                    {
                        "album_title":  "Rumours Live",
                        "album_id":  "OLAK5uy_nwDFwqAkFydjQ1xXxAFQ2-avbkjBDNGVU",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -159,7 +159,7 @@
                    {
                        "album_title":  "Live (Deluxe Edition)",
                        "album_id":  "OLAK5uy_n-mH1YnIWLd81c9TyZXXxLUjUTeHaOceQ",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -397,7 +397,7 @@
                    {
                        "album_title":  "Fleetwood Mac 1975 to 1987",
                        "album_id":  "OLAK5uy_nyBSDhmBBubceXvDIGruk9poRSPGtwGb8",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -887,7 +887,7 @@
                    {
                        "album_title":  "Say You Will",
                        "album_id":  "OLAK5uy_mTYhkRqgwGRCw02Ntg2rZfivGn9oZi0oI",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1020,7 +1020,7 @@
                    {
                        "album_title":  "Time",
                        "album_id":  "OLAK5uy_kEy7aSG84tqq1B-CThxCgSXolqEZlAKI8",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1118,7 +1118,7 @@
                    {
                        "album_title":  "Behind the Mask",
                        "album_id":  "OLAK5uy_leJIDvdYaWsnQCbaZjiEnOlSBwMD07mmw",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1216,7 +1216,7 @@
                    {
                        "album_title":  "Tango in the Night",
                        "album_id":  "OLAK5uy_ltA3wQe8DfNCg5SYYAl9EEBAkuSAcWtyI",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1307,7 +1307,7 @@
                    {
                        "album_title":  "Mirage",
                        "album_id":  "OLAK5uy_ncmPfJ2lwMQ5Et_5u5RJ8W1mQbyxiWAv0",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1398,7 +1398,7 @@
                    {
                        "album_title":  "Tusk",
                        "album_id":  "OLAK5uy_l4jG1YrbpjxAqzfy5HgYu0gZEpHBsjr9c",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1545,7 +1545,7 @@
                    {
                        "album_title":  "Rumours",
                        "album_id":  "OLAK5uy_nVaA0orpORfdRjNAGyfMZhGkvrYkkgMHI",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1629,7 +1629,7 @@
                    {
                        "album_title":  "Fleetwood Mac",
                        "album_id":  "OLAK5uy_kCTjcgsf1PtpzM5BN9NZ0a8B2NtnVJ6pE",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1713,7 +1713,7 @@
                    {
                        "album_title":  "Heroes Are Hard to Find",
                        "album_id":  "OLAK5uy_kqm3rzn4Rtla9LuDG9EMS08_vJ_DvYOGI",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1797,7 +1797,7 @@
                    {
                        "album_title":  "Mystery to Me",
                        "album_id":  "OLAK5uy_mLg-wa1K3yDL4xjGn_E4Jj1IMvIH8cZWo",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1888,7 +1888,7 @@
                    {
                        "album_title":  "Penguin",
                        "album_id":  "OLAK5uy_kLkYZzFxX_mZ4BjZYkfdoHGO3CL5oA6JQ",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1958,7 +1958,7 @@
                    {
                        "album_title":  "Bare Trees",
                        "album_id":  "OLAK5uy_nuaYbiEQYBz0zGRz936CDJSn0iAcxGZXw",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2035,7 +2035,7 @@
                    {
                        "album_title":  "Future Games",
                        "album_id":  "OLAK5uy_mmT24O0c_S6X6FKmovHvEyzyz1xXKwxZY",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2098,7 +2098,7 @@
                    {
                        "album_title":  "Kiln House",
                        "album_id":  "OLAK5uy_m0D5FdgqAd1tbKF6lamhJ_Ntslp5V9rcU",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2175,7 +2175,7 @@
                    {
                        "album_title":  "Then Play On (Expanded Edition)",
                        "album_id":  "OLAK5uy_kBQKTXtfFJ9O53m9W8njYkoXrFMCVh94Q",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2308,7 +2308,7 @@
                    {
                        "album_title":  "Mr. Wonderful",
                        "album_id":  "OLAK5uy_lI0bXyqXK3zfvhPkYjttfbQvnM_cQZ67k",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2427,7 +2427,7 @@
                    {
                        "album_title":  "Fleetwood Mac",
                        "album_id":  "OLAK5uy_l8pAn9J5-SvPDmHPRV6gFwsXJREntUf0w",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2567,7 +2567,7 @@
                    {
                        "album_title":  "7936 South Rhodes (2005 Remaster)",
                        "album_id":  "OLAK5uy_l-aGx2Xqlik0-PC-6BTT15BcpNYPz_8Ro",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2658,7 +2658,7 @@
                    {
                        "album_title":  "Before the Beginning - 1968-1970 Rare Live \u0026 Demo Sessions",
                        "album_id":  "OLAK5uy_njOME9NjKd6qXVCJGclzDNGielaMO0TpQ",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2952,7 +2952,7 @@
                    {
                        "album_title":  "Live In Boston Remastered Vol. 1",
                        "album_id":  "OLAK5uy_lPpCt_5oTtuHZndOKLnNhpCD6d2EAAmE0",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3015,7 +3015,7 @@
                    {
                        "album_title":  "Live In Boston Remastered Vol. 2",
                        "album_id":  "OLAK5uy_niVXJR8RR2JhVhvPdzwGTrmWCOKTcgLKQ",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3085,7 +3085,7 @@
                    {
                        "album_title":  "Shrine \u002769",
                        "album_id":  "OLAK5uy_lk5yaO-W-yimgY9WYYRx5duePaeYdpYdk",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3162,7 +3162,7 @@
                    {
                        "album_title":  "Live In Boston Remastered Vol. 3",
                        "album_id":  "OLAK5uy_ljPNJOwfWEx9N050U-eRtFilnY3nkFkHw",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3260,7 +3260,7 @@
                    {
                        "album_title":  "The Dance",
                        "album_id":  "OLAK5uy_kg1XTvg_zu0NKaYdR69_pHcYQR8dtjYzU",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3386,7 +3386,7 @@
                    {
                        "album_title":  "Live",
                        "album_id":  "OLAK5uy_mXg7rsTZee4032kXxFpcSmpViFUB3YmBY",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3519,7 +3519,7 @@
                    {
                        "album_title":  "Blues Jam in Chicago, Vol. 2 (Live)",
                        "album_id":  "OLAK5uy_l_bkfUFuQRqh6GKG1bgDJih5UOdwRVGmY",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3652,7 +3652,7 @@
                    {
                        "album_title":  "Fleetwood Mac: Live 1975",
                        "album_id":  "OLAK5uy_kHJ0HoM8ZKIZ9sMAQFAqMhSnz2NOM86UE",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3750,7 +3750,7 @@
                    {
                        "album_title":  "Live From The Record Plant (December 15, 1974)",
                        "album_id":  "OLAK5uy_lMWUm-cig6hLVAQG5ZrEloTU9JZqz6wQQ",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3834,7 +3834,7 @@
                    {
                        "album_title":  "Mirage Tour \u002782 (Live)",
                        "album_id":  "OLAK5uy_knukabB3u-qxvXK3w3lwiD3ur2B0EfEg8",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3995,7 +3995,7 @@
                    {
                        "album_title":  "Live in Boston",
                        "album_id":  "OLAK5uy_k8zSjxc7gYakSm3s53zbee9ComfGZ3n4c",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4072,7 +4072,7 @@
                    {
                        "album_title":  "Like Crying: The Songs of Danny Kirwan",
                        "album_id":  "OLAK5uy_kbm9MzTYfFdFNdI8MLcLclrrkTsB3alss",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4240,7 +4240,7 @@
                    {
                        "album_title":  "Best of 1969-1974",
                        "album_id":  "OLAK5uy_kDzEyTHPvmBVhy2OgOgYekliArtCd5Jto",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4380,7 +4380,7 @@
                    {
                        "album_title":  "50 Years - Don\u0027t Stop",
                        "album_id":  "OLAK5uy_nNXGIh6fpIIuhVhUtxLa65HSIvGciQ_NY",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4737,7 +4737,7 @@
                    {
                        "album_title":  "Men of the World: The Early Years",
                        "album_id":  "OLAK5uy_m12kvYg-xKO6dZgH7QFoiKWtOrCnBS6uQ",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4989,7 +4989,7 @@
                    {
                        "album_title":  "Blues Jam In Chicago - Volume 1",
                        "album_id":  "OLAK5uy_k_Xy-MSlc6YKGzRibg1JAtTTqxf7pPra8",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5101,7 +5101,7 @@
                    {
                        "album_title":  "The Very Best Of Fleetwood Mac",
                        "album_id":  "OLAK5uy_m0kfT8IVrATai668MwV3J17_n6Ovvyv4I",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5360,7 +5360,7 @@
                    {
                        "album_title":  "Greatest Hits",
                        "album_id":  "OLAK5uy_kM71ykR9ceiNwvkgoF5mY4uU0OaN5xJlg",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5479,7 +5479,7 @@
                    {
                        "album_title":  "Greatest Hits (Deluxe Edition)",
                        "album_id":  "OLAK5uy_muVfdKzXy1RoCQt69Q-FCE_dsSb0Jdlqw",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5647,7 +5647,7 @@
                    {
                        "album_title":  "The Pious Bird Of Good Omen",
                        "album_id":  "OLAK5uy_mf_MKPKtmybjPz2m9P9u2FXIr-3deTmBM",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5738,7 +5738,7 @@
                    {
                        "album_title":  "Extended Play",
                        "album_id":  "OLAK5uy_mutyIcC_NNnDXrg11fmBbPvTBKG6tAY0M",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5773,7 +5773,7 @@
                    {
                        "album_title":  "Fireflies / One More Night (Demos)",
                        "album_id":  "OLAK5uy_loFl5X6w3v1KhbeWbQ4qK1eE0la8z38p8",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5794,7 +5794,7 @@
                    {
                        "album_title":  "The Green Manalishi (With the Two Prong Crown)",
                        "album_id":  "OLAK5uy_k9F2Q01PxPs5VpTQRHnb8xfPC7svyEap4",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5822,7 +5822,7 @@
                    {
                        "album_title":  "Rattlesnake Shake",
                        "album_id":  "OLAK5uy_k08FrPR7YeTjDIQ4CTjuChX16jktuYSGg",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5843,7 +5843,7 @@
                    {
                        "album_title":  "Oh Well (Pt. 1) (Mono; 2018 Remaster)",
                        "album_id":  "OLAK5uy_mv-0Ou8_qnthBLQvrSaWf9nlyIXfISz1Y",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5857,7 +5857,7 @@
                    {
                        "album_title":  "Monday Morning (Early Take)",
                        "album_id":  "OLAK5uy_mWOJ7oHYXp-cEsRZQHFiohoLnEHwX4FIs",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5871,7 +5871,7 @@
                    {
                        "album_title":  "Landslide (Early Version)",
                        "album_id":  "OLAK5uy_lg7prYAHNNLV1c2wfVbqSWcFwD3e3F5Lw",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5885,7 +5885,7 @@
                    {
                        "album_title":  "Say You Love Me (Early Version)",
                        "album_id":  "OLAK5uy_nBFHkTNMt9v2w-FRgu3_7RNODSrbtQQgk",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5899,7 +5899,7 @@
                    {
                        "album_title":  "Where We Belong (Demo; 2017 Remaster)",
                        "album_id":  "OLAK5uy_njutGPXmt4uCHiWfuHEsigDw1c8hdR0FA",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5913,7 +5913,7 @@
                    {
                        "album_title":  "Seven Wonders (Early Version; 2017 Remaster)",
                        "album_id":  "OLAK5uy_nnSf9B6T4iYj1ZpFhjvZNmot-cewTquLc",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5927,7 +5927,7 @@
                    {
                        "album_title":  "Tango in the Night (Demo; 2017 Remaster)",
                        "album_id":  "OLAK5uy_ndrYBXKc5z6E2RBHerjRRRAH9ve7xVuls",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5941,7 +5941,7 @@
                    {
                        "album_title":  "Oh Diane (Early Version; 2016 Remaster)",
                        "album_id":  "OLAK5uy_mdLOLYwVdxJij1EOynj1JDETtqB_sbt3w",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5955,7 +5955,7 @@
                    {
                        "album_title":  "Gypsy (Early Version; 2016 Remaster)",
                        "album_id":  "OLAK5uy_k939YPe1rkmGDzOkXeEUrB9qHRwueB7XU",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5969,7 +5969,7 @@
                    {
                        "album_title":  "Hold Me (Early Version; 2016 Remaster)",
                        "album_id":  "OLAK5uy_l6N6tunIppMHE6kGM2w7aYoYyUL3zARec",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5983,7 +5983,7 @@
                    {
                        "album_title":  "Tusk (7/19/79)",
                        "album_id":  "OLAK5uy_kdY4GWLn0N3tOk1Ac7M3RnQ--Qmux53CQ",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5997,7 +5997,7 @@
                    {
                        "album_title":  "Oh Well (Live at The Forum, Inglewood, CA, 10/21/82)",
                        "album_id":  "OLAK5uy_lZgpGfk-1nQKod0kaa3Sc6VWKFHtqi_mk",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6011,7 +6011,7 @@
                    {
                        "album_title":  "Never Going Back Again (Live at The Forum, Inglewood, CA, 10/21/82)",
                        "album_id":  "OLAK5uy_noxNGmo3fDFeB9l9-SyU8JCAIJL0G2nsI",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6025,7 +6025,7 @@
                    {
                        "album_title":  "Don\u0027t Stop (Live at The Forum, Inglewood, CA, 10/21/82)",
                        "album_id":  "OLAK5uy_mijD8yqRG5527qFAh4_GtQvU3UKA3PqqI",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6039,7 +6039,7 @@
                    {
                        "album_title":  "Go Your Own Way (Live at the Fabulous Forum, Inglewood, CA, 08/29/77)",
                        "album_id":  "OLAK5uy_kHKUQjfL1hFQAEI27c7Gx1WAdubbLRa6w",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6053,7 +6053,7 @@
                    {
                        "album_title":  "Say You Love Me (Live at the Fabulous Forum, Inglewood, CA 08/29/77)",
                        "album_id":  "OLAK5uy_nmGh2cPoAyyNqOnmx9nv55BRt0OcAM42I",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6067,7 +6067,7 @@
                    {
                        "album_title":  "Dreams (Live at the Fabulous Forum, Inglewood, CA 08/29/77)",
                        "album_id":  "OLAK5uy_lhYDj1oOsD8GTgb0UkctDi-Nq8oLwEteU",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6081,7 +6081,7 @@
                    {
                        "album_title":  "Hold Me (Live at The Forum, Inglewood, CA 10/21/82)",
                        "album_id":  "OLAK5uy_kJYJ8NE_6Jd_oPAzJ60WB_blQGdFl7698",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6095,7 +6095,7 @@
                    {
                        "album_title":  "Gold Dust Woman",
                        "album_id":  "OLAK5uy_ks_QZBMhk9r-yTcQ88rIRm_q-iz0kvqig",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6109,7 +6109,7 @@
                    {
                        "album_title":  "The Chain",
                        "album_id":  "OLAK5uy_nKeCgiyJBortVNse1l_tzLd_FSBYyv82k",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6123,7 +6123,7 @@
                    {
                        "album_title":  "Madison Blues (Version 1) [Live]",
                        "album_id":  "OLAK5uy_m_zObN_NUdWPIybgv7uT9Y2UZSyB_VXZU",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6137,7 +6137,7 @@
                    {
                        "album_title":  "Albatross (Live)",
                        "album_id":  "OLAK5uy_mQ59Ipt9eTyxyA7VjEAbEZNs9h9ucclR0",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6151,7 +6151,7 @@
                    {
                        "album_title":  "Sara (Live at Tucson, 8/28/80)",
                        "album_id":  "OLAK5uy_lW2TCBCVZWe6RoZ9snAy0pF2sr5eLzHs8",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6165,7 +6165,7 @@
                    {
                        "album_title":  "Gypsy (Live)",
                        "album_id":  "OLAK5uy_nSftevKPrsc1g9eX5Dw91OCpxW9f7_g5g",
-                       "artist":  null,
+                       "artist":  "Fleetwood Mac",
                        "tracks":  [
                                       {
                                           "track_number":  null,

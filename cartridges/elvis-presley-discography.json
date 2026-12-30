@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Elvis Presley discography",
+    "artist":  "Elvis Presley",
     "albums":  [
                    {
                        "album_title":  "MEMPHIS",
                        "album_id":  "OLAK5uy_l6SR-VeJcK0_Z_g4v1jUJnRXSjmgb020k",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -789,7 +789,7 @@
                    {
                        "album_title":  "Elvis Presley Great Songs, Vol. 1",
                        "album_id":  "OLAK5uy_kh5sA9Ujc3sGFSuamJQYpsZ1vc2amQpd8",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -943,7 +943,7 @@
                    {
                        "album_title":  "Elvis Presley Great Songs, Vol. 3",
                        "album_id":  "OLAK5uy_k1Y55GvYVF4Yw5XydqbFGoFML67srnsYE",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1097,7 +1097,7 @@
                    {
                        "album_title":  "Rarest Interviews",
                        "album_id":  "OLAK5uy_lJ-NeVkOyu6a249sVlsl2QivNzSVljl5k",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1188,7 +1188,7 @@
                    {
                        "album_title":  "LAS VEGAS HILTON PRESENTS ELVIS - OPENING NIGHT 1972",
                        "album_id":  "OLAK5uy_lf-1yHUNhtAcEpnNEtnfJkIyj5XG7fS60",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1342,7 +1342,7 @@
                    {
                        "album_title":  "Elvis Back in Nashville",
                        "album_id":  "OLAK5uy_mY8fsavb7UD-x3K54F3qQks_Y85e9JDN4",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1923,7 +1923,7 @@
                    {
                        "album_title":  "Blue Christmas",
                        "album_id":  "OLAK5uy_nQ3CUnZEEc9cjw3mKuH7Rx7rbYTeHCybw",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2098,7 +2098,7 @@
                    {
                        "album_title":  "Elvis Presley - The Truth About Me Interviews \u0026 Outtakes",
                        "album_id":  "OLAK5uy_mhD1NLz7wg--Vx5r1rTmb8xnB9z455drM",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2175,7 +2175,7 @@
                    {
                        "album_title":  "Elvis Presley Word for Word from 1955 to 1977",
                        "album_id":  "OLAK5uy_nNEXIhuXqUV7ltABu47ejG-vasQ03dCB4",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3029,7 +3029,7 @@
                    {
                        "album_title":  "Stuck On You",
                        "album_id":  "OLAK5uy_nLCpRzE8y8IGClK4cEbH1C9qkQiypoxAc",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3176,7 +3176,7 @@
                    {
                        "album_title":  "Elvis - Blues Suede Shoes",
                        "album_id":  "OLAK5uy_mn-4XtLGgbI7pDGkbRfO0e9wzRL-ezcDk",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3295,7 +3295,7 @@
                    {
                        "album_title":  "Hawaii, Island of Love",
                        "album_id":  "OLAK5uy_mS0QJicqHq5gAw73VM0rTuMIX3ArOqalM",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3407,7 +3407,7 @@
                    {
                        "album_title":  "Elvis Songs Love",
                        "album_id":  "OLAK5uy_klWVDtgpX39V5vFLaQ7GUqRVB0nREna08",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3596,7 +3596,7 @@
                    {
                        "album_title":  "Elvis Presley Christmas Duets",
                        "album_id":  "OLAK5uy_myileUCPo0ZHkaaTs-RrzdmwxrmwcMzLw",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3694,7 +3694,7 @@
                    {
                        "album_title":  "Elvis Presley - Love Me Tender",
                        "album_id":  "OLAK5uy_kkXPfCUopMHktZsA5UhRLS-iZIlx0RHG4",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3813,7 +3813,7 @@
                    {
                        "album_title":  "Elvis Presley - I Was The One",
                        "album_id":  "OLAK5uy_nzEFNNFnm6gFiB6sIiCMU4hLYRNbPUaQ4",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3960,7 +3960,7 @@
                    {
                        "album_title":  "Moody Blue",
                        "album_id":  "OLAK5uy_lLpmhW_nlbvl2QgbfjQ3EbyO3dOfgsl6w",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4037,7 +4037,7 @@
                    {
                        "album_title":  "Today",
                        "album_id":  "OLAK5uy_knzFtf79v1jfEQBOKCLT2cwmZg3Brl4kQ",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4114,7 +4114,7 @@
                    {
                        "album_title":  "Promised Land",
                        "album_id":  "OLAK5uy_m8uNjOWzSjxzbdYsPRI0S0q0-L3iPhSjI",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4191,7 +4191,7 @@
                    {
                        "album_title":  "Good Times",
                        "album_id":  "OLAK5uy_n6-fb1LymJJH1-DElIHz8i6m2jXRqmZBw",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4268,7 +4268,7 @@
                    {
                        "album_title":  "Raised On Rock",
                        "album_id":  "OLAK5uy_nEMnItWYmwrFcmW-jym1XXjLrORhH6Vlg",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4345,7 +4345,7 @@
                    {
                        "album_title":  "Aloha From Hawaii Via Satellite (Deluxe Edition)",
                        "album_id":  "OLAK5uy_lYU570568yVndFToRd6I2v0IHPX8hdtfc",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4793,7 +4793,7 @@
                    {
                        "album_title":  "He Touched Me",
                        "album_id":  "OLAK5uy_mHUwFx4wqDgqsrlYeSRszNsqXcdLm9ask",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4884,7 +4884,7 @@
                    {
                        "album_title":  "Elvis Now",
                        "album_id":  "OLAK5uy_l__P4SqgoOYm-6KgYAya4U0QBegr5dnog",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4982,7 +4982,7 @@
                    {
                        "album_title":  "Love Letters from Elvis",
                        "album_id":  "OLAK5uy_lUYU4QJKUU3yIDxjgS-8ppxwXz3hAhpiA",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5087,7 +5087,7 @@
                    {
                        "album_title":  "Elvis Country",
                        "album_id":  "OLAK5uy_m2UHHnRLzjxr0qmKibFsEiU6IpU8uZgfk",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5178,7 +5178,7 @@
                    {
                        "album_title":  "That\u0027s the Way It Is",
                        "album_id":  "OLAK5uy_l-xFDWsANncr4qL8CKLxwjgRuCuB3_lts",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5283,7 +5283,7 @@
                    {
                        "album_title":  "From Elvis in Memphis",
                        "album_id":  "OLAK5uy_kny6NOHKc1Ph1UwK85-meE6xSYAnhJPtk",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5402,7 +5402,7 @@
                    {
                        "album_title":  "Elvis Sings Flaming Star",
                        "album_id":  "OLAK5uy_nv8bcoCj4jMc0G0YyHzU6ms6CBcszWUvg",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5472,7 +5472,7 @@
                    {
                        "album_title":  "How Great Thou Art",
                        "album_id":  "OLAK5uy_kY-Xn-N4Kq5ZnqHhisQ4PgY9PPLNIbk80",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5584,7 +5584,7 @@
                    {
                        "album_title":  "Girl Happy",
                        "album_id":  "OLAK5uy_lldMFHhqi079tUh9qbzVICCtNOVS0QCxM",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5675,7 +5675,7 @@
                    {
                        "album_title":  "Roustabout",
                        "album_id":  "OLAK5uy_l9CrqvwQFnaMokOF1Vj32POeFSa5vSby8",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5759,7 +5759,7 @@
                    {
                        "album_title":  "Kissin\u0027 Cousins",
                        "album_id":  "OLAK5uy_k5gwlty62wIred00LkAZwefBs6xzucvSU",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5850,7 +5850,7 @@
                    {
                        "album_title":  "Pot Luck",
                        "album_id":  "OLAK5uy_mWFIbSc6QDiBLUWyIiljFym_dMoJEEh3s",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5941,7 +5941,7 @@
                    {
                        "album_title":  "Blue Hawaii",
                        "album_id":  "OLAK5uy_m6wiokFnuqw4MONxpDOR73mSYCiSSW8vQ",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6046,7 +6046,7 @@
                    {
                        "album_title":  "Something for Everybody",
                        "album_id":  "OLAK5uy_k1IvZ6ri0ckk-tO0cXnGQs81AD0NRqy6Q",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6137,7 +6137,7 @@
                    {
                        "album_title":  "Elvis Is Back",
                        "album_id":  "OLAK5uy_nnFmyNFual7_DBv5gw59301AUf6EsBrsw",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6228,7 +6228,7 @@
                    {
                        "album_title":  "Elvis\u0027 Golden Records",
                        "album_id":  "OLAK5uy_mA1snz-M63EKqXTf_lRwi90oR9O8cCYuM",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6333,7 +6333,7 @@
                    {
                        "album_title":  "Elvis\u0027 Christmas Album",
                        "album_id":  "OLAK5uy_kdaUReGhvIbTjZ_ALBUlHt8_KmLeX6wE0",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6424,7 +6424,7 @@
                    {
                        "album_title":  "Loving You",
                        "album_id":  "OLAK5uy_ndm3AsC2PFceGQaI-I2lrS_AeZgCWd6vA",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6522,7 +6522,7 @@
                    {
                        "album_title":  "Elvis",
                        "album_id":  "OLAK5uy_kj2z7bMaUwM_WS1d1CEvpx7HsmUAHVwak",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6613,7 +6613,7 @@
                    {
                        "album_title":  "Elvis On Tour",
                        "album_id":  "OLAK5uy_nKr9enu_ozthijTj-rp0_j0Hs-l57VPaw",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7635,7 +7635,7 @@
                    {
                        "album_title":  "Live 1969",
                        "album_id":  "OLAK5uy_n7KvflEbivuz_ZKwjKq6P5hBScOcxrSD0",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9154,7 +9154,7 @@
                    {
                        "album_title":  "\u002768 Comeback Special (50th Anniversary Edition) (Live)",
                        "album_id":  "OLAK5uy_ksWTcSN91c01-qCHYV3apOC5rcsCbGKnQ",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9889,7 +9889,7 @@
                    {
                        "album_title":  "Elvis In Concert (Live)",
                        "album_id":  "OLAK5uy_lbgDAJHC6VNmx0WIsD-8yW8IpkxDeVb10",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10120,7 +10120,7 @@
                    {
                        "album_title":  "Elvis Recorded Live on Stage in Memphis (Legacy Edition)",
                        "album_id":  "OLAK5uy_lSBeqB5pKcySepR7uCJXogz_im2XxR_bY",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10491,7 +10491,7 @@
                    {
                        "album_title":  "Elvis In Person (Live)",
                        "album_id":  "OLAK5uy_l5dTMoYgBP3Otb37Zs1Hik_cNrwaH6vkY",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10582,7 +10582,7 @@
                    {
                        "album_title":  "Like a Black Tornado (Live at Boston Garden 1971)",
                        "album_id":  "OLAK5uy_lPBhqv9LWMhy7J2yWfHQtYf1TaRgjUz0M",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10750,7 +10750,7 @@
                    {
                        "album_title":  "SUMMER FESTIVAL 1970: The REHERSALS",
                        "album_id":  "OLAK5uy_lc-8GK2psL0r8oO8z5bPyJSOKQJiiDPKs",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -11177,7 +11177,7 @@
                    {
                        "album_title":  "Prince From Another Planet (Live)",
                        "album_id":  "OLAK5uy_lxFAKy8EDcOwA73zMGtP8pS0jdMQvthl0",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -11513,7 +11513,7 @@
                    {
                        "album_title":  "From Elvis Presley Boulevard, Memphis, Tennessee",
                        "album_id":  "OLAK5uy_m6d43WaxVGaTW4BNyyN0Q0K7tC5pw2Y0o",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -11590,7 +11590,7 @@
                    {
                        "album_title":  "Aloha from Hawaii Via Satellite (Live)",
                        "album_id":  "OLAK5uy_kbN-rKlPbT7Q2BQILcobvN4aE4ipv99HA",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -11765,7 +11765,7 @@
                    {
                        "album_title":  "Elvis: As Recorded at Madison Square Garden (Live)",
                        "album_id":  "OLAK5uy_nergEpmReg7LRwVOXYbgc_r2747n-_kGk",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -11926,7 +11926,7 @@
                    {
                        "album_title":  "On Stage (Live)",
                        "album_id":  "OLAK5uy_khnD1qXQLt7PCHeMESvUDAzY0ZMBKxTns",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -12003,7 +12003,7 @@
                    {
                        "album_title":  "NBC-TV Special (Live)",
                        "album_id":  "OLAK5uy_l-SBfZS63BtKknFgih0CNQi0j8NkKxxgI",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -12059,7 +12059,7 @@
                    {
                        "album_title":  "Blue Christmas: The Complete Elvis Christmas Collection",
                        "album_id":  "OLAK5uy_le-ZKSoRGqIXoStJB8DyRsL1BaXGf05pY",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -12311,7 +12311,7 @@
                    {
                        "album_title":  "Elvis: Hound Dog \u0026 Other Hits",
                        "album_id":  "OLAK5uy_lUmR-0GMm2oQagjcv17cQsFGiAA_8X1d0",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -12745,7 +12745,7 @@
                    {
                        "album_title":  "If I Can Dream: The Very Best of Elvis",
                        "album_id":  "OLAK5uy_mZ2dQET8_53bjmrHFU53iZOu_CvhX7o88",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -13179,7 +13179,7 @@
                    {
                        "album_title":  "From Elvis in Nashville",
                        "album_id":  "OLAK5uy_nP1Fkwj3XQETbbJyYC85pzG8joS9R5HC8",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -13704,7 +13704,7 @@
                    {
                        "album_title":  "Suspicious Minds: 60 Greatest Hits of Elvis Presley",
                        "album_id":  "OLAK5uy_kr7NC1cAC4uIG7YY5Wg5sbrUmSycCdoRQ",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -14131,7 +14131,7 @@
                    {
                        "album_title":  "Burning Love: 40 Greatest Hits of Elvis Presley",
                        "album_id":  "OLAK5uy_kymm-VmydrpcNGd8x055UHgXCCHUVpsfI",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -14418,7 +14418,7 @@
                    {
                        "album_title":  "Viva Las Vegas: Elvis Presley\u0027s Greatest Movie Songs",
                        "album_id":  "OLAK5uy_nHrTuHors3RJ1NdlZ2P-0KGoLIzDznbfI",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -14516,7 +14516,7 @@
                    {
                        "album_title":  "Can\u0027t Help Falling In Love: The Greatest Love Songs of Elvis Presley",
                        "album_id":  "OLAK5uy_mAxAW97cxoMthS4-3zAS0A4Nr0zMm1HiQ",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -14754,7 +14754,7 @@
                    {
                        "album_title":  "A Little Less Conversation: The Greatest Hits of Elvis Presley",
                        "album_id":  "OLAK5uy_mlBfL2hiEQRY9N1BvJQabcsxfrYCkQehE",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -14971,7 +14971,7 @@
                    {
                        "album_title":  "Love Me Tender: The Greatest Love Songs of Elvis Presley",
                        "album_id":  "OLAK5uy_mwJgeyafz7BxKD0ES1-wVRf2mpAgb5Ulw",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -15118,7 +15118,7 @@
                    {
                        "album_title":  "Don\u0027t Be Cruel: The Greatest Hits of Elvis Presley",
                        "album_id":  "OLAK5uy_kdIblQgWCrrFMC2i-fxtox3X70wW1ffkc",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -15265,7 +15265,7 @@
                    {
                        "album_title":  "American Sound 1969",
                        "album_id":  "OLAK5uy_l-bN3W42z4hO5nxhtK4D2yQA1zshTSAcg",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -15902,7 +15902,7 @@
                    {
                        "album_title":  "The Best of The \u002768 Comeback Special (Live)",
                        "album_id":  "OLAK5uy_lCId3zrhcDEHH12LPnxSo4L1hmbXvnk7I",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -16042,7 +16042,7 @@
                    {
                        "album_title":  "Where No One Stands Alone",
                        "album_id":  "OLAK5uy_keORKtwtQzawv2O7SVyowrNM2Rm5nc3ug",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -16147,7 +16147,7 @@
                    {
                        "album_title":  "The Original Elvis Collection",
                        "album_id":  "OLAK5uy_mrrmh2Fh2e1vmybRziN5_NoR76k1_iI3M",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -16378,7 +16378,7 @@
                    {
                        "album_title":  "Way Down in the Jungle Room",
                        "album_id":  "OLAK5uy_naYNd8zHmGGBrFf0M4FIxe938RTQAjhtY",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -16616,7 +16616,7 @@
                    {
                        "album_title":  "From The Vaults -\u002770s",
                        "album_id":  "OLAK5uy_nQpTZCsGIOFFMuioXaAUubKfBIfgkqoy0",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -16749,7 +16749,7 @@
                    {
                        "album_title":  "From The Vaults -\u002750s",
                        "album_id":  "OLAK5uy_nlA1eG8y-2z1wrnnmnmpHxlOhWNCMVmp8",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -16896,7 +16896,7 @@
                    {
                        "album_title":  "Bossa Nova Baby: The Ultimate Elvis Presley Party Album",
                        "album_id":  "OLAK5uy_l3ejHeWC9_YIoX0ImrzchOpZcvpfOVC_Q",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -17008,7 +17008,7 @@
                    {
                        "album_title":  "Personally Elvis",
                        "album_id":  "OLAK5uy_lFjGD8NkklfHeOgSZWia75-nMWyzdx1ws",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -17043,7 +17043,7 @@
                    {
                        "album_title":  "The Nashville Outtakes and Early Interviews",
                        "album_id":  "OLAK5uy_l4YmruwG0hsgwDKTtPrreRigHKAZ_CZvI",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -17120,7 +17120,7 @@
                    {
                        "album_title":  "The Elvis Christmas Collection (Digitally Remastered)",
                        "album_id":  "OLAK5uy_keOXIBfEnenNY7EA86flTKbpWtIMtm1es",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -17211,7 +17211,7 @@
                    {
                        "album_title":  "Elvis At Stax",
                        "album_id":  "OLAK5uy_npE_-FPWo0EzXvMZzMhpP3NsSwwiGDSOc",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -17603,7 +17603,7 @@
                    {
                        "album_title":  "Masters Of The Last Century: Best of Evis Presley",
                        "album_id":  "OLAK5uy_nbA2V1idyqv-Qwb8KKOIKNyrcoUauvqLA",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -17820,7 +17820,7 @@
                    {
                        "album_title":  "Christmas Collection",
                        "album_id":  "OLAK5uy_mGI-doh7YiF1o9kppSwvXSbmcsxqp8uYU",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -17911,7 +17911,7 @@
                    {
                        "album_title":  "The Classic Christmas Album",
                        "album_id":  "OLAK5uy_l9bYXbU7V0aDhLBUGkQ3hKVjrF9LsT5-0",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -18037,7 +18037,7 @@
                    {
                        "album_title":  "A Boy From Tupelo: The Complete 1953-1955 Recordings",
                        "album_id":  "OLAK5uy_kTcaCWVBWQdo0C9bLRdR5Djnjua80DGjk",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -18632,7 +18632,7 @@
                    {
                        "album_title":  "Jailhouse Rock: 50 Greatest Hits",
                        "album_id":  "OLAK5uy_nlCSTUkm1ikePHbQaMh_hwnDMJMdvpDSU",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -18989,7 +18989,7 @@
                    {
                        "album_title":  "Elvis At The Movies",
                        "album_id":  "OLAK5uy_kkV_CCbxe1fDcU5P0gO3tPC8gaypUVqko",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -19276,7 +19276,7 @@
                    {
                        "album_title":  "The Essential Elvis Presley",
                        "album_id":  "OLAK5uy_lSVW2jHEgD4QPHDR_OBQajaRMpuMXmlQA",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -19563,7 +19563,7 @@
                    {
                        "album_title":  "Elvis Presley  Portrait",
                        "album_id":  "OLAK5uy_nWWTihz2jm6F6ZMlb0dXkm_Msbkz94Fas",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -19920,7 +19920,7 @@
                    {
                        "album_title":  "Elvis 2nd To None",
                        "album_id":  "OLAK5uy_nSIdomrbwEU3NxX4NCZayNncJSVYOgqDs",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -20137,7 +20137,7 @@
                    {
                        "album_title":  "Elvis: Close Up",
                        "album_id":  "OLAK5uy_lJax9Lwk-HMegRQigpshOEsQpx_XVsc3Q",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -20767,7 +20767,7 @@
                    {
                        "album_title":  "Elvis 30 #1 Hits (Expanded Edition)",
                        "album_id":  "OLAK5uy_nMt0bkAPH3e8F_9MA7DPprOgHNXU56EqY",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -21054,7 +21054,7 @@
                    {
                        "album_title":  "Elvis 30 #1 Hits",
                        "album_id":  "OLAK5uy_njzDAPiki632TnIpgG5HFfLFIcbbg4HjI",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -21278,7 +21278,7 @@
                    {
                        "album_title":  "Today, Tomorrow and Forever",
                        "album_id":  "OLAK5uy_nw3POkmWmU2KaJAKJ84HG4E3i1KAhJDoY",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -21985,7 +21985,7 @@
                    {
                        "album_title":  "The 50 Greatest Hits",
                        "album_id":  "OLAK5uy_nqrc-kVG5jjsrIXspKc-7iOAY-aCbix4k",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -22342,7 +22342,7 @@
                    {
                        "album_title":  "Peace In The Valley - The Complete Gospel Recordings",
                        "album_id":  "OLAK5uy_lyBaCvhBCY6iICb5vM9MP8n3nZg-Q0jPE",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -22958,7 +22958,7 @@
                    {
                        "album_title":  "Sunrise",
                        "album_id":  "OLAK5uy_kovt78NCxa1GiAlgc7EHHR0fFFSuwEZFc",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -23231,7 +23231,7 @@
                    {
                        "album_title":  "Platinum - A Life In Music",
                        "album_id":  "OLAK5uy_lYxNTGESruMF3INhaVTFb8pt8MBRdWiVk",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -23938,7 +23938,7 @@
                    {
                        "album_title":  "Walk a Mile in My Shoes: The Essential \u002770s Masters",
                        "album_id":  "OLAK5uy_mcJZ3WoK_bxYZVkjb_gRQ1N5Uivud07to",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -24785,7 +24785,7 @@
                    {
                        "album_title":  "From Nashville To Memphis - The Essential 60s Masters I",
                        "album_id":  "OLAK5uy_k_29sprkezJLlhHPgRPrnS-YpiWyr9_xE",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -25702,7 +25702,7 @@
                    {
                        "album_title":  "The King of Rock \u0027n\u0027 Roll: The Complete 50\u0027s Masters",
                        "album_id":  "OLAK5uy_m4xkfdEaNjt3RkbCJpUTsTBaZlrBvsAjY",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -26689,7 +26689,7 @@
                    {
                        "album_title":  "Elvis Sings Leiber and Stoller",
                        "album_id":  "OLAK5uy_mvh1wPNEZyEbwJ54dEMixVDC_mGNYsIO4",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -26864,7 +26864,7 @@
                    {
                        "album_title":  "Elvis Sings the Wonderful World of Christmas",
                        "album_id":  "OLAK5uy_l-0_9UN08Qwha8P3yWXgs9VzFcS0BEUjU",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -26955,7 +26955,7 @@
                    {
                        "album_title":  "I Got Lucky",
                        "album_id":  "OLAK5uy_m7QpbU_UlLi0ljwbfto33q-e29UYreZD8",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -27046,7 +27046,7 @@
                    {
                        "album_title":  "C\u0027mon Everybody",
                        "album_id":  "OLAK5uy_ladlOtBJIsHea_4Zmf13BZNwUgu_YUhpQ",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -27123,7 +27123,7 @@
                    {
                        "album_title":  "You\u0027ll Never Walk Alone",
                        "album_id":  "OLAK5uy_kdwLK-Vobp0ugieXFQvA7c5eYE-roGGpI",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -27193,7 +27193,7 @@
                    {
                        "album_title":  "Back In Memphis",
                        "album_id":  "OLAK5uy_kNacjApe1FmTvEDcDLgFScJd-nYMZg_5k",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -27270,7 +27270,7 @@
                    {
                        "album_title":  "Elvis\u0027 Gold Records, Vol. 4",
                        "album_id":  "OLAK5uy_n0CkesHEHvE0f4NkBgd6opR7V18Muey1I",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -27375,7 +27375,7 @@
                    {
                        "album_title":  "Elvis\u0027 Golden Records, Vol. 3",
                        "album_id":  "OLAK5uy_lklPAeQl2J9UjZqYmvuR77ANtU55L4Y8M",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -27466,7 +27466,7 @@
                    {
                        "album_title":  "50,000,000 Elvis Fans Can\u0027t Be Wrong: Elvis\u0027 Gold Records, Vol. 2",
                        "album_id":  "OLAK5uy_lkf7oJ9Ei3wLLCad-6M_bN31JfKGDZ5Uc",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -27543,7 +27543,7 @@
                    {
                        "album_title":  "A Date With Elvis",
                        "album_id":  "OLAK5uy_n7y2JBcKgxeZ21h7JvwgbTR-Z44h654gc",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -27634,7 +27634,7 @@
                    {
                        "album_title":  "Elvis Presley: The Searcher (The Original Soundtrack) [Deluxe]",
                        "album_id":  "OLAK5uy_n98RRUw46JIGKAEt5nefjndRSDNyfff30",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -28166,7 +28166,7 @@
                    {
                        "album_title":  "Viva Elvis",
                        "album_id":  "OLAK5uy_kBQ-yvZMVspOcgdFp8rgqAUFF_mzf43sg",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -28257,7 +28257,7 @@
                    {
                        "album_title":  "Speedway",
                        "album_id":  "OLAK5uy_m3sZPZ3X4gM_Z5PNmh89Z_a93RKm-FgJA",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -28348,7 +28348,7 @@
                    {
                        "album_title":  "Clambake",
                        "album_id":  "OLAK5uy_lgZ3kS1bUljIgZKX_3a5ZPhC8COwbj6cY",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -28439,7 +28439,7 @@
                    {
                        "album_title":  "Double Trouble",
                        "album_id":  "OLAK5uy_kp5nMQVxRsPjWUL6GvMVvw8rfcAD4Gde0",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -28530,7 +28530,7 @@
                    {
                        "album_title":  "Spinout",
                        "album_id":  "OLAK5uy_kBctc7lDisGV88E6XL6DGzME2aeU9LA1I",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -28621,7 +28621,7 @@
                    {
                        "album_title":  "Paradise, Hawaiian Style",
                        "album_id":  "OLAK5uy_kj6rEG7cStzlrfJC_A96gAg3yt36G2tcw",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -28698,7 +28698,7 @@
                    {
                        "album_title":  "Fun in Acapulco",
                        "album_id":  "OLAK5uy_m4it84izWLEAb6eNsAd4tyQpySxY1T0NM",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -28796,7 +28796,7 @@
                    {
                        "album_title":  "Girls! Girls! Girls!",
                        "album_id":  "OLAK5uy_m8EQl-EOiY3oHfRTSPqwH0myhMaWyzruM",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -28894,7 +28894,7 @@
                    {
                        "album_title":  "King Creole",
                        "album_id":  "OLAK5uy_lLtP9bjyraAIY67NVGq1MC0Hh6uYjzSyo",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -28985,7 +28985,7 @@
                    {
                        "album_title":  "Wearin\u0027 That Night Life Look",
                        "album_id":  "OLAK5uy_nlf98otOie8Uhgjyh18apGSdaLI9ZgHSk",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -28999,7 +28999,7 @@
                    {
                        "album_title":  "Blue Christmas",
                        "album_id":  "OLAK5uy_m7MLSnRfhiMmeUpigt6ppo1zPoen0h6WQ",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -29013,7 +29013,7 @@
                    {
                        "album_title":  "I Love You Because ((Duet))",
                        "album_id":  "OLAK5uy_l0ouQpuhvQ9XUMDEoiGYiGjMpUci3c0_U",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -29027,7 +29027,7 @@
                    {
                        "album_title":  "Suspicious Minds (Live in Las Vegas, August 23, 1969)",
                        "album_id":  "OLAK5uy_mic4808LuxECo_afb32B6OaJeF_xeLmgo",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -29048,7 +29048,7 @@
                    {
                        "album_title":  "Run On (Remix)",
                        "album_id":  "OLAK5uy_kg8PyWSGvlNcRVl87eYFWkbHjdVRNsdtA",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -29062,7 +29062,7 @@
                    {
                        "album_title":  "Don\u0027t Fly Away (PNAU Remix)",
                        "album_id":  "OLAK5uy_n2VQ2pH3LMT88Chnj60v1zydF2etMuCAE",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -29076,7 +29076,7 @@
                    {
                        "album_title":  "Catchin\u0027 On Fast (Big Boi Remix)",
                        "album_id":  "OLAK5uy_kQzxM_WCvBPMyCfrZZj5yw_Igz-I7d_UA",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -29090,7 +29090,7 @@
                    {
                        "album_title":  "Clean Up Your Own Backyard (Chromeo Remix)",
                        "album_id":  "OLAK5uy_loGocHMpdQWnmKSdBC90MI77q4wYyeNC8",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -29104,7 +29104,7 @@
                    {
                        "album_title":  "I Got a Feelin\u0027 in My Body (Tommie Sunshine \u0026 Wuki Remix)",
                        "album_id":  "OLAK5uy_kvCI_-VLKXf3w6DkaO2Z3EdL3zKEMCbME",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -29118,7 +29118,7 @@
                    {
                        "album_title":  "A Little Less Conversation: Elvis vs JXL",
                        "album_id":  "OLAK5uy_k1Xv_saBuYr-8qcwyxGjps_zKoOI6ktEE",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -29146,7 +29146,7 @@
                    {
                        "album_title":  "Oh Happy Day (EPiC Version)",
                        "album_id":  "OLAK5uy_nivI7wgmHoMluXieX5qxtzfCuA2dgsyaA",
-                       "artist":  null,
+                       "artist":  "Elvis Presley",
                        "tracks":  [
                                       {
                                           "track_number":  null,

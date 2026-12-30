@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Red Hot Chili Peppers discography",
+    "artist":  "Red Hot Chili Peppers",
     "albums":  [
                    {
                        "album_title":  "The Shape I\u0027m Takin\u0027",
                        "album_id":  "OLAK5uy_nAAI-SYAjDT0KVUqgu4V8jmORGi46cF4s",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -19,7 +19,7 @@
                    {
                        "album_title":  "Return of the Dream Canteen",
                        "album_id":  "OLAK5uy_ke4zvQhGW2BDith3tH_fh_uMaoGunxkHo",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -145,7 +145,7 @@
                    {
                        "album_title":  "Unlimited Love",
                        "album_id":  "OLAK5uy_nZKlxrIm7Hjhgx9P9BMpBZqNp3D1JMIhM",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -271,7 +271,7 @@
                    {
                        "album_title":  "The Getaway",
                        "album_id":  "OLAK5uy_mzXO-T3jRBwKG4Du9-ldgbGBIG78eICOg",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -369,7 +369,7 @@
                    {
                        "album_title":  "I\u0027m with You",
                        "album_id":  "OLAK5uy_mIv0L8Yfo6k4_NRp4WWWMdPOKLJUzH1xw",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -474,7 +474,7 @@
                    {
                        "album_title":  "Stadium Arcadium",
                        "album_id":  "OLAK5uy_msLrRDnvxVk6L-DH6OWH2-RWIu3x2sgPQ",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -684,7 +684,7 @@
                    {
                        "album_title":  "By the Way",
                        "album_id":  "OLAK5uy_mIzb8byci429atL6GqqYKvYw-GVHPR5jo",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -803,7 +803,7 @@
                    {
                        "album_title":  "Californication",
                        "album_id":  "OLAK5uy_kEbANGGtoT4n87DQ3ESZyh3l9LK5uWII0",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -915,7 +915,7 @@
                    {
                        "album_title":  "One Hot Minute",
                        "album_id":  "OLAK5uy_kqC7lXcQKFg9iSZwZyKxqoqCL9AgSH0pU",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1013,7 +1013,7 @@
                    {
                        "album_title":  "Blood Sugar Sex Magik",
                        "album_id":  "OLAK5uy_mWW4fRO9uBr8-9RXwfBv3zzUUAhXJrRKo",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1139,7 +1139,7 @@
                    {
                        "album_title":  "Mother\u0027s Milk",
                        "album_id":  "OLAK5uy_mVDUHLsAgaTiP17UVCOjpQtewS57vK2BY",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1237,7 +1237,7 @@
                    {
                        "album_title":  "The Uplift Mofo Party Plan",
                        "album_id":  "OLAK5uy_m3hHk9nPdz9gZgEs1kEs65tcFuPGhsJnI",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1328,7 +1328,7 @@
                    {
                        "album_title":  "Freaky Styley",
                        "album_id":  "OLAK5uy_kYRfyyxflEujE-nUKu5dhYO2iOk07Tmi8",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1433,7 +1433,7 @@
                    {
                        "album_title":  "Freaky Styley",
                        "album_id":  "OLAK5uy_lpCk-4uU9FyFaNVnQ9unIUhKtGbZpHpJY",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1538,7 +1538,7 @@
                    {
                        "album_title":  "The Studio Album Collection 1991 - 2011",
                        "album_id":  "OLAK5uy_mSji6EnTN0Y1OkVTCy-KFXILd0W4kLDX4",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2266,7 +2266,7 @@
                    {
                        "album_title":  "Greatest Hits",
                        "album_id":  "OLAK5uy_nVpgBSiKxErMQINAEJIt4t24z8G9cJQtc",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2385,7 +2385,7 @@
                    {
                        "album_title":  "Out In L.A.",
                        "album_id":  "OLAK5uy_l7OmUIhze5qyKgruaznnUMNOzFZGxRJFM",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2525,7 +2525,7 @@
                    {
                        "album_title":  "Rock \u0026 Roll Hall of Fame Covers - EP",
                        "album_id":  "OLAK5uy_lHWD3Mjdeh3BIeivoVk3NeILNzRFgvCOw",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2574,7 +2574,7 @@
                    {
                        "album_title":  "Eddie",
                        "album_id":  "OLAK5uy_lEVxFoZFf_wuLF0TqvgzjgLUfYk_LCjjQ",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2588,7 +2588,7 @@
                    {
                        "album_title":  "Tippa My Tongue",
                        "album_id":  "OLAK5uy_lONhxmXIWM0M0eOa2sixnDrfqme3Cmp3A",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2602,7 +2602,7 @@
                    {
                        "album_title":  "Nerve Flip",
                        "album_id":  "OLAK5uy_n14O1ONTxgybfog9rCrR4xdjdMWxdxADQ",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2616,7 +2616,7 @@
                    {
                        "album_title":  "Not the One",
                        "album_id":  "OLAK5uy_nhGA0q7zu-WacHXT6mzFBcPmSN2ZqjXC4",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2630,7 +2630,7 @@
                    {
                        "album_title":  "Poster Child",
                        "album_id":  "OLAK5uy_nPxruAal9wJXEbo3hnVQXyyk6Tdn_ykJ0",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2644,7 +2644,7 @@
                    {
                        "album_title":  "Black Summer",
                        "album_id":  "OLAK5uy_mfj9tcpy6Jd6gwpuewA3W9-k073qpRIVc",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2658,7 +2658,7 @@
                    {
                        "album_title":  "We Turn Red",
                        "album_id":  "OLAK5uy_kC-0g3oxnBc6FM8fVLRa0hypWB1ykPIrU",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2672,7 +2672,7 @@
                    {
                        "album_title":  "The Getaway",
                        "album_id":  "OLAK5uy_mHrYRm_kUiO2gqoV05Klfyi6Q6AohUvdA",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2686,7 +2686,7 @@
                    {
                        "album_title":  "Dark Necessities",
                        "album_id":  "OLAK5uy_l9z7_9yq5cfvo1tiX4PKdLvzn7M5TcKr8",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2700,7 +2700,7 @@
                    {
                        "album_title":  "Catch My Death / How It Ends",
                        "album_id":  "OLAK5uy_kJdQC4HElfhEEMju5l2IWRjUgx1nJUC4I",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2721,7 +2721,7 @@
                    {
                        "album_title":  "This Is the Kitt / Brave from Afar",
                        "album_id":  "OLAK5uy_mG5ki7Vq67w3q1kDh1P0sjjQs9HO9tJw8",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2742,7 +2742,7 @@
                    {
                        "album_title":  "Hanalei / Open/Close",
                        "album_id":  "OLAK5uy_kM5mtHx6rNachGcpheFtOJOJ5OajotcX8",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2763,7 +2763,7 @@
                    {
                        "album_title":  "In Love Dying",
                        "album_id":  "OLAK5uy_nbL0Y_segN4Wy6-SUuaB41MKhsg0ssKGI",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2777,7 +2777,7 @@
                    {
                        "album_title":  "Pink as Floyd / Your Eyes Girl",
                        "album_id":  "OLAK5uy_kgiiAl2ovprsw1dmaLIurUN4Wbt6fTZjw",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2798,7 +2798,7 @@
                    {
                        "album_title":  "The Sunset Sleeps / Hometown Gypsy",
                        "album_id":  "OLAK5uy_lBxmBzGhhnmleQsPj6LUlX-2qdZ2tolvk",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2819,7 +2819,7 @@
                    {
                        "album_title":  "Never Is a Long Time / Love of Your Life",
                        "album_id":  "OLAK5uy_l5yYAjq_1pqnIhA0D6ibo2RghV8uPfMQg",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2840,7 +2840,7 @@
                    {
                        "album_title":  "Magpies on Fire / Victorian Machinery",
                        "album_id":  "OLAK5uy_nUxF_opEY1DJnQd0cvp52QMe7_sRMBMGE",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2861,7 +2861,7 @@
                    {
                        "album_title":  "Strange Man / Long Progression",
                        "album_id":  "OLAK5uy_niaQBQzpOlAAAwr5xK3Iv_eF2WTKieS4I",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2882,7 +2882,7 @@
                    {
                        "album_title":  "Higher Ground",
                        "album_id":  "OLAK5uy_noCLkcZEK7jLDUmtD1DnYbe1n10lA-kqw",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2903,7 +2903,7 @@
                    {
                        "album_title":  "Snow (Hey Oh)",
                        "album_id":  "OLAK5uy_kciWkjuJxpU3vvzCIyJ46Ei2ax-Y7MmkQ",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2938,7 +2938,7 @@
                    {
                        "album_title":  "Tell Me Baby",
                        "album_id":  "OLAK5uy_nPR62luQj3A5w5peJM_7P167Kfcoj0oTE",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2973,7 +2973,7 @@
                    {
                        "album_title":  "Dani California",
                        "album_id":  "OLAK5uy_k-Zw4Q5JGxWGCxYD7t5bf4I7KXz9Git1E",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3008,7 +3008,7 @@
                    {
                        "album_title":  "Higher Ground / If You Want Me To Stay",
                        "album_id":  "OLAK5uy_msySsllFXGwwz-DMdSrE1Irq4MZfPxqbo",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3057,7 +3057,7 @@
                    {
                        "album_title":  "Fight Like A Brave",
                        "album_id":  "OLAK5uy_l0fMg48yRTmJ5Eg6TMrJDNSO-8YOyGfCE",
-                       "artist":  null,
+                       "artist":  "Red Hot Chili Peppers",
                        "tracks":  [
                                       {
                                           "track_number":  null,

@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Bjork discography",
+    "artist":  "Bjork",
     "albums":  [
                    {
                        "album_title":  "Where Is the Line (Live at Harpa Hall, Reykjavík)",
                        "album_id":  "OLAK5uy_lidC_yAjsUhGUhSZvpUSb0uAcb2K_i5Qo",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -19,7 +19,7 @@
                    {
                        "album_title":  "Mount Wittenberg Orca (Expanded Edition)",
                        "album_id":  "OLAK5uy_n-LvVcnQj0clYqQQOe-ZTpFQn1eTqR5bc",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -215,7 +215,7 @@
                    {
                        "album_title":  "Fossora",
                        "album_id":  "OLAK5uy_l29ZPvgR6kbAmeD_N7UNRqcRudlCrA1o4",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -313,7 +313,7 @@
                    {
                        "album_title":  "Utopia",
                        "album_id":  "OLAK5uy_mbttpLaxorpyvICaqO4NFkD_9nSeiSuDo",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -418,7 +418,7 @@
                    {
                        "album_title":  "Vulnicura Strings (The Acoustic Version: Strings, Voice And Viola Organista Only)",
                        "album_id":  "OLAK5uy_n6CjmQ_cs4BcOmqPdHPLz-J5KG6hQLv1w",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -488,7 +488,7 @@
                    {
                        "album_title":  "Vulnicura",
                        "album_id":  "OLAK5uy_lqwvT25ZwysQ2D4XQnSHy6wHu5glYaAQA",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -558,7 +558,7 @@
                    {
                        "album_title":  "Bastards",
                        "album_id":  "OLAK5uy_lvj3qjJVYSgMadAp7uqZxrRAXFm4kjtNg",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -656,7 +656,7 @@
                    {
                        "album_title":  "Biophilia (Deluxe Edition)",
                        "album_id":  "OLAK5uy_la0bqWMLN2zP6mGVQ28vAfZIEkXxUUaxE",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -754,7 +754,7 @@
                    {
                        "album_title":  "Mount Wittenberg Orca",
                        "album_id":  "OLAK5uy_kqBnsC6hxz8CytEbgRhB3HTP1q-Nbhd-k",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -810,7 +810,7 @@
                    {
                        "album_title":  "Voltaic",
                        "album_id":  "OLAK5uy_kJkH5UA_cQtEAYttsTnN2XmR38opiE23Y",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -978,7 +978,7 @@
                    {
                        "album_title":  "Volta",
                        "album_id":  "OLAK5uy_lxP4vAlHgzDKPybPzDaWRIz_vJs-_AkaU",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1062,7 +1062,7 @@
                    {
                        "album_title":  "Medulla",
                        "album_id":  "OLAK5uy_mOTiVGXtk3SjbOf44x9Z5MyQBRJMhVCg0",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1167,7 +1167,7 @@
                    {
                        "album_title":  "Vespertine",
                        "album_id":  "OLAK5uy_kBD_845bpnem9ZuvKPq8Ptoa47opzC1r4",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1258,7 +1258,7 @@
                    {
                        "album_title":  "Selmasongs: Music from the Motion Picture \"Dancer in the Dark\"",
                        "album_id":  "OLAK5uy_lMSdn4EiTzLwvivEpMaccVbdynZDSwTyk",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1314,7 +1314,7 @@
                    {
                        "album_title":  "Homogenic",
                        "album_id":  "OLAK5uy_mw9Bb_0yJljnRsT_PFQ8pSKE_eDsQbL4k",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1391,7 +1391,7 @@
                    {
                        "album_title":  "Jóga",
                        "album_id":  "OLAK5uy_nen3hKMTYJT5JZZp1IR6jaQu8wBohYoWM",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1475,7 +1475,7 @@
                    {
                        "album_title":  "Post",
                        "album_id":  "OLAK5uy_mSYzajMOVRNWLBt-GcAsY-7Ge3ON5Y5Xw",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1559,7 +1559,7 @@
                    {
                        "album_title":  "Violently Happy",
                        "album_id":  "OLAK5uy_nRS1vBsoiMkE7skwDPreziR8u7E9PyDHw",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1615,7 +1615,7 @@
                    {
                        "album_title":  "Debut",
                        "album_id":  "OLAK5uy_lb2-vYgwNcRwJvGIWX-3rxoHXamUY0VvU",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1699,7 +1699,7 @@
                    {
                        "album_title":  "Human Behaviour",
                        "album_id":  "OLAK5uy_lMkPSDp23U8vnrqZmLgWjVuOazZFTM2Pc",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1741,7 +1741,7 @@
                    {
                        "album_title":  "Gling-Gló",
                        "album_id":  "OLAK5uy_n_tczG-pS2CJFvwTTqARNUi47MptXOfRM",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1860,7 +1860,7 @@
                    {
                        "album_title":  "Cornucopia Live",
                        "album_id":  "OLAK5uy_kM5xkyzYj4KtM7um4UipRJi8EASMUVvxw",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2021,7 +2021,7 @@
                    {
                        "album_title":  "Vulnicura (Live)",
                        "album_id":  "OLAK5uy_m_qj7lmd82aU_tRIydJZVvvxfUFQ_FWgs",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2119,7 +2119,7 @@
                    {
                        "album_title":  "Biophilia (Live)",
                        "album_id":  "OLAK5uy_kmBgkF9_1bGkRK9CvnpC18ehDMw-Op0_w",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2266,7 +2266,7 @@
                    {
                        "album_title":  "Debut (Live)",
                        "album_id":  "OLAK5uy_nFxrazzfP47UR3fKe3dSjsgLqfIQOB-Nk",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2343,7 +2343,7 @@
                    {
                        "album_title":  "Vespertine (Live)",
                        "album_id":  "OLAK5uy_lCiq_34ybeXUSJ-5T-rU-Ujjg-Jd7Wcpg",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2462,7 +2462,7 @@
                    {
                        "album_title":  "Homogenic (Live)",
                        "album_id":  "OLAK5uy_nj4c6kDnfWWdm_xdBb0DwEbVj7P6lkRxI",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2581,7 +2581,7 @@
                    {
                        "album_title":  "Post (Live)",
                        "album_id":  "OLAK5uy_mSf2qZeL-Le-dQwYek7JlfDugfKg0iirM",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2679,7 +2679,7 @@
                    {
                        "album_title":  "Army Of Me (Remixes And Covers)",
                        "album_id":  "OLAK5uy_n8INbVPo79NcfHpMkdz-YebIZOO-9ibCQ",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2826,7 +2826,7 @@
                    {
                        "album_title":  "Bachelorette (Remixes)",
                        "album_id":  "OLAK5uy_k-AarofvX9LMq0IavuqB32_YF9-ELmThQ",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2882,7 +2882,7 @@
                    {
                        "album_title":  "Hyperballad (Remixes)",
                        "album_id":  "OLAK5uy_mWUoIgQ-ObiO1sfqNw-SlJR2paoZygJt8",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2931,7 +2931,7 @@
                    {
                        "album_title":  "Greatest Hits",
                        "album_id":  "OLAK5uy_lLTOn6WCzyFsDQ5jBWeKITdAALxlny95M",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3043,7 +3043,7 @@
                    {
                        "album_title":  "Telegram",
                        "album_id":  "OLAK5uy_n5SEZoiBxT2fIPEe3DC5-mr7erRMtgELU",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3127,7 +3127,7 @@
                    {
                        "album_title":  "The Crystalline Series - Matthew Herbert Cosmogony EP",
                        "album_id":  "OLAK5uy_nSI7o2mATby2Jv6HZaYvPGzGZnugnT5UE",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3162,7 +3162,7 @@
                    {
                        "album_title":  "Wanderlust",
                        "album_id":  "OLAK5uy_lki40jybadvriYJiBy3PKN9co_TRgXtPA",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3197,7 +3197,7 @@
                    {
                        "album_title":  "Innocence",
                        "album_id":  "OLAK5uy_nqsJFZDHl2XKGg12bb8saYUvzkiEvwtgo",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3232,7 +3232,7 @@
                    {
                        "album_title":  "Earth Intruders (Club Mixes)",
                        "album_id":  "OLAK5uy_k9ASKlUDcEC7VhEkbOgV_vET7KmxTF3uo",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3274,7 +3274,7 @@
                    {
                        "album_title":  "Declare Independence",
                        "album_id":  "OLAK5uy_ktGaWovlIGrpjMRPx5unnZIfeaIqhebWM",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3309,7 +3309,7 @@
                    {
                        "album_title":  "Bachelorette",
                        "album_id":  "OLAK5uy_nrvEFWhZiFs8WPa9L8X9prqRUkVndcg4U",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3344,7 +3344,7 @@
                    {
                        "album_title":  "Possibly Maybe",
                        "album_id":  "OLAK5uy_nXBVF1LcsX67IBM-676xV0XQX_kfIQrps",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3379,7 +3379,7 @@
                    {
                        "album_title":  "Isobel",
                        "album_id":  "OLAK5uy_lkAvOOV1bf8s77v2V5nrlprwsLwVpJ2iY",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3414,7 +3414,7 @@
                    {
                        "album_title":  "Army Of Me",
                        "album_id":  "OLAK5uy_lqUHkD3B0bDU_5PppIePTnBcaYBj4d2aI",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3449,7 +3449,7 @@
                    {
                        "album_title":  "Big Time Sensuality",
                        "album_id":  "OLAK5uy_l9MiloiPSOF7Z6vbi2Xb4rTuSh6AbEAe8",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3484,7 +3484,7 @@
                    {
                        "album_title":  "Venus As A Boy",
                        "album_id":  "OLAK5uy_lvHGak8f9bsr9DZi4c9IXuheb2zYwgvI0",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3519,7 +3519,7 @@
                    {
                        "album_title":  "Venus As A Boy",
                        "album_id":  "OLAK5uy_nOJ8xM1dWkoY1VxAyIG4jQk4c0F3IbaiQ",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3554,7 +3554,7 @@
                    {
                        "album_title":  "Bachelorette (Remixes)",
                        "album_id":  "OLAK5uy_lMIfU5U_rXVHYMI1IIg3tUhl_-td2bUz0",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3589,7 +3589,7 @@
                    {
                        "album_title":  "Berghain",
                        "album_id":  "OLAK5uy_m8z25uIeRDWF3-ix34R-RmKCiCp5UjLnA",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3603,7 +3603,7 @@
                    {
                        "album_title":  "Oral",
                        "album_id":  "OLAK5uy_nwfA_l6Q9TWC2kwj0hpKnQR_HhsBDs0kI",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3617,7 +3617,7 @@
                    {
                        "album_title":  "Fossora",
                        "album_id":  "OLAK5uy_nVnhMIwur6Zv7YQLrFBedu86jw7A_wi-g",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3631,7 +3631,7 @@
                    {
                        "album_title":  "Ancestress",
                        "album_id":  "OLAK5uy_l4_jnq4jIhdauJbt0kmPTnZDNPUTx9-rw",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3645,7 +3645,7 @@
                    {
                        "album_title":  "Ovule",
                        "album_id":  "OLAK5uy_kgyc2sg6yVePqPsG9V9RFZnyTnD8txmoA",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3659,7 +3659,7 @@
                    {
                        "album_title":  "Atopos",
                        "album_id":  "OLAK5uy_kYxB7k4pRr4zphosNJpsVwFgFCTi3IahM",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3673,7 +3673,7 @@
                    {
                        "album_title":  "Sonnets",
                        "album_id":  "OLAK5uy_lwv4GgygWGwicodceLH_ZPFIniITocLWU",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3687,7 +3687,7 @@
                    {
                        "album_title":  "Cosmogony",
                        "album_id":  "OLAK5uy_nJtzAYtopIxqdaYRI2eyEToMdX3QORzYQ",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3701,7 +3701,7 @@
                    {
                        "album_title":  "Features Creatures",
                        "album_id":  "OLAK5uy_mHQpeh4-4f_SCfZXAJJ9dV5ONB0oWykKc",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3715,7 +3715,7 @@
                    {
                        "album_title":  "Features Creatures",
                        "album_id":  "OLAK5uy_kNhIZ_PugeMrwMunp_1k_Jb9OgW72FMyo",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3729,7 +3729,7 @@
                    {
                        "album_title":  "Blissing Me",
                        "album_id":  "OLAK5uy_lcZPCJIpkGIzTzXYMrdnk5gKq-n37Nlsg",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3750,7 +3750,7 @@
                    {
                        "album_title":  "The Gate (Edit)",
                        "album_id":  "OLAK5uy_ngxz3H3htoYtA6dHRrI93Ptt37cEVfzQs",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3764,7 +3764,7 @@
                    {
                        "album_title":  "The Gate",
                        "album_id":  "OLAK5uy_k1MtskgdujeRn2Fwe01KG6o_auBkCpsbc",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3778,7 +3778,7 @@
                    {
                        "album_title":  "Stonemilker (Patten Rework)",
                        "album_id":  "OLAK5uy_kYAAQ1TOTW5maslII8oYXdl6McN8NmRxE",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3792,7 +3792,7 @@
                    {
                        "album_title":  "History Of Touches (Rabit Naked Mix)",
                        "album_id":  "OLAK5uy_kuR8a7hnKCSTCq67Wm5-EIfIzXWD8e1QQ",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3806,7 +3806,7 @@
                    {
                        "album_title":  "Lionsong (Choral Mix)",
                        "album_id":  "OLAK5uy_mviPg_Z_shTP595tBTe6GSNLWKndb1sQQ",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3820,7 +3820,7 @@
                    {
                        "album_title":  "Notget (Lotic Keptsafe Version)",
                        "album_id":  "OLAK5uy_muCtvp-9BFUqz1_KYj4PXkm5EuHcc4n9w",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3834,7 +3834,7 @@
                    {
                        "album_title":  "Moon",
                        "album_id":  "OLAK5uy_lMFTXXu5oZrZ2It4qbRM_QTJgn9dsaSyE",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3848,7 +3848,7 @@
                    {
                        "album_title":  "The Crystalline Series - Omar Souleyman Versions",
                        "album_id":  "OLAK5uy_mMdeEnLOeqJ_DqGdkH4oOUV1ptg1Bhv2Q",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3876,7 +3876,7 @@
                    {
                        "album_title":  "Virus",
                        "album_id":  "OLAK5uy_nwbvphqShEaX4r8HXKeYi-NCEMBs8DJg4",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3890,7 +3890,7 @@
                    {
                        "album_title":  "Cosmogony (Serban Ghenea Mix)",
                        "album_id":  "OLAK5uy_n1OG6P0ORVTYjNVlz82bCYrIYUM01TFlM",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3904,7 +3904,7 @@
                    {
                        "album_title":  "Crystalline (Serban Ghenea Mix)",
                        "album_id":  "OLAK5uy_k4OzLTazo3jQXu__FJvzj-I-XodFIvY00",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3918,7 +3918,7 @@
                    {
                        "album_title":  "The Comet Song",
                        "album_id":  "OLAK5uy_nCmnNuTfN88O4o4qgjCCacH1UoH4IRTAA",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3932,7 +3932,7 @@
                    {
                        "album_title":  "Alarm Call (Vol. 1)",
                        "album_id":  "OLAK5uy_ndfa7bOltyLAAWSAPJQxOT3eEjgADzfxs",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3960,7 +3960,7 @@
                    {
                        "album_title":  "Náttúra",
                        "album_id":  "OLAK5uy_nju5Mgf8zewsYSmsxsyjBcez3pd8udrtI",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3974,7 +3974,7 @@
                    {
                        "album_title":  "Dull Flame Of Desire",
                        "album_id":  "OLAK5uy_nTRZjj45Y4R_ddoAevVoHNVaGXtUeif54",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4023,7 +4023,7 @@
                    {
                        "album_title":  "Earth Intruders (Mark Stent Extended Mix)",
                        "album_id":  "OLAK5uy_kcZwxg4oPmZYosI5vJoWylyB54eygbVcE",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4037,7 +4037,7 @@
                    {
                        "album_title":  "Triumph of a Heart (Vol. 2)",
                        "album_id":  "OLAK5uy_lclxJoOxUhKxxRcKzaO_mJ7gCx9yuL52I",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4065,7 +4065,7 @@
                    {
                        "album_title":  "Triumph Of A Heart",
                        "album_id":  "OLAK5uy_m0ucmdqA_pdHF-aLJK6utyobMk47UaLdo",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4086,7 +4086,7 @@
                    {
                        "album_title":  "Who Is It",
                        "album_id":  "OLAK5uy_l2HD2NhV_8-ls-nsVWmPSsNZnIoguF9v4",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4107,7 +4107,7 @@
                    {
                        "album_title":  "Who Is It",
                        "album_id":  "OLAK5uy_naziIwvsD5u_MSlsbB5dvP-e8hivee4Pg",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4135,7 +4135,7 @@
                    {
                        "album_title":  "Oceania",
                        "album_id":  "OLAK5uy_kiV3ZJfhVkEqPIPrTrZhmawbqUUWGRZXI",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4156,7 +4156,7 @@
                    {
                        "album_title":  "It\u0027s In Our Hands, Vol. 1",
                        "album_id":  "OLAK5uy_nhy0CorzBQCUvXf_x4L9nb8woi9xgJCzw",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4184,7 +4184,7 @@
                    {
                        "album_title":  "It\u0027s In Our Hands, Vol. 2",
                        "album_id":  "OLAK5uy_m9OezHMUQ5rkokh27NnDUkQihk0dTjuGY",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4212,7 +4212,7 @@
                    {
                        "album_title":  "Cocoon",
                        "album_id":  "OLAK5uy_mgV_rGnJd3l8F9WsfXv6wS-WE3a-XCTks",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4240,7 +4240,7 @@
                    {
                        "album_title":  "Cocoon",
                        "album_id":  "OLAK5uy_kXTTcy4cAHZkzepDSg-DTRBbar9fznfKU",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4268,7 +4268,7 @@
                    {
                        "album_title":  "Pagan Poetry",
                        "album_id":  "OLAK5uy_n8yKg_1hHohazonuyKwqBI5vu_W1Fn0kw",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4296,7 +4296,7 @@
                    {
                        "album_title":  "Pagan Poetry",
                        "album_id":  "OLAK5uy_mgSB6zetBMi4iSbOmbEsCg20CiMm5QCZU",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4324,7 +4324,7 @@
                    {
                        "album_title":  "Hidden Place (Vol.2)",
                        "album_id":  "OLAK5uy_mFpztZkWFijVn2i5r7jvrgjGUjxuHIZU8",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4352,7 +4352,7 @@
                    {
                        "album_title":  "Hidden Place (Vol.1)",
                        "album_id":  "OLAK5uy_npgT9JS6LFjkyhoQ-_SRmgu9jGM3z6KY4",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4380,7 +4380,7 @@
                    {
                        "album_title":  "All Is Full Of Love",
                        "album_id":  "OLAK5uy_mE7eT_gvRN9GzIjJyXcNWslaSuZCUC1Ks",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4408,7 +4408,7 @@
                    {
                        "album_title":  "All Is Full Of Love",
                        "album_id":  "OLAK5uy_n4r0ANpPN-bRzxa6JSDdqZUmvYDguroZQ",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4436,7 +4436,7 @@
                    {
                        "album_title":  "All Is Full Of Love",
                        "album_id":  "OLAK5uy_lyDonPsCrokDsnLvDrB-ymyRPrA1xxB6s",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4464,7 +4464,7 @@
                    {
                        "album_title":  "Alarm Call (Vol. 2)",
                        "album_id":  "OLAK5uy_l4ZuHiOR-RT1quz8cIvaoUhYyIVj07gGI",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4492,7 +4492,7 @@
                    {
                        "album_title":  "Alarm Call (Vol. 3)",
                        "album_id":  "OLAK5uy_l4YQaYzA-KSP8pT9uhSayfOkbaktmrmMU",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4520,7 +4520,7 @@
                    {
                        "album_title":  "Alarm Call (5)",
                        "album_id":  "OLAK5uy_k3wiiysvpfvn0Gu1GUeucusOqwff0cqhA",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4555,7 +4555,7 @@
                    {
                        "album_title":  "Alarm Call (4)",
                        "album_id":  "OLAK5uy_lBb9nNy_rKaATfZUn0jCH4s8UG7GlAuT8",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4583,7 +4583,7 @@
                    {
                        "album_title":  "Alarm Call (3)",
                        "album_id":  "OLAK5uy_lRS_23O4LnLWcimWE66LabGwSEKv1ixC0",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4604,7 +4604,7 @@
                    {
                        "album_title":  "Alarm Call (2)",
                        "album_id":  "OLAK5uy_kgY2MzHQpy7aXlxpIon8zvmUcrfGV2jz8",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4632,7 +4632,7 @@
                    {
                        "album_title":  "Alarm Call (1)",
                        "album_id":  "OLAK5uy_mFdJIeYTQwmok2-LNnGxDJWkA0MRJ43Vg",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4660,7 +4660,7 @@
                    {
                        "album_title":  "Hunter (Vol.2)",
                        "album_id":  "OLAK5uy_mYlQBujMGQ30XbXoFm4ERv1nUIVLhsbDA",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4688,7 +4688,7 @@
                    {
                        "album_title":  "Hunter",
                        "album_id":  "OLAK5uy_nKpikVgjWapp0bLc6yW8RZRpRvKidASpY",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4716,7 +4716,7 @@
                    {
                        "album_title":  "Jóga (Promo mixes)",
                        "album_id":  "OLAK5uy_muwg71PQe23ZkaiWj3rDujgP4GMsrdV5Q",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4744,7 +4744,7 @@
                    {
                        "album_title":  "I Miss You Vol.2",
                        "album_id":  "OLAK5uy_nkDkvLaAETAXJ6EIDqJOC2uoFzLUFHtC4",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4779,7 +4779,7 @@
                    {
                        "album_title":  "I Miss You Vol.1",
                        "album_id":  "OLAK5uy_lsM-g0IbgdduBvC7Yb6nkSFRxKtf0O75o",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4814,7 +4814,7 @@
                    {
                        "album_title":  "I Miss You",
                        "album_id":  "OLAK5uy_kxMIzis3WUfB8Oa9hXM3090DWqh2tnliU",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4849,7 +4849,7 @@
                    {
                        "album_title":  "Hyperballad / Enjoy",
                        "album_id":  "OLAK5uy_mLMcdHeQP5vapKT7cQAdZJuEsj6zO5X9s",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4870,7 +4870,7 @@
                    {
                        "album_title":  "Possibly Maybe",
                        "album_id":  "OLAK5uy_mnYSDNMEV3NcWLSaOcJ584vYQoVc6optI",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4905,7 +4905,7 @@
                    {
                        "album_title":  "Possibly Maybe",
                        "album_id":  "OLAK5uy_nmW-nE7qdBvVEq1BakS3II8EonypGCkKc",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4940,7 +4940,7 @@
                    {
                        "album_title":  "Hyperballad - EP",
                        "album_id":  "OLAK5uy_kFcwnSE0v7UzGpJ3CSyIdZDq3L8sZO-FI",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4975,7 +4975,7 @@
                    {
                        "album_title":  "It\u0027s Oh So Quiet",
                        "album_id":  "OLAK5uy_lUKxdQJK5wrqDS3MM7gW2U6CHqqp1eimU",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5010,7 +5010,7 @@
                    {
                        "album_title":  "Isobel",
                        "album_id":  "OLAK5uy_k9hlkL86N5D1orj6uGpGfKs5N2w5jjrHw",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5052,7 +5052,7 @@
                    {
                        "album_title":  "The Best Mixes From The Album - Debut (For All The People Who Don\u0027t Buy White-Labels)",
                        "album_id":  "OLAK5uy_kwh_zT4qoAsQ6TdkIxKx8Lacj_uR0GnIA",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5101,7 +5101,7 @@
                    {
                        "album_title":  "Violently Happy",
                        "album_id":  "OLAK5uy_n1xc6f7-FzrgaYvJYbOpb104fCEZX53dY",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5136,7 +5136,7 @@
                    {
                        "album_title":  "Björk In An Underworld Adventure",
                        "album_id":  "OLAK5uy_k6d-Suz2NRTptQICB6G1eq4tGljFZBxrY",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5157,7 +5157,7 @@
                    {
                        "album_title":  "Björk Meets The Masters At Work",
                        "album_id":  "OLAK5uy_l2-TUVKg0FVR33BkAa0_MTt2_7pvQ015A",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5178,7 +5178,7 @@
                    {
                        "album_title":  "Björk Cut By The Sabres Of Paradise",
                        "album_id":  "OLAK5uy_nSk-OyZq1D244foww-vqrE29mcayRSIIw",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5192,7 +5192,7 @@
                    {
                        "album_title":  "Human Behaviour (The Underworld Mixes)",
                        "album_id":  "OLAK5uy_lxkXrTfK2Yu_CKX66Klt9PtBJJAGig6FY",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5213,7 +5213,7 @@
                    {
                        "album_title":  "On And Ever Onward (Live From Housing Works 2009)",
                        "album_id":  "OLAK5uy_nGuNV-Y7SPA8LEDuENDsmuR6L_vtoBXNc",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5227,7 +5227,7 @@
                    {
                        "album_title":  "Berghain (Remix)",
                        "album_id":  "OLAK5uy_kwwLn5UiDqMzKVIS0PlmzZ2ko2IDM5w6E",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5248,7 +5248,7 @@
                    {
                        "album_title":  "Oral (Olof Dreijer Remix)",
                        "album_id":  "OLAK5uy_lRjES2ZFPq6A7280HoZmNZIi1Q7Dn1p9k",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5262,7 +5262,7 @@
                    {
                        "album_title":  "Ovule [Sega Bodega Remix]",
                        "album_id":  "OLAK5uy_mV9Xr-VrWj2dIfldDbcSaEMNRae7en7xw",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5276,7 +5276,7 @@
                    {
                        "album_title":  "Atopos (sideproject Remix)",
                        "album_id":  "OLAK5uy_ngToCwsWIcTbWqM67j3LC3w7uOQPJjhA8",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5290,7 +5290,7 @@
                    {
                        "album_title":  "Arisen My Senses (Remixes)",
                        "album_id":  "OLAK5uy_mrXySxJTcQgbWxwSSPnwtYkqUvteJm5hs",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5318,7 +5318,7 @@
                    {
                        "album_title":  "Family (Bloom\u0027s North Remix)",
                        "album_id":  "OLAK5uy_nsSMyYmy70aCF9st9Ry0IVdXzh7M4z9IA",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5332,7 +5332,7 @@
                    {
                        "album_title":  "Black Lake (Bloom Remix)",
                        "album_id":  "OLAK5uy_miphBAaFw5sWqbVuswGE9M5xa7zjsRIcA",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5346,7 +5346,7 @@
                    {
                        "album_title":  "Lionsong (Juliana Huxtable Remix)",
                        "album_id":  "OLAK5uy_nlGbsg4a7f96bd6Sfl4RyQnd4JjQX8hLo",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5360,7 +5360,7 @@
                    {
                        "album_title":  "Mouth Mantra (The Haxan Cloak Remix)",
                        "album_id":  "OLAK5uy_k_bIq9dK_bLh0CSFoRHfQ6tZJYCi-7yq4",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5374,7 +5374,7 @@
                    {
                        "album_title":  "Lionsong (Mica Levi Kareokieijd Remix)",
                        "album_id":  "OLAK5uy_n-XwL-MrG5xw-RrB7dcuiaCjwtp3eemIs",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5388,7 +5388,7 @@
                    {
                        "album_title":  "History Of Touches (Krampfhaft Remix)",
                        "album_id":  "OLAK5uy_kNfj8y7qY3t4EgTqfE5u6C1ZKymHv67H4",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5402,7 +5402,7 @@
                    {
                        "album_title":  "Family (Katie Gately Remix)",
                        "album_id":  "OLAK5uy_k3rqg09jMx9zO5KCQgxaB-58q0Bhkte_Y",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5416,7 +5416,7 @@
                    {
                        "album_title":  "Mutual Core (Waxx Crooks Remix) (Beatport Exclusive)",
                        "album_id":  "OLAK5uy_nRIkDXU1AIgBDYycqMuk2umSOrWaCCAe8",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5430,7 +5430,7 @@
                    {
                        "album_title":  "Biophilia Remix Series VIII (The Slips Remix)",
                        "album_id":  "OLAK5uy_loaHCXxoHMfvbmzJPHZbd8WcvVk7QAoMY",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5451,7 +5451,7 @@
                    {
                        "album_title":  "Biophilia Remix Series VII (16-Bit Remix)",
                        "album_id":  "OLAK5uy_mVG3xJhWmnbTsYRyy7R7mrtM4XGpO_km8",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5472,7 +5472,7 @@
                    {
                        "album_title":  "Biophilia Remix Series VI (Matthew Herbert Mixes)",
                        "album_id":  "OLAK5uy_l5_7ZKqnuefKHazBJMf2GOMAb2dGhBjCY",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5500,7 +5500,7 @@
                    {
                        "album_title":  "Biophilia Remix Series II",
                        "album_id":  "OLAK5uy_lWlgSxOPZDDebBSbPshDvyRSfQIVt34ds",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5521,7 +5521,7 @@
                    {
                        "album_title":  "Biophilia Remix Series V (Remixes)",
                        "album_id":  "OLAK5uy_lUP3jyFMhEOdjubBzT2bkiE1LkyHefIUM",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5542,7 +5542,7 @@
                    {
                        "album_title":  "Biophilia Remix Series IV",
                        "album_id":  "OLAK5uy_nqQjsgaaGuLzireTrx-yxMqDz28ncWBv8",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5563,7 +5563,7 @@
                    {
                        "album_title":  "Biophilia Remix Series III",
                        "album_id":  "OLAK5uy_lX6U8jHc0cmq1ZlDF5mHk9X5AiWidWuP8",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5584,7 +5584,7 @@
                    {
                        "album_title":  "Biophilia Remix Series I",
                        "album_id":  "OLAK5uy_mfw34Wu6cStMPYc_yLtwh3yu97RNvcGMo",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5605,7 +5605,7 @@
                    {
                        "album_title":  "Cosmogony - Matthew Herbert Remixes",
                        "album_id":  "OLAK5uy_mrNZAC94U6EO0Gu8lvP5QXebqTvOwk7M8",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5640,7 +5640,7 @@
                    {
                        "album_title":  "The Crystalline Series - Crystalline Matthew Herbert Remixes",
                        "album_id":  "OLAK5uy_l1IX8nfh1hLNy3nRuw47uP_prboTmd3Uw",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5661,7 +5661,7 @@
                    {
                        "album_title":  "The Crystalline Series (Matthew Herbert Remixes)",
                        "album_id":  "OLAK5uy_n8l_l-PqPs9RCjkbYE3WrolByHzPGjVnQ",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5682,7 +5682,7 @@
                    {
                        "album_title":  "Náttúra (Switch Remix)",
                        "album_id":  "OLAK5uy_krSpqIP-caiNSQlAD5BvCC_Hihghg2vDs",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5696,7 +5696,7 @@
                    {
                        "album_title":  "Big Time Sensuality (Remixes)",
                        "album_id":  "OLAK5uy_kamstDoCe_pg1LQCNPUnzwphoz4ipAhas",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5745,7 +5745,7 @@
                    {
                        "album_title":  "Human Behaviour (Remixes Dimitri)",
                        "album_id":  "OLAK5uy_kGWLj42XiHOZ9IxSg4sPlCMhY-kLfqvY0",
-                       "artist":  null,
+                       "artist":  "Bjork",
                        "tracks":  [
                                       {
                                           "track_number":  null,

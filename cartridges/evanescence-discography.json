@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Evanescence discography",
+    "artist":  "Evanescence",
     "albums":  [
                    {
                        "album_title":  "The Open Door (Deluxe Edition)",
                        "album_id":  "OLAK5uy_kXv2cnN22Sc6JrTq70Of27SRvX8Xb5GL4",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -131,7 +131,7 @@
                    {
                        "album_title":  "Sanctuary",
                        "album_id":  "OLAK5uy_lOvlUy0t9SpybjvZtbEh2lgiX4m3l3v-c",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -222,7 +222,7 @@
                    {
                        "album_title":  "The Bitter Truth",
                        "album_id":  "OLAK5uy_ketrrU8h4VeDgEsqALuM7DeP9FlrjIQFo",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -313,7 +313,7 @@
                    {
                        "album_title":  "Synthesis",
                        "album_id":  "OLAK5uy_niTDxUfloUQR5GnclThBALslR6-KhOpwM",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -432,7 +432,7 @@
                    {
                        "album_title":  "Evanescence",
                        "album_id":  "OLAK5uy_lHJqnOvVykMEv2gz-UHINcojgJ0cwfkQc",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -523,7 +523,7 @@
                    {
                        "album_title":  "Fallen",
                        "album_id":  "OLAK5uy_kfaJBiGHXWZgrdrV3ANMUajbiT4tvkOJk",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -614,7 +614,7 @@
                    {
                        "album_title":  "Fallen (Deluxe Edition / Remastered 2023)",
                        "album_id":  "OLAK5uy_moURx67YcjDYxtoVhVttWFW1-1Y5ZC0gk",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -768,7 +768,7 @@
                    {
                        "album_title":  "Synthesis Live",
                        "album_id":  "OLAK5uy_lEqBxFfkXHv5n_aFLuwaMV4YObMMRSfOA",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -887,7 +887,7 @@
                    {
                        "album_title":  "Anywhere But Home (Live)",
                        "album_id":  "OLAK5uy_mYOyVtAhGsdo4K3z3rZX6UFlX96AJpRwM",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -992,7 +992,7 @@
                    {
                        "album_title":  "Lost Whispers",
                        "album_id":  "OLAK5uy_npCr9YZOq3PJLjPBXs6RkZhBvpt8iCbuA",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1083,7 +1083,7 @@
                    {
                        "album_title":  "Call Me When You’re Sober (Remastered 2026)",
                        "album_id":  "OLAK5uy_nSs4s1PJohz1PTwPoEtDa2pOISVud4nCA",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1097,7 +1097,7 @@
                    {
                        "album_title":  "Sweet Sacrifice (Remastered 2026)",
                        "album_id":  "OLAK5uy_ltO6t8h8Wfzy_NcMnw09BEI5RkLOZlwhg",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1111,7 +1111,7 @@
                    {
                        "album_title":  "Who Will You Follow",
                        "album_id":  "OLAK5uy_mWhk9sSEOf7gvfx4PCMouIve0Uxrc_c1c",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1125,7 +1125,7 @@
                    {
                        "album_title":  "Going Under (Live Acoustic / 2003 / Remastered)",
                        "album_id":  "OLAK5uy_kXk1Kf9OBldNpNe3qSC9k6l7N73PUruL4",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1146,7 +1146,7 @@
                    {
                        "album_title":  "Bring Me To Life (Demo / Remastered)",
                        "album_id":  "OLAK5uy_m9JZyU7BAgBQRxRWTubU2EjiR6dsbeTd4",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1167,7 +1167,7 @@
                    {
                        "album_title":  "Across The Universe",
                        "album_id":  "OLAK5uy_lCTufN6lpMWxpM7SImPdaw3TjtmcE8C_I",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1181,7 +1181,7 @@
                    {
                        "album_title":  "Better Without You",
                        "album_id":  "OLAK5uy_nXDuPvzl830NjD-ovz2XMvqHPy-E9S5fA",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1195,7 +1195,7 @@
                    {
                        "album_title":  "Yeah Right",
                        "album_id":  "OLAK5uy_ndJv-4RswLcF18wAVf4grZTLRVnRw5bco",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1209,7 +1209,7 @@
                    {
                        "album_title":  "Use My Voice",
                        "album_id":  "OLAK5uy_nomQohL3Ay8pnTge4P2qFHuvzh37IOpaE",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1223,7 +1223,7 @@
                    {
                        "album_title":  "The Game Is Over",
                        "album_id":  "OLAK5uy_kNwMEE51NCtgFCwJ0GkNUYiJPcvV6qicw",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1237,7 +1237,7 @@
                    {
                        "album_title":  "The Chain (from Gears 5)",
                        "album_id":  "OLAK5uy_nzFt7hdqSggftFq1wwC4NFt-mh7k-oNA8",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1251,7 +1251,7 @@
                    {
                        "album_title":  "Hi-Lo",
                        "album_id":  "OLAK5uy_lEQ-l8RjNqt_uV2Q1-4ZjyqgrEgaBg5C0",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1265,7 +1265,7 @@
                    {
                        "album_title":  "Lacrymosa",
                        "album_id":  "OLAK5uy_lhPfVoEur4au0pglGilQjAhaTPixkl69k",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1279,7 +1279,7 @@
                    {
                        "album_title":  "Imperfection",
                        "album_id":  "OLAK5uy_lMnAalZfRwShghfhT3iyQdR28mfe7x0tM",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1293,7 +1293,7 @@
                    {
                        "album_title":  "Bring Me To Life (Synthesis)",
                        "album_id":  "OLAK5uy_leLwyCWuvXqEgjZXFXDe9OuXOgN16x_Cs",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1307,7 +1307,7 @@
                    {
                        "album_title":  "Together Again",
                        "album_id":  "OLAK5uy_nR5PjlKLVLHyFeEEqkbpDrXAx3-GeGzfU",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1321,7 +1321,7 @@
                    {
                        "album_title":  "Like You (Remastered 2026)",
                        "album_id":  "OLAK5uy_mI-ba4tonJylmbsE7Oz6MFaPULYaKsKk8",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1335,7 +1335,7 @@
                    {
                        "album_title":  "Lithium (Remastered 2026)",
                        "album_id":  "OLAK5uy_nH2W2Hlw4Y2oHKOSePDtEgd25Mtv0hmP4",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1349,7 +1349,7 @@
                    {
                        "album_title":  "My Immortal (Live At O2 Arena / 2022 / Remastered)",
                        "album_id":  "OLAK5uy_nkyTY45GHZ-iS2lA3plnMgyvFgEfo7Pbg",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1370,7 +1370,7 @@
                    {
                        "album_title":  "Fight Like A Girl",
                        "album_id":  "OLAK5uy_llDZJdnpO5hjTMuw3YOINl4Row818hj-g",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1384,7 +1384,7 @@
                    {
                        "album_title":  "Afterlife (from the Netflix Series \"Devil May Cry\")",
                        "album_id":  "OLAK5uy_leLr3wknk01dGSd6GhYQ2qCnpJ_7tUaqY",
-                       "artist":  null,
+                       "artist":  "Evanescence",
                        "tracks":  [
                                       {
                                           "track_number":  null,

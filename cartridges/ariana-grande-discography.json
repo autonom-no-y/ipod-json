@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Ariana Grande discography",
+    "artist":  "Ariana Grande",
     "albums":  [
                    {
                        "album_title":  "the eternal sunshine tour live",
                        "album_id":  "OLAK5uy_nR_PGWnuHVSWtKYuga8K6jESqQ1yFn8gc",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -173,7 +173,7 @@
                    {
                        "album_title":  "petal",
                        "album_id":  "OLAK5uy_kqgjjheGzBw7pXeVjRJQD8PpuRQe6SaTg",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -264,7 +264,7 @@
                    {
                        "album_title":  "eternal sunshine deluxe: brighter days ahead (instrumental version)",
                        "album_id":  "OLAK5uy_mpnd5f_NVmtpH-DGjeW_BK9RvzcZB26H8",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -537,7 +537,7 @@
                    {
                        "album_title":  "eternal sunshine deluxe: brighter days ahead",
                        "album_id":  "OLAK5uy_lA45SjMGaiNc0U1P81BhyghUW3k7vARbo",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -677,7 +677,7 @@
                    {
                        "album_title":  "eternal sunshine (slightly deluxe)",
                        "album_id":  "OLAK5uy_mG42_gxfZ-Cq6Y921XWm43Z75YAiaSIWI",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -803,7 +803,7 @@
                    {
                        "album_title":  "Positions",
                        "album_id":  "OLAK5uy_mI1LaRKdjRV-QCXbqdSLwRgG7vHthQgnQ",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -908,7 +908,7 @@
                    {
                        "album_title":  "thank u, next",
                        "album_id":  "OLAK5uy_nDG2F1rgP_OVqXtQRjV260ZeuCiijByxs",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -999,7 +999,7 @@
                    {
                        "album_title":  "Sweetener",
                        "album_id":  "OLAK5uy_kvi6xfWSkfUFjGtPHjvxuOcNsdnIlSUr8",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1111,7 +1111,7 @@
                    {
                        "album_title":  "Dangerous Woman",
                        "album_id":  "OLAK5uy_nVnvW2WNXgkuDNaMYBOW3qm-1BX7Hira8",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1195,7 +1195,7 @@
                    {
                        "album_title":  "Christmas \u0026 Chill",
                        "album_id":  "OLAK5uy_lIqmXy3AmNs37WQHw5ynSVry5mSDbKpD4",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1251,7 +1251,7 @@
                    {
                        "album_title":  "My Everything (Deluxe)",
                        "album_id":  "OLAK5uy_n4nod4LZHNZCvpa4b2H7vhv9ZmYA7dt4s",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1363,7 +1363,7 @@
                    {
                        "album_title":  "My Everything (Tenth Anniversary Edition)",
                        "album_id":  "OLAK5uy_kXpaWFqIGoW2CCmBWrrM7cnS-td6NnEXY",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1489,7 +1489,7 @@
                    {
                        "album_title":  "Yours Truly",
                        "album_id":  "OLAK5uy_kNoCOQMMgb8TrlcSbZClOMvKEP10A0nPs",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1580,7 +1580,7 @@
                    {
                        "album_title":  "Wicked: One Wonderful Night (Live) – The Soundtrack",
                        "album_id":  "OLAK5uy_mCQmAOveLQoE8Hy8Og1dC1g4f3VOpWInM",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1657,7 +1657,7 @@
                    {
                        "album_title":  "eternal sunshine (slightly deluxe and also live)",
                        "album_id":  "OLAK5uy_kP6yCFz2EGwBZ8lui37cRbduIUvKwuLic",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1832,7 +1832,7 @@
                    {
                        "album_title":  "K Bye for Now (SWT Live)",
                        "album_id":  "OLAK5uy_mj5GuPLZS9_Qg0DYpvHnEJFEw3HvUhTyg",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2063,7 +2063,7 @@
                    {
                        "album_title":  "Wicked: For Good – The Soundtrack (Commentary)",
                        "album_id":  "OLAK5uy_nMWc_br35vHO-ZdaV00Kc2n7DTbzpTkGY",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2231,7 +2231,7 @@
                    {
                        "album_title":  "Wicked: For Good – The Soundtrack",
                        "album_id":  "OLAK5uy_likP5LbSAmH15BnsgcWvA2NuAPYxS011s",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2315,7 +2315,7 @@
                    {
                        "album_title":  "Wicked: The Soundtrack (Commentary)",
                        "album_id":  "OLAK5uy_l70_Ji4I14r4izTM6ffeE9iD1wwiiWyY4",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2497,7 +2497,7 @@
                    {
                        "album_title":  "Wicked: The Soundtrack",
                        "album_id":  "OLAK5uy_klndZMm6xazQaWqIBhHw6Fz3MI8ttppWw",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2588,7 +2588,7 @@
                    {
                        "album_title":  "Wicked: The Soundtrack",
                        "album_id":  "OLAK5uy_nfogmOP36s7fGTBfQuLHCv5sgsvyjF5ZI",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2693,7 +2693,7 @@
                    {
                        "album_title":  "supernatural",
                        "album_id":  "OLAK5uy_kT0A7UPWKrOoRtJYy2BKv6aRfIeyXZLvg",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2735,7 +2735,7 @@
                    {
                        "album_title":  "the boy is mine",
                        "album_id":  "OLAK5uy_msUoDYez--zcS-Z3lEc6GrialhjUGiY2I",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2777,7 +2777,7 @@
                    {
                        "album_title":  "we can\u0027t be friends (wait for your love)",
                        "album_id":  "OLAK5uy_k7uE50WeA1LvGR1EhytTOFZZwjJKzb-xs",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2819,7 +2819,7 @@
                    {
                        "album_title":  "Christmas \u0026 Chill",
                        "album_id":  "OLAK5uy_nEmfNSyW88XParMix4P934wBYAtylh6Fs",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2868,7 +2868,7 @@
                    {
                        "album_title":  "Christmas Kisses",
                        "album_id":  "OLAK5uy_kf33GZUMkOpAk94f6DAsXv6ZJ3fk3iUaI",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2903,7 +2903,7 @@
                    {
                        "album_title":  "Positions (Vevo Official Live Performances)",
                        "album_id":  "OLAK5uy_kZ9_Hn33ke3Xsih-RsY_Zy10PXM9iTM5w",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2952,7 +2952,7 @@
                    {
                        "album_title":  "Bang Bang (Remixes)",
                        "album_id":  "OLAK5uy_mE24QKQH6TstmX38J-Jfoj9ZhrqnFUCtE",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2994,7 +2994,7 @@
                    {
                        "album_title":  "Wicked: The Soundtrack (Instrumentals)",
                        "album_id":  "OLAK5uy_nlMROwNy65gmc1IyUKETegJRoXQF-zvfY",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3036,7 +3036,7 @@
                    {
                        "album_title":  "petal",
                        "album_id":  "OLAK5uy_lpUsK99vBIKcN2cFPL3B7fKHnacUmekb4",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3071,7 +3071,7 @@
                    {
                        "album_title":  "hate that i made you love me",
                        "album_id":  "OLAK5uy_mw42UjSBmDnU9s8rIuh6tUTkFkUifFrhI",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3113,7 +3113,7 @@
                    {
                        "album_title":  "hate that i made you love me",
                        "album_id":  "OLAK5uy_mkxyFUoUjPIylLM7XQheYE46ufLVjVusA",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3127,7 +3127,7 @@
                    {
                        "album_title":  "twilight zone",
                        "album_id":  "OLAK5uy_luQdnL9yjLYvKl1snLFZSrwStuescr_G0",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3155,7 +3155,7 @@
                    {
                        "album_title":  "yes, and?",
                        "album_id":  "OLAK5uy_lBkA3ze8NJu4P8P2Uh557Aen7-eObOwGc",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3169,7 +3169,7 @@
                    {
                        "album_title":  "yes, and?",
                        "album_id":  "OLAK5uy_npQPmI65ZN5TNM5a-uYmdw8oW3oDDmL2w",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3232,7 +3232,7 @@
                    {
                        "album_title":  "yes, and?",
                        "album_id":  "OLAK5uy_miAuZ_ot8bVmvMjaZBIBjjVj6xTTI7QQg",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3246,7 +3246,7 @@
                    {
                        "album_title":  "Santa, Can’t You Hear Me",
                        "album_id":  "OLAK5uy_mqIapo0f8MUD4cM44Rl2VFT2bpYdu3Plg",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3260,7 +3260,7 @@
                    {
                        "album_title":  "Just Look Up (From \"Don’t Look Up\")",
                        "album_id":  "OLAK5uy_lr9DRvvYSq-IniviGidBk1vxua5wUc1_c",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3274,7 +3274,7 @@
                    {
                        "album_title":  "Stuck with U",
                        "album_id":  "OLAK5uy_kVSHYd9hnMSnc18ruTI3tkq_X0IksPQtA",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3288,7 +3288,7 @@
                    {
                        "album_title":  "A Hand For Mrs. Claus",
                        "album_id":  "OLAK5uy_n58tkbFrxwnc5OAmGQYC-wJ79EZlQsvqo",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3302,7 +3302,7 @@
                    {
                        "album_title":  "Boyfriend",
                        "album_id":  "OLAK5uy_lc1Ka4OSrWZa9EyyI8JUbFescgnLsAWO4",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3316,7 +3316,7 @@
                    {
                        "album_title":  "MONOPOLY",
                        "album_id":  "OLAK5uy_nrODZqrZc6CRdH_GQELvcoUIE0_do2yuM",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3330,7 +3330,7 @@
                    {
                        "album_title":  "Jason\u0027s Song (Gave It Away)",
                        "album_id":  "OLAK5uy_m5nuK5t97yb793FSbgn1xD7Dhty9H-mMk",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3344,7 +3344,7 @@
                    {
                        "album_title":  "My Favorite Part",
                        "album_id":  "OLAK5uy_lCsx-v2x_R-apdoZ2-ue9IjHd6mqYEdng",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3358,7 +3358,7 @@
                    {
                        "album_title":  "Focus",
                        "album_id":  "OLAK5uy_k_5rDwiuXwwXGmpTFpKstiXuVHMUiGxzQ",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3372,7 +3372,7 @@
                    {
                        "album_title":  "Santa Tell Me",
                        "album_id":  "OLAK5uy_kNGNPSPhSvCRY6LqSsGs0ZfLAcRWxsVCA",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3386,7 +3386,7 @@
                    {
                        "album_title":  "Love Me Harder",
                        "album_id":  "OLAK5uy_nK2bmqX7uxI1BBwD5OI3bv6A9d8iEGuZM",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3414,7 +3414,7 @@
                    {
                        "album_title":  "One Last Time",
                        "album_id":  "OLAK5uy_lO6r8StLZsV08CX1gLjjgXWzeo-t_z_9g",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3442,7 +3442,7 @@
                    {
                        "album_title":  "Bang Bang",
                        "album_id":  "OLAK5uy_kS7KdiIwpSjLnEUrX0loXh-CLupiMa3y0",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3456,7 +3456,7 @@
                    {
                        "album_title":  "Bang Bang",
                        "album_id":  "OLAK5uy_mE3t3a68Gegfuvd7fXPWZ--wtc1QPoX1w",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3484,7 +3484,7 @@
                    {
                        "album_title":  "Break Free",
                        "album_id":  "OLAK5uy_k2Bs9EsDQm9_21-qCSofKD4Kj5pcD-lR8",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3512,7 +3512,7 @@
                    {
                        "album_title":  "Problem",
                        "album_id":  "OLAK5uy_nQnNutROlNOWR15IKVTsySGghOzwyD6Lc",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3540,7 +3540,7 @@
                    {
                        "album_title":  "Put Your Hearts Up",
                        "album_id":  "OLAK5uy_l4qwdgIn3cFz5BBb3dlBqXwvRK5Yr15l4",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3554,7 +3554,7 @@
                    {
                        "album_title":  "hate that i made you love me (live from the eternal sunshine tour)",
                        "album_id":  "OLAK5uy_mHC5Kdvkl3f58ve1WvQzSdXvM70C7GClA",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3568,7 +3568,7 @@
                    {
                        "album_title":  "we can\u0027t be friends (wait for your love) (acoustic (live from jungle city studios))",
                        "album_id":  "OLAK5uy_nLiUduC31HzaKq89RgHedROhMnOJqp19w",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3582,7 +3582,7 @@
                    {
                        "album_title":  "Santa, Can’t You Hear Me (Live)",
                        "album_id":  "OLAK5uy_nUObM7TwIo55mjF8nKgoyUCD4GrbbWGVw",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3596,7 +3596,7 @@
                    {
                        "album_title":  "Somewhere Over The Rainbow (Live From Manchester)",
                        "album_id":  "OLAK5uy_n5TE11k4kIAaA7CZOsRK4JnyaHz2_0Yj0",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3610,7 +3610,7 @@
                    {
                        "album_title":  "the boy is mine (Remix)",
                        "album_id":  "OLAK5uy_lwWvCF6FXOitKLsjsUv4PLH6xfy-X1-yg",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3624,7 +3624,7 @@
                    {
                        "album_title":  "yes, and? (remixes)",
                        "album_id":  "OLAK5uy_lV0a7Sk4rQIQjY-okN6xxS7dA58XJThvo",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3652,7 +3652,7 @@
                    {
                        "album_title":  "Die For You (Remix)",
                        "album_id":  "OLAK5uy_ll2CLLf8dcdE3kXhMkRI7yHtj7Ow8Parg",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3666,7 +3666,7 @@
                    {
                        "album_title":  "Save Your Tears (Remix)",
                        "album_id":  "OLAK5uy_l4MmQzEHnpYB5LFNWlbXQRzRa6HSKameg",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3680,7 +3680,7 @@
                    {
                        "album_title":  "34+35 (Remix)",
                        "album_id":  "OLAK5uy_k50NMLfJ_mtHk-c6HO_n5KDAUXM9ZVm7g",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3694,7 +3694,7 @@
                    {
                        "album_title":  "Rain on Me (Purple Disco Machine Remix)",
                        "album_id":  "OLAK5uy_mow9tq13Mlr9PGinLKCOkJby0WrPZS5ns",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3715,7 +3715,7 @@
                    {
                        "album_title":  "Rain on Me (Ralphi Rosario Remix)",
                        "album_id":  "OLAK5uy_kb-8VzCJAXa3hZw7-3HAvkKLB8ZU1GNKw",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3736,7 +3736,7 @@
                    {
                        "album_title":  "7 rings (Remix)",
                        "album_id":  "OLAK5uy_lfL5KmCqlAsaTIScenORKvf_5juW_g0j0",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3750,7 +3750,7 @@
                    {
                        "album_title":  "Side to Side (Remixes)",
                        "album_id":  "OLAK5uy_m0l4L3IpWpaa_PJLgZL-ip_bWIB9Plqa4",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3771,7 +3771,7 @@
                    {
                        "album_title":  "Into You (Alex Ghenea Remix)",
                        "album_id":  "OLAK5uy_ldwkNMMlpAWIhHeFfNPMW-TnuHF1XYFPc",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3785,7 +3785,7 @@
                    {
                        "album_title":  "Into You (3LAU Remix)",
                        "album_id":  "OLAK5uy_k1zkhYn-G-bVPDJCbEowALX0__-3t9as4",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3799,7 +3799,7 @@
                    {
                        "album_title":  "For Good (from Wicked: For Good - The Soundtrack)",
                        "album_id":  "OLAK5uy_kVaKYmPsu5zHarqWjV6hAsMrvVm8Xi5-0",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3834,7 +3834,7 @@
                    {
                        "album_title":  "Don’t Call Me Angel (From \"Charlie’s Angels\")",
                        "album_id":  "OLAK5uy_kVRkiRczez2cuNT1c9O7FUrKLoTcfG2rk",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3848,7 +3848,7 @@
                    {
                        "album_title":  "Brand New You (From \"13\")",
                        "album_id":  "OLAK5uy_liIM5_wRfEvUOZarEDIBLTldq5r-RqLWQ",
-                       "artist":  null,
+                       "artist":  "Ariana Grande",
                        "tracks":  [
                                       {
                                           "track_number":  null,

@@ -1,0 +1,2869 @@
+﻿{
+    "cartridge_title":  "King Gizzard And The Lizard Wizard discography",
+    "artist":  "King Gizzard And The Lizard Wizard",
+    "albums":  [
+                   {
+                       "album_title":  "Entropy",
+                       "album_id":  "OLAK5uy_k_DizraGEYCOIbujocQyVt2_4FklEaZ-U",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Aeon",
+                                          "youtube_id":  "NjNFx9EG-s4",
+                                          "url":  "https://www.youtube.com/watch?v=NjNFx9EG-s4",
+                                          "duration_sec":  396
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Heaven \u0026 Hell",
+                                          "youtube_id":  "cYBWzR04tyc",
+                                          "url":  "https://www.youtube.com/watch?v=cYBWzR04tyc",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hard Sync",
+                                          "youtube_id":  "7nSuwhexH30",
+                                          "url":  "https://www.youtube.com/watch?v=7nSuwhexH30",
+                                          "duration_sec":  321
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rogue Wave",
+                                          "youtube_id":  "LplZeflvT5s",
+                                          "url":  "https://www.youtube.com/watch?v=LplZeflvT5s",
+                                          "duration_sec":  336
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 the Lizard Wizard - Angel",
+                                          "youtube_id":  "C0ZnUBdl9Vc",
+                                          "url":  "https://www.youtube.com/watch?v=C0ZnUBdl9Vc",
+                                          "duration_sec":  421
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "To Mercury…",
+                                          "youtube_id":  "yZOtRlnJqjs",
+                                          "url":  "https://www.youtube.com/watch?v=yZOtRlnJqjs",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Face of the Earth",
+                                          "youtube_id":  "s_rRDylHTuc",
+                                          "url":  "https://www.youtube.com/watch?v=s_rRDylHTuc",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Entropy",
+                                          "youtube_id":  "s7iigdm28Fc",
+                                          "url":  "https://www.youtube.com/watch?v=s7iigdm28Fc",
+                                          "duration_sec":  336
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Alien Metal",
+                       "album_id":  "OLAK5uy_mjxuzp_7kTDXtT0zjbCqM8H7wZCXiyQwA",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 the Lizard Wizard - Sapience [Visualiser]",
+                                          "youtube_id":  "uIS2w79BEDA",
+                                          "url":  "https://www.youtube.com/watch?v=uIS2w79BEDA",
+                                          "duration_sec":  283
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 the Lizard Wizard - Alien Metal [Visualiser]",
+                                          "youtube_id":  "rdQyYsl_rDs",
+                                          "url":  "https://www.youtube.com/watch?v=rdQyYsl_rDs",
+                                          "duration_sec":  309
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 the Lizard Wizard - Superheavy, Supercritical [Visualiser]",
+                                          "youtube_id":  "EEphsHJpH_8",
+                                          "url":  "https://www.youtube.com/watch?v=EEphsHJpH_8",
+                                          "duration_sec":  384
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 the Lizard Wizard - Kill For The Steel [Visualiser]",
+                                          "youtube_id":  "X7FVxZwBDSo",
+                                          "url":  "https://www.youtube.com/watch?v=X7FVxZwBDSo",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 the Lizard Wizard - Level 5 [Official Video]",
+                                          "youtube_id":  "mp-HWukUDSE",
+                                          "url":  "https://www.youtube.com/watch?v=mp-HWukUDSE",
+                                          "duration_sec":  377
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 the Lizard Wizard - Rapid Alpha Decay [Visualiser]",
+                                          "youtube_id":  "VfQj5Z03E4o",
+                                          "url":  "https://www.youtube.com/watch?v=VfQj5Z03E4o",
+                                          "duration_sec":  272
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 the Lizard Wizard - Uqt [Visualiser]",
+                                          "youtube_id":  "UdM3oGTv_dg",
+                                          "url":  "https://www.youtube.com/watch?v=UdM3oGTv_dg",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 the Lizard Wizard - Atomic Collapse [Visualiser]",
+                                          "youtube_id":  "ZjGxi81tzLc",
+                                          "url":  "https://www.youtube.com/watch?v=ZjGxi81tzLc",
+                                          "duration_sec":  390
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Phantom Island",
+                       "album_id":  "OLAK5uy_lq5afHOOumMhgSyJpmCI1WBU_3TpTa3p8",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Phantom Island",
+                                          "youtube_id":  "-QNdTYWYDQ4",
+                                          "url":  "https://www.youtube.com/watch?v=-QNdTYWYDQ4",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Deadstick (Official Video)",
+                                          "youtube_id":  "H7t2FL1SRaE",
+                                          "url":  "https://www.youtube.com/watch?v=H7t2FL1SRaE",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lonely Cosmos",
+                                          "youtube_id":  "Vy5xatxnPgU",
+                                          "url":  "https://www.youtube.com/watch?v=Vy5xatxnPgU",
+                                          "duration_sec":  336
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Eternal Return",
+                                          "youtube_id":  "KwZ8n0fkZmA",
+                                          "url":  "https://www.youtube.com/watch?v=KwZ8n0fkZmA",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Panpsych",
+                                          "youtube_id":  "TA1sJw5ZL5o",
+                                          "url":  "https://www.youtube.com/watch?v=TA1sJw5ZL5o",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Spacesick",
+                                          "youtube_id":  "KuYSTcQdo64",
+                                          "url":  "https://www.youtube.com/watch?v=KuYSTcQdo64",
+                                          "duration_sec":  291
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Aerodynamic",
+                                          "youtube_id":  "CFE5gMDKYXM",
+                                          "url":  "https://www.youtube.com/watch?v=CFE5gMDKYXM",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sea of Doubt",
+                                          "youtube_id":  "ZcPrx7haw2g",
+                                          "url":  "https://www.youtube.com/watch?v=ZcPrx7haw2g",
+                                          "duration_sec":  265
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Silent Spirit",
+                                          "youtube_id":  "IhH0wJMI9dY",
+                                          "url":  "https://www.youtube.com/watch?v=IhH0wJMI9dY",
+                                          "duration_sec":  269
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Grow Wings and Fly (Official Video)",
+                                          "youtube_id":  "TWUIsRsvJC8",
+                                          "url":  "https://www.youtube.com/watch?v=TWUIsRsvJC8",
+                                          "duration_sec":  309
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Flight b741",
+                       "album_id":  "OLAK5uy_mYVbWCAuO2jnu_xqcnOl90KggkjQv4_Yg",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mirage City",
+                                          "youtube_id":  "gtYbCFOo8Hc",
+                                          "url":  "https://www.youtube.com/watch?v=gtYbCFOo8Hc",
+                                          "duration_sec":  289
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Antarctica",
+                                          "youtube_id":  "yevwWUGKKbs",
+                                          "url":  "https://www.youtube.com/watch?v=yevwWUGKKbs",
+                                          "duration_sec":  272
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Raw Feel",
+                                          "youtube_id":  "HkdLEVMlcNM",
+                                          "url":  "https://www.youtube.com/watch?v=HkdLEVMlcNM",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Field of Vision",
+                                          "youtube_id":  "0imMf5rAcZE",
+                                          "url":  "https://www.youtube.com/watch?v=0imMf5rAcZE",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hog Calling Contest",
+                                          "youtube_id":  "L5MvVQjDzYI",
+                                          "url":  "https://www.youtube.com/watch?v=L5MvVQjDzYI",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Le Risque (Official Video)",
+                                          "youtube_id":  "Ik-gBAlEbQY",
+                                          "url":  "https://www.youtube.com/watch?v=Ik-gBAlEbQY",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Flight b741",
+                                          "youtube_id":  "IVTvK8DjtkI",
+                                          "url":  "https://www.youtube.com/watch?v=IVTvK8DjtkI",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sad Pilot",
+                                          "youtube_id":  "NR3HcV9cqVU",
+                                          "url":  "https://www.youtube.com/watch?v=NR3HcV9cqVU",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rats In The Sky",
+                                          "youtube_id":  "H5SY-t2jxFA",
+                                          "url":  "https://www.youtube.com/watch?v=H5SY-t2jxFA",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daily Blues",
+                                          "youtube_id":  "2NE5JO7-DIo",
+                                          "url":  "https://www.youtube.com/watch?v=2NE5JO7-DIo",
+                                          "duration_sec":  463
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Silver Cord",
+                       "album_id":  "OLAK5uy_ndc_y0YANWAPKbNAja59tcyX2_t_F8kP8",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Theia",
+                                          "youtube_id":  "jWJuIsWnrZ0",
+                                          "url":  "https://www.youtube.com/watch?v=jWJuIsWnrZ0",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Theia / The Silver Cord / Set",
+                                          "youtube_id":  "3jnsD-fEHdY",
+                                          "url":  "https://www.youtube.com/watch?v=3jnsD-fEHdY",
+                                          "duration_sec":  730
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Set",
+                                          "youtube_id":  "XCCzPDne-dQ",
+                                          "url":  "https://www.youtube.com/watch?v=XCCzPDne-dQ",
+                                          "duration_sec":  237
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Chang’e",
+                                          "youtube_id":  "cxe3V-06UAU",
+                                          "url":  "https://www.youtube.com/watch?v=cxe3V-06UAU",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gilgamesh",
+                                          "youtube_id":  "0E-dnvgbZL4",
+                                          "url":  "https://www.youtube.com/watch?v=0E-dnvgbZL4",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Swan Song",
+                                          "youtube_id":  "1ptD_ooY174",
+                                          "url":  "https://www.youtube.com/watch?v=1ptD_ooY174",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Extinction",
+                                          "youtube_id":  "QefffIbeAcc",
+                                          "url":  "https://www.youtube.com/watch?v=QefffIbeAcc",
+                                          "duration_sec":  281
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Theia (Extended Mix)",
+                                          "youtube_id":  "lBBWmzk6-jQ",
+                                          "url":  "https://www.youtube.com/watch?v=lBBWmzk6-jQ",
+                                          "duration_sec":  1242
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Silver Cord (Extended Mix)",
+                                          "youtube_id":  "TxVCod_AW2M",
+                                          "url":  "https://www.youtube.com/watch?v=TxVCod_AW2M",
+                                          "duration_sec":  766
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Set (Extended Mix)",
+                                          "youtube_id":  "smdNQpUekRU",
+                                          "url":  "https://www.youtube.com/watch?v=smdNQpUekRU",
+                                          "duration_sec":  619
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Chang’e (Extended Mix)",
+                                          "youtube_id":  "uuiWjakRvHw",
+                                          "url":  "https://www.youtube.com/watch?v=uuiWjakRvHw",
+                                          "duration_sec":  647
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gilgamesh (Extended Mix)",
+                                          "youtube_id":  "e9aGxKonQgs",
+                                          "url":  "https://www.youtube.com/watch?v=e9aGxKonQgs",
+                                          "duration_sec":  677
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Swan Song (Extended Mix)",
+                                          "youtube_id":  "a_v_rpeSbAY",
+                                          "url":  "https://www.youtube.com/watch?v=a_v_rpeSbAY",
+                                          "duration_sec":  630
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Extinction (Extended Mix)",
+                                          "youtube_id":  "D8DN4Z8v0fk",
+                                          "url":  "https://www.youtube.com/watch?v=D8DN4Z8v0fk",
+                                          "duration_sec":  749
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "PetroDragonic Apocalypse; or, Dawn of Eternal Night: An Annihilation of Planet Earth and the Beginning of Merciless Damnation",
+                       "album_id":  "OLAK5uy_l2T3pMQk8o2vwT1ekRgrbzUkWEPfY8Iao",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Motor Spirit",
+                                          "youtube_id":  "U0AcBryPUxY",
+                                          "url":  "https://www.youtube.com/watch?v=U0AcBryPUxY",
+                                          "duration_sec":  513
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Supercell",
+                                          "youtube_id":  "U8gKLveIvuk",
+                                          "url":  "https://www.youtube.com/watch?v=U8gKLveIvuk",
+                                          "duration_sec":  306
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Converge",
+                                          "youtube_id":  "bVrxd7YZ_Ng",
+                                          "url":  "https://www.youtube.com/watch?v=bVrxd7YZ_Ng",
+                                          "duration_sec":  377
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Witchcraft",
+                                          "youtube_id":  "C4WzPHaOS2M",
+                                          "url":  "https://www.youtube.com/watch?v=C4WzPHaOS2M",
+                                          "duration_sec":  304
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Gila Monster",
+                                          "youtube_id":  "YQX2CsMCB9M",
+                                          "url":  "https://www.youtube.com/watch?v=YQX2CsMCB9M",
+                                          "duration_sec":  289
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Dragon",
+                                          "youtube_id":  "IpUKO-WKaqo",
+                                          "url":  "https://www.youtube.com/watch?v=IpUKO-WKaqo",
+                                          "duration_sec":  592
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Flamethrower",
+                                          "youtube_id":  "wPKmEUnj3IE",
+                                          "url":  "https://www.youtube.com/watch?v=wPKmEUnj3IE",
+                                          "duration_sec":  562
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Changes",
+                       "album_id":  "OLAK5uy_nbNlF1_5FXPDOG_mrQymteO83S8nPMiZA",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Change",
+                                          "youtube_id":  "3XAhEUHt3zY",
+                                          "url":  "https://www.youtube.com/watch?v=3XAhEUHt3zY",
+                                          "duration_sec":  784
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Hate Dancin\u0027",
+                                          "youtube_id":  "JRF8Nko1EDY",
+                                          "url":  "https://www.youtube.com/watch?v=JRF8Nko1EDY",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Astroturf",
+                                          "youtube_id":  "ql_z7t6WGPg",
+                                          "url":  "https://www.youtube.com/watch?v=ql_z7t6WGPg",
+                                          "duration_sec":  454
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "No Body",
+                                          "youtube_id":  "acIlO25083I",
+                                          "url":  "https://www.youtube.com/watch?v=acIlO25083I",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gondii",
+                                          "youtube_id":  "z6LVYZzb54I",
+                                          "url":  "https://www.youtube.com/watch?v=z6LVYZzb54I",
+                                          "duration_sec":  297
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Exploding Suns",
+                                          "youtube_id":  "3pczVJvElyo",
+                                          "url":  "https://www.youtube.com/watch?v=3pczVJvElyo",
+                                          "duration_sec":  281
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Short Change",
+                                          "youtube_id":  "cbv5ItSNKQk",
+                                          "url":  "https://www.youtube.com/watch?v=cbv5ItSNKQk",
+                                          "duration_sec":  171
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Made In Timeland",
+                       "album_id":  "OLAK5uy_kZ4PC6dAVD6WfGp5xHR3Yb_mDEfBd84UI",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Timeland",
+                                          "youtube_id":  "LaGDXpkMvVM",
+                                          "url":  "https://www.youtube.com/watch?v=LaGDXpkMvVM",
+                                          "duration_sec":  901
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Smoke \u0026 Mirrors",
+                                          "youtube_id":  "tFcOUeR4YPM",
+                                          "url":  "https://www.youtube.com/watch?v=tFcOUeR4YPM",
+                                          "duration_sec":  901
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Laminated Denim",
+                       "album_id":  "OLAK5uy_m9KuGdBioKTHzRWoAyZ11276Z7nTzs18I",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Land Before Timeland",
+                                          "youtube_id":  "ootXJmTJl_c",
+                                          "url":  "https://www.youtube.com/watch?v=ootXJmTJl_c",
+                                          "duration_sec":  901
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hypertension",
+                                          "youtube_id":  "IJ73CrTSg8A",
+                                          "url":  "https://www.youtube.com/watch?v=IJ73CrTSg8A",
+                                          "duration_sec":  901
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Ice, Death, Planets, Lungs, Mushrooms And Lava",
+                       "album_id":  "OLAK5uy_nM5hSa8yANG3_mIWCj5R0T9WMNm1B0gsk",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mycelium",
+                                          "youtube_id":  "h2akBAjCNVY",
+                                          "url":  "https://www.youtube.com/watch?v=h2akBAjCNVY",
+                                          "duration_sec":  456
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Ice V",
+                                          "youtube_id":  "ydeV1_8pM4o",
+                                          "url":  "https://www.youtube.com/watch?v=ydeV1_8pM4o",
+                                          "duration_sec":  603
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Magma",
+                                          "youtube_id":  "mFjARATqEs0",
+                                          "url":  "https://www.youtube.com/watch?v=mFjARATqEs0",
+                                          "duration_sec":  547
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lava",
+                                          "youtube_id":  "_L_SR9XIiNs",
+                                          "url":  "https://www.youtube.com/watch?v=_L_SR9XIiNs",
+                                          "duration_sec":  402
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hell\u0027s Itch",
+                                          "youtube_id":  "3aUKofcKfmg",
+                                          "url":  "https://www.youtube.com/watch?v=3aUKofcKfmg",
+                                          "duration_sec":  808
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Iron Lung",
+                                          "youtube_id":  "Njk2YAgNMnE",
+                                          "url":  "https://www.youtube.com/watch?v=Njk2YAgNMnE",
+                                          "duration_sec":  545
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gliese 710",
+                                          "youtube_id":  "JB7oa9KkIg8",
+                                          "url":  "https://www.youtube.com/watch?v=JB7oa9KkIg8",
+                                          "duration_sec":  469
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Omnium Gatherum",
+                       "album_id":  "OLAK5uy_lKjBK-tLVWHuk-X90Zf8EESdEwmhHhdFA",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Dripping Tap",
+                                          "youtube_id":  "s1ZkghDSzkE",
+                                          "url":  "https://www.youtube.com/watch?v=s1ZkghDSzkE",
+                                          "duration_sec":  1098
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Magenta Mountain",
+                                          "youtube_id":  "2t17i9IDB4I",
+                                          "url":  "https://www.youtube.com/watch?v=2t17i9IDB4I",
+                                          "duration_sec":  365
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Kepler-22b",
+                                          "youtube_id":  "gfvEodNPQGs",
+                                          "url":  "https://www.youtube.com/watch?v=gfvEodNPQGs",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gaia",
+                                          "youtube_id":  "dPXObWXgvbw",
+                                          "url":  "https://www.youtube.com/watch?v=dPXObWXgvbw",
+                                          "duration_sec":  312
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ambergris",
+                                          "youtube_id":  "c5fSIz543sA",
+                                          "url":  "https://www.youtube.com/watch?v=c5fSIz543sA",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sadie Sorceress",
+                                          "youtube_id":  "6QksS1s0F8U",
+                                          "url":  "https://www.youtube.com/watch?v=6QksS1s0F8U",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Evilest Man",
+                                          "youtube_id":  "cDGvduVEweg",
+                                          "url":  "https://www.youtube.com/watch?v=cDGvduVEweg",
+                                          "duration_sec":  459
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Garden Goblin",
+                                          "youtube_id":  "mkkyXaWVCaU",
+                                          "url":  "https://www.youtube.com/watch?v=mkkyXaWVCaU",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blame It On The Weather",
+                                          "youtube_id":  "peSrD_GwAlI",
+                                          "url":  "https://www.youtube.com/watch?v=peSrD_GwAlI",
+                                          "duration_sec":  152
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Persistence",
+                                          "youtube_id":  "K14JkFfWUzc",
+                                          "url":  "https://www.youtube.com/watch?v=K14JkFfWUzc",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Grim Reaper",
+                                          "youtube_id":  "dsNawHKvYYU",
+                                          "url":  "https://www.youtube.com/watch?v=dsNawHKvYYU",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Presumptuous",
+                                          "youtube_id":  "iSW68homLDg",
+                                          "url":  "https://www.youtube.com/watch?v=iSW68homLDg",
+                                          "duration_sec":  294
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Predator X",
+                                          "youtube_id":  "4DqKF3Hu81g",
+                                          "url":  "https://www.youtube.com/watch?v=4DqKF3Hu81g",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Red Smoke",
+                                          "youtube_id":  "pLdLxt4IkcM",
+                                          "url":  "https://www.youtube.com/watch?v=pLdLxt4IkcM",
+                                          "duration_sec":  262
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Candles",
+                                          "youtube_id":  "7Q8cI7CZs5I",
+                                          "url":  "https://www.youtube.com/watch?v=7Q8cI7CZs5I",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Funeral",
+                                          "youtube_id":  "V41YC3X6VK0",
+                                          "url":  "https://www.youtube.com/watch?v=V41YC3X6VK0",
+                                          "duration_sec":  144
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Butterfly 3000",
+                       "album_id":  "OLAK5uy_ltNF9f6qb9K6-twcIlfOWdKzjBbVdLpmE",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Yours (Official Video)",
+                                          "youtube_id":  "affQqee0YmE",
+                                          "url":  "https://www.youtube.com/watch?v=affQqee0YmE",
+                                          "duration_sec":  283
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Shanghai (Official Video)",
+                                          "youtube_id":  "-01sgnVgkRc",
+                                          "url":  "https://www.youtube.com/watch?v=-01sgnVgkRc",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Dreams (Official Video)",
+                                          "youtube_id":  "DN-Sr6nPqNo",
+                                          "url":  "https://www.youtube.com/watch?v=DN-Sr6nPqNo",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Blue Morpho (Official Video)",
+                                          "youtube_id":  "_4pi9COoTNk",
+                                          "url":  "https://www.youtube.com/watch?v=_4pi9COoTNk",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Interior People (Official Video)",
+                                          "youtube_id":  "LzcWTjY3b8Q",
+                                          "url":  "https://www.youtube.com/watch?v=LzcWTjY3b8Q",
+                                          "duration_sec":  316
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Catching Smoke (Official Video)",
+                                          "youtube_id":  "4L3-HOdMeuM",
+                                          "url":  "https://www.youtube.com/watch?v=4L3-HOdMeuM",
+                                          "duration_sec":  392
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - 2.02 Killer Year",
+                                          "youtube_id":  "gvLVX25-Go4",
+                                          "url":  "https://www.youtube.com/watch?v=gvLVX25-Go4",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Black Hot Soup (Official Video)",
+                                          "youtube_id":  "daz_doXNAB4",
+                                          "url":  "https://www.youtube.com/watch?v=daz_doXNAB4",
+                                          "duration_sec":  313
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Ya Love",
+                                          "youtube_id":  "sbUvwyokv_E",
+                                          "url":  "https://www.youtube.com/watch?v=sbUvwyokv_E",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Butterfly 3000",
+                                          "youtube_id":  "Yf_wToMurgw",
+                                          "url":  "https://www.youtube.com/watch?v=Yf_wToMurgw",
+                                          "duration_sec":  177
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "L.W.",
+                       "album_id":  "OLAK5uy_lonGp4jgFo8-cl3yM4e9s3RmpwtweHZSg",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - If Not Now, Then When? (Official Video)",
+                                          "youtube_id":  "ntbNRUycbD4",
+                                          "url":  "https://www.youtube.com/watch?v=ntbNRUycbD4",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - O.N.E. (Official Video)",
+                                          "youtube_id":  "lkZd2lBQb2c",
+                                          "url":  "https://www.youtube.com/watch?v=lkZd2lBQb2c",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pleura",
+                                          "youtube_id":  "m6LFRTCpjRk",
+                                          "url":  "https://www.youtube.com/watch?v=m6LFRTCpjRk",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Supreme Ascendancy",
+                                          "youtube_id":  "iT8MVjkG-ao",
+                                          "url":  "https://www.youtube.com/watch?v=iT8MVjkG-ao",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Static Electricity",
+                                          "youtube_id":  "dkMkfZVR69c",
+                                          "url":  "https://www.youtube.com/watch?v=dkMkfZVR69c",
+                                          "duration_sec":  350
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "East West Link",
+                                          "youtube_id":  "L_m7VEYs6bw",
+                                          "url":  "https://www.youtube.com/watch?v=L_m7VEYs6bw",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ataraxia",
+                                          "youtube_id":  "oRSAleYfAmE",
+                                          "url":  "https://www.youtube.com/watch?v=oRSAleYfAmE",
+                                          "duration_sec":  318
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "See Me",
+                                          "youtube_id":  "8w-lQPYMJt4",
+                                          "url":  "https://www.youtube.com/watch?v=8w-lQPYMJt4",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "K.G.L.W.",
+                                          "youtube_id":  "nurX_h-tP8M",
+                                          "url":  "https://www.youtube.com/watch?v=nurX_h-tP8M",
+                                          "duration_sec":  509
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "K.G.",
+                       "album_id":  "OLAK5uy_mzOoKczV9sQyXKM9PVY5doMNQ72iQnR6s",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "K.G.L.W.",
+                                          "youtube_id":  "gRv3C6HTQBo",
+                                          "url":  "https://www.youtube.com/watch?v=gRv3C6HTQBo",
+                                          "duration_sec":  97
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Automation",
+                                          "youtube_id":  "EIC1iJrP7IA",
+                                          "url":  "https://www.youtube.com/watch?v=EIC1iJrP7IA",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Minimum Brain Size",
+                                          "youtube_id":  "2z3CNix6WmU",
+                                          "url":  "https://www.youtube.com/watch?v=2z3CNix6WmU",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Straws In The Wind",
+                                          "youtube_id":  "ioqgrYorhkU",
+                                          "url":  "https://www.youtube.com/watch?v=ioqgrYorhkU",
+                                          "duration_sec":  342
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Some of Us (Official Video)",
+                                          "youtube_id":  "R0BEw4pqvAo",
+                                          "url":  "https://www.youtube.com/watch?v=R0BEw4pqvAo",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ontology",
+                                          "youtube_id":  "D5q5OEho8II",
+                                          "url":  "https://www.youtube.com/watch?v=D5q5OEho8II",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Intrasport (Official Video)",
+                                          "youtube_id":  "05s4dEcAgMI",
+                                          "url":  "https://www.youtube.com/watch?v=05s4dEcAgMI",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oddlife",
+                                          "youtube_id":  "JNNQZSLr3y8",
+                                          "url":  "https://www.youtube.com/watch?v=JNNQZSLr3y8",
+                                          "duration_sec":  298
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Honey (Official Video)",
+                                          "youtube_id":  "ADj2jDqT4uY",
+                                          "url":  "https://www.youtube.com/watch?v=ADj2jDqT4uY",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Hungry Wolf Of Fate",
+                                          "youtube_id":  "-YCVoVFLMJU",
+                                          "url":  "https://www.youtube.com/watch?v=-YCVoVFLMJU",
+                                          "duration_sec":  308
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Chunky Shrapnel",
+                       "album_id":  "OLAK5uy_npW0Egxh3G7gYH0jBsfP7TluUUbqvfiOs",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Evil Star",
+                                          "youtube_id":  "TxAOLhCqulQ",
+                                          "url":  "https://www.youtube.com/watch?v=TxAOLhCqulQ",
+                                          "duration_sec":  130
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The River (Live in Luxembourg \u002719)",
+                                          "youtube_id":  "5yvM6f1UXtU",
+                                          "url":  "https://www.youtube.com/watch?v=5yvM6f1UXtU",
+                                          "duration_sec":  579
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wah Wah (Live in Madrid \u002719)",
+                                          "youtube_id":  "VKxDOZyx2kk",
+                                          "url":  "https://www.youtube.com/watch?v=VKxDOZyx2kk",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Road Train (Live in Manchester \u002719)",
+                                          "youtube_id":  "ISe3-BWUrr8",
+                                          "url":  "https://www.youtube.com/watch?v=ISe3-BWUrr8",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Murder of the Universe (Live in Utrecht \u002719)",
+                                          "youtube_id":  "K5MFgHzK-P4",
+                                          "url":  "https://www.youtube.com/watch?v=K5MFgHzK-P4",
+                                          "duration_sec":  305
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Quarantine",
+                                          "youtube_id":  "G8RsHzNPO_4",
+                                          "url":  "https://www.youtube.com/watch?v=G8RsHzNPO_4",
+                                          "duration_sec":  121
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Planet B (Live in London \u002719)",
+                                          "youtube_id":  "Dls74MaC42w",
+                                          "url":  "https://www.youtube.com/watch?v=Dls74MaC42w",
+                                          "duration_sec":  363
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Parking (Live in Brussels \u002719)",
+                                          "youtube_id":  "d999HrGbNkI",
+                                          "url":  "https://www.youtube.com/watch?v=d999HrGbNkI",
+                                          "duration_sec":  123
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Venusian 2 (Live in Milan \u002719)",
+                                          "youtube_id":  "GIIU32A7xZc",
+                                          "url":  "https://www.youtube.com/watch?v=GIIU32A7xZc",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hell (Live in Milan \u002719)",
+                                          "youtube_id":  "R0jsMergc-4",
+                                          "url":  "https://www.youtube.com/watch?v=R0jsMergc-4",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Let Me Mend The Past (Live in Madrid \u002719)",
+                                          "youtube_id":  "slwOeeLecM4",
+                                          "url":  "https://www.youtube.com/watch?v=slwOeeLecM4",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Anamnesis",
+                                          "youtube_id":  "bLIkod5cPts",
+                                          "url":  "https://www.youtube.com/watch?v=bLIkod5cPts",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Inner Cell (Live in Utrecht \u002719)",
+                                          "youtube_id":  "iWXa-SCpqUw",
+                                          "url":  "https://www.youtube.com/watch?v=iWXa-SCpqUw",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Loyalty (Live in Utrecht \u002719)",
+                                          "youtube_id":  "Z-R7n0jUMyU",
+                                          "url":  "https://www.youtube.com/watch?v=Z-R7n0jUMyU",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Horology (Live in Utrech \u002719)",
+                                          "youtube_id":  "irtD7vQ4DmU",
+                                          "url":  "https://www.youtube.com/watch?v=irtD7vQ4DmU",
+                                          "duration_sec":  156
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "A Brief History of Planet Earth (Live in London, Berlin, Utrecht and Barcelona \u002719)",
+                                          "youtube_id":  "zJ8n9ijTSSc",
+                                          "url":  "https://www.youtube.com/watch?v=zJ8n9ijTSSc",
+                                          "duration_sec":  1144
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Infest The Rats\u0027 Nest",
+                       "album_id":  "OLAK5uy_muAMcSd4S_4X5e4hEU2yYr6IbMtkuQIMY",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Planet B",
+                                          "youtube_id":  "CXJStQeDf6c",
+                                          "url":  "https://www.youtube.com/watch?v=CXJStQeDf6c",
+                                          "duration_sec":  237
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mars For The Rich",
+                                          "youtube_id":  "SYlpnLur0es",
+                                          "url":  "https://www.youtube.com/watch?v=SYlpnLur0es",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Organ Farmer (Official Video)",
+                                          "youtube_id":  "Qskg6yvn8vc",
+                                          "url":  "https://www.youtube.com/watch?v=Qskg6yvn8vc",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Superbug",
+                                          "youtube_id":  "qfBXn7O-XpQ",
+                                          "url":  "https://www.youtube.com/watch?v=qfBXn7O-XpQ",
+                                          "duration_sec":  404
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Venusian 1",
+                                          "youtube_id":  "jKY44Qob5eY",
+                                          "url":  "https://www.youtube.com/watch?v=jKY44Qob5eY",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Perihelion",
+                                          "youtube_id":  "G8s3Stq0ato",
+                                          "url":  "https://www.youtube.com/watch?v=G8s3Stq0ato",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Venusian 2",
+                                          "youtube_id":  "r3m6knQ4bz0",
+                                          "url":  "https://www.youtube.com/watch?v=r3m6knQ4bz0",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Self-Immolate (Official Video)",
+                                          "youtube_id":  "cmAlQvDQGoI",
+                                          "url":  "https://www.youtube.com/watch?v=cmAlQvDQGoI",
+                                          "duration_sec":  269
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hell",
+                                          "youtube_id":  "apcPFUkkCMI",
+                                          "url":  "https://www.youtube.com/watch?v=apcPFUkkCMI",
+                                          "duration_sec":  220
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Fishing for Fishies",
+                       "album_id":  "OLAK5uy_nw2_7j11iIxffbEjbj7-QM1XzZE7kvdq4",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Fishing For Fishies (Official Video)",
+                                          "youtube_id":  "beIDKFwXam0",
+                                          "url":  "https://www.youtube.com/watch?v=beIDKFwXam0",
+                                          "duration_sec":  297
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Boogieman Sam (Official Audio)",
+                                          "youtube_id":  "-kE1S9olY6A",
+                                          "url":  "https://www.youtube.com/watch?v=-kE1S9olY6A",
+                                          "duration_sec":  282
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Bird Song",
+                                          "youtube_id":  "c-G3i0upLv8",
+                                          "url":  "https://www.youtube.com/watch?v=c-G3i0upLv8",
+                                          "duration_sec":  265
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Plastic Boogie",
+                                          "youtube_id":  "Ub9ND4kZEM4",
+                                          "url":  "https://www.youtube.com/watch?v=Ub9ND4kZEM4",
+                                          "duration_sec":  184
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Cruel Millennial",
+                                          "youtube_id":  "9mniTXj4728",
+                                          "url":  "https://www.youtube.com/watch?v=9mniTXj4728",
+                                          "duration_sec":  297
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Real\u0027s Not Real",
+                                          "youtube_id":  "HFIitg0_Ij0",
+                                          "url":  "https://www.youtube.com/watch?v=HFIitg0_Ij0",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "This Thing",
+                                          "youtube_id":  "BbXaBTYW2cM",
+                                          "url":  "https://www.youtube.com/watch?v=BbXaBTYW2cM",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Acarine",
+                                          "youtube_id":  "skb5lJ1cWBw",
+                                          "url":  "https://www.youtube.com/watch?v=skb5lJ1cWBw",
+                                          "duration_sec":  325
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Cyboogie (Official Video)",
+                                          "youtube_id":  "_un9PYsE1_g",
+                                          "url":  "https://www.youtube.com/watch?v=_un9PYsE1_g",
+                                          "duration_sec":  408
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Gumboot Soup",
+                       "album_id":  "OLAK5uy_kZbAtml668ZoBKoeS3jVEvr9W3GR7i_J0",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Beginner\u0027s Luck",
+                                          "youtube_id":  "q1IG8B_804o",
+                                          "url":  "https://www.youtube.com/watch?v=q1IG8B_804o",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Greenhouse Heat Death (Official Audio)",
+                                          "youtube_id":  "5Npv-UvtJ3w",
+                                          "url":  "https://www.youtube.com/watch?v=5Npv-UvtJ3w",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Barefoot Desert",
+                                          "youtube_id":  "fcwyaj_phzM",
+                                          "url":  "https://www.youtube.com/watch?v=fcwyaj_phzM",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Muddy Water",
+                                          "youtube_id":  "fNKpC29QTLc",
+                                          "url":  "https://www.youtube.com/watch?v=fNKpC29QTLc",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Superposition",
+                                          "youtube_id":  "9j0OWlCdo0s",
+                                          "url":  "https://www.youtube.com/watch?v=9j0OWlCdo0s",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Down The Sink",
+                                          "youtube_id":  "0eyI9vx2ByI",
+                                          "url":  "https://www.youtube.com/watch?v=0eyI9vx2ByI",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Great Chain of Being",
+                                          "youtube_id":  "m5caJVl6lrI",
+                                          "url":  "https://www.youtube.com/watch?v=m5caJVl6lrI",
+                                          "duration_sec":  291
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - The Last Oasis (Official Audio)",
+                                          "youtube_id":  "XF_eiMLG9Ho",
+                                          "url":  "https://www.youtube.com/watch?v=XF_eiMLG9Ho",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - All Is Known (Official Audio)",
+                                          "youtube_id":  "CxlUl6dVxPk",
+                                          "url":  "https://www.youtube.com/watch?v=CxlUl6dVxPk",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027m Sleepin\u0027 In",
+                                          "youtube_id":  "QCvq76Jjr6E",
+                                          "url":  "https://www.youtube.com/watch?v=QCvq76Jjr6E",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Wheel",
+                                          "youtube_id":  "pjkXikYIuBY",
+                                          "url":  "https://www.youtube.com/watch?v=pjkXikYIuBY",
+                                          "duration_sec":  338
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Polygondwanaland",
+                       "album_id":  "OLAK5uy_kZx-hTxk_EfczAhOP3eQT-kJlBsH7NJXs",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Crumbling Castle",
+                                          "youtube_id":  "qZwr511qGoY",
+                                          "url":  "https://www.youtube.com/watch?v=qZwr511qGoY",
+                                          "duration_sec":  645
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Polygondwanaland",
+                                          "youtube_id":  "RxIjUy6_u-I",
+                                          "url":  "https://www.youtube.com/watch?v=RxIjUy6_u-I",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Castle In The Air",
+                                          "youtube_id":  "rJlGuJtmnlQ",
+                                          "url":  "https://www.youtube.com/watch?v=rJlGuJtmnlQ",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Deserted Dunes Welcome Weary Feet",
+                                          "youtube_id":  "Y9O696W7F04",
+                                          "url":  "https://www.youtube.com/watch?v=Y9O696W7F04",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Inner Cell",
+                                          "youtube_id":  "G3JeZDps7O8",
+                                          "url":  "https://www.youtube.com/watch?v=G3JeZDps7O8",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Loyalty",
+                                          "youtube_id":  "3bvyPJwe9Zc",
+                                          "url":  "https://www.youtube.com/watch?v=3bvyPJwe9Zc",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Horology",
+                                          "youtube_id":  "5b_HPv4dBgA",
+                                          "url":  "https://www.youtube.com/watch?v=5b_HPv4dBgA",
+                                          "duration_sec":  173
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tetrachromacy",
+                                          "youtube_id":  "LUoK9Qb_tpA",
+                                          "url":  "https://www.youtube.com/watch?v=LUoK9Qb_tpA",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Searching…",
+                                          "youtube_id":  "_OOeIfOjf2A",
+                                          "url":  "https://www.youtube.com/watch?v=_OOeIfOjf2A",
+                                          "duration_sec":  184
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Fourth Colour",
+                                          "youtube_id":  "8dG4YON3kRg",
+                                          "url":  "https://www.youtube.com/watch?v=8dG4YON3kRg",
+                                          "duration_sec":  373
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Sketches of Brunswick East",
+                       "album_id":  "OLAK5uy_ntqAmPLNFp8uw8UZEmJN5_tbixfCf3-X0",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sketches Of Brunswick East I",
+                                          "youtube_id":  "cTHOIA95KzE",
+                                          "url":  "https://www.youtube.com/watch?v=cTHOIA95KzE",
+                                          "duration_sec":  80
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard with Mild High Club - Countdown (Official Video)",
+                                          "youtube_id":  "MPl4WLM55Vg",
+                                          "url":  "https://www.youtube.com/watch?v=MPl4WLM55Vg",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "D-Day",
+                                          "youtube_id":  "rnUFGf4NsH4",
+                                          "url":  "https://www.youtube.com/watch?v=rnUFGf4NsH4",
+                                          "duration_sec":  100
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tezeta",
+                                          "youtube_id":  "W5yMuvzgFns",
+                                          "url":  "https://www.youtube.com/watch?v=W5yMuvzgFns",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cranes, Planes, Migraines",
+                                          "youtube_id":  "u-1kfO_eShA",
+                                          "url":  "https://www.youtube.com/watch?v=u-1kfO_eShA",
+                                          "duration_sec":  76
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Spider And Me",
+                                          "youtube_id":  "6KEoma4gwvw",
+                                          "url":  "https://www.youtube.com/watch?v=6KEoma4gwvw",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sketches Of Brunswick East II",
+                                          "youtube_id":  "vEW-vLC9P9g",
+                                          "url":  "https://www.youtube.com/watch?v=vEW-vLC9P9g",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dusk To Dawn On Lygon Street",
+                                          "youtube_id":  "vzyj8dLbhok",
+                                          "url":  "https://www.youtube.com/watch?v=vzyj8dLbhok",
+                                          "duration_sec":  183
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Book",
+                                          "youtube_id":  "Wxq6Omw7dEU",
+                                          "url":  "https://www.youtube.com/watch?v=Wxq6Omw7dEU",
+                                          "duration_sec":  300
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "A Journey To (S)Hell",
+                                          "youtube_id":  "5LTovaiNLzM",
+                                          "url":  "https://www.youtube.com/watch?v=5LTovaiNLzM",
+                                          "duration_sec":  137
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rolling Stoned",
+                                          "youtube_id":  "n58xgPpg_Fk",
+                                          "url":  "https://www.youtube.com/watch?v=n58xgPpg_Fk",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Can Be Your Silhouette",
+                                          "youtube_id":  "ltBQBNgM6lw",
+                                          "url":  "https://www.youtube.com/watch?v=ltBQBNgM6lw",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sketches Of Brunswick East III",
+                                          "youtube_id":  "KoNEjZojzIQ",
+                                          "url":  "https://www.youtube.com/watch?v=KoNEjZojzIQ",
+                                          "duration_sec":  129
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Murder of the Universe",
+                       "album_id":  "OLAK5uy_nDI75uHl3k8mqP8_SbesM1EmXiw452MH4",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "A New World",
+                                          "youtube_id":  "W_5lrzwfgYE",
+                                          "url":  "https://www.youtube.com/watch?v=W_5lrzwfgYE",
+                                          "duration_sec":  58
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Altered Beast I",
+                                          "youtube_id":  "AT-ZlelGzLs",
+                                          "url":  "https://www.youtube.com/watch?v=AT-ZlelGzLs",
+                                          "duration_sec":  144
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Alter Me I",
+                                          "youtube_id":  "l-9hkNiEqq4",
+                                          "url":  "https://www.youtube.com/watch?v=l-9hkNiEqq4",
+                                          "duration_sec":  46
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Altered Beast II",
+                                          "youtube_id":  "RRngXQ6TZ2o",
+                                          "url":  "https://www.youtube.com/watch?v=RRngXQ6TZ2o",
+                                          "duration_sec":  269
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Alter Me II",
+                                          "youtube_id":  "kkyq5HlI3c8",
+                                          "url":  "https://www.youtube.com/watch?v=kkyq5HlI3c8",
+                                          "duration_sec":  86
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Altered Beast III",
+                                          "youtube_id":  "oQKTnyCyWCA",
+                                          "url":  "https://www.youtube.com/watch?v=oQKTnyCyWCA",
+                                          "duration_sec":  135
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Alter Me III",
+                                          "youtube_id":  "47qQp-eCMf4",
+                                          "url":  "https://www.youtube.com/watch?v=47qQp-eCMf4",
+                                          "duration_sec":  87
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Altered Beast IV",
+                                          "youtube_id":  "1pCcNFfvvuo",
+                                          "url":  "https://www.youtube.com/watch?v=1pCcNFfvvuo",
+                                          "duration_sec":  311
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Life / Death",
+                                          "youtube_id":  "6M-IESbNXvs",
+                                          "url":  "https://www.youtube.com/watch?v=6M-IESbNXvs",
+                                          "duration_sec":  60
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Some Context",
+                                          "youtube_id":  "m1vDpCm224A",
+                                          "url":  "https://www.youtube.com/watch?v=m1vDpCm224A",
+                                          "duration_sec":  17
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Reticent Raconteur",
+                                          "youtube_id":  "5GajxIq_RpM",
+                                          "url":  "https://www.youtube.com/watch?v=5GajxIq_RpM",
+                                          "duration_sec":  66
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Lord of Lightning",
+                                          "youtube_id":  "A1mzKwK_Q4Y",
+                                          "url":  "https://www.youtube.com/watch?v=A1mzKwK_Q4Y",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Balrog",
+                                          "youtube_id":  "N_KLqZK9oEE",
+                                          "url":  "https://www.youtube.com/watch?v=N_KLqZK9oEE",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Floating Fire",
+                                          "youtube_id":  "YqNGmksX4eY",
+                                          "url":  "https://www.youtube.com/watch?v=YqNGmksX4eY",
+                                          "duration_sec":  115
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Acrid Corpse",
+                                          "youtube_id":  "M_vDovWJBtE",
+                                          "url":  "https://www.youtube.com/watch?v=M_vDovWJBtE",
+                                          "duration_sec":  61
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Welcome to an Altered Future",
+                                          "youtube_id":  "0z8ALks4f04",
+                                          "url":  "https://www.youtube.com/watch?v=0z8ALks4f04",
+                                          "duration_sec":  56
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Digital Black",
+                                          "youtube_id":  "kDg1ZQVfrqA",
+                                          "url":  "https://www.youtube.com/watch?v=kDg1ZQVfrqA",
+                                          "duration_sec":  167
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Han-Tyumi, The Confused Cyborg",
+                                          "youtube_id":  "qTsk5PxjpQc",
+                                          "url":  "https://www.youtube.com/watch?v=qTsk5PxjpQc",
+                                          "duration_sec":  142
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Soy-Protein Munt Machine",
+                                          "youtube_id":  "f1CDd-PbcEE",
+                                          "url":  "https://www.youtube.com/watch?v=f1CDd-PbcEE",
+                                          "duration_sec":  31
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Vomit Coffin",
+                                          "youtube_id":  "-pJMBur0DnM",
+                                          "url":  "https://www.youtube.com/watch?v=-pJMBur0DnM",
+                                          "duration_sec":  140
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Murder of the Universe",
+                                          "youtube_id":  "jYBB7bRW4z0",
+                                          "url":  "https://www.youtube.com/watch?v=jYBB7bRW4z0",
+                                          "duration_sec":  250
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Flying Microtonal Banana",
+                       "album_id":  "OLAK5uy_nIWMoOb5VY97_uKLumQXR79JSqMh7-j-c",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Rattlesnake (Official Video)",
+                                          "youtube_id":  "Q-i1XZc8ZwA",
+                                          "url":  "https://www.youtube.com/watch?v=Q-i1XZc8ZwA",
+                                          "duration_sec":  470
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Melting",
+                                          "youtube_id":  "uZ3jqV-rpsw",
+                                          "url":  "https://www.youtube.com/watch?v=uZ3jqV-rpsw",
+                                          "duration_sec":  328
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Open Water",
+                                          "youtube_id":  "_jurG237PWQ",
+                                          "url":  "https://www.youtube.com/watch?v=_jurG237PWQ",
+                                          "duration_sec":  434
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard  - Sleep Drifter (Official Audio)",
+                                          "youtube_id":  "8XW8yofuGao",
+                                          "url":  "https://www.youtube.com/watch?v=8XW8yofuGao",
+                                          "duration_sec":  285
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billabong Valley",
+                                          "youtube_id":  "WZ4DT0Nz684",
+                                          "url":  "https://www.youtube.com/watch?v=WZ4DT0Nz684",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Anoxia",
+                                          "youtube_id":  "Ba9SuZCCs04",
+                                          "url":  "https://www.youtube.com/watch?v=Ba9SuZCCs04",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Doom City",
+                                          "youtube_id":  "v2l4Knt8kQk",
+                                          "url":  "https://www.youtube.com/watch?v=v2l4Knt8kQk",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Nuclear Fusion (Official Audio)",
+                                          "youtube_id":  "4MFVhqcRpN4",
+                                          "url":  "https://www.youtube.com/watch?v=4MFVhqcRpN4",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Flying Microtonal Banana",
+                                          "youtube_id":  "nA_423Ufgpg",
+                                          "url":  "https://www.youtube.com/watch?v=nA_423Ufgpg",
+                                          "duration_sec":  155
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Nonagon Infinity",
+                       "album_id":  "OLAK5uy_mZl4XGD9wjmdnALDXLhiXbX1KufvfFZZY",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Robot Stop (Official Video)",
+                                          "youtube_id":  "9p_Si21ig7c",
+                                          "url":  "https://www.youtube.com/watch?v=9p_Si21ig7c",
+                                          "duration_sec":  331
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Big Fig Wasp",
+                                          "youtube_id":  "ql5_q_33wqY",
+                                          "url":  "https://www.youtube.com/watch?v=ql5_q_33wqY",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Gamma Knife",
+                                          "youtube_id":  "nC7ii3Ir-no",
+                                          "url":  "https://www.youtube.com/watch?v=nC7ii3Ir-no",
+                                          "duration_sec":  292
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - People-Vultures (Official Video)",
+                                          "youtube_id":  "6f78_Tf4Tdk",
+                                          "url":  "https://www.youtube.com/watch?v=6f78_Tf4Tdk",
+                                          "duration_sec":  301
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mr. Beat",
+                                          "youtube_id":  "MkbBi8Vx8Jo",
+                                          "url":  "https://www.youtube.com/watch?v=MkbBi8Vx8Jo",
+                                          "duration_sec":  297
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Evil Death Roll",
+                                          "youtube_id":  "CbvbnfsLnAs",
+                                          "url":  "https://www.youtube.com/watch?v=CbvbnfsLnAs",
+                                          "duration_sec":  435
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Invisible Face (Official Video)",
+                                          "youtube_id":  "ekXb74bUbRM",
+                                          "url":  "https://www.youtube.com/watch?v=ekXb74bUbRM",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wah Wah",
+                                          "youtube_id":  "3tAmSKwgvKA",
+                                          "url":  "https://www.youtube.com/watch?v=3tAmSKwgvKA",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Road Train",
+                                          "youtube_id":  "Yvd9caAaVME",
+                                          "url":  "https://www.youtube.com/watch?v=Yvd9caAaVME",
+                                          "duration_sec":  259
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Paper Mâché Dream Balloon",
+                       "album_id":  "OLAK5uy_mrhKFMaqstMW3E3kXlZF0F3Dsyjpw-0oU",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sense",
+                                          "youtube_id":  "bNpEUbWOBiM",
+                                          "url":  "https://www.youtube.com/watch?v=bNpEUbWOBiM",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bone",
+                                          "youtube_id":  "CEADUm6qkYY",
+                                          "url":  "https://www.youtube.com/watch?v=CEADUm6qkYY",
+                                          "duration_sec":  137
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dirt",
+                                          "youtube_id":  "wJLe_395R0A",
+                                          "url":  "https://www.youtube.com/watch?v=wJLe_395R0A",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Paper Mâché Dream Balloon",
+                                          "youtube_id":  "8lfjS9nUA3c",
+                                          "url":  "https://www.youtube.com/watch?v=8lfjS9nUA3c",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Trapdoor",
+                                          "youtube_id":  "JQvIvKG_ktY",
+                                          "url":  "https://www.youtube.com/watch?v=JQvIvKG_ktY",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cold Cadaver",
+                                          "youtube_id":  "UI1lPlDlXjk",
+                                          "url":  "https://www.youtube.com/watch?v=UI1lPlDlXjk",
+                                          "duration_sec":  164
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Bitter Boogie",
+                                          "youtube_id":  "hX1Bh0z4uVo",
+                                          "url":  "https://www.youtube.com/watch?v=hX1Bh0z4uVo",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "N.G.R.I (Bloodstain)",
+                                          "youtube_id":  "JimW9pFqQ2M",
+                                          "url":  "https://www.youtube.com/watch?v=JimW9pFqQ2M",
+                                          "duration_sec":  146
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Time = Fate",
+                                          "youtube_id":  "j7IAKg0ipfk",
+                                          "url":  "https://www.youtube.com/watch?v=j7IAKg0ipfk",
+                                          "duration_sec":  147
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Time = $$$",
+                                          "youtube_id":  "Tt_ExREIb5g",
+                                          "url":  "https://www.youtube.com/watch?v=Tt_ExREIb5g",
+                                          "duration_sec":  125
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Most Of What I Like",
+                                          "youtube_id":  "GM5j0diXkxo",
+                                          "url":  "https://www.youtube.com/watch?v=GM5j0diXkxo",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Paper Mâché",
+                                          "youtube_id":  "L10ANLsS7ow",
+                                          "url":  "https://www.youtube.com/watch?v=L10ANLsS7ow",
+                                          "duration_sec":  150
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Quarters!",
+                       "album_id":  "OLAK5uy_kCqKE7cFDeWbPFMHWRgyxtV5dC12v85JA",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The River",
+                                          "youtube_id":  "F3oYVABtEQY",
+                                          "url":  "https://www.youtube.com/watch?v=F3oYVABtEQY",
+                                          "duration_sec":  611
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Infinite Rise",
+                                          "youtube_id":  "DCe-zu02zQ8",
+                                          "url":  "https://www.youtube.com/watch?v=DCe-zu02zQ8",
+                                          "duration_sec":  611
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "God Is in the Rhythm",
+                                          "youtube_id":  "HVQBdyhlVXk",
+                                          "url":  "https://www.youtube.com/watch?v=HVQBdyhlVXk",
+                                          "duration_sec":  611
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lonely Steel Sheet Flyer",
+                                          "youtube_id":  "VUfUQBwiABA",
+                                          "url":  "https://www.youtube.com/watch?v=VUfUQBwiABA",
+                                          "duration_sec":  611
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "I\u0027m In Your Mind Fuzz",
+                       "album_id":  "OLAK5uy_nKJez7UEPUoD2YUkDXSti1iw5ll4GeZfs",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027m In Your Mind",
+                                          "youtube_id":  "InalB3tNW-w",
+                                          "url":  "https://www.youtube.com/watch?v=InalB3tNW-w",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027m Not In Your Mind",
+                                          "youtube_id":  "VqzCFvTaWO0",
+                                          "url":  "https://www.youtube.com/watch?v=VqzCFvTaWO0",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Cellophane [3D CLIP]",
+                                          "youtube_id":  "6qwdxKkmhoc",
+                                          "url":  "https://www.youtube.com/watch?v=6qwdxKkmhoc",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027m In Your Mind Fuzz",
+                                          "youtube_id":  "A0xBZV2dNBQ",
+                                          "url":  "https://www.youtube.com/watch?v=A0xBZV2dNBQ",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Empty",
+                                          "youtube_id":  "rFO4tmLZkWs",
+                                          "url":  "https://www.youtube.com/watch?v=rFO4tmLZkWs",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hot Water",
+                                          "youtube_id":  "W5JnLFZXGLk",
+                                          "url":  "https://www.youtube.com/watch?v=W5JnLFZXGLk",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Am I in Heaven?",
+                                          "youtube_id":  "hneOa-A7ua0",
+                                          "url":  "https://www.youtube.com/watch?v=hneOa-A7ua0",
+                                          "duration_sec":  426
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Slow Jam 1",
+                                          "youtube_id":  "fb3tBvyXcT4",
+                                          "url":  "https://www.youtube.com/watch?v=fb3tBvyXcT4",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Satan Speeds Up",
+                                          "youtube_id":  "TmV7Cmv8QXg",
+                                          "url":  "https://www.youtube.com/watch?v=TmV7Cmv8QXg",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Her and I (Slow Jam 2)",
+                                          "youtube_id":  "NiifalS0CXA",
+                                          "url":  "https://www.youtube.com/watch?v=NiifalS0CXA",
+                                          "duration_sec":  496
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Oddments",
+                       "album_id":  "OLAK5uy_mzftkFTAgDvYBwj7M0qXxOnB9kS720TSs",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Alluda Majaka",
+                                          "youtube_id":  "5BYeK-AnAyw",
+                                          "url":  "https://www.youtube.com/watch?v=5BYeK-AnAyw",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stressin\u0027",
+                                          "youtube_id":  "vzPWC_iKQjA",
+                                          "url":  "https://www.youtube.com/watch?v=vzPWC_iKQjA",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Vegemite - King Gizzard \u0026 The Lizard Wizard",
+                                          "youtube_id":  "6Inr7FKKWLI",
+                                          "url":  "https://www.youtube.com/watch?v=6Inr7FKKWLI",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Got Old",
+                                          "youtube_id":  "JnIOWsb8JKI",
+                                          "url":  "https://www.youtube.com/watch?v=JnIOWsb8JKI",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Work This Time",
+                                          "youtube_id":  "0rCRZvOx7sc",
+                                          "url":  "https://www.youtube.com/watch?v=0rCRZvOx7sc",
+                                          "duration_sec":  277
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ABABCd",
+                                          "youtube_id":  "2Emm_rkgJMc",
+                                          "url":  "https://www.youtube.com/watch?v=2Emm_rkgJMc",
+                                          "duration_sec":  18
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sleepwalker",
+                                          "youtube_id":  "3CiulwQPLDQ",
+                                          "url":  "https://www.youtube.com/watch?v=3CiulwQPLDQ",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard And The Lizard Wizard - \u0027Hot Wax\u0027",
+                                          "youtube_id":  "s8azlP-FgHs",
+                                          "url":  "https://www.youtube.com/watch?v=s8azlP-FgHs",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Crying",
+                                          "youtube_id":  "dgikqr4c_i8",
+                                          "url":  "https://www.youtube.com/watch?v=dgikqr4c_i8",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pipe-Dream",
+                                          "youtube_id":  "4HRh-KaUG8E",
+                                          "url":  "https://www.youtube.com/watch?v=4HRh-KaUG8E",
+                                          "duration_sec":  62
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Homeless Man in Adidas",
+                                          "youtube_id":  "zQWmTjdiw6s",
+                                          "url":  "https://www.youtube.com/watch?v=zQWmTjdiw6s",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oddments",
+                                          "youtube_id":  "IIs7HGXq6hk",
+                                          "url":  "https://www.youtube.com/watch?v=IIs7HGXq6hk",
+                                          "duration_sec":  26
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Float Along – Fill Your Lungs",
+                       "album_id":  "OLAK5uy_k2UGyODArNFgvg_3k3bCXg1Wht_vce0aw",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Head On/Pill",
+                                          "youtube_id":  "iJoG9C016LE",
+                                          "url":  "https://www.youtube.com/watch?v=iJoG9C016LE",
+                                          "duration_sec":  960
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027m Not A Man Unless I Have A Woman",
+                                          "youtube_id":  "2fPB4uZ3tcM",
+                                          "url":  "https://www.youtube.com/watch?v=2fPB4uZ3tcM",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "God Is Calling Me Back Home",
+                                          "youtube_id":  "SFLqzxHpr3g",
+                                          "url":  "https://www.youtube.com/watch?v=SFLqzxHpr3g",
+                                          "duration_sec":  265
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 the Lizard Wizard - 30 Past 7",
+                                          "youtube_id":  "j7EU7GVjyRA",
+                                          "url":  "https://www.youtube.com/watch?v=j7EU7GVjyRA",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Let Me Mend The Past",
+                                          "youtube_id":  "ze59YDlBiY0",
+                                          "url":  "https://www.youtube.com/watch?v=ze59YDlBiY0",
+                                          "duration_sec":  151
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mystery Jack",
+                                          "youtube_id":  "sd4c_IFtnsI",
+                                          "url":  "https://www.youtube.com/watch?v=sd4c_IFtnsI",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pop In My Step",
+                                          "youtube_id":  "J9I82ICpK8o",
+                                          "url":  "https://www.youtube.com/watch?v=J9I82ICpK8o",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Float Along – Fill Your Lungs",
+                                          "youtube_id":  "VXQGIp_rMds",
+                                          "url":  "https://www.youtube.com/watch?v=VXQGIp_rMds",
+                                          "duration_sec":  406
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Eyes Like The Sky",
+                       "album_id":  "OLAK5uy_nrXkPPgEUVemj-FctBSmqdtFOm57gFjAc",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Eyes Like The Sky",
+                                          "youtube_id":  "fO_1UBqwL8Q",
+                                          "url":  "https://www.youtube.com/watch?v=fO_1UBqwL8Q",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Year Of Our Lord",
+                                          "youtube_id":  "0An90B6ZYTQ",
+                                          "url":  "https://www.youtube.com/watch?v=0An90B6ZYTQ",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Raid",
+                                          "youtube_id":  "NiZZ5c5MHnc",
+                                          "url":  "https://www.youtube.com/watch?v=NiZZ5c5MHnc",
+                                          "duration_sec":  144
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drum Run",
+                                          "youtube_id":  "_Iqb--ZhJJ0",
+                                          "url":  "https://www.youtube.com/watch?v=_Iqb--ZhJJ0",
+                                          "duration_sec":  162
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Evil Man",
+                                          "youtube_id":  "Nk4AZfPzAx8",
+                                          "url":  "https://www.youtube.com/watch?v=Nk4AZfPzAx8",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fort Whipple",
+                                          "youtube_id":  "e2dRC-pzByQ",
+                                          "url":  "https://www.youtube.com/watch?v=e2dRC-pzByQ",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The God Man\u0027s Goat Lust",
+                                          "youtube_id":  "Qf23MesDRnw",
+                                          "url":  "https://www.youtube.com/watch?v=Qf23MesDRnw",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Killing Ground",
+                                          "youtube_id":  "-lfVzN3Tq6A",
+                                          "url":  "https://www.youtube.com/watch?v=-lfVzN3Tq6A",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dust In The Wind",
+                                          "youtube_id":  "YeCtPADgX_k",
+                                          "url":  "https://www.youtube.com/watch?v=YeCtPADgX_k",
+                                          "duration_sec":  144
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Guns \u0026 Horses",
+                                          "youtube_id":  "QWdT51Olxvk",
+                                          "url":  "https://www.youtube.com/watch?v=QWdT51Olxvk",
+                                          "duration_sec":  69
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "12 Bar Bruise",
+                       "album_id":  "OLAK5uy_lm0BHhNu9UTFMNiBnxMW1gtdSQFs8mGdE",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Elbow",
+                                          "youtube_id":  "fQ6iP7vYfBA",
+                                          "url":  "https://www.youtube.com/watch?v=fQ6iP7vYfBA",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MUCKRAKER - King Gizzard \u0026 the Lizard Wizard",
+                                          "youtube_id":  "s2PjdldHnko",
+                                          "url":  "https://www.youtube.com/watch?v=s2PjdldHnko",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "NEIN - KING GIZZARD \u0026 THE LIZARD WIZARD",
+                                          "youtube_id":  "PLfhjrUI_uI",
+                                          "url":  "https://www.youtube.com/watch?v=PLfhjrUI_uI",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "12 Bar Bruise",
+                                          "youtube_id":  "j_7ydLzPRHw",
+                                          "url":  "https://www.youtube.com/watch?v=j_7ydLzPRHw",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Garage Liddiard",
+                                          "youtube_id":  "SLcOze2OWG4",
+                                          "url":  "https://www.youtube.com/watch?v=SLcOze2OWG4",
+                                          "duration_sec":  150
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sam Cherry\u0027s Last Shot",
+                                          "youtube_id":  "s4bOUqOhAWY",
+                                          "url":  "https://www.youtube.com/watch?v=s4bOUqOhAWY",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "High Hopes Low",
+                                          "youtube_id":  "keyyvaT8EdA",
+                                          "url":  "https://www.youtube.com/watch?v=keyyvaT8EdA",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cut Throat Boogie",
+                                          "youtube_id":  "htV6yvIQonA",
+                                          "url":  "https://www.youtube.com/watch?v=htV6yvIQonA",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bloody Ripper",
+                                          "youtube_id":  "MssfJCzJcRY",
+                                          "url":  "https://www.youtube.com/watch?v=MssfJCzJcRY",
+                                          "duration_sec":  134
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Uh Oh, I Called Mum",
+                                          "youtube_id":  "3-zneLdSdiI",
+                                          "url":  "https://www.youtube.com/watch?v=3-zneLdSdiI",
+                                          "duration_sec":  158
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sea of Trees",
+                                          "youtube_id":  "IyfhnuuOWMs",
+                                          "url":  "https://www.youtube.com/watch?v=IyfhnuuOWMs",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Footy Footy",
+                                          "youtube_id":  "KuXz2108hXA",
+                                          "url":  "https://www.youtube.com/watch?v=KuXz2108hXA",
+                                          "duration_sec":  120
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Willoughby’s Beach",
+                       "album_id":  "OLAK5uy_lGIJloTm5zpe6cYhhLVV06Zxr-DHWvSt8",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Danger $$$",
+                                          "youtube_id":  "joAztWCKpKY",
+                                          "url":  "https://www.youtube.com/watch?v=joAztWCKpKY",
+                                          "duration_sec":  106
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "BLACK TOOTH - King Gizzard \u0026 The Lizard Wizard",
+                                          "youtube_id":  "zokGGBuKpyw",
+                                          "url":  "https://www.youtube.com/watch?v=zokGGBuKpyw",
+                                          "duration_sec":  151
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lunch Meat",
+                                          "youtube_id":  "KGLDrT52mNc",
+                                          "url":  "https://www.youtube.com/watch?v=KGLDrT52mNc",
+                                          "duration_sec":  101
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Crookedile",
+                                          "youtube_id":  "3ksCE_2HFgI",
+                                          "url":  "https://www.youtube.com/watch?v=3ksCE_2HFgI",
+                                          "duration_sec":  151
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Let It Bleed",
+                                          "youtube_id":  "DSa88T3Pjx4",
+                                          "url":  "https://www.youtube.com/watch?v=DSa88T3Pjx4",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dead Beat - King Gizzard \u0026 the Lizard Wizard (clip)",
+                                          "youtube_id":  "_zTrV9uEq7w",
+                                          "url":  "https://www.youtube.com/watch?v=_zTrV9uEq7w",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dustbin Fletcher",
+                                          "youtube_id":  "qS_EM9ccIRk",
+                                          "url":  "https://www.youtube.com/watch?v=qS_EM9ccIRk",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stoned Mullet",
+                                          "youtube_id":  "fdsXsDzT0Dc",
+                                          "url":  "https://www.youtube.com/watch?v=fdsXsDzT0Dc",
+                                          "duration_sec":  131
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Willoughby\u0027s Beach",
+                                          "youtube_id":  "f-_JFJwg2bQ",
+                                          "url":  "https://www.youtube.com/watch?v=f-_JFJwg2bQ",
+                                          "duration_sec":  174
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Live in San Francisco \u002716",
+                       "album_id":  "OLAK5uy_nnta4PmwC40SJM4pgFMLyW4GiI7JCZ7XI",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Robot Stop (Live in San Francisco \u002716)",
+                                          "youtube_id":  "j6vgO7K66OM",
+                                          "url":  "https://www.youtube.com/watch?v=j6vgO7K66OM",
+                                          "duration_sec":  262
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hot Water (Live in San Francisco \u002716)",
+                                          "youtube_id":  "ZdWuC4iSk64",
+                                          "url":  "https://www.youtube.com/watch?v=ZdWuC4iSk64",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Big Fig Wasp (Live in San Francisco \u002716)",
+                                          "youtube_id":  "1XZ40juLxrE",
+                                          "url":  "https://www.youtube.com/watch?v=1XZ40juLxrE",
+                                          "duration_sec":  312
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gamma Knife (Live in San Francisco \u002716)",
+                                          "youtube_id":  "sg57DSzhvNU",
+                                          "url":  "https://www.youtube.com/watch?v=sg57DSzhvNU",
+                                          "duration_sec":  242
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "People-Vultures (Live in San Francisco \u002716)",
+                                          "youtube_id":  "mUXxFH4A5W4",
+                                          "url":  "https://www.youtube.com/watch?v=mUXxFH4A5W4",
+                                          "duration_sec":  322
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Trapdoor (Live in San Francisco \u002716)",
+                                          "youtube_id":  "_ktRyKD8I8M",
+                                          "url":  "https://www.youtube.com/watch?v=_ktRyKD8I8M",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027m In Your Mind (Live in San Francisco \u002716)",
+                                          "youtube_id":  "cvtCoeY4j7c",
+                                          "url":  "https://www.youtube.com/watch?v=cvtCoeY4j7c",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027m Not In Your Mind (Live in San Francisco \u002716)",
+                                          "youtube_id":  "CkCSWzR0yiw",
+                                          "url":  "https://www.youtube.com/watch?v=CkCSWzR0yiw",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cellophane (Live in San Francisco \u002716)",
+                                          "youtube_id":  "SaNHPCJtedg",
+                                          "url":  "https://www.youtube.com/watch?v=SaNHPCJtedg",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027m In Your Mind Fuzz (Live in San Francisco \u002716)",
+                                          "youtube_id":  "LxHXgXjKF6o",
+                                          "url":  "https://www.youtube.com/watch?v=LxHXgXjKF6o",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The River (Live in San Francisco \u002716)",
+                                          "youtube_id":  "pMvPAwsMc2w",
+                                          "url":  "https://www.youtube.com/watch?v=pMvPAwsMc2w",
+                                          "duration_sec":  658
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Evil Death Roll (Live in San Francisco \u002716)",
+                                          "youtube_id":  "6ga7Dfu43g8",
+                                          "url":  "https://www.youtube.com/watch?v=6ga7Dfu43g8",
+                                          "duration_sec":  493
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Head On/Pill (Live in San Francisco \u002716)",
+                                          "youtube_id":  "rmYZdEnvePo",
+                                          "url":  "https://www.youtube.com/watch?v=rmYZdEnvePo",
+                                          "duration_sec":  1351
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Butterfly 3001",
+                       "album_id":  "OLAK5uy_n9Mu87TBqGNowR4hTuF2t9Gtvr0Qq-ynE",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Black Hot Soup (DJ Shadow “My Own Reality” Re-Write)",
+                                          "youtube_id":  "MJkbQLVeFPs",
+                                          "url":  "https://www.youtube.com/watch?v=MJkbQLVeFPs",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Shanghai The Scientist Dub",
+                                          "youtube_id":  "4BgABhbhCNI",
+                                          "url":  "https://www.youtube.com/watch?v=4BgABhbhCNI",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Shanghai (Deaton Chris Anthony Remix)",
+                                          "youtube_id":  "p42hqdBtcQ0",
+                                          "url":  "https://www.youtube.com/watch?v=p42hqdBtcQ0",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Dreams (Yu Su Instrumental Mix)",
+                                          "youtube_id":  "fYmadPfnr_Q",
+                                          "url":  "https://www.youtube.com/watch?v=fYmadPfnr_Q",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Blue Morpho (Donato Dozzy Remix)",
+                                          "youtube_id":  "IsuolfoI-oE",
+                                          "url":  "https://www.youtube.com/watch?v=IsuolfoI-oE",
+                                          "duration_sec":  298
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King GIzzard \u0026 The Lizard Wizard - Blue Morpho (VRIL Remix)",
+                                          "youtube_id":  "D7Rma438oLg",
+                                          "url":  "https://www.youtube.com/watch?v=D7Rma438oLg",
+                                          "duration_sec":  269
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard -  Blue Morpho (Ciel\u0027s Fluttering Dub)",
+                                          "youtube_id":  "571pMMtv5fE",
+                                          "url":  "https://www.youtube.com/watch?v=571pMMtv5fE",
+                                          "duration_sec":  350
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Blue Morpho (ZANDOLI II remix)",
+                                          "youtube_id":  "D7_00jnCgyM",
+                                          "url":  "https://www.youtube.com/watch?v=D7_00jnCgyM",
+                                          "duration_sec":  238
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Catching Smoke (DāM-FunK Instrumental Re-Freak)",
+                                          "youtube_id":  "J7Vp5EQTqO4",
+                                          "url":  "https://www.youtube.com/watch?v=J7Vp5EQTqO4",
+                                          "duration_sec":  398
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Ya Love (Flaming Lips’ Fascinating Haircut Re-Do)",
+                                          "youtube_id":  "UWKBYMPJXb4",
+                                          "url":  "https://www.youtube.com/watch?v=UWKBYMPJXb4",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard -  Ya Love (Geneva Jacuzzi Remix)",
+                                          "youtube_id":  "TYg-ALdd-E8",
+                                          "url":  "https://www.youtube.com/watch?v=TYg-ALdd-E8",
+                                          "duration_sec":  269
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Ya Love (Héctor Oaks playing w/ Fire Mix)",
+                                          "youtube_id":  "vuDOIZOzKlU",
+                                          "url":  "https://www.youtube.com/watch?v=vuDOIZOzKlU",
+                                          "duration_sec":  394
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "2.02 Killer Year (Bullant’s Fuck Mike Love Remix)",
+                                          "youtube_id":  "l6iSMYWhrYE",
+                                          "url":  "https://www.youtube.com/watch?v=l6iSMYWhrYE",
+                                          "duration_sec":  491
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Yours (Fred P Journey Mix)",
+                                          "youtube_id":  "aVUIuYU4UOE",
+                                          "url":  "https://www.youtube.com/watch?v=aVUIuYU4UOE",
+                                          "duration_sec":  715
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Butterfly 3000 (Terry Tracksuit Remix)",
+                                          "youtube_id":  "rScHRObftbc",
+                                          "url":  "https://www.youtube.com/watch?v=rScHRObftbc",
+                                          "duration_sec":  151
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard  - Neu Butterfly 3000  (Peaches Remix)",
+                                          "youtube_id":  "SQ7LS2zIuKQ",
+                                          "url":  "https://www.youtube.com/watch?v=SQ7LS2zIuKQ",
+                                          "duration_sec":  345
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Catching Smoke 4am Wack Rmx By Hieroglyphic Being",
+                                          "youtube_id":  "y7PBYoyr6EU",
+                                          "url":  "https://www.youtube.com/watch?v=y7PBYoyr6EU",
+                                          "duration_sec":  689
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Blue Morpho (Mall Grab Remix)",
+                                          "youtube_id":  "iADP-kpqjno",
+                                          "url":  "https://www.youtube.com/watch?v=iADP-kpqjno",
+                                          "duration_sec":  248
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Dreams (Peaking Lights Trancedellic Macrodosing Mix)",
+                                          "youtube_id":  "udFWDkCpNo4",
+                                          "url":  "https://www.youtube.com/watch?v=udFWDkCpNo4",
+                                          "duration_sec":  326
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Interior People (Confidence Man Remix)",
+                                          "youtube_id":  "dmOvh6_ZbkU",
+                                          "url":  "https://www.youtube.com/watch?v=dmOvh6_ZbkU",
+                                          "duration_sec":  355
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Catching Smoke (Kaitlyn Aurelia Smith Remix)",
+                                          "youtube_id":  "qS-qLyZ2-jQ",
+                                          "url":  "https://www.youtube.com/watch?v=qS-qLyZ2-jQ",
+                                          "duration_sec":  175
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Angel",
+                       "album_id":  "OLAK5uy_mH1DC8bIfpeS4N1ZCFaCGEcN6q0bSgaJI",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 the Lizard Wizard - Angel",
+                                          "youtube_id":  "C0ZnUBdl9Vc",
+                                          "url":  "https://www.youtube.com/watch?v=C0ZnUBdl9Vc",
+                                          "duration_sec":  421
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Rogue Wave",
+                       "album_id":  "OLAK5uy_knz51MKXIvHbU-GJ7bvC94g0I4rrbeUSo",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rogue Wave",
+                                          "youtube_id":  "PQtgQTH1JXw",
+                                          "url":  "https://www.youtube.com/watch?v=PQtgQTH1JXw",
+                                          "duration_sec":  336
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Kill For The Steel",
+                       "album_id":  "OLAK5uy_mYTxe_MYX59-vO2Rop7TW8bMpPXp1R8Fs",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 the Lizard Wizard - Kill For The Steel [Visualiser]",
+                                          "youtube_id":  "X7FVxZwBDSo",
+                                          "url":  "https://www.youtube.com/watch?v=X7FVxZwBDSo",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 the Lizard Wizard - Level 5 [Official Video]",
+                                          "youtube_id":  "mp-HWukUDSE",
+                                          "url":  "https://www.youtube.com/watch?v=mp-HWukUDSE",
+                                          "duration_sec":  377
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 the Lizard Wizard - Alien Metal [Visualiser]",
+                                          "youtube_id":  "rdQyYsl_rDs",
+                                          "url":  "https://www.youtube.com/watch?v=rdQyYsl_rDs",
+                                          "duration_sec":  309
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Alien Metal",
+                       "album_id":  "OLAK5uy_kLJ6hZ2adivCWRZQHMK4M0SpZaPg8-7k4",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 the Lizard Wizard - Alien Metal [Visualiser]",
+                                          "youtube_id":  "rdQyYsl_rDs",
+                                          "url":  "https://www.youtube.com/watch?v=rdQyYsl_rDs",
+                                          "duration_sec":  309
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 the Lizard Wizard - Level 5 [Official Video]",
+                                          "youtube_id":  "mp-HWukUDSE",
+                                          "url":  "https://www.youtube.com/watch?v=mp-HWukUDSE",
+                                          "duration_sec":  377
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Level 5",
+                       "album_id":  "OLAK5uy_nYCW18YOdYf48NZJRzKZNUiH0N5GNqqis",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 the Lizard Wizard - Level 5 [Official Video]",
+                                          "youtube_id":  "mp-HWukUDSE",
+                                          "url":  "https://www.youtube.com/watch?v=mp-HWukUDSE",
+                                          "duration_sec":  377
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Grow Wings and Fly",
+                       "album_id":  "OLAK5uy_lIasEHJDWcQOzpGOwYWrPnub6EZB-gtDI",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Grow Wings and Fly (Official Video)",
+                                          "youtube_id":  "TWUIsRsvJC8",
+                                          "url":  "https://www.youtube.com/watch?v=TWUIsRsvJC8",
+                                          "duration_sec":  309
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Deadstick (Official Video)",
+                                          "youtube_id":  "H7t2FL1SRaE",
+                                          "url":  "https://www.youtube.com/watch?v=H7t2FL1SRaE",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Phantom Island",
+                                          "youtube_id":  "UcR4jNFuy7g",
+                                          "url":  "https://www.youtube.com/watch?v=UcR4jNFuy7g",
+                                          "duration_sec":  315
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Deadstick",
+                       "album_id":  "OLAK5uy_kSQzUXfkPKsoydfo8xgk0oWJzqQ4Fs-YQ",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Deadstick (Official Video)",
+                                          "youtube_id":  "H7t2FL1SRaE",
+                                          "url":  "https://www.youtube.com/watch?v=H7t2FL1SRaE",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Phantom Island",
+                                          "youtube_id":  "ShzJQLNfzlM",
+                                          "url":  "https://www.youtube.com/watch?v=ShzJQLNfzlM",
+                                          "duration_sec":  315
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Phantom Island",
+                       "album_id":  "OLAK5uy_lLG2EraXlQBP-5qXyqZYPArLjxj2Cz570",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Phantom Island",
+                                          "youtube_id":  "1lR8VLt1Xlk",
+                                          "url":  "https://www.youtube.com/watch?v=1lR8VLt1Xlk",
+                                          "duration_sec":  317
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Field of Vision",
+                       "album_id":  "OLAK5uy_lCXxnp-u7YrmrSbsYOFZ_-ujJn9qieHYk",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Field of Vision",
+                                          "youtube_id":  "dGt-0qi8p4Q",
+                                          "url":  "https://www.youtube.com/watch?v=dGt-0qi8p4Q",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hog Calling Contest",
+                                          "youtube_id":  "1_yAQkqQYHU",
+                                          "url":  "https://www.youtube.com/watch?v=1_yAQkqQYHU",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Le Risque (Official Video)",
+                                          "youtube_id":  "Ik-gBAlEbQY",
+                                          "url":  "https://www.youtube.com/watch?v=Ik-gBAlEbQY",
+                                          "duration_sec":  215
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Hog Calling Contest",
+                       "album_id":  "OLAK5uy_lGJi4v4TmDl1I_csahusEhQcyeLHjCuS4",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hog Calling Contest",
+                                          "youtube_id":  "zaQgolYOVaw",
+                                          "url":  "https://www.youtube.com/watch?v=zaQgolYOVaw",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Le Risque (Official Video)",
+                                          "youtube_id":  "Ik-gBAlEbQY",
+                                          "url":  "https://www.youtube.com/watch?v=Ik-gBAlEbQY",
+                                          "duration_sec":  215
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Theia / The Silver Cord / Set",
+                       "album_id":  "OLAK5uy_nppkJxu4PrV7FQUabIkDXADcgBOzTrFeA",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Theia",
+                                          "youtube_id":  "SX434YUUOH0",
+                                          "url":  "https://www.youtube.com/watch?v=SX434YUUOH0",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Theia / The Silver Cord / Set",
+                                          "youtube_id":  "3jnsD-fEHdY",
+                                          "url":  "https://www.youtube.com/watch?v=3jnsD-fEHdY",
+                                          "duration_sec":  730
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Set",
+                                          "youtube_id":  "qqJpphxPOIs",
+                                          "url":  "https://www.youtube.com/watch?v=qqJpphxPOIs",
+                                          "duration_sec":  237
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Dragon",
+                       "album_id":  "OLAK5uy_kfQ24RE_HtOGXTP9d00zZ4ctTFq39i55A",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Dragon",
+                                          "youtube_id":  "IpUKO-WKaqo",
+                                          "url":  "https://www.youtube.com/watch?v=IpUKO-WKaqo",
+                                          "duration_sec":  592
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Gila Monster",
+                                          "youtube_id":  "YQX2CsMCB9M",
+                                          "url":  "https://www.youtube.com/watch?v=YQX2CsMCB9M",
+                                          "duration_sec":  289
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Gila Monster",
+                       "album_id":  "OLAK5uy_lX_MI5ia2FFWIxVbKbn2dvNm84CUk2u3U",
+                       "artist":  "King Gizzard And The Lizard Wizard",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Gizzard \u0026 The Lizard Wizard - Gila Monster",
+                                          "youtube_id":  "YQX2CsMCB9M",
+                                          "url":  "https://www.youtube.com/watch?v=YQX2CsMCB9M",
+                                          "duration_sec":  289
+                                      }
+                                  ]
+                   }
+               ]
+}

@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "John Mayer discography",
+    "artist":  "John Mayer",
     "albums":  [
                    {
                        "album_title":  "Tom and Jerry",
                        "album_id":  "OLAK5uy_nG2SBhxbqvDsMZax51aczuzL3bnVhaEOo",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -19,7 +19,7 @@
                    {
                        "album_title":  "Sob Rock",
                        "album_id":  "OLAK5uy_kRmUW2axb9fNk3avjzMEAaMhOMHwT6L7I",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -96,7 +96,7 @@
                    {
                        "album_title":  "The Search for Everything",
                        "album_id":  "OLAK5uy_n-8T74MKQteBno2ATFLNtDmyY41J-qsA0",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -187,7 +187,7 @@
                    {
                        "album_title":  "Paradise Valley",
                        "album_id":  "OLAK5uy_k_gm5kHwMHnvfitNt8BB43lM1UDnrBtXI",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -271,7 +271,7 @@
                    {
                        "album_title":  "Born and Raised",
                        "album_id":  "OLAK5uy_llKmVqEIsI1GrfWn-cmvTu7N4vfsK-RBo",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -362,7 +362,7 @@
                    {
                        "album_title":  "Battle Studies",
                        "album_id":  "OLAK5uy_n4yVinYNIV3tfQK5SC_PIlFgWRZPXzzmE",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -446,7 +446,7 @@
                    {
                        "album_title":  "Continuum",
                        "album_id":  "OLAK5uy_kaI0YyJ5d6qizFqDGEaT6j_rf48vnRoas",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -537,7 +537,7 @@
                    {
                        "album_title":  "As/Is: Philadelphia, PA/Hartford, CT - 8/14-8/15/04",
                        "album_id":  "OLAK5uy_kBXlDvXY9EkLQRw_ZuAG02QF0E5Bdc1y4",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -614,7 +614,7 @@
                    {
                        "album_title":  "Heavier Things",
                        "album_id":  "OLAK5uy_n7l7pXF-Eq9o9-YNWKdvpx6tGMDfnUDeM",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -691,7 +691,7 @@
                    {
                        "album_title":  "Room For Squares",
                        "album_id":  "OLAK5uy_mw6gr8JtGRz2JrzlXQbNfDRVJj3Boj2T4",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -789,7 +789,7 @@
                    {
                        "album_title":  "Where the Light Is: John Mayer Live In Los Angeles",
                        "album_id":  "OLAK5uy_nrp3e2MAzLKYsrXAaq9Q7We3LIh7f4jHg",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -950,7 +950,7 @@
                    {
                        "album_title":  "As/Is - Live",
                        "album_id":  "OLAK5uy_lXkPP5V_xjwWQaXvR3ARGvMMWaF7PS0qo",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1062,7 +1062,7 @@
                    {
                        "album_title":  "As/Is: Live In Cleveland/Cincinnati, OH - 8/03-8/04/04",
                        "album_id":  "OLAK5uy_k5AHmUzsHISU8GDELB7tLGg_AT_D_RrL8",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1139,7 +1139,7 @@
                    {
                        "album_title":  "As/Is: Houston, TX - 7/24/04",
                        "album_id":  "OLAK5uy_mafW-GeLM7wH8fBZbahdiDmNMpA0x_GtM",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1216,7 +1216,7 @@
                    {
                        "album_title":  "As/Is: Mountain View, CA - 7/16/04",
                        "album_id":  "OLAK5uy_nu1RQcFW-8roBg0crERLJWRtGkeO9MOYk",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1293,7 +1293,7 @@
                    {
                        "album_title":  "Any Given Thursday",
                        "album_id":  "OLAK5uy_maa4IBjq9pkWuZCJUtSUC09o5fBRWD-H8",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1405,7 +1405,7 @@
                    {
                        "album_title":  "The Search for Everything - Wave Two",
                        "album_id":  "OLAK5uy_mgVaeK0fDB0tT7aL2NzhIz8hvexQOkxJs",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1440,7 +1440,7 @@
                    {
                        "album_title":  "The Search for Everything - Wave One",
                        "album_id":  "OLAK5uy_ldJtLjfkMCjS5P4zegdM82u7Ds1d8UZ3I",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1475,7 +1475,7 @@
                    {
                        "album_title":  "The Village Sessions",
                        "album_id":  "OLAK5uy_nMsrjumJBjOjENI9MesI7TTDhrjg6nM0o",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1524,7 +1524,7 @@
                    {
                        "album_title":  "The Complete 2012 Performances Collection",
                        "album_id":  "OLAK5uy_nK6w3aT4kkNj8UkA3cmG4N0OJe4ZdhAQI",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1566,7 +1566,7 @@
                    {
                        "album_title":  "Phone, Keys, Wallet",
                        "album_id":  "OLAK5uy_kA9--ro0Cl2C16-bgGn8SzXqy847soBd8",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1580,7 +1580,7 @@
                    {
                        "album_title":  "Automatic Yes",
                        "album_id":  "OLAK5uy_ls1fwZjAVeH_8NtF7tMB_lOV1hn3bG8WA",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1608,7 +1608,7 @@
                    {
                        "album_title":  "Last Train Home (Ballad Version)",
                        "album_id":  "OLAK5uy_ndVGPxRkGDha9Zdfj0K1rjoWPv6LWCy3w",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1622,7 +1622,7 @@
                    {
                        "album_title":  "Last Train Home",
                        "album_id":  "OLAK5uy_mLdv8ZsOKc1i5nfWdSvvrFe45YkXz4464",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1636,7 +1636,7 @@
                    {
                        "album_title":  "New Light",
                        "album_id":  "OLAK5uy_mjqqGV1H-10fUdfH1BIf1CbFlRhQQUC1U",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1650,7 +1650,7 @@
                    {
                        "album_title":  "Love on the Weekend",
                        "album_id":  "OLAK5uy_m2jujNGSBtdh5CDqWirmB79rSgACODciE",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1664,7 +1664,7 @@
                    {
                        "album_title":  "XO",
                        "album_id":  "OLAK5uy_m3dfcZ9Q7dsKfkgPkTmyPggsXS2qdUkrw",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1678,7 +1678,7 @@
                    {
                        "album_title":  "Say",
                        "album_id":  "OLAK5uy_l-spKiJwLNMu14dSJO6xINf-SZJkosBOg",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1692,7 +1692,7 @@
                    {
                        "album_title":  "Daughters",
                        "album_id":  "OLAK5uy_libtQGR5LTaUqj4gsUSQFG0Otl31hRVvc",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1720,7 +1720,7 @@
                    {
                        "album_title":  "New Light (Zookëper Remix)",
                        "album_id":  "OLAK5uy_lPC_uYYW87rS3dNM5qO3z_vSfP6za4QSg",
-                       "artist":  null,
+                       "artist":  "John Mayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,

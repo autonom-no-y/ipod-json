@@ -1,0 +1,496 @@
+﻿{
+    "cartridge_title":  "Ms. Lauryn Hill discography",
+    "artist":  "Ms. Lauryn Hill",
+    "albums":  [
+                   {
+                       "album_title":  "Survival (Version)",
+                       "album_id":  "OLAK5uy_kG8bYRHrrb7hpPReTRmvSTLL0IFDdy4Ho",
+                       "artist":  "Ms. Lauryn Hill",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Survival (Version)",
+                                          "youtube_id":  "YZyhiIBMBeQ",
+                                          "url":  "https://www.youtube.com/watch?v=YZyhiIBMBeQ",
+                                          "duration_sec":  265
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Miseducation of Lauryn Hill",
+                       "album_id":  "OLAK5uy_lRo6wUst04Buqa-V-E55zmc2Dl_571ROs",
+                       "artist":  "Ms. Lauryn Hill",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Intro",
+                                          "youtube_id":  "c5v6s0vUbXY",
+                                          "url":  "https://www.youtube.com/watch?v=c5v6s0vUbXY",
+                                          "duration_sec":  48
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lost Ones",
+                                          "youtube_id":  "Yq_3A_8C7Ag",
+                                          "url":  "https://www.youtube.com/watch?v=Yq_3A_8C7Ag",
+                                          "duration_sec":  334
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lauryn Hill - Ex-Factor (Official HD Video)",
+                                          "youtube_id":  "cE-bnWqLqxE",
+                                          "url":  "https://www.youtube.com/watch?v=cE-bnWqLqxE",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "To Zion",
+                                          "youtube_id":  "SWz-RU3OtmA",
+                                          "url":  "https://www.youtube.com/watch?v=SWz-RU3OtmA",
+                                          "duration_sec":  370
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lauryn Hill - Doo Wop (That Thing) (Official HD Video)",
+                                          "youtube_id":  "T6QKqFPRZSA",
+                                          "url":  "https://www.youtube.com/watch?v=T6QKqFPRZSA",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Superstar",
+                                          "youtube_id":  "f_cUk41450w",
+                                          "url":  "https://www.youtube.com/watch?v=f_cUk41450w",
+                                          "duration_sec":  298
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Final Hour",
+                                          "youtube_id":  "uVYuWHqOyrw",
+                                          "url":  "https://www.youtube.com/watch?v=uVYuWHqOyrw",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "When It Hurts So Bad",
+                                          "youtube_id":  "Hmeu3jr5zUs",
+                                          "url":  "https://www.youtube.com/watch?v=Hmeu3jr5zUs",
+                                          "duration_sec":  343
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Used To Love Him",
+                                          "youtube_id":  "doszNz67lmc",
+                                          "url":  "https://www.youtube.com/watch?v=doszNz67lmc",
+                                          "duration_sec":  340
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Forgive Them Father",
+                                          "youtube_id":  "vpgiIJ_F2Sw",
+                                          "url":  "https://www.youtube.com/watch?v=vpgiIJ_F2Sw",
+                                          "duration_sec":  316
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Every Ghetto, Every City",
+                                          "youtube_id":  "73GkHBgQKDM",
+                                          "url":  "https://www.youtube.com/watch?v=73GkHBgQKDM",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Nothing Even Matters",
+                                          "youtube_id":  "zASJBw0R0gM",
+                                          "url":  "https://www.youtube.com/watch?v=zASJBw0R0gM",
+                                          "duration_sec":  351
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lauryn Hill - Everything Is Everything (Official HD Video)",
+                                          "youtube_id":  "i3_dOWYHS7I",
+                                          "url":  "https://www.youtube.com/watch?v=i3_dOWYHS7I",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Miseducation Of Lauryn Hill",
+                                          "youtube_id":  "x8QP8S9d4Vk",
+                                          "url":  "https://www.youtube.com/watch?v=x8QP8S9d4Vk",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lauryn Hill - Can\u0027t Take My Eyes Off Of You (I Love You Baby - Audio)",
+                                          "youtube_id":  "wVzvXW9bo5U",
+                                          "url":  "https://www.youtube.com/watch?v=wVzvXW9bo5U",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lauryn Hill - Tell Him (Official Audio)",
+                                          "youtube_id":  "fse2hyTvMy0",
+                                          "url":  "https://www.youtube.com/watch?v=fse2hyTvMy0",
+                                          "duration_sec":  283
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "MTV Unplugged No. 2.0",
+                       "album_id":  "OLAK5uy_lvQKbjJoSVF2Zce-rAzc5ziXdvejWaCSE",
+                       "artist":  "Ms. Lauryn Hill",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Intro (Live)",
+                                          "youtube_id":  "73PznUABFJE",
+                                          "url":  "https://www.youtube.com/watch?v=73PznUABFJE",
+                                          "duration_sec":  149
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mr. Intentional (Live)",
+                                          "youtube_id":  "4SrfZQMSTYw",
+                                          "url":  "https://www.youtube.com/watch?v=4SrfZQMSTYw",
+                                          "duration_sec":  419
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Adam Lives In Theory",
+                                          "youtube_id":  "yFT7GLN50WA",
+                                          "url":  "https://www.youtube.com/watch?v=yFT7GLN50WA",
+                                          "duration_sec":  447
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Interlude 1 (Live)",
+                                          "youtube_id":  "ja0-0TsSwXk",
+                                          "url":  "https://www.youtube.com/watch?v=ja0-0TsSwXk",
+                                          "duration_sec":  116
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oh Jerusalem (Live)",
+                                          "youtube_id":  "zIFRZKKjsGo",
+                                          "url":  "https://www.youtube.com/watch?v=zIFRZKKjsGo",
+                                          "duration_sec":  535
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Interlude 2 (Live)",
+                                          "youtube_id":  "X7W5LBKDoSg",
+                                          "url":  "https://www.youtube.com/watch?v=X7W5LBKDoSg",
+                                          "duration_sec":  82
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Freedom Time (Live)",
+                                          "youtube_id":  "bI5l8aoGNHQ",
+                                          "url":  "https://www.youtube.com/watch?v=bI5l8aoGNHQ",
+                                          "duration_sec":  300
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Interlude 3 (Live)",
+                                          "youtube_id":  "KWNpbmdbYWc",
+                                          "url":  "https://www.youtube.com/watch?v=KWNpbmdbYWc",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Find It Hard to Say (Rebel) (Live)",
+                                          "youtube_id":  "43niOeHfXKk",
+                                          "url":  "https://www.youtube.com/watch?v=43niOeHfXKk",
+                                          "duration_sec":  411
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Just Like Water (Live)",
+                                          "youtube_id":  "ReXpAlnaiO4",
+                                          "url":  "https://www.youtube.com/watch?v=ReXpAlnaiO4",
+                                          "duration_sec":  370
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Interlude 4 (Live)",
+                                          "youtube_id":  "EdiTozCxAUo",
+                                          "url":  "https://www.youtube.com/watch?v=EdiTozCxAUo",
+                                          "duration_sec":  101
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Just Want You Around (Live)",
+                                          "youtube_id":  "pNH5xrfB_sI",
+                                          "url":  "https://www.youtube.com/watch?v=pNH5xrfB_sI",
+                                          "duration_sec":  277
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Gotta Find Peace of Mind (Live)",
+                                          "youtube_id":  "b2IbsMCgz4A",
+                                          "url":  "https://www.youtube.com/watch?v=b2IbsMCgz4A",
+                                          "duration_sec":  559
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Interlude 5 (Live)",
+                                          "youtube_id":  "LAMa0PN58i0",
+                                          "url":  "https://www.youtube.com/watch?v=LAMa0PN58i0",
+                                          "duration_sec":  733
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mystery of Iniquity (Live)",
+                                          "youtube_id":  "vuD1gRtGqx4",
+                                          "url":  "https://www.youtube.com/watch?v=vuD1gRtGqx4",
+                                          "duration_sec":  311
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Interlude 6 (Live)",
+                                          "youtube_id":  "dMKvKi1vGb0",
+                                          "url":  "https://www.youtube.com/watch?v=dMKvKi1vGb0",
+                                          "duration_sec":  103
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Get Out (Live)",
+                                          "youtube_id":  "Ok0nxA50pLM",
+                                          "url":  "https://www.youtube.com/watch?v=Ok0nxA50pLM",
+                                          "duration_sec":  318
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Interlude 7 (Live)",
+                                          "youtube_id":  "5xoq9oreMwM",
+                                          "url":  "https://www.youtube.com/watch?v=5xoq9oreMwM",
+                                          "duration_sec":  21
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Remember (Live)",
+                                          "youtube_id":  "eyj7JhIdBlc",
+                                          "url":  "https://www.youtube.com/watch?v=eyj7JhIdBlc",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "So Much Things to Say (Live)",
+                                          "youtube_id":  "mYx0TejSWOA",
+                                          "url":  "https://www.youtube.com/watch?v=mYx0TejSWOA",
+                                          "duration_sec":  360
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Conquering Lion (Live)",
+                                          "youtube_id":  "IERaQdwLTiA",
+                                          "url":  "https://www.youtube.com/watch?v=IERaQdwLTiA",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Outro (Live)",
+                                          "youtube_id":  "g5ZCHckKaGw",
+                                          "url":  "https://www.youtube.com/watch?v=g5ZCHckKaGw",
+                                          "duration_sec":  177
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Everything Is Everything",
+                       "album_id":  "OLAK5uy_lVmD7kRg0AS9HqKQMPKwoD_ou6Eo3WL_w",
+                       "artist":  "Ms. Lauryn Hill",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lauryn Hill - Everything Is Everything (Official HD Video)",
+                                          "youtube_id":  "i3_dOWYHS7I",
+                                          "url":  "https://www.youtube.com/watch?v=i3_dOWYHS7I",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lauryn Hill - Everything Is Everything (Official HD Video)",
+                                          "youtube_id":  "i3_dOWYHS7I",
+                                          "url":  "https://www.youtube.com/watch?v=i3_dOWYHS7I",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Everything Is Everything (Instrumental)",
+                                          "youtube_id":  "yj-WoC7Afck",
+                                          "url":  "https://www.youtube.com/watch?v=yj-WoC7Afck",
+                                          "duration_sec":  296
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ex-Factor (A Simple Mix)",
+                                          "youtube_id":  "zv0_QRQEpuc",
+                                          "url":  "https://www.youtube.com/watch?v=zv0_QRQEpuc",
+                                          "duration_sec":  277
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ex-Factor (A Simple Breakdown)",
+                                          "youtube_id":  "haEX71QQz1k",
+                                          "url":  "https://www.youtube.com/watch?v=haEX71QQz1k",
+                                          "duration_sec":  250
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Ex-Factor",
+                       "album_id":  "OLAK5uy_m2ioljOD48ztSyB9Wpm8Fk-oyqLXhQsLc",
+                       "artist":  "Ms. Lauryn Hill",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lauryn Hill - Ex-Factor (Official HD Video)",
+                                          "youtube_id":  "cE-bnWqLqxE",
+                                          "url":  "https://www.youtube.com/watch?v=cE-bnWqLqxE",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ex-Factor (A Simple Breakdown)",
+                                          "youtube_id":  "T1vfNf6HHcM",
+                                          "url":  "https://www.youtube.com/watch?v=T1vfNf6HHcM",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lost Ones (Remix)",
+                                          "youtube_id":  "PEZt8NAW7Z4",
+                                          "url":  "https://www.youtube.com/watch?v=PEZt8NAW7Z4",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ex-Factor (A Simple Mix)",
+                                          "youtube_id":  "vWngoSICetU",
+                                          "url":  "https://www.youtube.com/watch?v=vWngoSICetU",
+                                          "duration_sec":  275
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Doo Wop",
+                       "album_id":  "OLAK5uy_nkkKVeJaw7FiJxILv_QYFKSYl94Gcs0D4",
+                       "artist":  "Ms. Lauryn Hill",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lauryn Hill - Doo Wop (That Thing) (Official HD Video)",
+                                          "youtube_id":  "T6QKqFPRZSA",
+                                          "url":  "https://www.youtube.com/watch?v=T6QKqFPRZSA",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lost Ones",
+                                          "youtube_id":  "4Dln2l8VpL4",
+                                          "url":  "https://www.youtube.com/watch?v=4Dln2l8VpL4",
+                                          "duration_sec":  335
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Doo Wop (That Thing) (Gordon\u0027s Dub)",
+                                          "youtube_id":  "PVsx-rblsl8",
+                                          "url":  "https://www.youtube.com/watch?v=PVsx-rblsl8",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Doo Wop (That Thing) (Instrumental)",
+                                          "youtube_id":  "sa7OVBsC5-Y",
+                                          "url":  "https://www.youtube.com/watch?v=sa7OVBsC5-Y",
+                                          "duration_sec":  242
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "I\u0027ve Got Life (Version)",
+                       "album_id":  "OLAK5uy_l6QQqjKddus2GwfGdDsbBbYHfacD2AgOw",
+                       "artist":  "Ms. Lauryn Hill",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027ve Got Life (Version)",
+                                          "youtube_id":  "rXQjrLLzhqM",
+                                          "url":  "https://www.youtube.com/watch?v=rXQjrLLzhqM",
+                                          "duration_sec":  449
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Black Is the Color of My True Love\u0027s Hair",
+                       "album_id":  "OLAK5uy_mC6EYtuEduEba-PW8wpWtcd7pSMC93vJo",
+                       "artist":  "Ms. Lauryn Hill",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Black Is the Color of My True Love\u0027s Hair",
+                                          "youtube_id":  "SEabi82oiYU",
+                                          "url":  "https://www.youtube.com/watch?v=SEabi82oiYU",
+                                          "duration_sec":  434
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Feeling Good",
+                       "album_id":  "OLAK5uy_n0TVOU88IjSSKlDag271yHspawrkfIXWo",
+                       "artist":  "Ms. Lauryn Hill",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Feeling Good",
+                                          "youtube_id":  "LVAabaf3RlA",
+                                          "url":  "https://www.youtube.com/watch?v=LVAabaf3RlA",
+                                          "duration_sec":  244
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Consumerism",
+                       "album_id":  "OLAK5uy_lVA_hqeaTo7W5Q8S-nmqnWlprNTl1ClHE",
+                       "artist":  "Ms. Lauryn Hill",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ms. Lauryn Hill - Consumerism (Pseudo Video)",
+                                          "youtube_id":  "mFPhKf_dg7g",
+                                          "url":  "https://www.youtube.com/watch?v=mFPhKf_dg7g",
+                                          "duration_sec":  292
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Neurotic Society (Compulsory Mix)",
+                       "album_id":  "OLAK5uy_lJLkaIxsnIq48Elpl3UEh7W_8QprNCdGc",
+                       "artist":  "Ms. Lauryn Hill",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Neurotic Society (Compulsory Mix)",
+                                          "youtube_id":  "4Q7b-xiNAKE",
+                                          "url":  "https://www.youtube.com/watch?v=4Q7b-xiNAKE",
+                                          "duration_sec":  260
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Guarding The Gates (From \"Queen \u0026 Slim: The Soundtrack\")",
+                       "album_id":  "OLAK5uy_mn2G19-UvuShAGQN6Y50IrhiHSOs4_-i0",
+                       "artist":  "Ms. Lauryn Hill",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Guarding The Gates (From \"Queen \u0026 Slim: The Soundtrack\")",
+                                          "youtube_id":  "yG_JfVAOifA",
+                                          "url":  "https://www.youtube.com/watch?v=yG_JfVAOifA",
+                                          "duration_sec":  361
+                                      }
+                                  ]
+                   }
+               ]
+}

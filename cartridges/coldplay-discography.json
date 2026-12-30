@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Coldplay discography",
+    "artist":  "Coldplay",
     "albums":  [
                    {
                        "album_title":  "Ma Meilleure Ennemie ft. Coldplay",
                        "album_id":  "OLAK5uy_nlLN3UPzX97__AeYWNqJz6Pl7jfQFSKN4",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -26,7 +26,7 @@
                    {
                        "album_title":  "Moon Music",
                        "album_id":  "OLAK5uy_ls-Jp267iVcWv1PI-C0Nlz-9r004aXwYQ",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -103,7 +103,7 @@
                    {
                        "album_title":  "Moon Music (Full Moon Edition)",
                        "album_id":  "OLAK5uy_n062HejcFDN6MQRHbGL0xjCjimRFAnyOA",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -250,7 +250,7 @@
                    {
                        "album_title":  "Music Of The Spheres",
                        "album_id":  "OLAK5uy_kPXSp9U1LO8uU9aFbxzIrSNYHded8K9gY",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -341,7 +341,7 @@
                    {
                        "album_title":  "Everyday Life",
                        "album_id":  "OLAK5uy_mbiRc-WQKXNRCfAeZBsoA-hILP3Oeu2WU",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -460,7 +460,7 @@
                    {
                        "album_title":  "A Head Full of Dreams",
                        "album_id":  "OLAK5uy_k9JzaucpnUEtwkI6e1N4eD7eYSVpM9MZA",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -544,7 +544,7 @@
                    {
                        "album_title":  "Ghost Stories",
                        "album_id":  "OLAK5uy_kHP2sIxRFPxziqO3zZyJSt12pH8HS-_a8",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -614,7 +614,7 @@
                    {
                        "album_title":  "Mylo Xyloto",
                        "album_id":  "OLAK5uy_kl4b_zD7LKAf3zQLwthKpWCcNDwkxhU3Y",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -719,7 +719,7 @@
                    {
                        "album_title":  "Prospekt\u0027s March",
                        "album_id":  "OLAK5uy_mD28lxLIYgBxUpMkOQ8u0x8tXE5WxPKI8",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -782,7 +782,7 @@
                    {
                        "album_title":  "Viva La Vida (Prospekt\u0027s March Edition)",
                        "album_id":  "OLAK5uy_ke4un7iS4T7KQ0A4upJXXlPwayKgNM6GE",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -915,7 +915,7 @@
                    {
                        "album_title":  "X\u0026Y",
                        "album_id":  "OLAK5uy_lRdzGKvuenqQAnspsk8LsswwAduYy4dr8",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1013,7 +1013,7 @@
                    {
                        "album_title":  "A Rush of Blood to the Head",
                        "album_id":  "OLAK5uy_k2FivlV4BFfc5fGkDXmmt_gTGAqhN00YE",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1097,7 +1097,7 @@
                    {
                        "album_title":  "Parachutes",
                        "album_id":  "OLAK5uy_m4lOn8HJoLfTETxg2d6QouxcQd3nM4Gf0",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1174,7 +1174,7 @@
                    {
                        "album_title":  "Ghost Stories Live 2014",
                        "album_id":  "OLAK5uy_mvvxLGJozObc6YEnc-bABGPDu2Kl30nKk",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1244,7 +1244,7 @@
                    {
                        "album_title":  "Live 2012",
                        "album_id":  "OLAK5uy_mDqAFVRwFICKXvw-Ics242nVoSEgpmo1g",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1356,7 +1356,7 @@
                    {
                        "album_title":  "Live 2003",
                        "album_id":  "OLAK5uy_lICBG0B6bvXdzjfQWr32eO24tL7afPTxM",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1447,7 +1447,7 @@
                    {
                        "album_title":  "Live in Buenos Aires",
                        "album_id":  "OLAK5uy_kshYs93QpCrW3Jd2kPoQVMWFi3BjZSXwY",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1622,7 +1622,7 @@
                    {
                        "album_title":  "LeftRightLeftRightLeft (Live)",
                        "album_id":  "OLAK5uy_kfOolEHtGx2rvWmrLvenqn4sT6CS3MFYg",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1692,7 +1692,7 @@
                    {
                        "album_title":  "Kaleidoscope EP",
                        "album_id":  "OLAK5uy_kpaFO4sQQtDC3mJhwm39xQ3TgOpOR97i0",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1734,7 +1734,7 @@
                    {
                        "album_title":  "Something Just Like This (Remixes)",
                        "album_id":  "OLAK5uy_l_D9-bUfWiH36Bsn4TvxAvu7bGX2JtHlE",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1783,7 +1783,7 @@
                    {
                        "album_title":  "ALL MY LOVE (PNAU x Coldplay)",
                        "album_id":  "OLAK5uy_n4_WyAgg5B_RqOX6I6QWgV0LvvI0vHLLA",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1797,7 +1797,7 @@
                    {
                        "album_title":  "ALL MY LOVE",
                        "album_id":  "OLAK5uy_n3P_qDUs1z7NO6ykPk5ryl7J8HHT0bHQo",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1811,7 +1811,7 @@
                    {
                        "album_title":  "feelslikeimfallinginlove (Zerb x Coldplay)",
                        "album_id":  "OLAK5uy_mRAyLe25IRusjf_TerGD3HPpkbHnOeJ8k",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1825,7 +1825,7 @@
                    {
                        "album_title":  "feelslikeimfallinginlove (Single Version)",
                        "album_id":  "OLAK5uy_mwrFlhi32KAkCZtGkRQ3pJna3P7E9qiGM",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1839,7 +1839,7 @@
                    {
                        "album_title":  "Biutyful",
                        "album_id":  "OLAK5uy_k_pMgQmTGRE23YJDuHgvg2CWBxMr3e6tA",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1853,7 +1853,7 @@
                    {
                        "album_title":  "Let Somebody Go (Piano Version)",
                        "album_id":  "OLAK5uy_lUfp64KvPsCJXwIxn38RqBZsiiZuqj-To",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1867,7 +1867,7 @@
                    {
                        "album_title":  "Let Somebody Go",
                        "album_id":  "OLAK5uy_mgWe4LB37Ax6HEiv1YG7HmQn5J4CwMKMs",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1881,7 +1881,7 @@
                    {
                        "album_title":  "My Universe",
                        "album_id":  "OLAK5uy_nMrQ9w1qwCaS414MB-JgGrlbLyLKWYra0",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1909,7 +1909,7 @@
                    {
                        "album_title":  "My Universe",
                        "album_id":  "OLAK5uy_n62hg9dyiGtH3WkECmS0kz-Wi00APvw9I",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1930,7 +1930,7 @@
                    {
                        "album_title":  "Coloratura",
                        "album_id":  "OLAK5uy_l8-XoKiKTjOywIV_Z5OkyCZLEzWfSyF6A",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1944,7 +1944,7 @@
                    {
                        "album_title":  "Higher Power (Acoustic Version)",
                        "album_id":  "OLAK5uy_np0rt3vZrDizyZBrsnrFFxWt3NDtEtrc4",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1958,7 +1958,7 @@
                    {
                        "album_title":  "Higher Power",
                        "album_id":  "OLAK5uy_lXkcIj5MBMYrrcB_Cz90OrRtHgrALMbPY",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1972,7 +1972,7 @@
                    {
                        "album_title":  "Flags",
                        "album_id":  "OLAK5uy_lfBrcoYGKuKHcjLuuo9mJgKIDsC86HNXA",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1986,7 +1986,7 @@
                    {
                        "album_title":  "Champion Of The World",
                        "album_id":  "OLAK5uy_kRqDEOOc5QHGel8UAhV6wxG6ejqu7EGsE",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2000,7 +2000,7 @@
                    {
                        "album_title":  "Daddy",
                        "album_id":  "OLAK5uy_nNEdAFq4J-Urv5Y6i0-yLy56sTIuRzFXQ",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2014,7 +2014,7 @@
                    {
                        "album_title":  "Everyday Life",
                        "album_id":  "OLAK5uy_nJLctFtfQdecvFLCpbzBYOrQqxjB5tbBM",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2028,7 +2028,7 @@
                    {
                        "album_title":  "Orphans / Arabesque",
                        "album_id":  "OLAK5uy_k3MAZjR8800Cx8_4pZo8fULSxzFHGvi3Q",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2049,7 +2049,7 @@
                    {
                        "album_title":  "E-Lo",
                        "album_id":  "OLAK5uy_nfF8MHTq9wsIlU8dx5hVDSq862OGRvm64",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2063,7 +2063,7 @@
                    {
                        "album_title":  "A L I E N S",
                        "album_id":  "OLAK5uy_mDgogTJ6eJQRzSQlVarXOp4IkZ34qKasU",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2077,7 +2077,7 @@
                    {
                        "album_title":  "All I Can Think About Is You",
                        "album_id":  "OLAK5uy_kwZTWlEJ4peevPn25K7l-Xizxtt0UXGgw",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2091,7 +2091,7 @@
                    {
                        "album_title":  "Hypnotised",
                        "album_id":  "OLAK5uy_nDfrvXb1Etx7pg5fDhPBfQIhQi1zoqh_U",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2105,7 +2105,7 @@
                    {
                        "album_title":  "Something Just Like This",
                        "album_id":  "OLAK5uy_m4uQCCuYP056fEpPb3hCg2gRszf570VHM",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2119,7 +2119,7 @@
                    {
                        "album_title":  "Everglow",
                        "album_id":  "OLAK5uy_msCEjvs7XuI5gn6ncMLK9w0UIwEDZXZ4A",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2140,7 +2140,7 @@
                    {
                        "album_title":  "Up\u0026Up",
                        "album_id":  "OLAK5uy_lL75aTeHaUN_IAJ44tGH8wHhoShHcC4hI",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2154,7 +2154,7 @@
                    {
                        "album_title":  "True Love",
                        "album_id":  "OLAK5uy_kcS_HGpOfvLP0o6BpB018cJizhLoYUiZc",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2168,7 +2168,7 @@
                    {
                        "album_title":  "A Sky Full of Stars",
                        "album_id":  "OLAK5uy_lqL3zV1Kqnm71C-RF5LJVwJXYkEY9Hr3Y",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2182,7 +2182,7 @@
                    {
                        "album_title":  "Midnight",
                        "album_id":  "OLAK5uy_lED_x3pGJ-pydSqMRd1EA3xnU-n60ldy8",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2196,7 +2196,7 @@
                    {
                        "album_title":  "Magic",
                        "album_id":  "OLAK5uy_moJ8WA2CdDpQbaK8SCgL93P28ec6aZQO8",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2210,7 +2210,7 @@
                    {
                        "album_title":  "Princess of China [Radio Edit]",
                        "album_id":  "OLAK5uy_mu7i9XDeXZ8J7AZKedgHnlYVYFwL8-63c",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2224,7 +2224,7 @@
                    {
                        "album_title":  "Charlie Brown",
                        "album_id":  "OLAK5uy_nSlr7BZgsprZc8zlqLwxteSoQ-oVe2kD0",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2238,7 +2238,7 @@
                    {
                        "album_title":  "Hurts Like Heaven",
                        "album_id":  "OLAK5uy_mDx8ZLiyYVBpnXaf_dwfc8m9YI5WpGHd0",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2252,7 +2252,7 @@
                    {
                        "album_title":  "Every Teardrop Is a Waterfall",
                        "album_id":  "OLAK5uy_lH1fwgVStzkBPBTfhX_K4b8KgiIR2vJOc",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2266,7 +2266,7 @@
                    {
                        "album_title":  "Christmas Lights",
                        "album_id":  "OLAK5uy_nyii9-Y8Bt5jrZMTXqlft__MdXgTJP8-A",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2280,7 +2280,7 @@
                    {
                        "album_title":  "Strawberry Swing",
                        "album_id":  "OLAK5uy_kCqH6H-QxS0mZWxORT5FID8IbZscB3OpI",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2294,7 +2294,7 @@
                    {
                        "album_title":  "Life in Technicolor ii",
                        "album_id":  "OLAK5uy_l8xb7H58iQ0kXSfdG_7i1E_tjYa1zEnSo",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2322,7 +2322,7 @@
                    {
                        "album_title":  "Lost!",
                        "album_id":  "OLAK5uy_mfhIxXJ83xFZhtNOv27HLKOQv5Ry0bOnQ",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2357,7 +2357,7 @@
                    {
                        "album_title":  "A Spell a Rebel Yell",
                        "album_id":  "OLAK5uy_mDrMccIhQBJiPccbXWEezZyWm2NoSqOLo",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2371,7 +2371,7 @@
                    {
                        "album_title":  "Viva La Vida",
                        "album_id":  "OLAK5uy_nlQZdBoe4OZXrucZoVwJPk1ehPY3E-3bc",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2392,7 +2392,7 @@
                    {
                        "album_title":  "Violet Hill",
                        "album_id":  "OLAK5uy_kSn1cauIkzu1dNGAN7znJqRiD5e2KacOA",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2406,7 +2406,7 @@
                    {
                        "album_title":  "The Hardest Part",
                        "album_id":  "OLAK5uy_k69nyINmKisxj4Z-UA9y7WHkbh5MPUpIM",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2427,7 +2427,7 @@
                    {
                        "album_title":  "Talk",
                        "album_id":  "OLAK5uy_lohUMl5U8NJYBaz2s2cDCY7UoC8iWOmpI",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2455,7 +2455,7 @@
                    {
                        "album_title":  "Fix You",
                        "album_id":  "OLAK5uy_mXxJ4_9SZYKW_oItoUdeWcTVtSULzWK5I",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2490,7 +2490,7 @@
                    {
                        "album_title":  "Murder",
                        "album_id":  "OLAK5uy_kGFVMqIlzxfpMpmTjZrp4oAqKPSEHirgs",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2504,7 +2504,7 @@
                    {
                        "album_title":  "Brothers \u0026 Sisters",
                        "album_id":  "OLAK5uy_npVx4t8IL43LK60B11l0Hn8G0jufO_aMw",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2532,7 +2532,7 @@
                    {
                        "album_title":  "2000 Miles",
                        "album_id":  "OLAK5uy_mVjErpcKWMmdL288qBBWusmRrWyGf2x-o",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2546,7 +2546,7 @@
                    {
                        "album_title":  "Clocks (Royksopp Trembling Heart Mix)",
                        "album_id":  "OLAK5uy_kEZDfBx7SKM6z6reA0vEqbNrIlCHCyKJg",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2560,7 +2560,7 @@
                    {
                        "album_title":  "God Put a Smile upon Your Face",
                        "album_id":  "OLAK5uy_l0lv0dinpKONL8hxtGTmm8NKqk0fGjiME",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2581,7 +2581,7 @@
                    {
                        "album_title":  "Clocks",
                        "album_id":  "OLAK5uy_mP-jkOMHKaRL9MsDbo7EoyXc62ou6uk1A",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2602,7 +2602,7 @@
                    {
                        "album_title":  "The Scientist",
                        "album_id":  "OLAK5uy_lnSKWb2afTA7LMZ71uVxMh0BJewnH1uUI",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2630,7 +2630,7 @@
                    {
                        "album_title":  "In My Place",
                        "album_id":  "OLAK5uy_mIJ28eLayH6mDmRP36coSYPB5MH05A2CE",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2658,7 +2658,7 @@
                    {
                        "album_title":  "Have Yourself a Merry Little Christmas (Jo Whiley, BBC Radio 1 Session)",
                        "album_id":  "OLAK5uy_ny2Q_njk7C-O6Pjf_7hEmi5uXM6tT3DKg",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2672,7 +2672,7 @@
                    {
                        "album_title":  "Don\u0027t Panic",
                        "album_id":  "OLAK5uy_lq-mWW77EY6GHcj83w5v-SnPsi9WTHPV8",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2693,7 +2693,7 @@
                    {
                        "album_title":  "Trouble",
                        "album_id":  "OLAK5uy_kITIjKC6ID2peBp8UCHsJi56Ree9Oma4M",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2721,7 +2721,7 @@
                    {
                        "album_title":  "Yellow",
                        "album_id":  "OLAK5uy_mW480uOtvraJ-0Y_cF8nM1OLjS5lIyw74",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2749,7 +2749,7 @@
                    {
                        "album_title":  "Shiver",
                        "album_id":  "OLAK5uy_lvxWLPz3UDvXDigBlx9-HqzY0fxi0LT9o",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2777,7 +2777,7 @@
                    {
                        "album_title":  "The Blue Room",
                        "album_id":  "OLAK5uy_lNB2nNT5u3gso6TVpYm0QqzgQWa6tWGOw",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2819,7 +2819,7 @@
                    {
                        "album_title":  "Champion Of The World (Live at NPR\u0027s Tiny Desk)",
                        "album_id":  "OLAK5uy_ndGiBnqAhilBaruc0AuV0p1aFrt7fhnWE",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2833,7 +2833,7 @@
                    {
                        "album_title":  "A Head Full of Dreams (Live in Buenos Aires)",
                        "album_id":  "OLAK5uy_kqyunGM96GgJB3Jj9vBeuHOGmAxDxOdyw",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2847,7 +2847,7 @@
                    {
                        "album_title":  "Fix You (Live in Buenos Aires)",
                        "album_id":  "OLAK5uy_nEiuJmXcQ_EhqOUUKjF8E8DEF-QUQmbF8",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2861,7 +2861,7 @@
                    {
                        "album_title":  "Viva La Vida (Live in Buenos Aires)",
                        "album_id":  "OLAK5uy_k1ndZsUYbFhL9Ck1ZENlMfpiaN4Md_TcM",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2875,7 +2875,7 @@
                    {
                        "album_title":  "Ink (Live at Le Casino De Paris, Paris)",
                        "album_id":  "OLAK5uy_kdMHnVnI5rGe23bmA_MLNzmd_yGHOnklQ",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2889,7 +2889,7 @@
                    {
                        "album_title":  "Speed of Sound",
                        "album_id":  "OLAK5uy_mLrlLXgWh3IShWT6uzhIhnDsmMHCLiHuE",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2903,7 +2903,7 @@
                    {
                        "album_title":  "Let Somebody Go (Ofenbach Remix)",
                        "album_id":  "OLAK5uy_mXFvyLIBLGMSyoEdLQ5wGPEARNga_bdk4",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2917,7 +2917,7 @@
                    {
                        "album_title":  "Let Somebody Go (Kygo Remix)",
                        "album_id":  "OLAK5uy_nNqSh7DLMeXLhk4pQ01edBg-_wLRyARgI",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2931,7 +2931,7 @@
                    {
                        "album_title":  "My Universe (David Guetta Remix)",
                        "album_id":  "OLAK5uy_lCnf0fcYyDEm_Q5f8GCDnINLSsLGEQFHI",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2945,7 +2945,7 @@
                    {
                        "album_title":  "My Universe (SUGA\u0027s Remix)",
                        "album_id":  "OLAK5uy_mAZsI2F_9zy9GVT_rjlwYYK4mL-1lKKGo",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2959,7 +2959,7 @@
                    {
                        "album_title":  "My Universe (Galantis Remix)",
                        "album_id":  "OLAK5uy_nvbTVz3DR2dMXZTSDF5fyMQYbFVnI97G4",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2973,7 +2973,7 @@
                    {
                        "album_title":  "Higher Power (Alyx Ander Remix)",
                        "album_id":  "OLAK5uy_lFnjJwUaN6WXV3CZmw_rqhdBXxpH2sZI0",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2994,7 +2994,7 @@
                    {
                        "album_title":  "Higher Power (Tiësto Remix)",
                        "album_id":  "OLAK5uy_n9uaRFM-tZrBPb_BRH78WiZLLHCTCCSR0",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3008,7 +3008,7 @@
                    {
                        "album_title":  "Higher Power (ZHU Remix)",
                        "album_id":  "OLAK5uy_kvDdCeuqz2zU7KEQrR9EaRJOsDtVoqrjI",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3022,7 +3022,7 @@
                    {
                        "album_title":  "Orphans (Muzi Remix)",
                        "album_id":  "OLAK5uy_lABIIF36GPKgZ3yV_E0juqf2FflJD1kbo",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3036,7 +3036,7 @@
                    {
                        "album_title":  "A L I E N S (Markus Dravs Remix)",
                        "album_id":  "OLAK5uy_mmeGanpIr5gnu3KxP50f_yBkCnnFvPM_M",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3050,7 +3050,7 @@
                    {
                        "album_title":  "Something Just Like This (Tokyo Remix)",
                        "album_id":  "OLAK5uy_mb4TB2isVzNuuz5fBZddg2mA4nha540nA",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3064,7 +3064,7 @@
                    {
                        "album_title":  "Fix you (Remix)",
                        "album_id":  "OLAK5uy_lP67Jb765VX9681RiDgIxpCRu2j8sGkM0",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3078,7 +3078,7 @@
                    {
                        "album_title":  "Up\u0026Up (Freedo Remix)",
                        "album_id":  "OLAK5uy_lu_pHlpegvbna4NPQ3VTSuw-yDR509EUM",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3092,7 +3092,7 @@
                    {
                        "album_title":  "Adventure of a Lifetime (Yotto Remix)",
                        "album_id":  "OLAK5uy_kSTyO9CwSmfYOQzYfwS_cF0LrPkproRcI",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3106,7 +3106,7 @@
                    {
                        "album_title":  "Hymn for the Weekend (Seeb Remix)",
                        "album_id":  "OLAK5uy_lMmipg9wi7t7fg4RxVllFwMA-49vRiLRE",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3120,7 +3120,7 @@
                    {
                        "album_title":  "Adventure of a Lifetime (Matoma Remix)",
                        "album_id":  "OLAK5uy_lNzuTmg9B7FOhu2ImxsneJNsv63zOwvSY",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3134,7 +3134,7 @@
                    {
                        "album_title":  "A Sky Full of Stars (Hardwell Remix)",
                        "album_id":  "OLAK5uy_nH6WPKwnQ8PrSoKF89MdAG7U2EcH00FiI",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3148,7 +3148,7 @@
                    {
                        "album_title":  "True Love (Davide Rossi Remix)",
                        "album_id":  "OLAK5uy_mku8kybFwMFThmNdQxFB37mjSngf3GcEo",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3162,7 +3162,7 @@
                    {
                        "album_title":  "A Sky Full of Stars (Robin Schulz Remix)",
                        "album_id":  "OLAK5uy_mohLCnAzGQ2mLyX-DG01PF3BLZm9H_Utc",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3176,7 +3176,7 @@
                    {
                        "album_title":  "Midnight (Kygo Remix)",
                        "album_id":  "OLAK5uy_kFbz56ReFTEHgUd6pdgeplt3jnbepgVIM",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3190,7 +3190,7 @@
                    {
                        "album_title":  "Midnight (Remixes)",
                        "album_id":  "OLAK5uy_lXfIzeXgcnLS4khaAWZso5ttD_rP5AHfc",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3225,7 +3225,7 @@
                    {
                        "album_title":  "Princess of China (Andre Sobota Remix)",
                        "album_id":  "OLAK5uy_nK7qXUAWqWXXMXMcnizLqDpOlcuELGaH0",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3239,7 +3239,7 @@
                    {
                        "album_title":  "Charlie Brown (Dave Audé Remix)",
                        "album_id":  "OLAK5uy_ma4wkpivzxGTjjlTStTzTyuUfV54NUYqw",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3253,7 +3253,7 @@
                    {
                        "album_title":  "Paradise",
                        "album_id":  "OLAK5uy_lCuKVvcOXnM_R2n6NlCCCGx5dIAWhVbnc",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3267,7 +3267,7 @@
                    {
                        "album_title":  "Talk",
                        "album_id":  "OLAK5uy_lR34umMB3TwPHO68AQFWW9HtN5kb5mg50",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3295,7 +3295,7 @@
                    {
                        "album_title":  "Atlas (From “The Hunger Games: Catching Fire” Soundtrack)",
                        "album_id":  "OLAK5uy_n5XrHrwiFUZbuLAH3J1hLuJlS8l5a17-s",
-                       "artist":  null,
+                       "artist":  "Coldplay",
                        "tracks":  [
                                       {
                                           "track_number":  null,

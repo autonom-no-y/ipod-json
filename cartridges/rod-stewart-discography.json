@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Rod Stewart discography",
+    "artist":  "Rod Stewart",
     "albums":  [
                    {
                        "album_title":  "Swing Fever",
                        "album_id":  "OLAK5uy_nUhxpc_2_zj1MfQskeHMM5SL_wpMRGWOM",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -103,7 +103,7 @@
                    {
                        "album_title":  "The Tears Of Hercules",
                        "album_id":  "OLAK5uy_myKzCNHvGlJtxFuv-G2tF1BN1wyOSTkxs",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -194,7 +194,7 @@
                    {
                        "album_title":  "You\u0027re In My Heart: Rod Stewart (with The Royal Philharmonic Orchestra)",
                        "album_id":  "OLAK5uy_lXpwO5L15mZMWJZqJKuZpkrbOy9oEI0-M",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -355,7 +355,7 @@
                    {
                        "album_title":  "Blood Red Roses",
                        "album_id":  "OLAK5uy_lLhZuSNCSzPyzEuThRkEOVnB4bvOKQF64",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -453,7 +453,7 @@
                    {
                        "album_title":  "Another Country",
                        "album_id":  "OLAK5uy_klKt8qdu5A8ML0bRijvqYnoKZdLmnLg4E",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -544,7 +544,7 @@
                    {
                        "album_title":  "Time",
                        "album_id":  "OLAK5uy_lzx4zPF27AIPeZ6o4VvzFJnShhO9bfzYs",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -635,7 +635,7 @@
                    {
                        "album_title":  "Merry Christmas, Baby",
                        "album_id":  "OLAK5uy_mEm9Q_B3MAzRTmGcB4TacGVsU7h8cBPgk",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -733,7 +733,7 @@
                    {
                        "album_title":  "Fly Me To The Moon...The Great American Songbook Volume V",
                        "album_id":  "OLAK5uy_nsDBBZphDCxwtuaqD06S_btSPqrwBGl-g",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -824,7 +824,7 @@
                    {
                        "album_title":  "Soulbook",
                        "album_id":  "OLAK5uy_mnpYCgEyKfZ4X4ZjTXTwBY_tTfPmvf5RM",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -922,7 +922,7 @@
                    {
                        "album_title":  "Rod Stewart / Every Beat of My Heart (Expanded Edition)",
                        "album_id":  "OLAK5uy_kdj2ZgGjfV2s-pxzelebswT3iv6Hl_U1s",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1041,7 +1041,7 @@
                    {
                        "album_title":  "Tonight I\u0027m Yours",
                        "album_id":  "OLAK5uy_kTXm5pcglbgROCc7fE3JTihdHl5lfFT9Q",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1118,7 +1118,7 @@
                    {
                        "album_title":  "Still The Same... Great Rock Classics Of Our Time",
                        "album_id":  "OLAK5uy_mI7CmsAh_EdpYOYHnOaZxRpEFFLJWQRv4",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1216,7 +1216,7 @@
                    {
                        "album_title":  "Thanks For The Memory... The Great American Songbook Vol. IV",
                        "album_id":  "OLAK5uy_nC8BJCZ7JvtQBSs9JixrKC7WZDxiuoa5k",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1314,7 +1314,7 @@
                    {
                        "album_title":  "Stardust...The Great American Songbook III",
                        "album_id":  "OLAK5uy_lwYIRUbMnNSkRVi0ShhQjJqZRYz5AvxR0",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1419,7 +1419,7 @@
                    {
                        "album_title":  "As Time Goes By...The Great American Songbook: Volume II",
                        "album_id":  "OLAK5uy_k7LQr_LH8DIGJeb8kfusBTEp7aUpk-bv8",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1524,7 +1524,7 @@
                    {
                        "album_title":  "It Had To be You... The Great American Songbook",
                        "album_id":  "OLAK5uy_mnVE4GcB2-hngzW7cPrtpXe3Qr__AZsu0",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1629,7 +1629,7 @@
                    {
                        "album_title":  "Human (Expanded Edition)",
                        "album_id":  "OLAK5uy_lGUPjtGCv_r5TSyl6-Sh9WXiday7lXupc",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1748,7 +1748,7 @@
                    {
                        "album_title":  "When We Were the New Boys",
                        "album_id":  "OLAK5uy_nlKNh0P1pMoW4NrvvPxaHnl8WekzSqk0w",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1825,7 +1825,7 @@
                    {
                        "album_title":  "A Spanner in the Works",
                        "album_id":  "OLAK5uy_nUU1Ik0qdNIvQZ4CFcaHxggcvfbHipEdY",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1916,7 +1916,7 @@
                    {
                        "album_title":  "Vagabond Heart",
                        "album_id":  "OLAK5uy_lcFfui2DFVLAx5ENs4h6jsFAcNVcpKMJk",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2007,7 +2007,7 @@
                    {
                        "album_title":  "Out of Order",
                        "album_id":  "OLAK5uy_mNuhqPiS8pqQgHa52K-289KyO-TYECZdA",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2091,7 +2091,7 @@
                    {
                        "album_title":  "Every Beat of My Heart",
                        "album_id":  "OLAK5uy_nOu_nln4AHtCR9vYUteQiaTMowdscEJl4",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2168,7 +2168,7 @@
                    {
                        "album_title":  "Camouflage",
                        "album_id":  "OLAK5uy_kiihkJUf5EDdL1pCGy6GO08Dd6vD3R2M0",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2231,7 +2231,7 @@
                    {
                        "album_title":  "Body Wishes",
                        "album_id":  "OLAK5uy_k0VfEb77jEpjamjoXr7sX-FOt2HTxDX5Q",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2308,7 +2308,7 @@
                    {
                        "album_title":  "Foolish Behaviour",
                        "album_id":  "OLAK5uy_mpvrj_gK_v3xTScP8bAm147iBhL9nBX3k",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2385,7 +2385,7 @@
                    {
                        "album_title":  "Blondes Have More Fun",
                        "album_id":  "OLAK5uy_nggpZRcwW0NX8WQYa2VQ3QMjACkzS2nsU",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2462,7 +2462,7 @@
                    {
                        "album_title":  "Foot Loose \u0026 Fancy Free",
                        "album_id":  "OLAK5uy_kHny90nR0rPso3uO6RrR5KlJkeXqv9HFM",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2525,7 +2525,7 @@
                    {
                        "album_title":  "A Night on the Town",
                        "album_id":  "OLAK5uy_mjkpksehKMBi1CmgMDdwzQvwj6bMBrFuY",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2595,7 +2595,7 @@
                    {
                        "album_title":  "Atlantic Crossing",
                        "album_id":  "OLAK5uy_nl2ByzIPb8T6GGRKe8lh_EjDMh-lT3kps",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2672,7 +2672,7 @@
                    {
                        "album_title":  "Smiler",
                        "album_id":  "OLAK5uy_k3AdbizZZiQNsySqRP2Y6rONO7D6ApfqE",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2763,7 +2763,7 @@
                    {
                        "album_title":  "Never A Dull Moment",
                        "album_id":  "OLAK5uy_kcchqjVt4TEnVHvKrvlNja08a2QgyVHcM",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2833,7 +2833,7 @@
                    {
                        "album_title":  "Every Picture Tells A Story",
                        "album_id":  "OLAK5uy_kBUQKzz4zGkK3O4UG3OiBlqmDjpN6AAjA",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2896,7 +2896,7 @@
                    {
                        "album_title":  "Gasoline Alley",
                        "album_id":  "OLAK5uy_nVCFLO9ckSIXY1MFgU0DIoXLzjPj11W8o",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2966,7 +2966,7 @@
                    {
                        "album_title":  "Live 1976 - 1998: Tonight\u0027s the Night",
                        "album_id":  "OLAK5uy_mk8ZmaB1T1T3OShcYHaeSHsl88MHWkvM0",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3379,7 +3379,7 @@
                    {
                        "album_title":  "Unplugged....And Seated",
                        "album_id":  "OLAK5uy_mDupdJCdAME-FquxTaFKPky_dAjlo_qsY",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3505,7 +3505,7 @@
                    {
                        "album_title":  "Absolutely Live",
                        "album_id":  "OLAK5uy_kLycpVmBMSN5_4iHkJwSl4mTHT_ST92qQ",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3645,7 +3645,7 @@
                    {
                        "album_title":  "Greatest Hits, Vol. 2",
                        "album_id":  "OLAK5uy_lh02Ghuirl5O1-nRVwu_YaEwYSip_KBEw",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3722,7 +3722,7 @@
                    {
                        "album_title":  "Greatest Hits, Vol. 3",
                        "album_id":  "OLAK5uy_nu9IX0mgiz8E0vYKvZEKBCMB2zydKyXJs",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3799,7 +3799,7 @@
                    {
                        "album_title":  "Ultimate Hits",
                        "album_id":  "OLAK5uy_nvOlzHHnOkHB7Rb1C-SreqaANKCvAhIVg",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4016,7 +4016,7 @@
                    {
                        "album_title":  "Rod Stewart: 1975-1978",
                        "album_id":  "OLAK5uy_lQRMwT-A2kH4hZg4P8_VqcD9dGrutY7wY",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4352,7 +4352,7 @@
                    {
                        "album_title":  "Cupid",
                        "album_id":  "OLAK5uy_ljnYJZ1dQMWADg0i5tq7dmckNPdF6u_mg",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4471,7 +4471,7 @@
                    {
                        "album_title":  "Rarities",
                        "album_id":  "OLAK5uy_nN1yfaY8fe5t2kP3IYaOIdJMATA8VaRl0",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4646,7 +4646,7 @@
                    {
                        "album_title":  "The Studio Albums 1975 - 2001",
                        "album_id":  "OLAK5uy_meYdTfzvN3DEc37M7HP0xEtqLp14mhVlc",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5640,7 +5640,7 @@
                    {
                        "album_title":  "The Complete Great American Songbook",
                        "album_id":  "OLAK5uy_n84qFrY-4-zJzfvHJRw4ID9kZMMT720Kk",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6116,7 +6116,7 @@
                    {
                        "album_title":  "The Best Of... The Great American Songbook",
                        "album_id":  "OLAK5uy_mRKVnecgUSbK4EVKPnL4A6_4vgLjYiqCA",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6221,7 +6221,7 @@
                    {
                        "album_title":  "The Rod Stewart Sessions 1971-1998",
                        "album_id":  "OLAK5uy_kn-ArSiD19AdvCOuqfn1WYhQ1WKGUzXFY",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6669,7 +6669,7 @@
                    {
                        "album_title":  "The Definitive Collection - 1969-1978",
                        "album_id":  "OLAK5uy_kVQOhLHs3E1gSBNnyAziZzCcWvgZqev90",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6788,7 +6788,7 @@
                    {
                        "album_title":  "The Definitive Rod Stewart",
                        "album_id":  "OLAK5uy_loWe0bpwwlHdlshZ3Okk184psCTXQtn9U",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7012,7 +7012,7 @@
                    {
                        "album_title":  "Gold",
                        "album_id":  "OLAK5uy_nPExPSAgZ94fSZefPd0vF4dN4ZWcp4vDU",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7264,7 +7264,7 @@
                    {
                        "album_title":  "Reason To Believe: The Complete Mercury Recordings",
                        "album_id":  "OLAK5uy_mN-HGnseVq5C13nlKxtexi-wcR_X7k1eI",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7663,7 +7663,7 @@
                    {
                        "album_title":  "20th Century Masters: The Millennium Collection: Best of Rod Stewart",
                        "album_id":  "OLAK5uy_m6rmoH4-RBZHiu3arQl7wEBTxbS8MdZJ4",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7754,7 +7754,7 @@
                    {
                        "album_title":  "The Very Best Of Rod Stewart",
                        "album_id":  "OLAK5uy_nY3dFuODai5UtsmBfXbMeUwuTtmoTZvhM",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7880,7 +7880,7 @@
                    {
                        "album_title":  "If We Fall in Love Tonight",
                        "album_id":  "OLAK5uy_ltRu42y1TnAEAMx9_l8OExDWG6VspHXjQ",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7992,7 +7992,7 @@
                    {
                        "album_title":  "Storyteller - The Complete Anthology: 1964 - 1990",
                        "album_id":  "OLAK5uy_kixPVt9OqGYRqWFe70hg6iGxD9oy9pMrg",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8440,7 +8440,7 @@
                    {
                        "album_title":  "The Best Of Rod Stewart (Vol.2)",
                        "album_id":  "OLAK5uy_nQ6zJlOVPRWCJFmp8moEY-LvtKG8udu8I",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8580,7 +8580,7 @@
                    {
                        "album_title":  "The Best Of Rod Stewart",
                        "album_id":  "OLAK5uy_mgV7mFkFC8oV9GgqZfYfdDh7oANRJPWww",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8713,7 +8713,7 @@
                    {
                        "album_title":  "Christmas Classics",
                        "album_id":  "OLAK5uy_l6zpkWvyAOAH00JPdXdrfGl7bscpS8_sM",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8762,7 +8762,7 @@
                    {
                        "album_title":  "Back in Time",
                        "album_id":  "OLAK5uy_kRQ4C74tP_YW3jlylHpn9QoOzM0kkzqWw",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8804,7 +8804,7 @@
                    {
                        "album_title":  "Pennies from Heaven",
                        "album_id":  "OLAK5uy_lmWpUew3LywvwCin5vfaik9RcAuLdixRE",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8818,7 +8818,7 @@
                    {
                        "album_title":  "Ain\u0027t Misbehavin\u0027",
                        "album_id":  "OLAK5uy_niPLKICKbywuBl_F5EFdA61URBiv8-OUM",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8832,7 +8832,7 @@
                    {
                        "album_title":  "Almost Like Being in Love",
                        "album_id":  "OLAK5uy_nXxE5VMREN5UnVeM8b-yU2LVQ1mvyLXss",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8846,7 +8846,7 @@
                    {
                        "album_title":  "I Can\u0027t Imagine",
                        "album_id":  "OLAK5uy_ny9sAnCXRcDgSPR73m11BoJ3xW2BvMJjk",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8860,7 +8860,7 @@
                    {
                        "album_title":  "Hold On",
                        "album_id":  "OLAK5uy_lxwq7EJ_TYPiw1LxcXMMHaLXhZR5rd3zc",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8874,7 +8874,7 @@
                    {
                        "album_title":  "One More Time",
                        "album_id":  "OLAK5uy_krDKTaZOuCJHv9au4OuxgFLd7mQM42teA",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8888,7 +8888,7 @@
                    {
                        "album_title":  "Stop Loving Her Today",
                        "album_id":  "OLAK5uy_lx41ilvM_UQ7-Q4GnAo9XlGXZeOJH4LCU",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8902,7 +8902,7 @@
                    {
                        "album_title":  "It Takes Two (with Robbie Williams)",
                        "album_id":  "OLAK5uy_nedGyXvbNAGKb5_aq3ik3peP8WSMcItso",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8916,7 +8916,7 @@
                    {
                        "album_title":  "Maggie May (with The Royal Philharmonic Orchestra)",
                        "album_id":  "OLAK5uy_kd4fHbYibzWLxxhdXEAXeYw7lQkpONp38",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8930,7 +8930,7 @@
                    {
                        "album_title":  "I Don\u0027t Want To Talk About It (with The Royal Philharmonic Orchestra)",
                        "album_id":  "OLAK5uy_nUFq0VabRe8TGAy4Ls1DvK7rzvCrodB8k",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8944,7 +8944,7 @@
                    {
                        "album_title":  "Sailing (with The Royal Philharmonic Orchestra)",
                        "album_id":  "OLAK5uy_nlPon5VUHdGQIRw0QDMFEObp4k4sDGGow",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8958,7 +8958,7 @@
                    {
                        "album_title":  "Young Turks / Sonny",
                        "album_id":  "OLAK5uy_n4ae5-ZZciiPKzFsCDJowPZw0vndDDKCM",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8979,7 +8979,7 @@
                    {
                        "album_title":  "The Day Will Come",
                        "album_id":  "OLAK5uy_mzjINuNiOFQJlg9L3HWWt36gR9r9qf79c",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9035,7 +9035,7 @@
                    {
                        "album_title":  "Forever Young / Days of Rage",
                        "album_id":  "OLAK5uy_kuD9JAR50aqt-RTrHAxbzaMFMPS8O9bOQ",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9056,7 +9056,7 @@
                    {
                        "album_title":  "My Favorite Things",
                        "album_id":  "OLAK5uy_mdD_s97S81eDNGcbVZoS2IE4wETJAoaWU",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9070,7 +9070,7 @@
                    {
                        "album_title":  "Quiet Melon",
                        "album_id":  "OLAK5uy_mKN8Mby6JWvFo9GMBzCp-MRYlnumgGciE",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9091,7 +9091,7 @@
                    {
                        "album_title":  "I Don\u0027t Want to Talk About It / Stay With Me (Live from the BRIT Awards London 2020)",
                        "album_id":  "OLAK5uy_kw_ARVTXJvf8GFlRUoLw9WYb5NI8cv4M0",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9105,7 +9105,7 @@
                    {
                        "album_title":  "Da Ya Think I\u0027m Sexy?",
                        "album_id":  "OLAK5uy_kWHXxUJFcu19AoVzQ6-sayU2HSQia07Ak",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9147,7 +9147,7 @@
                    {
                        "album_title":  "Do Ya Think I\u0027m Sexy",
                        "album_id":  "OLAK5uy_lLMkXOjcbmOAp2ydbU2a-camrkvZE4xA8",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9161,7 +9161,7 @@
                    {
                        "album_title":  "Da Ya Think I\u0027m Sexy? / Scarred and Scared",
                        "album_id":  "OLAK5uy_k8tsWLq4_jzcb0pDLpoy_AIuVN1NK6iU0",
-                       "artist":  null,
+                       "artist":  "Rod Stewart",
                        "tracks":  [
                                       {
                                           "track_number":  null,

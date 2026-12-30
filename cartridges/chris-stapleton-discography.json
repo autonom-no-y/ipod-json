@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Chris Stapleton discography",
+    "artist":  "Chris Stapleton",
     "albums":  [
                    {
                        "album_title":  "April\u0027s Gone",
                        "album_id":  "OLAK5uy_m8WG4C-r5WlKdH2hJRUYcSH4CHw789bDo",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -19,7 +19,7 @@
                    {
                        "album_title":  "Higher",
                        "album_id":  "OLAK5uy_mUWW7rBv7LlRizS7YSJ5KbDFyGLOAnaFo",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -124,7 +124,7 @@
                    {
                        "album_title":  "Starting Over",
                        "album_id":  "OLAK5uy_mnF56XnWo8f0NwYD7o74o-BfpOog7StOw",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -229,7 +229,7 @@
                    {
                        "album_title":  "From A Room: Volume 2",
                        "album_id":  "OLAK5uy_lPnPHqY_esv6dkwAUuXD1TgJBTwuLCf8M",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -299,7 +299,7 @@
                    {
                        "album_title":  "From A Room: Volume 1",
                        "album_id":  "OLAK5uy_meaI8Li6LPzB5zYyYhfm4PXLDCge-Yv3w",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -369,7 +369,7 @@
                    {
                        "album_title":  "Traveller",
                        "album_id":  "OLAK5uy_nLmK6x3cXvHtFQXKFrV9aQV7PfOIqFVwM",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -474,7 +474,7 @@
                    {
                        "album_title":  "A Song To Sing",
                        "album_id":  "OLAK5uy_mOLEzwbHL8grek9l-IUDHSR2r0cM-Pf0c",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -488,7 +488,7 @@
                    {
                        "album_title":  "I Should Have Known It",
                        "album_id":  "OLAK5uy_k_dP_i4fBJmgExQs7qT-BkD2SeG_4Y5po",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -502,7 +502,7 @@
                    {
                        "album_title":  "It Takes A Woman",
                        "album_id":  "OLAK5uy_mETZVa_gAuFVM1G-JFNwGtnLHOqOmXYKo",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -516,7 +516,7 @@
                    {
                        "album_title":  "Think I’m In Love With You",
                        "album_id":  "OLAK5uy_nKJe4B-k2A3snvTdOsaSeG79MLvQqjPSE",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -530,7 +530,7 @@
                    {
                        "album_title":  "White Horse",
                        "album_id":  "OLAK5uy_mSA-Jox9fznu2Yro-y1ZnWRhVXrCBZoU8",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -544,7 +544,7 @@
                    {
                        "album_title":  "I\u0027m A Ram",
                        "album_id":  "OLAK5uy_lRHgeF3NrxjBoz3gfMiQ4z9eZs33hoHJI",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -558,7 +558,7 @@
                    {
                        "album_title":  "Joy",
                        "album_id":  "OLAK5uy_l6RRV8atuL3yG0P7tH4phyN80n2EFoUDs",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -572,7 +572,7 @@
                    {
                        "album_title":  "Arkansas",
                        "album_id":  "OLAK5uy_krjKszVaSiNeyXY0zOq1TRaM99CkMtiHg",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -586,7 +586,7 @@
                    {
                        "album_title":  "Cold",
                        "album_id":  "OLAK5uy_lG7zDJ5IhJ6AuF_VHekYAvO6rB-rVW3KY",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -600,7 +600,7 @@
                    {
                        "album_title":  "Starting Over",
                        "album_id":  "OLAK5uy_nyHkzO6002M-wYGztuIRNUEhIgc50UhYQ",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -614,7 +614,7 @@
                    {
                        "album_title":  "BLOW",
                        "album_id":  "OLAK5uy_momlrGA5aOkR2DR1u9KTtHMi-iGm3KHJQ",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -628,7 +628,7 @@
                    {
                        "album_title":  "Second One To Know",
                        "album_id":  "OLAK5uy_k8WjqLvTDaIlo0wt9CBkmDA-aVyoFKngo",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -642,7 +642,7 @@
                    {
                        "album_title":  "Last Thing I Needed, First Thing This Morning",
                        "album_id":  "OLAK5uy_nFG-B-CFOMnUF5I90LWn7nnE4xU25pdy0",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -656,7 +656,7 @@
                    {
                        "album_title":  "Broken Halos",
                        "album_id":  "OLAK5uy_mEGwWqNLc4CPqB448jCTVM-Fy8SFSOtK0",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -670,7 +670,7 @@
                    {
                        "album_title":  "What Are You Listening To?",
                        "album_id":  "OLAK5uy_nHtdsR1eSm8xJxeDbkETFSFIfo2dbRayA",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -684,7 +684,7 @@
                    {
                        "album_title":  "Think I’m In Love With You (Live From The 59th ACM Awards)",
                        "album_id":  "OLAK5uy_nozcis15QFXhcATWSvYHmaEPGernlwp-4",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -698,7 +698,7 @@
                    {
                        "album_title":  "Bad As I Used To Be (From F1® The Movie)",
                        "album_id":  "OLAK5uy_lqangx0KE-0MXIRQzdIMDbV5yXz7fEgbc",
-                       "artist":  null,
+                       "artist":  "Chris Stapleton",
                        "tracks":  [
                                       {
                                           "track_number":  null,

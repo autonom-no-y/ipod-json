@@ -1,0 +1,2295 @@
+﻿{
+    "cartridge_title":  "Steely Dan discography",
+    "artist":  "Steely Dan",
+    "albums":  [
+                   {
+                       "album_title":  "Falls Together Again",
+                       "album_id":  "OLAK5uy_meQuMsngoh5KvgCGvoRgS6vVqci5W5ejw",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bodhisattva (Live)",
+                                          "youtube_id":  "gMkaKeiBf0o",
+                                          "url":  "https://www.youtube.com/watch?v=gMkaKeiBf0o",
+                                          "duration_sec":  299
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Boston Rag (Live)",
+                                          "youtube_id":  "6gxPYOiK7E4",
+                                          "url":  "https://www.youtube.com/watch?v=6gxPYOiK7E4",
+                                          "duration_sec":  369
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Do It Again (Live)",
+                                          "youtube_id":  "e7C-l4IJzZ8",
+                                          "url":  "https://www.youtube.com/watch?v=e7C-l4IJzZ8",
+                                          "duration_sec":  475
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Any Major Dude (Live)",
+                                          "youtube_id":  "JRcfbAbbO3s",
+                                          "url":  "https://www.youtube.com/watch?v=JRcfbAbbO3s",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Of The World (Live)",
+                                          "youtube_id":  "gRjAVqCKsMM",
+                                          "url":  "https://www.youtube.com/watch?v=gRjAVqCKsMM",
+                                          "duration_sec":  312
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rikki Don\u0027t Lose That Number (Live)",
+                                          "youtube_id":  "LRP37FwuEIg",
+                                          "url":  "https://www.youtube.com/watch?v=LRP37FwuEIg",
+                                          "duration_sec":  312
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pretzel Logic (Live)",
+                                          "youtube_id":  "uv1Lc0v17i4",
+                                          "url":  "https://www.youtube.com/watch?v=uv1Lc0v17i4",
+                                          "duration_sec":  329
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Your Gold Teeth ll (Live)",
+                                          "youtube_id":  "FRa7lDQfTmU",
+                                          "url":  "https://www.youtube.com/watch?v=FRa7lDQfTmU",
+                                          "duration_sec":  331
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Reelin\u0027 In The Years (Live)",
+                                          "youtube_id":  "ZbXHwodZ2xs",
+                                          "url":  "https://www.youtube.com/watch?v=ZbXHwodZ2xs",
+                                          "duration_sec":  271
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "This All Too Mobile Home (Live)",
+                                          "youtube_id":  "ExH4U6Pdj3k",
+                                          "url":  "https://www.youtube.com/watch?v=ExH4U6Pdj3k",
+                                          "duration_sec":  358
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Marian McPartland\u0027s Piano Jazz Radio Broadcast With Steely Dan",
+                       "album_id":  "OLAK5uy_nS1bsQZIApVVVMBNbT-OoX-GxY-xiO_8g",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Conversation (Part 1)",
+                                          "youtube_id":  "U_a-nbw41qE",
+                                          "url":  "https://www.youtube.com/watch?v=U_a-nbw41qE",
+                                          "duration_sec":  99
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Limbo Jazz",
+                                          "youtube_id":  "XJGf57GFeP8",
+                                          "url":  "https://www.youtube.com/watch?v=XJGf57GFeP8",
+                                          "duration_sec":  163
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Conversation (Part 2)",
+                                          "youtube_id":  "IJMOwnQ6JPQ",
+                                          "url":  "https://www.youtube.com/watch?v=IJMOwnQ6JPQ",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Josie",
+                                          "youtube_id":  "GEIdYYWf6p0",
+                                          "url":  "https://www.youtube.com/watch?v=GEIdYYWf6p0",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Conversation (Part 3)",
+                                          "youtube_id":  "eqKhBDAXzXg",
+                                          "url":  "https://www.youtube.com/watch?v=eqKhBDAXzXg",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mood Indigo",
+                                          "youtube_id":  "Ypn_BERBYWs",
+                                          "url":  "https://www.youtube.com/watch?v=Ypn_BERBYWs",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Conversation (Part 4)",
+                                          "youtube_id":  "2_mF1yy8Pr8",
+                                          "url":  "https://www.youtube.com/watch?v=2_mF1yy8Pr8",
+                                          "duration_sec":  162
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Star Eyes",
+                                          "youtube_id":  "8qZBQnu4EJA",
+                                          "url":  "https://www.youtube.com/watch?v=8qZBQnu4EJA",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Conversation (Part 5)",
+                                          "youtube_id":  "1yEztIZ6hA0",
+                                          "url":  "https://www.youtube.com/watch?v=1yEztIZ6hA0",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hesitation Blues",
+                                          "youtube_id":  "zd2TkCj0ONo",
+                                          "url":  "https://www.youtube.com/watch?v=zd2TkCj0ONo",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Conversation (Part 6)",
+                                          "youtube_id":  "nwIMsbtswL0",
+                                          "url":  "https://www.youtube.com/watch?v=nwIMsbtswL0",
+                                          "duration_sec":  318
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Things Ain\u0027t What They Used To Be",
+                                          "youtube_id":  "2D99RLkF65U",
+                                          "url":  "https://www.youtube.com/watch?v=2D99RLkF65U",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Conversation (Part 7)",
+                                          "youtube_id":  "87b0gz5wF1s",
+                                          "url":  "https://www.youtube.com/watch?v=87b0gz5wF1s",
+                                          "duration_sec":  102
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Chain Lightning",
+                                          "youtube_id":  "9wiweyBy9kE",
+                                          "url":  "https://www.youtube.com/watch?v=9wiweyBy9kE",
+                                          "duration_sec":  285
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Conversation (Part 8)",
+                                          "youtube_id":  "1Cd3XsB4gNo",
+                                          "url":  "https://www.youtube.com/watch?v=1Cd3XsB4gNo",
+                                          "duration_sec":  111
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Black Friday",
+                                          "youtube_id":  "STb0_wkdCAA",
+                                          "url":  "https://www.youtube.com/watch?v=STb0_wkdCAA",
+                                          "duration_sec":  211
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Everything Must Go",
+                       "album_id":  "OLAK5uy_l-pCiLp7O-hE3xGFbo-gCS_SJnl6cy1xI",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Last Mall",
+                                          "youtube_id":  "H0LRHUwEnFk",
+                                          "url":  "https://www.youtube.com/watch?v=H0LRHUwEnFk",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Things I Miss the Most",
+                                          "youtube_id":  "4iw2DWfwrEY",
+                                          "url":  "https://www.youtube.com/watch?v=4iw2DWfwrEY",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blues Beach",
+                                          "youtube_id":  "5COKx5os4EY",
+                                          "url":  "https://www.youtube.com/watch?v=5COKx5os4EY",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Godwhacker",
+                                          "youtube_id":  "M1pmEy6oNvc",
+                                          "url":  "https://www.youtube.com/watch?v=M1pmEy6oNvc",
+                                          "duration_sec":  298
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Slang of Ages",
+                                          "youtube_id":  "Qq9svJV271Y",
+                                          "url":  "https://www.youtube.com/watch?v=Qq9svJV271Y",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Green Book",
+                                          "youtube_id":  "xEIyVxbQGwg",
+                                          "url":  "https://www.youtube.com/watch?v=xEIyVxbQGwg",
+                                          "duration_sec":  356
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pixeleen",
+                                          "youtube_id":  "-4_Yk4fbKrI",
+                                          "url":  "https://www.youtube.com/watch?v=-4_Yk4fbKrI",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lunch with Gina",
+                                          "youtube_id":  "FqqYmxwg6zk",
+                                          "url":  "https://www.youtube.com/watch?v=FqqYmxwg6zk",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Everything Must Go",
+                                          "youtube_id":  "vxi0BhfCmtA",
+                                          "url":  "https://www.youtube.com/watch?v=vxi0BhfCmtA",
+                                          "duration_sec":  406
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Two Against Nature",
+                       "album_id":  "OLAK5uy_kAlcFQ_p27WYTHx-ASTECflTDAYLv0tN0",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gaslighting Abbie",
+                                          "youtube_id":  "tZemaEpPJ80",
+                                          "url":  "https://www.youtube.com/watch?v=tZemaEpPJ80",
+                                          "duration_sec":  354
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "What a Shame About Me",
+                                          "youtube_id":  "fj6XELmaE5Y",
+                                          "url":  "https://www.youtube.com/watch?v=fj6XELmaE5Y",
+                                          "duration_sec":  318
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Two Against Nature",
+                                          "youtube_id":  "gEPxyPy2D1U",
+                                          "url":  "https://www.youtube.com/watch?v=gEPxyPy2D1U",
+                                          "duration_sec":  378
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Janie Runaway",
+                                          "youtube_id":  "mLzuabui24M",
+                                          "url":  "https://www.youtube.com/watch?v=mLzuabui24M",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Almost Gothic",
+                                          "youtube_id":  "UL33dIYfoCo",
+                                          "url":  "https://www.youtube.com/watch?v=UL33dIYfoCo",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Jack of Speed",
+                                          "youtube_id":  "tSoiAzTwACY",
+                                          "url":  "https://www.youtube.com/watch?v=tSoiAzTwACY",
+                                          "duration_sec":  378
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cousin Dupree",
+                                          "youtube_id":  "80b4Y_d8W8o",
+                                          "url":  "https://www.youtube.com/watch?v=80b4Y_d8W8o",
+                                          "duration_sec":  329
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Negative Girl",
+                                          "youtube_id":  "N01RFpaez84",
+                                          "url":  "https://www.youtube.com/watch?v=N01RFpaez84",
+                                          "duration_sec":  335
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "West of Hollywood",
+                                          "youtube_id":  "7ES0OdVB8Yo",
+                                          "url":  "https://www.youtube.com/watch?v=7ES0OdVB8Yo",
+                                          "duration_sec":  502
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Gaucho",
+                       "album_id":  "OLAK5uy_m49Cj0cNelu2_ZIJWNNAoyKu34qOVaOlM",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Babylon Sisters",
+                                          "youtube_id":  "0247Ykbk1R8",
+                                          "url":  "https://www.youtube.com/watch?v=0247Ykbk1R8",
+                                          "duration_sec":  354
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hey Nineteen",
+                                          "youtube_id":  "8QkOQAc-BHs",
+                                          "url":  "https://www.youtube.com/watch?v=8QkOQAc-BHs",
+                                          "duration_sec":  310
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Glamour Profession",
+                                          "youtube_id":  "O7no23b8KMg",
+                                          "url":  "https://www.youtube.com/watch?v=O7no23b8KMg",
+                                          "duration_sec":  449
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gaucho",
+                                          "youtube_id":  "L8Mgg5k-OzU",
+                                          "url":  "https://www.youtube.com/watch?v=L8Mgg5k-OzU",
+                                          "duration_sec":  332
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Time Out Of Mind",
+                                          "youtube_id":  "_JAo5n8JX5c",
+                                          "url":  "https://www.youtube.com/watch?v=_JAo5n8JX5c",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Rival",
+                                          "youtube_id":  "vpUch5ZHgu0",
+                                          "url":  "https://www.youtube.com/watch?v=vpUch5ZHgu0",
+                                          "duration_sec":  274
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Third World Man",
+                                          "youtube_id":  "jdqq9Uu4b3g",
+                                          "url":  "https://www.youtube.com/watch?v=jdqq9Uu4b3g",
+                                          "duration_sec":  316
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Aja",
+                       "album_id":  "OLAK5uy_nNSt2pxzqur9OlUok2h9mJDnHQ1YqFA-8",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Black Cow",
+                                          "youtube_id":  "XRj0Ohg-y1A",
+                                          "url":  "https://www.youtube.com/watch?v=XRj0Ohg-y1A",
+                                          "duration_sec":  311
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Aja",
+                                          "youtube_id":  "CYZwVf07tHA",
+                                          "url":  "https://www.youtube.com/watch?v=CYZwVf07tHA",
+                                          "duration_sec":  481
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Deacon Blues",
+                                          "youtube_id":  "6otDlpN1Cwg",
+                                          "url":  "https://www.youtube.com/watch?v=6otDlpN1Cwg",
+                                          "duration_sec":  457
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Peg",
+                                          "youtube_id":  "MXupeS9hv70",
+                                          "url":  "https://www.youtube.com/watch?v=MXupeS9hv70",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Home At Last",
+                                          "youtube_id":  "Hx5ZlTyzU-k",
+                                          "url":  "https://www.youtube.com/watch?v=Hx5ZlTyzU-k",
+                                          "duration_sec":  336
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Got The News",
+                                          "youtube_id":  "T6DSoyAjkus",
+                                          "url":  "https://www.youtube.com/watch?v=T6DSoyAjkus",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Josie",
+                                          "youtube_id":  "qwZ_u_UKb0Q",
+                                          "url":  "https://www.youtube.com/watch?v=qwZ_u_UKb0Q",
+                                          "duration_sec":  271
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Royal Scam (2025 Remaster)",
+                       "album_id":  "OLAK5uy_nVcB-bX_kuL90n0CBMlMkZf1CsTDqP_PU",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kid Charlemagne (2025 Remaster)",
+                                          "youtube_id":  "d8ZpjLSbTjU",
+                                          "url":  "https://www.youtube.com/watch?v=d8ZpjLSbTjU",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Caves Of Altamira (2025 Remaster)",
+                                          "youtube_id":  "LZ5qhgH74o8",
+                                          "url":  "https://www.youtube.com/watch?v=LZ5qhgH74o8",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Take Me Alive (2025 Remaster)",
+                                          "youtube_id":  "krgQETKZjPw",
+                                          "url":  "https://www.youtube.com/watch?v=krgQETKZjPw",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sign In Stranger (2025 Remaster)",
+                                          "youtube_id":  "qaXgQ-MghwY",
+                                          "url":  "https://www.youtube.com/watch?v=qaXgQ-MghwY",
+                                          "duration_sec":  262
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Fez (2025 Remaster)",
+                                          "youtube_id":  "SPoVV1LjOlg",
+                                          "url":  "https://www.youtube.com/watch?v=SPoVV1LjOlg",
+                                          "duration_sec":  237
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Green Earrings (2025 Remaster)",
+                                          "youtube_id":  "p21BrfM15Gc",
+                                          "url":  "https://www.youtube.com/watch?v=p21BrfM15Gc",
+                                          "duration_sec":  247
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Haitian Divorce (2025 Remaster)",
+                                          "youtube_id":  "tuMvW3UfhF8",
+                                          "url":  "https://www.youtube.com/watch?v=tuMvW3UfhF8",
+                                          "duration_sec":  348
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Everything You Did (2025 Remaster)",
+                                          "youtube_id":  "Ys2ooqt3RPw",
+                                          "url":  "https://www.youtube.com/watch?v=Ys2ooqt3RPw",
+                                          "duration_sec":  238
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Royal Scam (2025 Remaster)",
+                                          "youtube_id":  "DQF5UlNxkIs",
+                                          "url":  "https://www.youtube.com/watch?v=DQF5UlNxkIs",
+                                          "duration_sec":  392
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Royal Scam",
+                       "album_id":  "OLAK5uy_nCoOP20z7K34HywVFMk2q4aiD5HkiEvco",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kid Charlemagne",
+                                          "youtube_id":  "a7kduNihACs",
+                                          "url":  "https://www.youtube.com/watch?v=a7kduNihACs",
+                                          "duration_sec":  279
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Caves Of Altamira",
+                                          "youtube_id":  "m_5MtGCWImE",
+                                          "url":  "https://www.youtube.com/watch?v=m_5MtGCWImE",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Take Me Alive",
+                                          "youtube_id":  "9YxK-swFREo",
+                                          "url":  "https://www.youtube.com/watch?v=9YxK-swFREo",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sign In Stranger",
+                                          "youtube_id":  "RRgHbtLZO4w",
+                                          "url":  "https://www.youtube.com/watch?v=RRgHbtLZO4w",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Fez",
+                                          "youtube_id":  "HXVc1f7IOgs",
+                                          "url":  "https://www.youtube.com/watch?v=HXVc1f7IOgs",
+                                          "duration_sec":  242
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Green Earrings",
+                                          "youtube_id":  "IBmsfV1MkCk",
+                                          "url":  "https://www.youtube.com/watch?v=IBmsfV1MkCk",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Haitian Divorce",
+                                          "youtube_id":  "dKMCz1b2RxE",
+                                          "url":  "https://www.youtube.com/watch?v=dKMCz1b2RxE",
+                                          "duration_sec":  352
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Everything You Did",
+                                          "youtube_id":  "R1W7ZCttn9E",
+                                          "url":  "https://www.youtube.com/watch?v=R1W7ZCttn9E",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Royal Scam",
+                                          "youtube_id":  "4IU1ZdDfXTY",
+                                          "url":  "https://www.youtube.com/watch?v=4IU1ZdDfXTY",
+                                          "duration_sec":  391
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Katy Lied",
+                       "album_id":  "OLAK5uy_mL83zHTxWGMFdOQi4BNvOuzpoPuu6x7No",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Black Friday",
+                                          "youtube_id":  "neJorQci-wI",
+                                          "url":  "https://www.youtube.com/watch?v=neJorQci-wI",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bad Sneakers",
+                                          "youtube_id":  "MiBfhFvJdvc",
+                                          "url":  "https://www.youtube.com/watch?v=MiBfhFvJdvc",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rose Darling",
+                                          "youtube_id":  "8IG_jkDmRQE",
+                                          "url":  "https://www.youtube.com/watch?v=8IG_jkDmRQE",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daddy Don\u0027t Live In That New York City No More",
+                                          "youtube_id":  "3lOoiJDewd8",
+                                          "url":  "https://www.youtube.com/watch?v=3lOoiJDewd8",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Doctor Wu",
+                                          "youtube_id":  "ImtdntJQfSs",
+                                          "url":  "https://www.youtube.com/watch?v=ImtdntJQfSs",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Everyone\u0027s Gone To The Movies",
+                                          "youtube_id":  "H28ZoZrKCzI",
+                                          "url":  "https://www.youtube.com/watch?v=H28ZoZrKCzI",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Your Gold Teeth II",
+                                          "youtube_id":  "QzAJqKll6hI",
+                                          "url":  "https://www.youtube.com/watch?v=QzAJqKll6hI",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Chain Lightning",
+                                          "youtube_id":  "m3_9MuEMwAs",
+                                          "url":  "https://www.youtube.com/watch?v=m3_9MuEMwAs",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Any World (That I\u0027m Welcome To)",
+                                          "youtube_id":  "fDWV-570oXo",
+                                          "url":  "https://www.youtube.com/watch?v=fDWV-570oXo",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Throw Back The Little Ones",
+                                          "youtube_id":  "wb8HMScSgoc",
+                                          "url":  "https://www.youtube.com/watch?v=wb8HMScSgoc",
+                                          "duration_sec":  194
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Pretzel Logic",
+                       "album_id":  "OLAK5uy_lnBCF5OJoEQS_J3TuAMTWO_qQkC6Cq4Hk",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rikki Don\u0027t Lose That Number",
+                                          "youtube_id":  "VVqZiuXwh4M",
+                                          "url":  "https://www.youtube.com/watch?v=VVqZiuXwh4M",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Night By Night",
+                                          "youtube_id":  "5uT2wT8UQmY",
+                                          "url":  "https://www.youtube.com/watch?v=5uT2wT8UQmY",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Any Major Dude Will Tell You",
+                                          "youtube_id":  "m7nX501N_QY",
+                                          "url":  "https://www.youtube.com/watch?v=m7nX501N_QY",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Barrytown",
+                                          "youtube_id":  "Y5Tp1aXcjJg",
+                                          "url":  "https://www.youtube.com/watch?v=Y5Tp1aXcjJg",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "East St. Louis Toodle-Oo",
+                                          "youtube_id":  "54oekZvAj0E",
+                                          "url":  "https://www.youtube.com/watch?v=54oekZvAj0E",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Parker\u0027s Band",
+                                          "youtube_id":  "mPnT-dTWcTo",
+                                          "url":  "https://www.youtube.com/watch?v=mPnT-dTWcTo",
+                                          "duration_sec":  158
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Through With Buzz",
+                                          "youtube_id":  "5MOPOukVLWE",
+                                          "url":  "https://www.youtube.com/watch?v=5MOPOukVLWE",
+                                          "duration_sec":  93
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pretzel Logic",
+                                          "youtube_id":  "03ZbY9lM2MU",
+                                          "url":  "https://www.youtube.com/watch?v=03ZbY9lM2MU",
+                                          "duration_sec":  272
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "With A Gun",
+                                          "youtube_id":  "8op3nUL857Q",
+                                          "url":  "https://www.youtube.com/watch?v=8op3nUL857Q",
+                                          "duration_sec":  138
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Charlie Freak",
+                                          "youtube_id":  "HpBX1w2pmtw",
+                                          "url":  "https://www.youtube.com/watch?v=HpBX1w2pmtw",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Monkey In Your Soul",
+                                          "youtube_id":  "xQck_lq5amc",
+                                          "url":  "https://www.youtube.com/watch?v=xQck_lq5amc",
+                                          "duration_sec":  161
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Countdown To Ecstasy",
+                       "album_id":  "OLAK5uy_kjmWi8Fv-i3nEFH7dg1-xkix012ROLcD0",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bodhisattva",
+                                          "youtube_id":  "UyABbwsYQCA",
+                                          "url":  "https://www.youtube.com/watch?v=UyABbwsYQCA",
+                                          "duration_sec":  317
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Razor Boy",
+                                          "youtube_id":  "hmzSPKAokWU",
+                                          "url":  "https://www.youtube.com/watch?v=hmzSPKAokWU",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Boston Rag",
+                                          "youtube_id":  "443AysqsYVI",
+                                          "url":  "https://www.youtube.com/watch?v=443AysqsYVI",
+                                          "duration_sec":  341
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Your Gold Teeth",
+                                          "youtube_id":  "FVjWdsfM6Og",
+                                          "url":  "https://www.youtube.com/watch?v=FVjWdsfM6Og",
+                                          "duration_sec":  419
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Show Biz Kids",
+                                          "youtube_id":  "-h-crmBPHb4",
+                                          "url":  "https://www.youtube.com/watch?v=-h-crmBPHb4",
+                                          "duration_sec":  325
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Old School",
+                                          "youtube_id":  "xWQfvR4WzS8",
+                                          "url":  "https://www.youtube.com/watch?v=xWQfvR4WzS8",
+                                          "duration_sec":  340
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pearl Of The Quarter",
+                                          "youtube_id":  "4vkBsRgmOPQ",
+                                          "url":  "https://www.youtube.com/watch?v=4vkBsRgmOPQ",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Of The World",
+                                          "youtube_id":  "13QdIdEblxk",
+                                          "url":  "https://www.youtube.com/watch?v=13QdIdEblxk",
+                                          "duration_sec":  297
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Can\u0027t Buy A Thrill",
+                       "album_id":  "OLAK5uy_kT-Wz5yuAHB_pJlDx_RtmwD3K_2CWFLPM",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Do It Again",
+                                          "youtube_id":  "c5tSFEhde58",
+                                          "url":  "https://www.youtube.com/watch?v=c5tSFEhde58",
+                                          "duration_sec":  358
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dirty Work",
+                                          "youtube_id":  "NYGfrJ0G8pQ",
+                                          "url":  "https://www.youtube.com/watch?v=NYGfrJ0G8pQ",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kings",
+                                          "youtube_id":  "RRVb7pczlI8",
+                                          "url":  "https://www.youtube.com/watch?v=RRVb7pczlI8",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Midnite Cruiser",
+                                          "youtube_id":  "KA7Frnoddd4",
+                                          "url":  "https://www.youtube.com/watch?v=KA7Frnoddd4",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Only A Fool Would Say That",
+                                          "youtube_id":  "Dr-OLFVLe_I",
+                                          "url":  "https://www.youtube.com/watch?v=Dr-OLFVLe_I",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Reelin\u0027 In The Years",
+                                          "youtube_id":  "diHnjrWJ1j0",
+                                          "url":  "https://www.youtube.com/watch?v=diHnjrWJ1j0",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fire In The Hole",
+                                          "youtube_id":  "jAAZ3jaWjr4",
+                                          "url":  "https://www.youtube.com/watch?v=jAAZ3jaWjr4",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Brooklyn (Owes The Charmer Under Me)",
+                                          "youtube_id":  "Gdio21FQYDA",
+                                          "url":  "https://www.youtube.com/watch?v=Gdio21FQYDA",
+                                          "duration_sec":  262
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Change Of The Guard",
+                                          "youtube_id":  "QF-XyW4xu7A",
+                                          "url":  "https://www.youtube.com/watch?v=QF-XyW4xu7A",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turn That Heartbeat Over Again",
+                                          "youtube_id":  "3QjZFGKoJow",
+                                          "url":  "https://www.youtube.com/watch?v=3QjZFGKoJow",
+                                          "duration_sec":  299
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "NORTHEAST CORRIDOR: STEELY DAN LIVE (Live)",
+                       "album_id":  "OLAK5uy_k_uubxCNDWYlqfKVfxqX-y970DEjDv2_8",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Black Cow (Live From Mohegan Sun Arena)",
+                                          "youtube_id":  "KZCzPMFE_ws",
+                                          "url":  "https://www.youtube.com/watch?v=KZCzPMFE_ws",
+                                          "duration_sec":  304
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kid Charlemagne (Live From The Orpheum Theatre)",
+                                          "youtube_id":  "Q6PJyu33hPA",
+                                          "url":  "https://www.youtube.com/watch?v=Q6PJyu33hPA",
+                                          "duration_sec":  351
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rikki Don’t Lose That Number (Live From Mohegan Sun Arena)",
+                                          "youtube_id":  "zfmKLDUjeT4",
+                                          "url":  "https://www.youtube.com/watch?v=zfmKLDUjeT4",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hey Nineteen (Live From The Met Philadelphia)",
+                                          "youtube_id":  "e4bQGsUPMbw",
+                                          "url":  "https://www.youtube.com/watch?v=e4bQGsUPMbw",
+                                          "duration_sec":  329
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Any Major Dude Will Tell You (Live From Mohegan Sun Arena)",
+                                          "youtube_id":  "qnQnvLv_aWE",
+                                          "url":  "https://www.youtube.com/watch?v=qnQnvLv_aWE",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Glamour Profession (Live From The Met Philadelphia)",
+                                          "youtube_id":  "-HqYUPhuVJ4",
+                                          "url":  "https://www.youtube.com/watch?v=-HqYUPhuVJ4",
+                                          "duration_sec":  418
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Things I Miss The Most (Live From The Beacon Theatre)",
+                                          "youtube_id":  "GkkHX9uBaLg",
+                                          "url":  "https://www.youtube.com/watch?v=GkkHX9uBaLg",
+                                          "duration_sec":  303
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Aja (Live From The Orpheum Theatre)",
+                                          "youtube_id":  "CMuXMU68MaQ",
+                                          "url":  "https://www.youtube.com/watch?v=CMuXMU68MaQ",
+                                          "duration_sec":  511
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Peg (Live From The Orpheum Theatre)",
+                                          "youtube_id":  "j8lte_T3rhA",
+                                          "url":  "https://www.youtube.com/watch?v=j8lte_T3rhA",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bodhisattva (Live From The Beacon Theatre)",
+                                          "youtube_id":  "pRBUITLC4O0",
+                                          "url":  "https://www.youtube.com/watch?v=pRBUITLC4O0",
+                                          "duration_sec":  332
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Reelin’ In The Years (Live From Mohegan Sun Arena)",
+                                          "youtube_id":  "NTHWbeMMY7I",
+                                          "url":  "https://www.youtube.com/watch?v=NTHWbeMMY7I",
+                                          "duration_sec":  343
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "A Man Ain’t Supposed To Cry (Live From The Orpheum Theatre)",
+                                          "youtube_id":  "2baL04nY-R4",
+                                          "url":  "https://www.youtube.com/watch?v=2baL04nY-R4",
+                                          "duration_sec":  143
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Legendary FM Broadcasts - Ellis Memorial Stadium, Memphis TN 30th April 1974",
+                       "album_id":  "OLAK5uy_lIDEMFoJ_jwnL9RkXTa9wPgzljg6VQTGM",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bodhisattva (Live FM Broadcast Remastered) (FM Broadcast Ellis Memorial Stadium, Memphis TN...",
+                                          "youtube_id":  "3SjteWvEqcU",
+                                          "url":  "https://www.youtube.com/watch?v=3SjteWvEqcU",
+                                          "duration_sec":  311
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Boston Rag (Live FM Broadcast Remastered) (FM Broadcast Ellis Memorial Stadium, Memphis TN...",
+                                          "youtube_id":  "_m2AOmmkX8g",
+                                          "url":  "https://www.youtube.com/watch?v=_m2AOmmkX8g",
+                                          "duration_sec":  411
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Do It Again (Live FM Broadcast Remastered) (FM Broadcast Ellis Memorial Stadium, Memphis TN...",
+                                          "youtube_id":  "eux6Fd00aRY",
+                                          "url":  "https://www.youtube.com/watch?v=eux6Fd00aRY",
+                                          "duration_sec":  527
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Brooklyn (Owes The Charmer Under Me) (Live FM Broadcast Remastered) (FM Broadcast Ellis...",
+                                          "youtube_id":  "3kjTg6kg03w",
+                                          "url":  "https://www.youtube.com/watch?v=3kjTg6kg03w",
+                                          "duration_sec":  237
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Of The World (Live FM Broadcast Remastered) (FM Broadcast Ellis Memorial Stadium, Memphis...",
+                                          "youtube_id":  "Pge_vIjAdHQ",
+                                          "url":  "https://www.youtube.com/watch?v=Pge_vIjAdHQ",
+                                          "duration_sec":  342
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Funky Scare Tactic Orchestral Blues (Live FM Broadcast Remastered) (FM Broadcast Ellis Memorial...",
+                                          "youtube_id":  "dxDwXlRFLWs",
+                                          "url":  "https://www.youtube.com/watch?v=dxDwXlRFLWs",
+                                          "duration_sec":  66
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rikki Don\u0027t Lose That Number (Live FM Broadcast Remastered) (FM Broadcast Ellis Memorial...",
+                                          "youtube_id":  "WEL-hPr4Fv0",
+                                          "url":  "https://www.youtube.com/watch?v=WEL-hPr4Fv0",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pretzel Logic (Live FM Broadcast Remastered) (FM Broadcast Ellis Memorial Stadium, Memphis TN...",
+                                          "youtube_id":  "r3RMxReKBXc",
+                                          "url":  "https://www.youtube.com/watch?v=r3RMxReKBXc",
+                                          "duration_sec":  419
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Old School (Live FM Broadcast Remastered) (FM Broadcast Ellis Memorial Stadium, Memphis TN...",
+                                          "youtube_id":  "Nw2Fj4D9Yeg",
+                                          "url":  "https://www.youtube.com/watch?v=Nw2Fj4D9Yeg",
+                                          "duration_sec":  348
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dirty Work (Live FM Broadcast Reamstered) (FM Broadcast Ellis Memorial Stadium, Memphis TN 30th...",
+                                          "youtube_id":  "XIPnbKJYgoo",
+                                          "url":  "https://www.youtube.com/watch?v=XIPnbKJYgoo",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Your Gold Teeth II (abridged) (Live FM Broadcast Remastered) (FM Broadcast Ellis Memorial...",
+                                          "youtube_id":  "OkfCHYcs9A0",
+                                          "url":  "https://www.youtube.com/watch?v=OkfCHYcs9A0",
+                                          "duration_sec":  92
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Reelin\u0027 In The Years (Live FM Broadcast Remastered) (FM Broadcast Ellis Memorial Stadium,...",
+                                          "youtube_id":  "KbnxN3iJcDg",
+                                          "url":  "https://www.youtube.com/watch?v=KbnxN3iJcDg",
+                                          "duration_sec":  354
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Showbiz Kids (Live FM Broadcast Remastered) (FM Broadcast Ellis Memorial Stadium, Memphis TN...",
+                                          "youtube_id":  "_sqwjpTDFjU",
+                                          "url":  "https://www.youtube.com/watch?v=_sqwjpTDFjU",
+                                          "duration_sec":  423
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "This All Too Mobile Home (Live FM Broadcast Remastered) (FM Broadcast Ellis Memorial Stadium,...",
+                                          "youtube_id":  "mKfFtD4GebE",
+                                          "url":  "https://www.youtube.com/watch?v=mKfFtD4GebE",
+                                          "duration_sec":  454
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Alive In America",
+                       "album_id":  "OLAK5uy_ns7VYN5LfvBsuoMrFJHi2vr8_mSRPAiis",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Babylon Sisters (Live)",
+                                          "youtube_id":  "nfyZBJ2IEkA",
+                                          "url":  "https://www.youtube.com/watch?v=nfyZBJ2IEkA",
+                                          "duration_sec":  408
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Green Earrings (Live)",
+                                          "youtube_id":  "ErlyTZT8Yi4",
+                                          "url":  "https://www.youtube.com/watch?v=ErlyTZT8Yi4",
+                                          "duration_sec":  321
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bodhisattva (Live)",
+                                          "youtube_id":  "BHETjHyMzbo",
+                                          "url":  "https://www.youtube.com/watch?v=BHETjHyMzbo",
+                                          "duration_sec":  347
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Reelin\u0027 in the Years (Live)",
+                                          "youtube_id":  "Q7SIsbLdizU",
+                                          "url":  "https://www.youtube.com/watch?v=Q7SIsbLdizU",
+                                          "duration_sec":  385
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Josie (Live)",
+                                          "youtube_id":  "QCSWUquB_IA",
+                                          "url":  "https://www.youtube.com/watch?v=QCSWUquB_IA",
+                                          "duration_sec":  372
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Book of Liars (Live)",
+                                          "youtube_id":  "VqP0zsu1Eh8",
+                                          "url":  "https://www.youtube.com/watch?v=VqP0zsu1Eh8",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Peg (Live)",
+                                          "youtube_id":  "Y1riqX_MmZU",
+                                          "url":  "https://www.youtube.com/watch?v=Y1riqX_MmZU",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Third World Man (Live)",
+                                          "youtube_id":  "6ESbFW-11TY",
+                                          "url":  "https://www.youtube.com/watch?v=6ESbFW-11TY",
+                                          "duration_sec":  398
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kid Charlemagne (Live)",
+                                          "youtube_id":  "KpWke0xLOSA",
+                                          "url":  "https://www.youtube.com/watch?v=KpWke0xLOSA",
+                                          "duration_sec":  317
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sign in Stranger (Live)",
+                                          "youtube_id":  "hcmRmYaun-4",
+                                          "url":  "https://www.youtube.com/watch?v=hcmRmYaun-4",
+                                          "duration_sec":  394
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Aja (Live)",
+                                          "youtube_id":  "4rql1F5tlLo",
+                                          "url":  "https://www.youtube.com/watch?v=4rql1F5tlLo",
+                                          "duration_sec":  543
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Before Steely Dan",
+                       "album_id":  "OLAK5uy_n6LQrrBiIbgYLYRfAJqKfGGIls4iUOEU4",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Let Me In",
+                                          "youtube_id":  "G9_48y-2shs",
+                                          "url":  "https://www.youtube.com/watch?v=G9_48y-2shs",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "A Little with Sugar",
+                                          "youtube_id":  "DkO41ESTwTQ",
+                                          "url":  "https://www.youtube.com/watch?v=DkO41ESTwTQ",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Charlie Freak",
+                                          "youtube_id":  "rm1V5l4flKE",
+                                          "url":  "https://www.youtube.com/watch?v=rm1V5l4flKE",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Let George Do It",
+                                          "youtube_id":  "tvJTqgUVT7Q",
+                                          "url":  "https://www.youtube.com/watch?v=tvJTqgUVT7Q",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Android Warehouse",
+                                          "youtube_id":  "b0Q27XgrNAY",
+                                          "url":  "https://www.youtube.com/watch?v=b0Q27XgrNAY",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Go Where I Go",
+                                          "youtube_id":  "KAioMp68XVQ",
+                                          "url":  "https://www.youtube.com/watch?v=KAioMp68XVQ",
+                                          "duration_sec":  128
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Mock Turtle Song",
+                                          "youtube_id":  "4abF0Ti62TM",
+                                          "url":  "https://www.youtube.com/watch?v=4abF0Ti62TM",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Come Back Baby",
+                                          "youtube_id":  "Dqd1tMzYIhs",
+                                          "url":  "https://www.youtube.com/watch?v=Dqd1tMzYIhs",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Brooklyn",
+                                          "youtube_id":  "eS3Z81NA95E",
+                                          "url":  "https://www.youtube.com/watch?v=eS3Z81NA95E",
+                                          "duration_sec":  364
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Barry Town",
+                                          "youtube_id":  "G-OP7fMq-eQ",
+                                          "url":  "https://www.youtube.com/watch?v=G-OP7fMq-eQ",
+                                          "duration_sec":  167
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mina from China",
+                                          "youtube_id":  "XcUtflDtfdc",
+                                          "url":  "https://www.youtube.com/watch?v=XcUtflDtfdc",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Roaring of the Lamb",
+                                          "youtube_id":  "eXTyHkRJ0TU",
+                                          "url":  "https://www.youtube.com/watch?v=eXTyHkRJ0TU",
+                                          "duration_sec":  184
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Parker\u0027s Band",
+                                          "youtube_id":  "lMg3muWLEEA",
+                                          "url":  "https://www.youtube.com/watch?v=lMg3muWLEEA",
+                                          "duration_sec":  135
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "More to Come",
+                                          "youtube_id":  "GvBeTpvsqbQ",
+                                          "url":  "https://www.youtube.com/watch?v=GvBeTpvsqbQ",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stone Piano",
+                                          "youtube_id":  "SSB6YZfVvlQ",
+                                          "url":  "https://www.youtube.com/watch?v=SSB6YZfVvlQ",
+                                          "duration_sec":  140
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Old Regime",
+                                          "youtube_id":  "_kMp5iG1aL0",
+                                          "url":  "https://www.youtube.com/watch?v=_kMp5iG1aL0",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Can\u0027t Function",
+                                          "youtube_id":  "FQ8W3VqOMHc",
+                                          "url":  "https://www.youtube.com/watch?v=FQ8W3VqOMHc",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Caves of Altamura",
+                                          "youtube_id":  "tDQtN-nDv2s",
+                                          "url":  "https://www.youtube.com/watch?v=tDQtN-nDv2s",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Any World That I Am Welcome To",
+                                          "youtube_id":  "Csk7NT3JDgA",
+                                          "url":  "https://www.youtube.com/watch?v=Csk7NT3JDgA",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Braintap Shuffle",
+                                          "youtube_id":  "tCjcUmXr-DA",
+                                          "url":  "https://www.youtube.com/watch?v=tCjcUmXr-DA",
+                                          "duration_sec":  183
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Showbiz Kids: The Steely Dan Story 1972 - 1980",
+                       "album_id":  "OLAK5uy_nzSpvWlbZoaGfg6ERlMclF6j2Fvmr0--Y",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Do It Again",
+                                          "youtube_id":  "cvsmOWD4_Ak",
+                                          "url":  "https://www.youtube.com/watch?v=cvsmOWD4_Ak",
+                                          "duration_sec":  358
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dirty Work",
+                                          "youtube_id":  "c_8xPB_RZ7Y",
+                                          "url":  "https://www.youtube.com/watch?v=c_8xPB_RZ7Y",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Reelin\u0027 In The Years",
+                                          "youtube_id":  "OI5CTwIW_nk",
+                                          "url":  "https://www.youtube.com/watch?v=OI5CTwIW_nk",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Only A Fool Would Say That",
+                                          "youtube_id":  "QCmQKnm0AUs",
+                                          "url":  "https://www.youtube.com/watch?v=QCmQKnm0AUs",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Change Of The Guard",
+                                          "youtube_id":  "kXyw3AWfivE",
+                                          "url":  "https://www.youtube.com/watch?v=kXyw3AWfivE",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bodhisattva",
+                                          "youtube_id":  "jMBZGDah31Q",
+                                          "url":  "https://www.youtube.com/watch?v=jMBZGDah31Q",
+                                          "duration_sec":  319
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Boston Rag",
+                                          "youtube_id":  "LonoP2vmp9c",
+                                          "url":  "https://www.youtube.com/watch?v=LonoP2vmp9c",
+                                          "duration_sec":  341
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Show Biz Kids",
+                                          "youtube_id":  "sYQotDdJi9w",
+                                          "url":  "https://www.youtube.com/watch?v=sYQotDdJi9w",
+                                          "duration_sec":  326
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Old School",
+                                          "youtube_id":  "0-q_y2K3vaA",
+                                          "url":  "https://www.youtube.com/watch?v=0-q_y2K3vaA",
+                                          "duration_sec":  347
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rikki Don\u0027t Lose That Number",
+                                          "youtube_id":  "3cU-xBhabQ8",
+                                          "url":  "https://www.youtube.com/watch?v=3cU-xBhabQ8",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Night By Night",
+                                          "youtube_id":  "brxI_WeD_2A",
+                                          "url":  "https://www.youtube.com/watch?v=brxI_WeD_2A",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pretzel Logic",
+                                          "youtube_id":  "TG2Zd5rAgXs",
+                                          "url":  "https://www.youtube.com/watch?v=TG2Zd5rAgXs",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Any Major Dude Will Tell You",
+                                          "youtube_id":  "5676Uga21eY",
+                                          "url":  "https://www.youtube.com/watch?v=5676Uga21eY",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Black Friday",
+                                          "youtube_id":  "ENUvHyGPUv0",
+                                          "url":  "https://www.youtube.com/watch?v=ENUvHyGPUv0",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bad Sneakers",
+                                          "youtube_id":  "YaR1eL0zW_4",
+                                          "url":  "https://www.youtube.com/watch?v=YaR1eL0zW_4",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Doctor Wu",
+                                          "youtube_id":  "KT6RrcfYPlg",
+                                          "url":  "https://www.youtube.com/watch?v=KT6RrcfYPlg",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Any World (That I\u0027m Welcome To)",
+                                          "youtube_id":  "Xs6DUhpuWdA",
+                                          "url":  "https://www.youtube.com/watch?v=Xs6DUhpuWdA",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Chain Lightning",
+                                          "youtube_id":  "crYgJ1VbxpI",
+                                          "url":  "https://www.youtube.com/watch?v=crYgJ1VbxpI",
+                                          "duration_sec":  183
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kid Charlemagne",
+                                          "youtube_id":  "K4lHgLra4hA",
+                                          "url":  "https://www.youtube.com/watch?v=K4lHgLra4hA",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Take Me Alive",
+                                          "youtube_id":  "tvV6Tt13CBY",
+                                          "url":  "https://www.youtube.com/watch?v=tvV6Tt13CBY",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Haitian Divorce",
+                                          "youtube_id":  "uT04ne6rzsA",
+                                          "url":  "https://www.youtube.com/watch?v=uT04ne6rzsA",
+                                          "duration_sec":  352
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Fez",
+                                          "youtube_id":  "W9-uVXTqNT0",
+                                          "url":  "https://www.youtube.com/watch?v=W9-uVXTqNT0",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Here At The Western World",
+                                          "youtube_id":  "lPcoGV63ic0",
+                                          "url":  "https://www.youtube.com/watch?v=lPcoGV63ic0",
+                                          "duration_sec":  242
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Black Cow",
+                                          "youtube_id":  "K4n03ndCZdg",
+                                          "url":  "https://www.youtube.com/watch?v=K4n03ndCZdg",
+                                          "duration_sec":  311
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Aja",
+                                          "youtube_id":  "SgMac8QBu0Q",
+                                          "url":  "https://www.youtube.com/watch?v=SgMac8QBu0Q",
+                                          "duration_sec":  481
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Deacon Blues",
+                                          "youtube_id":  "voaR399idLY",
+                                          "url":  "https://www.youtube.com/watch?v=voaR399idLY",
+                                          "duration_sec":  457
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Peg",
+                                          "youtube_id":  "n16_E4soolQ",
+                                          "url":  "https://www.youtube.com/watch?v=n16_E4soolQ",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Josie",
+                                          "youtube_id":  "1XUZYh7zYAs",
+                                          "url":  "https://www.youtube.com/watch?v=1XUZYh7zYAs",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "FM",
+                                          "youtube_id":  "CLaMIDAhXmY",
+                                          "url":  "https://www.youtube.com/watch?v=CLaMIDAhXmY",
+                                          "duration_sec":  307
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Babylon Sisters",
+                                          "youtube_id":  "EvaRRepL310",
+                                          "url":  "https://www.youtube.com/watch?v=EvaRRepL310",
+                                          "duration_sec":  350
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hey Nineteen",
+                                          "youtube_id":  "mhxY53FGgCQ",
+                                          "url":  "https://www.youtube.com/watch?v=mhxY53FGgCQ",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Time Out Of Mind",
+                                          "youtube_id":  "bzE2trbOMzM",
+                                          "url":  "https://www.youtube.com/watch?v=bzE2trbOMzM",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Third World Man",
+                                          "youtube_id":  "PJEHRjnOlKQ",
+                                          "url":  "https://www.youtube.com/watch?v=PJEHRjnOlKQ",
+                                          "duration_sec":  317
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Citizen 1972-1980",
+                       "album_id":  "OLAK5uy_neFm53ThKCRbLhy8NFpkltnIwtWaEsfKA",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Do It Again",
+                                          "youtube_id":  "Qb1wNA5PnKQ",
+                                          "url":  "https://www.youtube.com/watch?v=Qb1wNA5PnKQ",
+                                          "duration_sec":  356
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dirty Work",
+                                          "youtube_id":  "HyenHzCwbJg",
+                                          "url":  "https://www.youtube.com/watch?v=HyenHzCwbJg",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kings",
+                                          "youtube_id":  "YSFjNMCBuQ4",
+                                          "url":  "https://www.youtube.com/watch?v=YSFjNMCBuQ4",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Midnite Cruiser",
+                                          "youtube_id":  "x2Oq1lCxf6E",
+                                          "url":  "https://www.youtube.com/watch?v=x2Oq1lCxf6E",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Only A Fool Would Say That",
+                                          "youtube_id":  "26PIx5pnutQ",
+                                          "url":  "https://www.youtube.com/watch?v=26PIx5pnutQ",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Reelin\u0027 In The Years",
+                                          "youtube_id":  "91XTZ92zs2w",
+                                          "url":  "https://www.youtube.com/watch?v=91XTZ92zs2w",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fire In The Hole",
+                                          "youtube_id":  "NKDlP-WQCOU",
+                                          "url":  "https://www.youtube.com/watch?v=NKDlP-WQCOU",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Brooklyn (Owes The Charmer Under Me)",
+                                          "youtube_id":  "q9_PzaurOfc",
+                                          "url":  "https://www.youtube.com/watch?v=q9_PzaurOfc",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Change Of The Guard",
+                                          "youtube_id":  "pvXis9z9jP0",
+                                          "url":  "https://www.youtube.com/watch?v=pvXis9z9jP0",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turn That Heartbeat Over Again",
+                                          "youtube_id":  "VxO0yuKWIF4",
+                                          "url":  "https://www.youtube.com/watch?v=VxO0yuKWIF4",
+                                          "duration_sec":  299
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bodhisattva",
+                                          "youtube_id":  "51q-G-X8RGw",
+                                          "url":  "https://www.youtube.com/watch?v=51q-G-X8RGw",
+                                          "duration_sec":  317
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Razor Boy",
+                                          "youtube_id":  "o1UdXKIp16Q",
+                                          "url":  "https://www.youtube.com/watch?v=o1UdXKIp16Q",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Boston Rag",
+                                          "youtube_id":  "j3HBfcFPTFI",
+                                          "url":  "https://www.youtube.com/watch?v=j3HBfcFPTFI",
+                                          "duration_sec":  339
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Your Gold Teeth",
+                                          "youtube_id":  "20EtetRMHMI",
+                                          "url":  "https://www.youtube.com/watch?v=20EtetRMHMI",
+                                          "duration_sec":  419
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Show Biz Kids",
+                                          "youtube_id":  "-SR48XA3hss",
+                                          "url":  "https://www.youtube.com/watch?v=-SR48XA3hss",
+                                          "duration_sec":  323
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Old School",
+                                          "youtube_id":  "s7DYyToslXc",
+                                          "url":  "https://www.youtube.com/watch?v=s7DYyToslXc",
+                                          "duration_sec":  346
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Of The World",
+                                          "youtube_id":  "Q7kA5qDOUHE",
+                                          "url":  "https://www.youtube.com/watch?v=Q7kA5qDOUHE",
+                                          "duration_sec":  305
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pearl Of The Quarter",
+                                          "youtube_id":  "WxnWBdyQ_Nc",
+                                          "url":  "https://www.youtube.com/watch?v=WxnWBdyQ_Nc",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rikki Don\u0027t Lose That Number",
+                                          "youtube_id":  "hU06r5223LQ",
+                                          "url":  "https://www.youtube.com/watch?v=hU06r5223LQ",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Night By Night",
+                                          "youtube_id":  "Jotrp_rpChQ",
+                                          "url":  "https://www.youtube.com/watch?v=Jotrp_rpChQ",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Any Major Dude Will Tell You",
+                                          "youtube_id":  "wdLtH8DrUWw",
+                                          "url":  "https://www.youtube.com/watch?v=wdLtH8DrUWw",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Barrytown",
+                                          "youtube_id":  "se74OtsQR9Y",
+                                          "url":  "https://www.youtube.com/watch?v=se74OtsQR9Y",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "East St. Louis Toodle-Oo",
+                                          "youtube_id":  "7bnojyQ-fwA",
+                                          "url":  "https://www.youtube.com/watch?v=7bnojyQ-fwA",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Parker\u0027s Band",
+                                          "youtube_id":  "H9Au1r9LMYA",
+                                          "url":  "https://www.youtube.com/watch?v=H9Au1r9LMYA",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Through With Buzz",
+                                          "youtube_id":  "todhbCozQvk",
+                                          "url":  "https://www.youtube.com/watch?v=todhbCozQvk",
+                                          "duration_sec":  95
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pretzel Logic",
+                                          "youtube_id":  "32CpYlJDkF4",
+                                          "url":  "https://www.youtube.com/watch?v=32CpYlJDkF4",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "With A Gun",
+                                          "youtube_id":  "k2-y0nxdBAM",
+                                          "url":  "https://www.youtube.com/watch?v=k2-y0nxdBAM",
+                                          "duration_sec":  139
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Charlie Freak",
+                                          "youtube_id":  "7EfoH4oZAiw",
+                                          "url":  "https://www.youtube.com/watch?v=7EfoH4oZAiw",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Monkey In Your Soul",
+                                          "youtube_id":  "QeVG5uZF9DU",
+                                          "url":  "https://www.youtube.com/watch?v=QeVG5uZF9DU",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bodhisattva (Live At The Santa Monica Civic Auditorium, CA / 1980)",
+                                          "youtube_id":  "P5op7w2tzsY",
+                                          "url":  "https://www.youtube.com/watch?v=P5op7w2tzsY",
+                                          "duration_sec":  465
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Black Friday",
+                                          "youtube_id":  "atZ7BlqSPUg",
+                                          "url":  "https://www.youtube.com/watch?v=atZ7BlqSPUg",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bad Sneakers",
+                                          "youtube_id":  "ErenIQorXac",
+                                          "url":  "https://www.youtube.com/watch?v=ErenIQorXac",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rose Darling",
+                                          "youtube_id":  "Uy7NS0evrro",
+                                          "url":  "https://www.youtube.com/watch?v=Uy7NS0evrro",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daddy Don\u0027t Live In That New York City No More",
+                                          "youtube_id":  "ftmLDNt3ruM",
+                                          "url":  "https://www.youtube.com/watch?v=ftmLDNt3ruM",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Doctor Wu",
+                                          "youtube_id":  "XHi3UdGOPz0",
+                                          "url":  "https://www.youtube.com/watch?v=XHi3UdGOPz0",
+                                          "duration_sec":  238
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Everyone\u0027s Gone To The Movies",
+                                          "youtube_id":  "X4kEbtUPnbk",
+                                          "url":  "https://www.youtube.com/watch?v=X4kEbtUPnbk",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Chain Lightning",
+                                          "youtube_id":  "HmrxL8iTV_Q",
+                                          "url":  "https://www.youtube.com/watch?v=HmrxL8iTV_Q",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Your Gold Teeth II",
+                                          "youtube_id":  "9WCc2nzo63M",
+                                          "url":  "https://www.youtube.com/watch?v=9WCc2nzo63M",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Any World (That I\u0027m Welcome To)",
+                                          "youtube_id":  "qeTH-3tdTsw",
+                                          "url":  "https://www.youtube.com/watch?v=qeTH-3tdTsw",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Throw Back The Little Ones",
+                                          "youtube_id":  "39BQ0siH1VQ",
+                                          "url":  "https://www.youtube.com/watch?v=39BQ0siH1VQ",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kid Charlemagne",
+                                          "youtube_id":  "b00h8iKaklQ",
+                                          "url":  "https://www.youtube.com/watch?v=b00h8iKaklQ",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Caves Of Altamira",
+                                          "youtube_id":  "4eHc0pqj2v8",
+                                          "url":  "https://www.youtube.com/watch?v=4eHc0pqj2v8",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Take Me Alive",
+                                          "youtube_id":  "OlixjoBwIAk",
+                                          "url":  "https://www.youtube.com/watch?v=OlixjoBwIAk",
+                                          "duration_sec":  255
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sign In Stranger",
+                                          "youtube_id":  "di01WVje0aY",
+                                          "url":  "https://www.youtube.com/watch?v=di01WVje0aY",
+                                          "duration_sec":  262
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Fez",
+                                          "youtube_id":  "IRrYbyaugCU",
+                                          "url":  "https://www.youtube.com/watch?v=IRrYbyaugCU",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Green Earrings",
+                                          "youtube_id":  "hyUg5lx8AWo",
+                                          "url":  "https://www.youtube.com/watch?v=hyUg5lx8AWo",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Haitian Divorce",
+                                          "youtube_id":  "8LKpT078R7c",
+                                          "url":  "https://www.youtube.com/watch?v=8LKpT078R7c",
+                                          "duration_sec":  349
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Everything You Did",
+                                          "youtube_id":  "4tJOgcRJDlc",
+                                          "url":  "https://www.youtube.com/watch?v=4tJOgcRJDlc",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Royal Scam",
+                                          "youtube_id":  "mwZzZhv2fsw",
+                                          "url":  "https://www.youtube.com/watch?v=mwZzZhv2fsw",
+                                          "duration_sec":  391
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Here At The Western World",
+                                          "youtube_id":  "1EBdygOrdAc",
+                                          "url":  "https://www.youtube.com/watch?v=1EBdygOrdAc",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Black Cow",
+                                          "youtube_id":  "JXVr_ubffXs",
+                                          "url":  "https://www.youtube.com/watch?v=JXVr_ubffXs",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Aja",
+                                          "youtube_id":  "3KvGUABXsZI",
+                                          "url":  "https://www.youtube.com/watch?v=3KvGUABXsZI",
+                                          "duration_sec":  477
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Peg",
+                                          "youtube_id":  "u_pt3khMRFs",
+                                          "url":  "https://www.youtube.com/watch?v=u_pt3khMRFs",
+                                          "duration_sec":  237
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Deacon Blues",
+                                          "youtube_id":  "OyCDicG0tDs",
+                                          "url":  "https://www.youtube.com/watch?v=OyCDicG0tDs",
+                                          "duration_sec":  454
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Home At Last",
+                                          "youtube_id":  "j0IO-S6nTUY",
+                                          "url":  "https://www.youtube.com/watch?v=j0IO-S6nTUY",
+                                          "duration_sec":  332
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Got The News",
+                                          "youtube_id":  "b6Jqy27isIw",
+                                          "url":  "https://www.youtube.com/watch?v=b6Jqy27isIw",
+                                          "duration_sec":  304
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Josie",
+                                          "youtube_id":  "rh2d3qPM0C0",
+                                          "url":  "https://www.youtube.com/watch?v=rh2d3qPM0C0",
+                                          "duration_sec":  271
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "FM",
+                                          "youtube_id":  "nnEBSY3leQQ",
+                                          "url":  "https://www.youtube.com/watch?v=nnEBSY3leQQ",
+                                          "duration_sec":  305
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Babylon Sisters",
+                                          "youtube_id":  "rkkQAD6KrN0",
+                                          "url":  "https://www.youtube.com/watch?v=rkkQAD6KrN0",
+                                          "duration_sec":  348
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hey Nineteen",
+                                          "youtube_id":  "earDfJM4guQ",
+                                          "url":  "https://www.youtube.com/watch?v=earDfJM4guQ",
+                                          "duration_sec":  307
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Glamour Profession",
+                                          "youtube_id":  "tdQGsPWB0lo",
+                                          "url":  "https://www.youtube.com/watch?v=tdQGsPWB0lo",
+                                          "duration_sec":  449
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gaucho",
+                                          "youtube_id":  "A3zcAoM84p0",
+                                          "url":  "https://www.youtube.com/watch?v=A3zcAoM84p0",
+                                          "duration_sec":  330
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Time Out Of Mind",
+                                          "youtube_id":  "11BVhPFYIVk",
+                                          "url":  "https://www.youtube.com/watch?v=11BVhPFYIVk",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Rival",
+                                          "youtube_id":  "aiDRJyeASko",
+                                          "url":  "https://www.youtube.com/watch?v=aiDRJyeASko",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Third World Man",
+                                          "youtube_id":  "oxgVBgfUIOE",
+                                          "url":  "https://www.youtube.com/watch?v=oxgVBgfUIOE",
+                                          "duration_sec":  314
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Everyone\u0027s Gone To The Movies (Demo Version)",
+                                          "youtube_id":  "qAZliSU1v6Q",
+                                          "url":  "https://www.youtube.com/watch?v=qAZliSU1v6Q",
+                                          "duration_sec":  239
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Gold",
+                       "album_id":  "OLAK5uy_nfa-8tXxQzGoqpPQ6NnQFvMstq4oo6M8s",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hey Nineteen",
+                                          "youtube_id":  "j5YrHw2zJVc",
+                                          "url":  "https://www.youtube.com/watch?v=j5YrHw2zJVc",
+                                          "duration_sec":  306
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Green Earrings",
+                                          "youtube_id":  "__vhQadjf50",
+                                          "url":  "https://www.youtube.com/watch?v=__vhQadjf50",
+                                          "duration_sec":  248
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Deacon Blues",
+                                          "youtube_id":  "56y5MqnpQYg",
+                                          "url":  "https://www.youtube.com/watch?v=56y5MqnpQYg",
+                                          "duration_sec":  453
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Chain Lightning",
+                                          "youtube_id":  "ij3NPVAZsP8",
+                                          "url":  "https://www.youtube.com/watch?v=ij3NPVAZsP8",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "FM",
+                                          "youtube_id":  "_HRgm2tZc-A",
+                                          "url":  "https://www.youtube.com/watch?v=_HRgm2tZc-A",
+                                          "duration_sec":  307
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Black Cow",
+                                          "youtube_id":  "3-_cX3j6S9Y",
+                                          "url":  "https://www.youtube.com/watch?v=3-_cX3j6S9Y",
+                                          "duration_sec":  309
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Of The World",
+                                          "youtube_id":  "yjj6Qun_Me0",
+                                          "url":  "https://www.youtube.com/watch?v=yjj6Qun_Me0",
+                                          "duration_sec":  304
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Babylon Sisters",
+                                          "youtube_id":  "7mIsAhpWGY0",
+                                          "url":  "https://www.youtube.com/watch?v=7mIsAhpWGY0",
+                                          "duration_sec":  352
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Here At The Western World",
+                                          "youtube_id":  "brlS32sdz5k",
+                                          "url":  "https://www.youtube.com/watch?v=brlS32sdz5k",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Century\u0027s End (Remix)",
+                                          "youtube_id":  "wpCnqN-8uY4",
+                                          "url":  "https://www.youtube.com/watch?v=wpCnqN-8uY4",
+                                          "duration_sec":  332
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "True Companion",
+                                          "youtube_id":  "YgMWcAGqtMQ",
+                                          "url":  "https://www.youtube.com/watch?v=YgMWcAGqtMQ",
+                                          "duration_sec":  311
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bodhisattva (Live At The Santa Monica Civic Auditorium, CA / 1980)",
+                                          "youtube_id":  "gxOG-kgfvs8",
+                                          "url":  "https://www.youtube.com/watch?v=gxOG-kgfvs8",
+                                          "duration_sec":  463
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "A Decade Of Steely Dan",
+                       "album_id":  "OLAK5uy_ml7iECNliS0tow14NDALsBs8DEAX3VXf4",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "FM",
+                                          "youtube_id":  "wdoCQn_Tjac",
+                                          "url":  "https://www.youtube.com/watch?v=wdoCQn_Tjac",
+                                          "duration_sec":  291
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Black Friday",
+                                          "youtube_id":  "1lmy_b2Ej8k",
+                                          "url":  "https://www.youtube.com/watch?v=1lmy_b2Ej8k",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Babylon Sisters",
+                                          "youtube_id":  "tV4UVvVFpXI",
+                                          "url":  "https://www.youtube.com/watch?v=tV4UVvVFpXI",
+                                          "duration_sec":  351
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Deacon Blues",
+                                          "youtube_id":  "ICK6e9WK2A8",
+                                          "url":  "https://www.youtube.com/watch?v=ICK6e9WK2A8",
+                                          "duration_sec":  455
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bodhisattva",
+                                          "youtube_id":  "t1fj8cbQ42w",
+                                          "url":  "https://www.youtube.com/watch?v=t1fj8cbQ42w",
+                                          "duration_sec":  319
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hey Nineteen",
+                                          "youtube_id":  "oJ11Vq6N7rk",
+                                          "url":  "https://www.youtube.com/watch?v=oJ11Vq6N7rk",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Do It Again",
+                                          "youtube_id":  "yCgHTmv4YU8",
+                                          "url":  "https://www.youtube.com/watch?v=yCgHTmv4YU8",
+                                          "duration_sec":  357
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Peg",
+                                          "youtube_id":  "Ki2GxDUxEkM",
+                                          "url":  "https://www.youtube.com/watch?v=Ki2GxDUxEkM",
+                                          "duration_sec":  237
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rikki Don\u0027t Lose That Number",
+                                          "youtube_id":  "BsImSBO-ya4",
+                                          "url":  "https://www.youtube.com/watch?v=BsImSBO-ya4",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Reeling In The Years",
+                                          "youtube_id":  "Xt6IULkGEu8",
+                                          "url":  "https://www.youtube.com/watch?v=Xt6IULkGEu8",
+                                          "duration_sec":  279
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "East St. Louis Toodle-Oo",
+                                          "youtube_id":  "BEYOzbOUDCE",
+                                          "url":  "https://www.youtube.com/watch?v=BEYOzbOUDCE",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kid Charlemagne",
+                                          "youtube_id":  "RJcR1aq5UqI",
+                                          "url":  "https://www.youtube.com/watch?v=RJcR1aq5UqI",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Old School",
+                                          "youtube_id":  "CLK0H3urxJU",
+                                          "url":  "https://www.youtube.com/watch?v=CLK0H3urxJU",
+                                          "duration_sec":  349
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bad Sneakers",
+                                          "youtube_id":  "5Sif57VFo50",
+                                          "url":  "https://www.youtube.com/watch?v=5Sif57VFo50",
+                                          "duration_sec":  200
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Everything Must Go",
+                       "album_id":  "OLAK5uy_kMQjhhTaTMjs1hfVL1Nc_yq_p8rGZ74_o",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Everything Must Go",
+                                          "youtube_id":  "FiK2qICPP4o",
+                                          "url":  "https://www.youtube.com/watch?v=FiK2qICPP4o",
+                                          "duration_sec":  406
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Blues Beach",
+                       "album_id":  "OLAK5uy_n5LHZcf4nGNcbXWhpAORcW3e8TaTjBwsk",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blues Beach",
+                                          "youtube_id":  "m1fBzK5PoQ0",
+                                          "url":  "https://www.youtube.com/watch?v=m1fBzK5PoQ0",
+                                          "duration_sec":  268
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Aja (Live)",
+                       "album_id":  "OLAK5uy_mu3SzdBiVYjtaMgElK1vlakOKgOtOHI_8",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Aja (Live From The Orpheum Theatre)",
+                                          "youtube_id":  "7k7d_nuhGWk",
+                                          "url":  "https://www.youtube.com/watch?v=7k7d_nuhGWk",
+                                          "duration_sec":  511
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Hey Nineteen (Live)",
+                       "album_id":  "OLAK5uy_lYvF98wyXzatPQ6ElZHi1O-iqoZyirSKU",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hey Nineteen (Live From The Met Philadelphia)",
+                                          "youtube_id":  "YlrCsq-CMiE",
+                                          "url":  "https://www.youtube.com/watch?v=YlrCsq-CMiE",
+                                          "duration_sec":  329
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Reelin\u0027 in the Years (Live)",
+                       "album_id":  "OLAK5uy_kQ-IlDyqBgvtaWVRs67Hj-WWRsBIhJEDc",
+                       "artist":  "Steely Dan",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Reelin’ In The Years (Live From Mohegan Sun Arena)",
+                                          "youtube_id":  "xsnkKxm0R0s",
+                                          "url":  "https://www.youtube.com/watch?v=xsnkKxm0R0s",
+                                          "duration_sec":  343
+                                      }
+                                  ]
+                   }
+               ]
+}

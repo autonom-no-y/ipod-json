@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "The Beatles discography",
+    "artist":  "The Beatles",
     "albums":  [
                    {
                        "album_title":  "Rubber Soul (Super Deluxe)",
                        "album_id":  "OLAK5uy_mL5qibHgc4rukUB0KKVgDI7pXkC5x6qu8",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -488,7 +488,7 @@
                    {
                        "album_title":  "All You Need Is Love",
                        "album_id":  "OLAK5uy_lK6p3uvtX2-1kws80FJcZPXyl1JUAYQiA",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -628,7 +628,7 @@
                    {
                        "album_title":  "Let It Be (2021 Mix)",
                        "album_id":  "OLAK5uy_nj6Af83z9KRPAM54ZAYpF7kZ20CK0hZMQ",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -719,7 +719,7 @@
                    {
                        "album_title":  "Let It Be (Super Deluxe)",
                        "album_id":  "OLAK5uy_nKumaWFv9ZtpUwQ8XAl85VkmJY_G06ryI",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1125,7 +1125,7 @@
                    {
                        "album_title":  "Abbey Road (2019 Mix)",
                        "album_id":  "OLAK5uy_m2pWyg-txDMGdNNiHtjorZVRbrVg_Ihxo",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1251,7 +1251,7 @@
                    {
                        "album_title":  "Abbey Road (Super Deluxe Edition)",
                        "album_id":  "OLAK5uy_k2JcEE3_maNjnVBKU2s1JjhaZ4rxwgaME",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1538,7 +1538,7 @@
                    {
                        "album_title":  "Yellow Submarine (Remastered 2009)",
                        "album_id":  "OLAK5uy_mg9GDv75PkYWirW7OJWsgQh_K-Zthbz2w",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1636,7 +1636,7 @@
                    {
                        "album_title":  "The Beatles (Remastered 2009)",
                        "album_id":  "OLAK5uy_njHTOnoK_aQOAa3XvnvmzZ76n8cBIJquI",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1853,7 +1853,7 @@
                    {
                        "album_title":  "Magical Mystery Tour (Remastered 2009)",
                        "album_id":  "OLAK5uy_k5Ato-9KKa4z-PDiFvP5zg-PaSwj-ssZg",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1937,7 +1937,7 @@
                    {
                        "album_title":  "Sgt. Pepper\u0027s Lonely Hearts Club Band (Deluxe Edition)",
                        "album_id":  "OLAK5uy_kXTCtXTKA6DMJOSGKweNRGC0aoPn1iBF8",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2161,7 +2161,7 @@
                    {
                        "album_title":  "Revolver (Remastered 2009)",
                        "album_id":  "OLAK5uy_n9q-ezB2RZF1WS7PR3h3drrTgNCf-DRSk",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2266,7 +2266,7 @@
                    {
                        "album_title":  "Rubber Soul (Remastered 2009)",
                        "album_id":  "OLAK5uy_lvTG69VbZm3r3r9crRBvT1Tj305YEbuaM",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2371,7 +2371,7 @@
                    {
                        "album_title":  "Rubber Soul (2026 Mix)",
                        "album_id":  "OLAK5uy_kIcTOeOJlu4-1FxqvP25Qka2SkXxt9Gwc",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2476,7 +2476,7 @@
                    {
                        "album_title":  "Help! (Remastered 2009)",
                        "album_id":  "OLAK5uy_k-1jZWXGR9opMY4OrIipxhUeryP0-ej1A",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2581,7 +2581,7 @@
                    {
                        "album_title":  "Beatles For Sale (Remastered 2009)",
                        "album_id":  "OLAK5uy_nv2VlKz5RX3VLLz5YNMKY6YP9A68k1R_A",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2686,7 +2686,7 @@
                    {
                        "album_title":  "A Hard Day\u0027s Night (Remastered 2009)",
                        "album_id":  "OLAK5uy_nMqp7mAgZ_A_Lx6aLe1329rrTNzemZkT4",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2784,7 +2784,7 @@
                    {
                        "album_title":  "With The Beatles (Remastered 2009)",
                        "album_id":  "OLAK5uy_nYOkIty9jiOs3mDb8kZk7RmyiDVLn_g_M",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2889,7 +2889,7 @@
                    {
                        "album_title":  "Please Please Me (Remastered 2009)",
                        "album_id":  "OLAK5uy_n12OaxN7Jh4jnNZ8eharDpSrSBRHrd4m0",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2994,7 +2994,7 @@
                    {
                        "album_title":  "On Air: Live at the BBC, Vol.2",
                        "album_id":  "OLAK5uy_lIN7MfuV6MzP1NQovI5z2iU_97q7hEDog",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3442,7 +3442,7 @@
                    {
                        "album_title":  "Live At The BBC",
                        "album_id":  "OLAK5uy_npQUEfdsw1GMutkqQsh6RJ8t_fhMBRRWI",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3946,7 +3946,7 @@
                    {
                        "album_title":  "Live At The Hollywood Bowl",
                        "album_id":  "OLAK5uy_lyUDU9ALLrVNcpbmbNclXnUvH7GJpBclc",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4072,7 +4072,7 @@
                    {
                        "album_title":  "Get Back (Rooftop Performance)",
                        "album_id":  "OLAK5uy_kfuH8NO_he_esU8xJB_AkNJm4ixR5qeCw",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4149,7 +4149,7 @@
                    {
                        "album_title":  "Love",
                        "album_id":  "OLAK5uy_lGMMserrDS0LjIP9hoyHa8gZQ2-d1DOs4",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4352,7 +4352,7 @@
                    {
                        "album_title":  "Anthology Collection",
                        "album_id":  "OLAK5uy_nyf7EJMpVWK0PYCIMv0xO_UvzUWv1_1ng",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5696,7 +5696,7 @@
                    {
                        "album_title":  "Anthology 4",
                        "album_id":  "OLAK5uy_mfRJ1mNwNCDw9FjzZzVGkMbLFOjap5lj8",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5955,7 +5955,7 @@
                    {
                        "album_title":  "Anthology Highlights",
                        "album_id":  "OLAK5uy_kdeBEzxNM5whJ32lo6YXJr_24nf5heEWc",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6186,7 +6186,7 @@
                    {
                        "album_title":  "Let It Be... Naked",
                        "album_id":  "OLAK5uy_lnVt6UrX2r6OIql45EivB7tKE-F529kj4",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6270,7 +6270,7 @@
                    {
                        "album_title":  "1",
                        "album_id":  "OLAK5uy_nw79XlhbNKbUhCEHglLc2e8KR_XY20AuU",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6466,7 +6466,7 @@
                    {
                        "album_title":  "Anthology 3",
                        "album_id":  "OLAK5uy_nG777KnZoKYv8wqH7DwNJin-0edQHIOEA",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6823,7 +6823,7 @@
                    {
                        "album_title":  "Anthology 3",
                        "album_id":  "OLAK5uy_n58r3u2iYo3btJ-5D5X9Zknl-ozoWFA84",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7180,7 +7180,7 @@
                    {
                        "album_title":  "Anthology 2",
                        "album_id":  "OLAK5uy_kC1UJOnfu9mJVpX9naDrn1l0zyFTKz-jo",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7502,7 +7502,7 @@
                    {
                        "album_title":  "Anthology 2",
                        "album_id":  "OLAK5uy_lcTj_27oh3Bo-uSAjXgGyFiBOdw1RbLpE",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7824,7 +7824,7 @@
                    {
                        "album_title":  "Anthology 1",
                        "album_id":  "OLAK5uy_ln84sOm7AVJcI_VdFLMSSNgSu5aYpunC8",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8251,7 +8251,7 @@
                    {
                        "album_title":  "Anthology 1",
                        "album_id":  "OLAK5uy_lM-W7RhuqRb5ArcfC33jTvAUc-WTsB3JQ",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8678,7 +8678,7 @@
                    {
                        "album_title":  "Past Masters, Vols. 1 \u0026 2 (Remastered)",
                        "album_id":  "OLAK5uy_mYzhIFlxpRXk686W2aH9AoukGkC10XjpE",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8916,7 +8916,7 @@
                    {
                        "album_title":  "The Beatles 1967 - 1970 (Remastered 2009)",
                        "album_id":  "OLAK5uy_ld-Xs6Vo9GIFMrP7ly5Z28uDJz5agFuVg",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9119,7 +9119,7 @@
                    {
                        "album_title":  "The Beatles 1962 - 1966 (Remastered 2009)",
                        "album_id":  "OLAK5uy_ksHAY_e3RKyNGDhA-Ulqq14GYCdTJ9X6M",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9308,7 +9308,7 @@
                    {
                        "album_title":  "Anthology: Soundtrack to the Disney+ Series (Episodes 7-9)",
                        "album_id":  "OLAK5uy_k6eBMoI3wu1FPFPAQerIsyLwdzEBkqKVo",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9574,7 +9574,7 @@
                    {
                        "album_title":  "Anthology: Soundtrack to the Disney+ Series (Episodes 4-6)",
                        "album_id":  "OLAK5uy_kAaC3B504NeQnW_ZmHn6GZd81DyWDfZt0",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -9833,7 +9833,7 @@
                    {
                        "album_title":  "Anthology: Soundtrack to the Disney+ Series (Episodes 1-3)",
                        "album_id":  "OLAK5uy_lOwZ-vMwgLFYZ1cmF-aXldWqGYtEqBj6g",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10008,7 +10008,7 @@
                    {
                        "album_title":  "Beatles \u002764 (Music from the Disney+ Documentary)",
                        "album_id":  "OLAK5uy_kEZeR1pJ5B0Z_z1vKADn2xkpkBoEu7jvU",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10155,7 +10155,7 @@
                    {
                        "album_title":  "Norwegian Wood (This Bird Has Flown) (Second Version - Take 2)",
                        "album_id":  "OLAK5uy_mBfakqOD8wNmmUSEzqp4nJPH3uv6gW12s",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10169,7 +10169,7 @@
                    {
                        "album_title":  "Day Tripper (Songwriting Work Tape)",
                        "album_id":  "OLAK5uy_mcVwt32LSX90gfPkdqUgTgV9DRRccLqOk",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10183,7 +10183,7 @@
                    {
                        "album_title":  "Michelle (Take 1)",
                        "album_id":  "OLAK5uy_n8cghcgWylJvc5Bo28NWu_zmwe2se0hME",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10197,7 +10197,7 @@
                    {
                        "album_title":  "In My Life (Take 1)",
                        "album_id":  "OLAK5uy_nm28qYMOQdJHdM1AnyW72fBJddjQavV5s",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10211,7 +10211,7 @@
                    {
                        "album_title":  "I\u0027ve Just Seen A Face (Take 3)",
                        "album_id":  "OLAK5uy_kQP7_fsnj1to1BcqandolX5QmyKZRkpAg",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10225,7 +10225,7 @@
                    {
                        "album_title":  "While My Guitar Gently Weeps (Third Version - Take 27)",
                        "album_id":  "OLAK5uy_ncRw48PakHDC5Gp61gbwJnZSf2t22nwCc",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10239,7 +10239,7 @@
                    {
                        "album_title":  "Helter Skelter (Second Version - Take 17)",
                        "album_id":  "OLAK5uy_lajnCbH14HJQfKH0z4_pA6-I5CdhANGK0",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10253,7 +10253,7 @@
                    {
                        "album_title":  "Free As A Bird (2025 Mix)",
                        "album_id":  "OLAK5uy_lBg5DN42XuQiroPsHrM6ACQLGWhrj-WUo",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -10267,7 +10267,7 @@
                    {
                        "album_title":  "Now And Then",
                        "album_id":  "OLAK5uy_mzNrvvIVI-s-3JAWPvnRQF6IcnlQnwUE8",
-                       "artist":  null,
+                       "artist":  "The Beatles",
                        "tracks":  [
                                       {
                                           "track_number":  null,

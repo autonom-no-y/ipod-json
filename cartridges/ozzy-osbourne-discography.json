@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Ozzy Osbourne discography",
+    "artist":  "Ozzy Osbourne",
     "albums":  [
                    {
                        "album_title":  "Eu Sou Ozzy (Resumo)",
                        "album_id":  "OLAK5uy_mhUO6rKFPwKIaGPzYPoVhSNP6PK5rGg2g",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -68,7 +68,7 @@
                    {
                        "album_title":  "Patient Number 9",
                        "album_id":  "OLAK5uy_kLT33gPmSvMfvI7rO6nTUdwPQ9qok1qLM",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -166,7 +166,7 @@
                    {
                        "album_title":  "Ordinary Man",
                        "album_id":  "OLAK5uy_n3lOLF85jSMEMjDLqYAoiISkQCiv23H1w",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -250,7 +250,7 @@
                    {
                        "album_title":  "Scream (Expanded Edition)",
                        "album_id":  "OLAK5uy_nc3R7mnVUE-tKNNwEq78Y0xNUMA0zMvj0",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -355,7 +355,7 @@
                    {
                        "album_title":  "Black Rain (Expanded Edition)",
                        "album_id":  "OLAK5uy_nYCipUk0dAWFLaHLezk4fI9uWttmduG5w",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -446,7 +446,7 @@
                    {
                        "album_title":  "Under Cover",
                        "album_id":  "OLAK5uy_l7E5qm_5RM-l1ol3_gdSrdLHraDxNHET8",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -544,7 +544,7 @@
                    {
                        "album_title":  "Down To Earth",
                        "album_id":  "OLAK5uy_lhnZRFbNpXN-3CchOprFV3EPV6RYNv_CA",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -628,7 +628,7 @@
                    {
                        "album_title":  "Ozzmosis (Expanded Edition)",
                        "album_id":  "OLAK5uy_mFRg5Y7xMC6CBxgI-k1SOIZjn5fKjw8V4",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -719,7 +719,7 @@
                    {
                        "album_title":  "No More Tears (30th Anniversary Expanded Edition)",
                        "album_id":  "OLAK5uy_n18XiruUhxepVI1L3cW4WlHwrXXqKSc7w",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -901,7 +901,7 @@
                    {
                        "album_title":  "No Rest for the Wicked (Expanded Edition)",
                        "album_id":  "OLAK5uy_nbX6DLORnju90MKzrIvEnUSfT3Yo07FWc",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -985,7 +985,7 @@
                    {
                        "album_title":  "The Ultimate Sin",
                        "album_id":  "OLAK5uy_mILHxnItp26NwCsnd3R_afl3xV4fJ-XwM",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1055,7 +1055,7 @@
                    {
                        "album_title":  "Bark At The Moon (Expanded Edition)",
                        "album_id":  "OLAK5uy_nKSLqpbQEx7cEh2vpfJ5fYtLV5VZs6-wk",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1132,7 +1132,7 @@
                    {
                        "album_title":  "Diary Of A Madman",
                        "album_id":  "OLAK5uy_lo1e5CCcA5PVU2FZY2Mu8e2i-FXRcj7KM",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1195,7 +1195,7 @@
                    {
                        "album_title":  "Blizzard Of Ozz (40th Anniversary Expanded Edition)",
                        "album_id":  "OLAK5uy_mM-IPCojFhLMY_XDl7VT1-cC2X4vtz4Uk",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1335,7 +1335,7 @@
                    {
                        "album_title":  "Live At Budokan",
                        "album_id":  "OLAK5uy_nYGfx-szlLZg76ptuddGPyAui_dYiG81c",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1433,7 +1433,7 @@
                    {
                        "album_title":  "LIVE \u0026 LOUD",
                        "album_id":  "OLAK5uy_nnvwOIqWybpDcOWTbtI8jycfqUWOtOPtY",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1587,7 +1587,7 @@
                    {
                        "album_title":  "Back To The Beginning (Live)",
                        "album_id":  "OLAK5uy_mjjd9OOmehp-lq_Y13c6jiJTLqyBJoVsY",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1699,7 +1699,7 @@
                    {
                        "album_title":  "Tribute",
                        "album_id":  "OLAK5uy_miUzMqt2byCqTkBIGExKbRCO8uqdUlr3k",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1804,7 +1804,7 @@
                    {
                        "album_title":  "Memoirs of a Madman",
                        "album_id":  "OLAK5uy_k8X_kTEqxJW_XOrrT9uowSN6e7iM6gCcY",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1930,7 +1930,7 @@
                    {
                        "album_title":  "The Essential Ozzy Osbourne",
                        "album_id":  "OLAK5uy_ktalGmmrLGw2q6gWtwXVtfys6eiZDcgQY",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2140,7 +2140,7 @@
                    {
                        "album_title":  "Cartas para Ozzy Osbourne e Sir Paul Mccartney Mais Jovens",
                        "album_id":  "OLAK5uy_k5pchsWTjW2ebH0j1de4SkAl0YDpvfmFU",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2189,7 +2189,7 @@
                    {
                        "album_title":  "Gods Of Rock N Roll (Stripped Down Orchestral Mix)",
                        "album_id":  "OLAK5uy_mJmeOY1BufitqqOFQwLJSruW6TRo5S6aM",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2203,7 +2203,7 @@
                    {
                        "album_title":  "Gods Of Rock N Roll",
                        "album_id":  "OLAK5uy_nJEfpMLPyaKheAc_ywnSegnEyfn6Yuk-Q",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2217,7 +2217,7 @@
                    {
                        "album_title":  "Crack Cocaine",
                        "album_id":  "OLAK5uy_mPGvqLRjs0hgUS4h9tXGWqQY9ab1qxu2A",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2231,7 +2231,7 @@
                    {
                        "album_title":  "Nothing Feels Right",
                        "album_id":  "OLAK5uy_lVqv6D9ZC4cY1w095Bi56F7iHCb53kcag",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2245,7 +2245,7 @@
                    {
                        "album_title":  "Degradation Rules",
                        "album_id":  "OLAK5uy_nAoJdkCD_9LraFKsEdJhKm7pL8ZEaHNUw",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2259,7 +2259,7 @@
                    {
                        "album_title":  "Patient Number 9",
                        "album_id":  "OLAK5uy_mYvgQ1PEqvEmq5zMu02sfpRaEBh9JVK84",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2273,7 +2273,7 @@
                    {
                        "album_title":  "Hellraiser (30th Anniversary Edition)",
                        "album_id":  "OLAK5uy_nLdnaDpI_vCpa3B8NZVRdo7XfowUBAgyk",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2287,7 +2287,7 @@
                    {
                        "album_title":  "Ordinary Man",
                        "album_id":  "OLAK5uy_kMzEPbhTdNahQdB8-XmW_CR8joqvgQgGg",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2301,7 +2301,7 @@
                    {
                        "album_title":  "It\u0027s A Raid",
                        "album_id":  "OLAK5uy_lO69VTY2Aur6xdsTH78y4y0SPw6fw8Rco",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2315,7 +2315,7 @@
                    {
                        "album_title":  "Ordinary Man",
                        "album_id":  "OLAK5uy_mix0Z3MZMqS5w_g85-x_HadEaoOhIbz0k",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2329,7 +2329,7 @@
                    {
                        "album_title":  "Straight to Hell",
                        "album_id":  "OLAK5uy_l9apJazgcLHOF4lSzhVKUf9q824FfpkXM",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2343,7 +2343,7 @@
                    {
                        "album_title":  "Under the Graveyard",
                        "album_id":  "OLAK5uy_n1sRq5O6fEjGpsh-BWzmvimzUpSjEROz0",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2357,7 +2357,7 @@
                    {
                        "album_title":  "Mama, I\u0027m Coming Home (Live From Back To The Beginning)",
                        "album_id":  "OLAK5uy_mKhipisk6PSzmqMS9YNQn9zz-JEXske2o",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2371,7 +2371,7 @@
                    {
                        "album_title":  "Mr. Crowley (Live From Back To The Beginning)",
                        "album_id":  "OLAK5uy_krBdY6GgKxZvrUobvF7jAQOqjyx0YOjyg",
-                       "artist":  null,
+                       "artist":  "Ozzy Osbourne",
                        "tracks":  [
                                       {
                                           "track_number":  null,

@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Radiohead discography",
+    "artist":  "Radiohead",
     "albums":  [
                    {
                        "album_title":  "KID A MNESIA",
                        "album_id":  "OLAK5uy_nEilL4Pp3NZlBxOyMTslcjMlhs2C1SNPs",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -250,7 +250,7 @@
                    {
                        "album_title":  "A Moon Shaped Pool",
                        "album_id":  "OLAK5uy_l1vVev88V56XX61im75q8VaXUjaImZ0nA",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -334,7 +334,7 @@
                    {
                        "album_title":  "TKOL RMX 1234567",
                        "album_id":  "OLAK5uy_ngHgn-UbsYaVNtC90pJZXIDLphELj1Lgc",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -474,7 +474,7 @@
                    {
                        "album_title":  "The King Of Limbs",
                        "album_id":  "OLAK5uy_m0q7jXEiluceiC8lZfFlyWym7YMSVmSBA",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -537,7 +537,7 @@
                    {
                        "album_title":  "In Rainbows (Disk 2)",
                        "album_id":  "OLAK5uy_mtE9WuqcX7Wv_Oc4kckNbWrpjiD3eLTNU",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -600,7 +600,7 @@
                    {
                        "album_title":  "In Rainbows",
                        "album_id":  "OLAK5uy_lvqkQRb8iVo2obChPXi9XFRLoIyaxbTj8",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -677,7 +677,7 @@
                    {
                        "album_title":  "Hail To the Thief",
                        "album_id":  "OLAK5uy_kPII4LpY7zRLIeNQkBNKpbQE4NV2mkHSc",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -782,7 +782,7 @@
                    {
                        "album_title":  "Amnesiac",
                        "album_id":  "OLAK5uy_mdy7nTjwlgdaPiwLf0nDBFBGFsgchzGuc",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -866,7 +866,7 @@
                    {
                        "album_title":  "Kid A",
                        "album_id":  "OLAK5uy_nZquM-iYg8ppQxrwe-KpcxH3FfcrL8smI",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -950,7 +950,7 @@
                    {
                        "album_title":  "OK Computer",
                        "album_id":  "OLAK5uy_nEGbRK3IZ018QZqnVmZtq-0k-vtJdysnA",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1041,7 +1041,7 @@
                    {
                        "album_title":  "The Bends",
                        "album_id":  "OLAK5uy_mcdDsRfBo6p9yWwUCOLxjSMVV9sd2LjtU",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1132,7 +1132,7 @@
                    {
                        "album_title":  "Pablo Honey",
                        "album_id":  "OLAK5uy_kogOCcCSJj35BNnHBOHHq4ueqasxkFP8g",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1223,7 +1223,7 @@
                    {
                        "album_title":  "I Might Be Wrong",
                        "album_id":  "OLAK5uy_k2OCvUOodVYbtVXa9-Avha23imQ7Ttyb0",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1286,7 +1286,7 @@
                    {
                        "album_title":  "Hail to the Thief (Live Recordings 2003-2009)",
                        "album_id":  "OLAK5uy_mCTnBzG_G_agwksSdGUwHh8qTqo5lPQT8",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1377,7 +1377,7 @@
                    {
                        "album_title":  "Com Lag: 2+2=5",
                        "album_id":  "OLAK5uy_k8dV9kM2jCLpkZu4_dg6l4cXZEr8z7rcQ",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1454,7 +1454,7 @@
                    {
                        "album_title":  "Drill EP",
                        "album_id":  "OLAK5uy_mr4WTxRYcCKSeYYcvsN8HdbmwwzQWmpK0",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1489,7 +1489,7 @@
                    {
                        "album_title":  "Follow Me Around",
                        "album_id":  "OLAK5uy_ng6dQbOsbIth-SEggTfnloeq7SQHTifiE",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1503,7 +1503,7 @@
                    {
                        "album_title":  "If You Say the Word",
                        "album_id":  "OLAK5uy_nO_1-navuvT6n0d4T88V7D5CtVkUjVXfA",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1517,7 +1517,7 @@
                    {
                        "album_title":  "Ill Wind",
                        "album_id":  "OLAK5uy_mBkx0ztsuUQscpfHaU-RSI6Sy8YY6W5BI",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1531,7 +1531,7 @@
                    {
                        "album_title":  "Supercollider / The Butcher",
                        "album_id":  "OLAK5uy_kgDztAR2XRyjbLzUIeZDx90Obih4YZBqE",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1552,7 +1552,7 @@
                    {
                        "album_title":  "Harry Patch (In Memory Of)",
                        "album_id":  "OLAK5uy_ndWySom_g_7lYegcn_xxEOHWT-col4ys0",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1566,7 +1566,7 @@
                    {
                        "album_title":  "These Are My Twisted Words",
                        "album_id":  "OLAK5uy_nMZ-QBe5wFSUUVudijazaocJtj2kaAwqM",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1580,7 +1580,7 @@
                    {
                        "album_title":  "Spectre",
                        "album_id":  "OLAK5uy_nQFrUa5VhKkw7EhAkYCvhTuo8CKh6CUk8",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1594,7 +1594,7 @@
                    {
                        "album_title":  "Daydreaming",
                        "album_id":  "OLAK5uy_l7HOefK8cDCU_AcBq6SQC71oVfFIYfgSY",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1608,7 +1608,7 @@
                    {
                        "album_title":  "Burn the Witch",
                        "album_id":  "OLAK5uy_mEj7rF1HoXavM9HM2jKXVL2qK6uMq59zc",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1622,7 +1622,7 @@
                    {
                        "album_title":  "The Daily Mail / Staircase",
                        "album_id":  "OLAK5uy_lV38sPPSKK2ou_fsHQqa3E9r0-mhvOkT8",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1643,7 +1643,7 @@
                    {
                        "album_title":  "I Want None of This",
                        "album_id":  "OLAK5uy_mYz5VBhvomlUH6I85sFdvAfDTb0mmBEbU",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1657,7 +1657,7 @@
                    {
                        "album_title":  "Knives Out",
                        "album_id":  "OLAK5uy_kf0JgVA0L6G2EER4i5aw1ekIpVTxDOFrc",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1699,7 +1699,7 @@
                    {
                        "album_title":  "Pyramid Song",
                        "album_id":  "OLAK5uy_nQFoeXjLYZT6zGniIqfHKiDMbBASwQ_uw",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1741,7 +1741,7 @@
                    {
                        "album_title":  "Treefingers (Extended Version)",
                        "album_id":  "OLAK5uy_ksJTxdPfZOgVBup9lvLfsYmbaEQf9wmFw",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1755,7 +1755,7 @@
                    {
                        "album_title":  "No Surprises",
                        "album_id":  "OLAK5uy_laB4LET-Y9YjoNzFz25u-Vv_vCOTto8Sk",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1783,7 +1783,7 @@
                    {
                        "album_title":  "Karma Police",
                        "album_id":  "OLAK5uy_n6khjbdm6HBxjQQx-YvXI-hu7IPVLBw0E",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1825,7 +1825,7 @@
                    {
                        "album_title":  "Paranoid Android",
                        "album_id":  "OLAK5uy_lGz9e5YAtDjN_q_m6anG-AE8_tbw6tqnI",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1874,7 +1874,7 @@
                    {
                        "album_title":  "Talk Show Host (Nellee Hooper Mix)",
                        "album_id":  "OLAK5uy_niodRsw3yv4IymS3ut2Fe5MkJVdIuFkyc",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1888,7 +1888,7 @@
                    {
                        "album_title":  "Street Spirit (Fade Out)",
                        "album_id":  "OLAK5uy_kOP1Icr9Tcq3bxS-dmlYGJFlmRGNvZCKQ",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1930,7 +1930,7 @@
                    {
                        "album_title":  "Just",
                        "album_id":  "OLAK5uy_l6WS9DDkXBb0CVE2ep7YJx3Ht9-lZlU8g",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1958,7 +1958,7 @@
                    {
                        "album_title":  "Fake Plastic Trees",
                        "album_id":  "OLAK5uy_k-23Rt0akdp5uA-wxdCCZm-n674fWjgBk",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1986,7 +1986,7 @@
                    {
                        "album_title":  "High \u0026 Dry / Planet Telex",
                        "album_id":  "OLAK5uy_m-1RTcfKHNACNcDKCnFJQX-kgj0P8WSE0",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2035,7 +2035,7 @@
                    {
                        "album_title":  "My Iron Lung",
                        "album_id":  "OLAK5uy_m_mRJ5ivSoMhkpuT8rWaJfsnTNXgFqyfI",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2091,7 +2091,7 @@
                    {
                        "album_title":  "Anyone Can Play Guitar",
                        "album_id":  "OLAK5uy_lddABeYJowdnA5xd8vKzNbXEjBgoi7wpM",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2119,7 +2119,7 @@
                    {
                        "album_title":  "Creep",
                        "album_id":  "OLAK5uy_nSoziGOVWsccT_wstk8Qwd1N77ry-H9fM",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2161,7 +2161,7 @@
                    {
                        "album_title":  "Creep (Very 2021 Thom Yorke Rmx)",
                        "album_id":  "OLAK5uy_myDjNvjtihQq3dmI8FRQ5w3CVIJoj412w",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2175,7 +2175,7 @@
                    {
                        "album_title":  "TKOL RMX 8",
                        "album_id":  "OLAK5uy_nTVf1LhDksD5Kz7v78c4LdmLbp1iz6m8s",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2203,7 +2203,7 @@
                    {
                        "album_title":  "The Gloaming (The 33.33333 Remix)",
                        "album_id":  "OLAK5uy_kEWLYjGqQakFLvmXxwDNIDnSzJ5YGW9qs",
-                       "artist":  null,
+                       "artist":  "Radiohead",
                        "tracks":  [
                                       {
                                           "track_number":  null,

@@ -1,0 +1,20 @@
+﻿{
+    "cartridge_title":  " discography",
+    "artist":  null,
+    "albums":  [
+                   {
+                       "album_title":  null,
+                       "album_id":  null,
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  null,
+                                          "youtube_id":  null,
+                                          "url":  null,
+                                          "duration_sec":  null
+                                      }
+                                  ]
+                   }
+               ]
+}

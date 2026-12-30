@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Frank Sinatra discography",
+    "artist":  "Frank Sinatra",
     "albums":  [
                    {
                        "album_title":  "How Do You Keep The Music Playing? (Bob Florence Arrangement - 5/17/84)",
                        "album_id":  "OLAK5uy_mP4MDCr2bTC-lZx891I8XJSC5gb3U1PrM",
-                       "artist":  null,
+                       "artist":  "Frank Sinatra",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -19,7 +19,7 @@
                    {
                        "album_title":  "Reprise Rarities (Vol. 2)",
                        "album_id":  "OLAK5uy_nLjsZACF9A0y-5IyYdUdtis1d0kqaiCzI",
-                       "artist":  null,
+                       "artist":  "Frank Sinatra",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -117,7 +117,7 @@
                    {
                        "album_title":  "The Essence Of Frank Sinatra, Pt. 1",
                        "album_id":  "OLAK5uy_k1P23N0V9vr736PnJ-NseBBWD2i9chTp4",
-                       "artist":  null,
+                       "artist":  "Frank Sinatra",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -285,7 +285,7 @@
                    {
                        "album_title":  "Biographies: The Kenton Era",
                        "album_id":  "OLAK5uy_n9-FrHCsGdok7u2Pm_MXzMkpT4AYRMs_0",
-                       "artist":  null,
+                       "artist":  "Frank Sinatra",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -306,7 +306,7 @@
                    {
                        "album_title":  "September Of My Years (Expanded Edition)",
                        "album_id":  "OLAK5uy_mgV39PPPQeTEn8LiUCKtZ1UHU9GLo2WeQ",
-                       "artist":  null,
+                       "artist":  "Frank Sinatra",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -418,7 +418,7 @@
                    {
                        "album_title":  "Sinatra/Jobim: The Complete Reprise Recordings",
                        "album_id":  "OLAK5uy_mNZfWfmVFNgITJECEdhxKu7sQzqSS2BLs",
-                       "artist":  null,
+                       "artist":  "Frank Sinatra",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -565,7 +565,7 @@
                    {
                        "album_title":  "A Swingin\u0027 Affair! (Remastered / Expanded Edition)",
                        "album_id":  "OLAK5uy_n4eTMvM8tnEAlkqtZNweRjj5p2NlHhc2U",
-                       "artist":  null,
+                       "artist":  "Frank Sinatra",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -684,7 +684,7 @@
                    {
                        "album_title":  "My Kind Of Broadway",
                        "album_id":  "OLAK5uy_lLhG9EuIXiqLozwZLWBr3KTId-7hbxico",
-                       "artist":  null,
+                       "artist":  "Frank Sinatra",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -768,7 +768,7 @@
                    {
                        "album_title":  "Sinatra Sings Great Songs From Great Britain",
                        "album_id":  "OLAK5uy_m9fbA-Clsgn2kUB9Nf6jYP3r7CtREJx5g",
-                       "artist":  null,
+                       "artist":  "Frank Sinatra",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -852,7 +852,7 @@
                    {
                        "album_title":  "Come Swing With Me!",
                        "album_id":  "OLAK5uy_mF1f5S6AaChrxyVaPVRBsSGMwqBr8REX8",
-                       "artist":  null,
+                       "artist":  "Frank Sinatra",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -978,7 +978,7 @@
                    {
                        "album_title":  "Close To You And More",
                        "album_id":  "OLAK5uy_nxpCEe0He50hvQpU6IZNT_9H-R3dDEC04",
-                       "artist":  null,
+                       "artist":  "Frank Sinatra",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1090,7 +1090,7 @@
                    {
                        "album_title":  "Live In Tokyo Japan 1962",
                        "album_id":  "OLAK5uy_m9LMnrisqY3l-jPpe2GlDaccAsHDbx24w",
-                       "artist":  null,
+                       "artist":  "Frank Sinatra",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1230,7 +1230,7 @@
                    {
                        "album_title":  "Vegas (Live)",
                        "album_id":  "OLAK5uy_mJnV7-MBBkI-bYaTVQEaM3KrB3RsWyDHw",
-                       "artist":  null,
+                       "artist":  "Frank Sinatra",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1720,7 +1720,7 @@
                    {
                        "album_title":  "Sinatra And Sextet: Live In Paris",
                        "album_id":  "OLAK5uy_nwgc5pKbYIfTcbsialp78CkNjZAQxCg3w",
-                       "artist":  null,
+                       "artist":  "Frank Sinatra",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1909,7 +1909,7 @@
                    {
                        "album_title":  "Frank Sinatra Sings Rodgers \u0026 Hammerstein",
                        "album_id":  "OLAK5uy_mpURvzl6rkN8Cbp8U_tV5HXDtwrNHsGMg",
-                       "artist":  null,
+                       "artist":  "Frank Sinatra",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2035,7 +2035,7 @@
                    {
                        "album_title":  "Ultimate Sinatra: The Centennial Collection",
                        "album_id":  "OLAK5uy_nmjf9fL4wf6iT7L9broo6DFEfTpklZxck",
-                       "artist":  null,
+                       "artist":  "Frank Sinatra",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2777,7 +2777,7 @@
                    {
                        "album_title":  "Nothing But The Best (2008 Remastered)",
                        "album_id":  "OLAK5uy_nfS7DtM5155Q7Y2eGhKyTkssGP_G90zzA",
-                       "artist":  null,
+                       "artist":  "Frank Sinatra",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2938,7 +2938,7 @@
                    {
                        "album_title":  "The Columbia Years (1943-1952): The Complete Recordings: Volume 8",
                        "album_id":  "OLAK5uy_k5MpL077APN3wcmVr5lZPjPa1l8UlpkTQ",
-                       "artist":  null,
+                       "artist":  "Frank Sinatra",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3106,7 +3106,7 @@
                    {
                        "album_title":  "The Columbia Years (1943-1952): The Complete Recordings: Volume 4",
                        "album_id":  "OLAK5uy_ltxvj-ThybrG2YQ6wiojybUsoU7SPNuME",
-                       "artist":  null,
+                       "artist":  "Frank Sinatra",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3281,7 +3281,7 @@
                    {
                        "album_title":  "Concepts",
                        "album_id":  "OLAK5uy_kuCOCk3Px6aDU408STnC4gzUn8ajuqVZs",
-                       "artist":  null,
+                       "artist":  "Frank Sinatra",
                        "tracks":  [
                                       {
                                           "track_number":  null,

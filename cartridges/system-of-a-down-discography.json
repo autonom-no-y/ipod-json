@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "System Of A Down discography",
+    "artist":  "System Of A Down",
     "albums":  [
                    {
                        "album_title":  "Protect The Land / Genocidal Humanoidz",
                        "album_id":  "OLAK5uy_lvT9kmNao6-ZoqeO4Vs_dA5Ol80SXk3Ig",
-                       "artist":  null,
+                       "artist":  "System Of A Down",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -26,7 +26,7 @@
                    {
                        "album_title":  "Hypnotize",
                        "album_id":  "OLAK5uy_k0JS7wXMiLcvCNgcbZunGaPiTt1KX3rY4",
-                       "artist":  null,
+                       "artist":  "System Of A Down",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -117,7 +117,7 @@
                    {
                        "album_title":  "Mezmerize",
                        "album_id":  "OLAK5uy_kTJeZXfriqNa_00DjGWvAIICYRRiOISGs",
-                       "artist":  null,
+                       "artist":  "System Of A Down",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -201,7 +201,7 @@
                    {
                        "album_title":  "Steal This Album!",
                        "album_id":  "OLAK5uy_nTgNbKalmllvDQkCl1AnGtl6qYlqHOV04",
-                       "artist":  null,
+                       "artist":  "System Of A Down",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -320,7 +320,7 @@
                    {
                        "album_title":  "Toxicity",
                        "album_id":  "OLAK5uy_kb1yvg1bLW2yKdKxO1qvzGK7pFl9TuFBw",
-                       "artist":  null,
+                       "artist":  "System Of A Down",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -432,7 +432,7 @@
                    {
                        "album_title":  "System Of A Down",
                        "album_id":  "OLAK5uy_ld_QngiUfBzcKb1CnnoBS-b7xauS6N2Us",
-                       "artist":  null,
+                       "artist":  "System Of A Down",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -530,7 +530,7 @@
                    {
                        "album_title":  "Hypnotize",
                        "album_id":  "OLAK5uy_lUD1Djl4je7mXMCx32dFikQt6LFVycw3s",
-                       "artist":  null,
+                       "artist":  "System Of A Down",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -544,7 +544,7 @@
                    {
                        "album_title":  "Johnny",
                        "album_id":  "OLAK5uy_l7D1-uksQBj1FQM3_3zfCx-OzBwmFyyN8",
-                       "artist":  null,
+                       "artist":  "System Of A Down",
                        "tracks":  [
                                       {
                                           "track_number":  null,

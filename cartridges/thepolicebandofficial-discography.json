@@ -1,0 +1,1973 @@
+﻿{
+    "cartridge_title":  "The Police discography",
+    "artist":  "The Police",
+    "albums":  [
+                   {
+                       "album_title":  "De Do Do Do, De Da Da Da (Japanese Version)",
+                       "album_id":  "OLAK5uy_kFhfHJuuSbFA1_E6KudpgZo_hpqE2taPw",
+                       "artist":  "The Police",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "De Do Do Do, De Da Da Da (Japanese Version)",
+                                          "youtube_id":  "mlwo_FNONHU",
+                                          "url":  "https://www.youtube.com/watch?v=mlwo_FNONHU",
+                                          "duration_sec":  242
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Ghost In The Machine (Remastered 2003)",
+                       "album_id":  "OLAK5uy_n1MxX3DzKitdBVqfxXrQhEx02KC54r06k",
+                       "artist":  "The Police",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Spirits In The Material World (Official Music Video)",
+                                          "youtube_id":  "BHOevX4DlGk",
+                                          "url":  "https://www.youtube.com/watch?v=BHOevX4DlGk",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Every Little Thing She Does Is Magic (Official Music Video)",
+                                          "youtube_id":  "aENX1Sf3fgQ",
+                                          "url":  "https://www.youtube.com/watch?v=aENX1Sf3fgQ",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Invisible Sun (Official Music Video)",
+                                          "youtube_id":  "1VuDjJ9KIxM",
+                                          "url":  "https://www.youtube.com/watch?v=1VuDjJ9KIxM",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hungry For You",
+                                          "youtube_id":  "PpvhHrP_My0",
+                                          "url":  "https://www.youtube.com/watch?v=PpvhHrP_My0",
+                                          "duration_sec":  173
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Demolition Man",
+                                          "youtube_id":  "vf7To6vdg7A",
+                                          "url":  "https://www.youtube.com/watch?v=vf7To6vdg7A",
+                                          "duration_sec":  358
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Too Much Information",
+                                          "youtube_id":  "yeZNfo1zvdU",
+                                          "url":  "https://www.youtube.com/watch?v=yeZNfo1zvdU",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Re-Humanise Yourself",
+                                          "youtube_id":  "RTXt93-jD4o",
+                                          "url":  "https://www.youtube.com/watch?v=RTXt93-jD4o",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "One World (Not Three)",
+                                          "youtube_id":  "tlNELuINW2o",
+                                          "url":  "https://www.youtube.com/watch?v=tlNELuINW2o",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Omegaman",
+                                          "youtube_id":  "9mKLxttBgnc",
+                                          "url":  "https://www.youtube.com/watch?v=9mKLxttBgnc",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Secret Journey",
+                                          "youtube_id":  "Lotcmk3NAYI",
+                                          "url":  "https://www.youtube.com/watch?v=Lotcmk3NAYI",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Darkness",
+                                          "youtube_id":  "uYpF3DhT8y4",
+                                          "url":  "https://www.youtube.com/watch?v=uYpF3DhT8y4",
+                                          "duration_sec":  194
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Ghost In The Machine (Alternate Sequence)",
+                       "album_id":  "OLAK5uy_kT_R8CJR0Cfm2ZRihvV8Zw3O3MgGWU45c",
+                       "artist":  "The Police",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Invisible Sun (Official Music Video)",
+                                          "youtube_id":  "1VuDjJ9KIxM",
+                                          "url":  "https://www.youtube.com/watch?v=1VuDjJ9KIxM",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Demolition Man",
+                                          "youtube_id":  "vfFUc3YgyRQ",
+                                          "url":  "https://www.youtube.com/watch?v=vfFUc3YgyRQ",
+                                          "duration_sec":  359
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Secret Journey",
+                                          "youtube_id":  "inkW02UD3tM",
+                                          "url":  "https://www.youtube.com/watch?v=inkW02UD3tM",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Darkness",
+                                          "youtube_id":  "NtCA8zO9yTY",
+                                          "url":  "https://www.youtube.com/watch?v=NtCA8zO9yTY",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Spirits In The Material World (Official Music Video)",
+                                          "youtube_id":  "BHOevX4DlGk",
+                                          "url":  "https://www.youtube.com/watch?v=BHOevX4DlGk",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Too Much Information",
+                                          "youtube_id":  "gaB16FtYs9g",
+                                          "url":  "https://www.youtube.com/watch?v=gaB16FtYs9g",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Omegaman",
+                                          "youtube_id":  "pEi_8hrsV1g",
+                                          "url":  "https://www.youtube.com/watch?v=pEi_8hrsV1g",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "One World (Not Three)",
+                                          "youtube_id":  "sKP2z3Qw818",
+                                          "url":  "https://www.youtube.com/watch?v=sKP2z3Qw818",
+                                          "duration_sec":  290
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Re-Humanize Yourself",
+                                          "youtube_id":  "4ZE2A8V01tk",
+                                          "url":  "https://www.youtube.com/watch?v=4ZE2A8V01tk",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Burn For You",
+                                          "youtube_id":  "sZbbmwwUPkQ",
+                                          "url":  "https://www.youtube.com/watch?v=sZbbmwwUPkQ",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hungry For You (J\u0027Aurais Toujours Faim De Toi)",
+                                          "youtube_id":  "boVw9WnWfHE",
+                                          "url":  "https://www.youtube.com/watch?v=boVw9WnWfHE",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Every Little Thing She Does Is Magic (Official Music Video)",
+                                          "youtube_id":  "aENX1Sf3fgQ",
+                                          "url":  "https://www.youtube.com/watch?v=aENX1Sf3fgQ",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Once Upon A Daydream",
+                                          "youtube_id":  "nWo0zVZ0MRo",
+                                          "url":  "https://www.youtube.com/watch?v=nWo0zVZ0MRo",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Shambelle",
+                                          "youtube_id":  "RI2wFiXMnus",
+                                          "url":  "https://www.youtube.com/watch?v=RI2wFiXMnus",
+                                          "duration_sec":  315
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Zenyatta Mondatta (Remastered 2003)",
+                       "album_id":  "OLAK5uy_mctDATS-H8mOzk3RAPT9j_S0mVgjvkJVg",
+                       "artist":  "The Police",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Don\u0027t Stand So Close To Me (Official Music Video)",
+                                          "youtube_id":  "KNIZofPB8ZM",
+                                          "url":  "https://www.youtube.com/watch?v=KNIZofPB8ZM",
+                                          "duration_sec":  237
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Driven To Tears",
+                                          "youtube_id":  "cPkChi1ckq0",
+                                          "url":  "https://www.youtube.com/watch?v=cPkChi1ckq0",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "When The World Is Running Down, You Make The Best Of What\u0027s Still Around",
+                                          "youtube_id":  "YC8vxXC0UMc",
+                                          "url":  "https://www.youtube.com/watch?v=YC8vxXC0UMc",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Canary In A Coalmine",
+                                          "youtube_id":  "phXTSjRwdJY",
+                                          "url":  "https://www.youtube.com/watch?v=phXTSjRwdJY",
+                                          "duration_sec":  147
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Voices Inside My Head",
+                                          "youtube_id":  "io3CNOeDfO4",
+                                          "url":  "https://www.youtube.com/watch?v=io3CNOeDfO4",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bombs Away",
+                                          "youtube_id":  "DhkcFullCBQ",
+                                          "url":  "https://www.youtube.com/watch?v=DhkcFullCBQ",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - De Do Do Do, De Da Da Da (Official Music Video)",
+                                          "youtube_id":  "7v2GDbEmjGE",
+                                          "url":  "https://www.youtube.com/watch?v=7v2GDbEmjGE",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Behind My Camel",
+                                          "youtube_id":  "XaP2h7ZP5D0",
+                                          "url":  "https://www.youtube.com/watch?v=XaP2h7ZP5D0",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Man In A Suitcase",
+                                          "youtube_id":  "cnDBowy9gNU",
+                                          "url":  "https://www.youtube.com/watch?v=cnDBowy9gNU",
+                                          "duration_sec":  139
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Shadows In The Rain",
+                                          "youtube_id":  "_SsVY_1jy-o",
+                                          "url":  "https://www.youtube.com/watch?v=_SsVY_1jy-o",
+                                          "duration_sec":  303
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Other Way Of Stopping",
+                                          "youtube_id":  "dLqfwLC3b_8",
+                                          "url":  "https://www.youtube.com/watch?v=dLqfwLC3b_8",
+                                          "duration_sec":  203
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Reggatta De Blanc (Remastered 2003)",
+                       "album_id":  "OLAK5uy_kLvrSpKZQdl23lC5fpSnRtVGcjDLl2QbA",
+                       "artist":  "The Police",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Message In A Bottle (Official Music Video)",
+                                          "youtube_id":  "MbXWrmQW-OE",
+                                          "url":  "https://www.youtube.com/watch?v=MbXWrmQW-OE",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Reggatta De Blanc",
+                                          "youtube_id":  "GN-nXWHkVpA",
+                                          "url":  "https://www.youtube.com/watch?v=GN-nXWHkVpA",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Alright For You",
+                                          "youtube_id":  "FIZQzUM5avE",
+                                          "url":  "https://www.youtube.com/watch?v=FIZQzUM5avE",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bring On The Night",
+                                          "youtube_id":  "YVgWQyGOTvk",
+                                          "url":  "https://www.youtube.com/watch?v=YVgWQyGOTvk",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Deathwish",
+                                          "youtube_id":  "Zlu74Hdvj_A",
+                                          "url":  "https://www.youtube.com/watch?v=Zlu74Hdvj_A",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Walking On The Moon (Official Music Video)",
+                                          "youtube_id":  "zPwMdZOlPo8",
+                                          "url":  "https://www.youtube.com/watch?v=zPwMdZOlPo8",
+                                          "duration_sec":  284
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "On Any Other Day",
+                                          "youtube_id":  "f6XmfR6TVpQ",
+                                          "url":  "https://www.youtube.com/watch?v=f6XmfR6TVpQ",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - The Bed\u0027s Too Big Without You (Visualiser)",
+                                          "youtube_id":  "hOhf0ouriGM",
+                                          "url":  "https://www.youtube.com/watch?v=hOhf0ouriGM",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Contact",
+                                          "youtube_id":  "1UoY19flAj0",
+                                          "url":  "https://www.youtube.com/watch?v=1UoY19flAj0",
+                                          "duration_sec":  158
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Does Everyone Stare",
+                                          "youtube_id":  "btjIoBotLAA",
+                                          "url":  "https://www.youtube.com/watch?v=btjIoBotLAA",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "No Time This Time",
+                                          "youtube_id":  "woG54UNJRrE",
+                                          "url":  "https://www.youtube.com/watch?v=woG54UNJRrE",
+                                          "duration_sec":  198
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Outlandos D\u0027Amour (Remastered 2003)",
+                       "album_id":  "OLAK5uy_lC4vwAZM8FzHZ4rTxdaVnryJtOMAv-xY4",
+                       "artist":  "The Police",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Next To You",
+                                          "youtube_id":  "QucmeFo-G_E",
+                                          "url":  "https://www.youtube.com/watch?v=QucmeFo-G_E",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - So Lonely (Official Music Video)",
+                                          "youtube_id":  "MX6MvV8cbh8",
+                                          "url":  "https://www.youtube.com/watch?v=MX6MvV8cbh8",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Roxanne (Official Music Video)",
+                                          "youtube_id":  "3T1c7GkzRQQ",
+                                          "url":  "https://www.youtube.com/watch?v=3T1c7GkzRQQ",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hole In My Life",
+                                          "youtube_id":  "lhekcaRcpVo",
+                                          "url":  "https://www.youtube.com/watch?v=lhekcaRcpVo",
+                                          "duration_sec":  291
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Peanuts",
+                                          "youtube_id":  "IhS8FAj2s9c",
+                                          "url":  "https://www.youtube.com/watch?v=IhS8FAj2s9c",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Can\u0027t Stand Losing You (Official Music Video)",
+                                          "youtube_id":  "nH0vjLwMyc4",
+                                          "url":  "https://www.youtube.com/watch?v=nH0vjLwMyc4",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Truth Hits Everybody",
+                                          "youtube_id":  "ZTBdJei9gB8",
+                                          "url":  "https://www.youtube.com/watch?v=ZTBdJei9gB8",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Born In The 50\u0027s",
+                                          "youtube_id":  "u_OQrzXpALE",
+                                          "url":  "https://www.youtube.com/watch?v=u_OQrzXpALE",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Be My Girl - Sally",
+                                          "youtube_id":  "1CzKpjBFwjA",
+                                          "url":  "https://www.youtube.com/watch?v=1CzKpjBFwjA",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Masoko Tanga",
+                                          "youtube_id":  "W0k6nXLwZrY",
+                                          "url":  "https://www.youtube.com/watch?v=W0k6nXLwZrY",
+                                          "duration_sec":  343
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Certifiable (Live in Buenos Aires)",
+                       "album_id":  "OLAK5uy_lGvTQ9DoMO_m4iKH_GEZv0m1XERbyvU4M",
+                       "artist":  "The Police",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Message In A Bottle (Live From River Plate Stadium, Buenos Aires)",
+                                          "youtube_id":  "_PUn7TtnTvw",
+                                          "url":  "https://www.youtube.com/watch?v=_PUn7TtnTvw",
+                                          "duration_sec":  301
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Synchronicity II (Live From River Plate Stadium, Buenos Aires)",
+                                          "youtube_id":  "gFHQX6FnVg8",
+                                          "url":  "https://www.youtube.com/watch?v=gFHQX6FnVg8",
+                                          "duration_sec":  384
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Walking On The Moon (Live From River Plate Stadium, Buenos Aires)",
+                                          "youtube_id":  "NbbgrcD4TRU",
+                                          "url":  "https://www.youtube.com/watch?v=NbbgrcD4TRU",
+                                          "duration_sec":  380
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Voices Inside My Head / When The World Is Running Down You Make the Best Of What\u0027s Still Around...",
+                                          "youtube_id":  "JgmPIugKx0Q",
+                                          "url":  "https://www.youtube.com/watch?v=JgmPIugKx0Q",
+                                          "duration_sec":  425
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Stand So Close To Me (Live From River Plate Stadium, Buenos Aires)",
+                                          "youtube_id":  "AVx7dfZpNw4",
+                                          "url":  "https://www.youtube.com/watch?v=AVx7dfZpNw4",
+                                          "duration_sec":  282
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Driven To Tears (Live From River Plate Stadium, Buenos Aires)",
+                                          "youtube_id":  "pPXjHHQcX3M",
+                                          "url":  "https://www.youtube.com/watch?v=pPXjHHQcX3M",
+                                          "duration_sec":  351
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hole In My Life (Live From River Plate Stadium, Buenos Aires)",
+                                          "youtube_id":  "PrYM9XzPD7U",
+                                          "url":  "https://www.youtube.com/watch?v=PrYM9XzPD7U",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Truth Hits Everybody (Live From River Plate Stadium, Buenos Aires)",
+                                          "youtube_id":  "o1f3Lkw0gnA",
+                                          "url":  "https://www.youtube.com/watch?v=o1f3Lkw0gnA",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Every Little Thing She Does Is Magic (Live From River Plate Stadium, Buenos Aires)",
+                                          "youtube_id":  "W_4g2mYw5ZY",
+                                          "url":  "https://www.youtube.com/watch?v=W_4g2mYw5ZY",
+                                          "duration_sec":  281
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wrapped Around Your Finger (Live From River Plate Stadium, Buenos Aires)",
+                                          "youtube_id":  "MN-Iwru0pl4",
+                                          "url":  "https://www.youtube.com/watch?v=MN-Iwru0pl4",
+                                          "duration_sec":  372
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "De Do Do Do, De Da Da Da (Live From River Plate Stadium, Buenos Aires)",
+                                          "youtube_id":  "XJSahtSEWYA",
+                                          "url":  "https://www.youtube.com/watch?v=XJSahtSEWYA",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Invisible Sun (Live From River Plate Stadium, Buenos Aires)",
+                                          "youtube_id":  "OsLnxbMAdbA",
+                                          "url":  "https://www.youtube.com/watch?v=OsLnxbMAdbA",
+                                          "duration_sec":  304
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Walking In Your Footsteps (Live From River Plate Stadium, Buenos Aires)",
+                                          "youtube_id":  "6-fZmC-ya_g",
+                                          "url":  "https://www.youtube.com/watch?v=6-fZmC-ya_g",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Can\u0027t Stand Losing You/Reggatta De Blanc (Live From River Plate Stadium, Buenos Aires)",
+                                          "youtube_id":  "iqIV5ios1O8",
+                                          "url":  "https://www.youtube.com/watch?v=iqIV5ios1O8",
+                                          "duration_sec":  391
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Roxanne (Live From River Plate Stadium, Buenos Aires)",
+                                          "youtube_id":  "1yMBTl030MM",
+                                          "url":  "https://www.youtube.com/watch?v=1yMBTl030MM",
+                                          "duration_sec":  491
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Of Pain (Live From River Plate Stadium, Buenos Aires)",
+                                          "youtube_id":  "_OzlQDjQwhM",
+                                          "url":  "https://www.youtube.com/watch?v=_OzlQDjQwhM",
+                                          "duration_sec":  319
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "So Lonely (Live From River Plate Stadium, Buenos Aires)",
+                                          "youtube_id":  "kE8XOgUanOM",
+                                          "url":  "https://www.youtube.com/watch?v=kE8XOgUanOM",
+                                          "duration_sec":  414
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Every Breath You Take (Live From River Plate Stadium, Buenos Aires)",
+                                          "youtube_id":  "sKIW7AG3J9w",
+                                          "url":  "https://www.youtube.com/watch?v=sKIW7AG3J9w",
+                                          "duration_sec":  374
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Next To You (Live From River Plate Stadium, Buenos Aires)",
+                                          "youtube_id":  "XJXjLS7X61o",
+                                          "url":  "https://www.youtube.com/watch?v=XJXjLS7X61o",
+                                          "duration_sec":  308
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Live! (Remastered 2003)",
+                       "album_id":  "OLAK5uy_lpioPsXkAOEmBYRcLh9EtkaAbVvIzJRmA",
+                       "artist":  "The Police",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Next To You (Live In Boston, 1979 / Remastered 2003)",
+                                          "youtube_id":  "jlts87kDFpE",
+                                          "url":  "https://www.youtube.com/watch?v=jlts87kDFpE",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "So Lonely (Live In Boston, 1979 / Remastered 2003)",
+                                          "youtube_id":  "RmoeSMMbGdw",
+                                          "url":  "https://www.youtube.com/watch?v=RmoeSMMbGdw",
+                                          "duration_sec":  453
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Truth Hits Everybody (Live In Boston, 1979 / Remastered 2003)",
+                                          "youtube_id":  "Gw3gSoeF57o",
+                                          "url":  "https://www.youtube.com/watch?v=Gw3gSoeF57o",
+                                          "duration_sec":  154
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Walking On The Moon (Live In Boston, 1979 / Remastered 2003)",
+                                          "youtube_id":  "mPFTH74nVgA",
+                                          "url":  "https://www.youtube.com/watch?v=mPFTH74nVgA",
+                                          "duration_sec":  300
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hole In My Life (Live In Boston, 1979 / Remastered 2003)",
+                                          "youtube_id":  "w_hq6D9enGI",
+                                          "url":  "https://www.youtube.com/watch?v=w_hq6D9enGI",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fall Out (Live In Boston, 1979 / Remastered 2003)",
+                                          "youtube_id":  "RyAx4FMoOV4",
+                                          "url":  "https://www.youtube.com/watch?v=RyAx4FMoOV4",
+                                          "duration_sec":  167
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bring On The Night (Live In Boston, 1979 / Remastered 2003)",
+                                          "youtube_id":  "NaQlpphsdTs",
+                                          "url":  "https://www.youtube.com/watch?v=NaQlpphsdTs",
+                                          "duration_sec":  317
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Message In A Bottle (Live In Boston, 1979 / Remastered 2003)",
+                                          "youtube_id":  "kwApR1F1wis",
+                                          "url":  "https://www.youtube.com/watch?v=kwApR1F1wis",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Bed\u0027s Too Big Without You (Live In Boston, 1979 / Remastered 2003)",
+                                          "youtube_id":  "M25Hok4CRCA",
+                                          "url":  "https://www.youtube.com/watch?v=M25Hok4CRCA",
+                                          "duration_sec":  534
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Peanuts (Live In Boston, 1979 / Remastered 2003)",
+                                          "youtube_id":  "pu2RnuycC6w",
+                                          "url":  "https://www.youtube.com/watch?v=pu2RnuycC6w",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Roxanne (Live In Boston, 1979 / Remastered 2003)",
+                                          "youtube_id":  "mNfoGnMj5D8",
+                                          "url":  "https://www.youtube.com/watch?v=mNfoGnMj5D8",
+                                          "duration_sec":  283
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Can\u0027t Stand Losing You (Live In Boston, 1979 / Remastered 2003)",
+                                          "youtube_id":  "2omE1lxPrpE",
+                                          "url":  "https://www.youtube.com/watch?v=2omE1lxPrpE",
+                                          "duration_sec":  475
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Landlord (Live In Boston, 1979 / Remastered 2003)",
+                                          "youtube_id":  "I5AcSeRAgfI",
+                                          "url":  "https://www.youtube.com/watch?v=I5AcSeRAgfI",
+                                          "duration_sec":  148
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Born In The 50\u0027s (Live In Boston, 1979 / Remastered 2003)",
+                                          "youtube_id":  "dIDBnkI_0rk",
+                                          "url":  "https://www.youtube.com/watch?v=dIDBnkI_0rk",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Be My Girl - Sally (Live In Boston, 1979 / Remastered 2003)",
+                                          "youtube_id":  "PX3OUoV1-jA",
+                                          "url":  "https://www.youtube.com/watch?v=PX3OUoV1-jA",
+                                          "duration_sec":  292
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Synchronicity I (Live In Atlanta, 1983 / Remastered 2003)",
+                                          "youtube_id":  "C-bFp5eKYTo",
+                                          "url":  "https://www.youtube.com/watch?v=C-bFp5eKYTo",
+                                          "duration_sec":  173
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Synchronicity II (Live In Atlanta, 1983 / Remastered 2003)",
+                                          "youtube_id":  "lxvvEt9kHVI",
+                                          "url":  "https://www.youtube.com/watch?v=lxvvEt9kHVI",
+                                          "duration_sec":  285
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Walking In Your Footsteps (Live In Atlanta, 1983 / Remastered 2003)",
+                                          "youtube_id":  "7bQgaJXMOvE",
+                                          "url":  "https://www.youtube.com/watch?v=7bQgaJXMOvE",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Message In A Bottle (Live In Atlanta, 1983 / Remastered 2003)",
+                                          "youtube_id":  "rp0uVR7pg9M",
+                                          "url":  "https://www.youtube.com/watch?v=rp0uVR7pg9M",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "O My God (Live In Atlanta, 1983 / Remastered 2003)",
+                                          "youtube_id":  "AszHsDiBhcI",
+                                          "url":  "https://www.youtube.com/watch?v=AszHsDiBhcI",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "De Do Do Do, De Da Da Da (Live In Atlanta, 1983 / Remastered 2003)",
+                                          "youtube_id":  "7AthiXxlIak",
+                                          "url":  "https://www.youtube.com/watch?v=7AthiXxlIak",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wrapped Around Your Finger (Live In Atlanta, 1983 / Remastered 2003)",
+                                          "youtube_id":  "Wu__I-qTn4o",
+                                          "url":  "https://www.youtube.com/watch?v=Wu__I-qTn4o",
+                                          "duration_sec":  322
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tea In The Sahara (Live In Atlanta, 1983 / Remastered 2003)",
+                                          "youtube_id":  "yQMqfLw7_tE",
+                                          "url":  "https://www.youtube.com/watch?v=yQMqfLw7_tE",
+                                          "duration_sec":  293
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Spirits In The Material World (Live In Atlanta, 1983 / Remastered 2003)",
+                                          "youtube_id":  "_YBmtrcARPc",
+                                          "url":  "https://www.youtube.com/watch?v=_YBmtrcARPc",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Of Pain (Live In Atlanta, 1983 / Remastered 2003)",
+                                          "youtube_id":  "qQrw8tvVTBE",
+                                          "url":  "https://www.youtube.com/watch?v=qQrw8tvVTBE",
+                                          "duration_sec":  354
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Stand So Close To Me (Live In Atlanta, 1983 / Remastered 2003)",
+                                          "youtube_id":  "BRlzc2KHlek",
+                                          "url":  "https://www.youtube.com/watch?v=BRlzc2KHlek",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Every Breath You Take (Live In Atlanta, 1983 / Remastered 2003)",
+                                          "youtube_id":  "SF76cOIQFyY",
+                                          "url":  "https://www.youtube.com/watch?v=SF76cOIQFyY",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Roxanne (Live In Atlanta, 1983 / Remastered 2003)",
+                                          "youtube_id":  "ADDvLRz102E",
+                                          "url":  "https://www.youtube.com/watch?v=ADDvLRz102E",
+                                          "duration_sec":  371
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Can\u0027t Stand Losing You (Live In Atlanta, 1983 / Remastered 2003)",
+                                          "youtube_id":  "YITY8yQ2JhQ",
+                                          "url":  "https://www.youtube.com/watch?v=YITY8yQ2JhQ",
+                                          "duration_sec":  409
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "So Lonely (Live In Atlanta, 1983 / Remastered 2003)",
+                                          "youtube_id":  "9SBbIK1N-Xw",
+                                          "url":  "https://www.youtube.com/watch?v=9SBbIK1N-Xw",
+                                          "duration_sec":  447
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Synchronicity (Super Deluxe Edition)",
+                       "album_id":  "OLAK5uy_n4jbRljtEXDKLCEYksz-Gvb4f6-QocoXg",
+                       "artist":  "The Police",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Synchronicity I (Remastered 2023)",
+                                          "youtube_id":  "DKu5iQZvWtQ",
+                                          "url":  "https://www.youtube.com/watch?v=DKu5iQZvWtQ",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Walking In Your Footsteps (Remastered 2023)",
+                                          "youtube_id":  "gw6t-IKM9G0",
+                                          "url":  "https://www.youtube.com/watch?v=gw6t-IKM9G0",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "O My God (Remastered 2023)",
+                                          "youtube_id":  "SD5zdq6mFqs",
+                                          "url":  "https://www.youtube.com/watch?v=SD5zdq6mFqs",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mother (Remastered 2023)",
+                                          "youtube_id":  "KIeoKU_VeLU",
+                                          "url":  "https://www.youtube.com/watch?v=KIeoKU_VeLU",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Miss Gradenko (Remastered 2023)",
+                                          "youtube_id":  "tRH8Bi6PN2w",
+                                          "url":  "https://www.youtube.com/watch?v=tRH8Bi6PN2w",
+                                          "duration_sec":  120
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Synchronicity II (Official Music Video)",
+                                          "youtube_id":  "o5FPPoLqkCk",
+                                          "url":  "https://www.youtube.com/watch?v=o5FPPoLqkCk",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Every Breath You Take (Official Music Video)",
+                                          "youtube_id":  "OMOGaugKpzs",
+                                          "url":  "https://www.youtube.com/watch?v=OMOGaugKpzs",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - King Of Pain (Visualiser)",
+                                          "youtube_id":  "zebfpYp7qFM",
+                                          "url":  "https://www.youtube.com/watch?v=zebfpYp7qFM",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Wrapped Around Your Finger (Official Music Video)",
+                                          "youtube_id":  "svWINSRhQU0",
+                                          "url":  "https://www.youtube.com/watch?v=svWINSRhQU0",
+                                          "duration_sec":  305
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Tea In The Sahara (Visualiser)",
+                                          "youtube_id":  "GMq96oVySRI",
+                                          "url":  "https://www.youtube.com/watch?v=GMq96oVySRI",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Murder By Numbers (Remastered 2023)",
+                                          "youtube_id":  "VqMgCu6gNR0",
+                                          "url":  "https://www.youtube.com/watch?v=VqMgCu6gNR0",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Truth Hits Everybody (Remix)",
+                                          "youtube_id":  "yxRhYHGOeaQ",
+                                          "url":  "https://www.youtube.com/watch?v=yxRhYHGOeaQ",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Man In A Suitcase (Live At The Variety Arts Theatre, Los Angeles, USA / 16th January 1981)",
+                                          "youtube_id":  "nZmuZp77FNU",
+                                          "url":  "https://www.youtube.com/watch?v=nZmuZp77FNU",
+                                          "duration_sec":  139
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Someone To Talk To",
+                                          "youtube_id":  "JVS34fn2F5U",
+                                          "url":  "https://www.youtube.com/watch?v=JVS34fn2F5U",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Message In A Bottle (Live At The Gusman Cultural Center, Miami, USA / 26th October 1979)",
+                                          "youtube_id":  "_SknHk_0d4w",
+                                          "url":  "https://www.youtube.com/watch?v=_SknHk_0d4w",
+                                          "duration_sec":  291
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Burn For You",
+                                          "youtube_id":  "Ss2udpodusc",
+                                          "url":  "https://www.youtube.com/watch?v=Ss2udpodusc",
+                                          "duration_sec":  294
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Once Upon A Daydream",
+                                          "youtube_id":  "g07YeNJCWUc",
+                                          "url":  "https://www.youtube.com/watch?v=g07YeNJCWUc",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tea In The Sahara (Live At The Omni, Atlanta, USA / 3rd November 1983)",
+                                          "youtube_id":  "lPwm_ROcoec",
+                                          "url":  "https://www.youtube.com/watch?v=lPwm_ROcoec",
+                                          "duration_sec":  305
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Every Breath You Take (Backing Track)",
+                                          "youtube_id":  "_6Vx60WS7Uc",
+                                          "url":  "https://www.youtube.com/watch?v=_6Vx60WS7Uc",
+                                          "duration_sec":  248
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Roxanne (Backing Track)",
+                                          "youtube_id":  "fAuwnO0Z4bE",
+                                          "url":  "https://www.youtube.com/watch?v=fAuwnO0Z4bE",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wrapped Around Your Finger (Live At The Omni, Atlanta, USA / 3rd November 1983)",
+                                          "youtube_id":  "6t9eNXHYXfY",
+                                          "url":  "https://www.youtube.com/watch?v=6t9eNXHYXfY",
+                                          "duration_sec":  326
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Every Bomb You Make",
+                                          "youtube_id":  "YdTLkAE6s2E",
+                                          "url":  "https://www.youtube.com/watch?v=YdTLkAE6s2E",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Walking On The Moon (Live At The Omni, Atlanta, USA / 3rd November 1983)",
+                                          "youtube_id":  "0gNuQEwoNnA",
+                                          "url":  "https://www.youtube.com/watch?v=0gNuQEwoNnA",
+                                          "duration_sec":  302
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hole In My Life (Live At The Omni, Atlanta, USA / 3rd November 1983)",
+                                          "youtube_id":  "iaPisKLCeBg",
+                                          "url":  "https://www.youtube.com/watch?v=iaPisKLCeBg",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "One World (Not Three) (Live At The Omni, Atlanta, USA / 3rd November 1983)",
+                                          "youtube_id":  "dVFtr5pbOGM",
+                                          "url":  "https://www.youtube.com/watch?v=dVFtr5pbOGM",
+                                          "duration_sec":  334
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Invisible Sun (Live At The Omni, Atlanta, USA / 2nd November 1983)",
+                                          "youtube_id":  "mckSWidf87E",
+                                          "url":  "https://www.youtube.com/watch?v=mckSWidf87E",
+                                          "duration_sec":  286
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Murder By Numbers (Live At The Omni, Atlanta, USA / 2nd November 1983)",
+                                          "youtube_id":  "y1TMLt3Bw88",
+                                          "url":  "https://www.youtube.com/watch?v=y1TMLt3Bw88",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Walking In Your Footsteps (Derangement)",
+                                          "youtube_id":  "DhnXmgRAcz8",
+                                          "url":  "https://www.youtube.com/watch?v=DhnXmgRAcz8",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tea In The Sahara (Derangement)",
+                                          "youtube_id":  "Ivjny16_710",
+                                          "url":  "https://www.youtube.com/watch?v=Ivjny16_710",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Synchronicity I (Demo)",
+                                          "youtube_id":  "5Gn6RUVR1Bw",
+                                          "url":  "https://www.youtube.com/watch?v=5Gn6RUVR1Bw",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Synchronicity I (Alternate Mix)",
+                                          "youtube_id":  "kCEa9-o9FBw",
+                                          "url":  "https://www.youtube.com/watch?v=kCEa9-o9FBw",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Synchronicity I (Instrumental)",
+                                          "youtube_id":  "jXscudhrLPE",
+                                          "url":  "https://www.youtube.com/watch?v=jXscudhrLPE",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Walking In Your Footsteps (Alternate Version)",
+                                          "youtube_id":  "sP7Hb0CdHRA",
+                                          "url":  "https://www.youtube.com/watch?v=sP7Hb0CdHRA",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Walking In Your Footsteps (Alternate Mix)",
+                                          "youtube_id":  "6tI_7yGwL1k",
+                                          "url":  "https://www.youtube.com/watch?v=6tI_7yGwL1k",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "O My God (Demo)",
+                                          "youtube_id":  "j2lUNtbvWPU",
+                                          "url":  "https://www.youtube.com/watch?v=j2lUNtbvWPU",
+                                          "duration_sec":  277
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "O My God (Out-Take)",
+                                          "youtube_id":  "GzG_ljEcpto",
+                                          "url":  "https://www.youtube.com/watch?v=GzG_ljEcpto",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "O My God (OBX Version)",
+                                          "youtube_id":  "z3OWP1x7FPs",
+                                          "url":  "https://www.youtube.com/watch?v=z3OWP1x7FPs",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "O My God (Alternate Mix)",
+                                          "youtube_id":  "FGxQeu_M2Ns",
+                                          "url":  "https://www.youtube.com/watch?v=FGxQeu_M2Ns",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mother (Alternate Version)",
+                                          "youtube_id":  "ZZZ4kmY9AJQ",
+                                          "url":  "https://www.youtube.com/watch?v=ZZZ4kmY9AJQ",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mother (Instrumental)",
+                                          "youtube_id":  "YuW8UBE9ajA",
+                                          "url":  "https://www.youtube.com/watch?v=YuW8UBE9ajA",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Miss Gradenko (Alternate Mix)",
+                                          "youtube_id":  "WnMbNLwRDS8",
+                                          "url":  "https://www.youtube.com/watch?v=WnMbNLwRDS8",
+                                          "duration_sec":  121
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Synchronicity II (Demo)",
+                                          "youtube_id":  "XceAuG6Q50I",
+                                          "url":  "https://www.youtube.com/watch?v=XceAuG6Q50I",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Synchronicity II (Out-Take)",
+                                          "youtube_id":  "UWRDZd4vsG0",
+                                          "url":  "https://www.youtube.com/watch?v=UWRDZd4vsG0",
+                                          "duration_sec":  274
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Synchronicity II (Official Music Video)",
+                                          "youtube_id":  "o5FPPoLqkCk",
+                                          "url":  "https://www.youtube.com/watch?v=o5FPPoLqkCk",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Synchronicity II (Official Music Video)",
+                                          "youtube_id":  "o5FPPoLqkCk",
+                                          "url":  "https://www.youtube.com/watch?v=o5FPPoLqkCk",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Synchronicity II (Instrumental)",
+                                          "youtube_id":  "0bgbJGvpLMg",
+                                          "url":  "https://www.youtube.com/watch?v=0bgbJGvpLMg",
+                                          "duration_sec":  297
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Every Breath You Take (Demo)",
+                                          "youtube_id":  "ZnydyjOvRZc",
+                                          "url":  "https://www.youtube.com/watch?v=ZnydyjOvRZc",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Every Breath You Take (Out-Take)",
+                                          "youtube_id":  "iGGq3kIfzp4",
+                                          "url":  "https://www.youtube.com/watch?v=iGGq3kIfzp4",
+                                          "duration_sec":  318
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Every Breath You Take (Official Music Video)",
+                                          "youtube_id":  "OMOGaugKpzs",
+                                          "url":  "https://www.youtube.com/watch?v=OMOGaugKpzs",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Of Pain (Demo)",
+                                          "youtube_id":  "ahHqiH6VBJI",
+                                          "url":  "https://www.youtube.com/watch?v=ahHqiH6VBJI",
+                                          "duration_sec":  255
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Of Pain (Alternate Version)",
+                                          "youtube_id":  "1fQDINEFSZI",
+                                          "url":  "https://www.youtube.com/watch?v=1fQDINEFSZI",
+                                          "duration_sec":  289
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - King Of Pain (Visualiser)",
+                                          "youtube_id":  "zebfpYp7qFM",
+                                          "url":  "https://www.youtube.com/watch?v=zebfpYp7qFM",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wrapped Around Your Finger (Demo)",
+                                          "youtube_id":  "2K0a3LrLKTc",
+                                          "url":  "https://www.youtube.com/watch?v=2K0a3LrLKTc",
+                                          "duration_sec":  286
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wrapped Around Your Finger (Alternate Mix)",
+                                          "youtube_id":  "u09F04lhKAY",
+                                          "url":  "https://www.youtube.com/watch?v=u09F04lhKAY",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wrapped Around Your Finger (Instrumental)",
+                                          "youtube_id":  "viZuNgb4vlA",
+                                          "url":  "https://www.youtube.com/watch?v=viZuNgb4vlA",
+                                          "duration_sec":  316
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tea In The Sahara (Demo)",
+                                          "youtube_id":  "QOm5iVHx12o",
+                                          "url":  "https://www.youtube.com/watch?v=QOm5iVHx12o",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tea In The Sahara (Alternate Mix)",
+                                          "youtube_id":  "_VkJq-XOy1E",
+                                          "url":  "https://www.youtube.com/watch?v=_VkJq-XOy1E",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Murder By Numbers (Demo)",
+                                          "youtube_id":  "5LPclSnSLRo",
+                                          "url":  "https://www.youtube.com/watch?v=5LPclSnSLRo",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027m Blind (Demo)",
+                                          "youtube_id":  "rGl5666OKmQ",
+                                          "url":  "https://www.youtube.com/watch?v=rGl5666OKmQ",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Loch",
+                                          "youtube_id":  "bvA1hhzl5P8",
+                                          "url":  "https://www.youtube.com/watch?v=bvA1hhzl5P8",
+                                          "duration_sec":  120
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ragged Man",
+                                          "youtube_id":  "DmJUro1YSUs",
+                                          "url":  "https://www.youtube.com/watch?v=DmJUro1YSUs",
+                                          "duration_sec":  162
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Goodbye Tomorrow",
+                                          "youtube_id":  "eXbCaa_ZnCQ",
+                                          "url":  "https://www.youtube.com/watch?v=eXbCaa_ZnCQ",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Truth Hits Everybody (Remix / Out-Take)",
+                                          "youtube_id":  "-gY-trY9g3Q",
+                                          "url":  "https://www.youtube.com/watch?v=-gY-trY9g3Q",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Three Steps To Heaven",
+                                          "youtube_id":  "TDmOttBJlh8",
+                                          "url":  "https://www.youtube.com/watch?v=TDmOttBJlh8",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rock And Roll Music",
+                                          "youtube_id":  "fE09QVIZDHw",
+                                          "url":  "https://www.youtube.com/watch?v=fE09QVIZDHw",
+                                          "duration_sec":  116
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Synchronicity I (Live At The Oakland–Alameda County Coliseum, California, USA / 10th September...",
+                                          "youtube_id":  "aBxu7b4QuAE",
+                                          "url":  "https://www.youtube.com/watch?v=aBxu7b4QuAE",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Synchronicity II (Live At The Oakland–Alameda County Coliseum, California, USA / 10th...",
+                                          "youtube_id":  "GdM1m0aLCow",
+                                          "url":  "https://www.youtube.com/watch?v=GdM1m0aLCow",
+                                          "duration_sec":  294
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Walking In Your Footsteps (Live At The Oakland–Alameda County Coliseum, California, USA / 10th...",
+                                          "youtube_id":  "9C22HrudfEY",
+                                          "url":  "https://www.youtube.com/watch?v=9C22HrudfEY",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Message In A Bottle (Live At The Oakland–Alameda County Coliseum, California, USA / 10th...",
+                                          "youtube_id":  "pOuAG6kAC6Q",
+                                          "url":  "https://www.youtube.com/watch?v=pOuAG6kAC6Q",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Walking On The Moon (Live At The Oakland–Alameda County Coliseum, California, USA / 10th...",
+                                          "youtube_id":  "gkUKOhXRIrA",
+                                          "url":  "https://www.youtube.com/watch?v=gkUKOhXRIrA",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "O My God (Live At The Oakland–Alameda County Coliseum, California, USA / 10th September 1983)",
+                                          "youtube_id":  "YrNnaYfF6pk",
+                                          "url":  "https://www.youtube.com/watch?v=YrNnaYfF6pk",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "De Do Do Do, De Da Da Da (Live At The Oakland–Alameda County Coliseum, California, USA / 10th...",
+                                          "youtube_id":  "-xOw8MJhFgc",
+                                          "url":  "https://www.youtube.com/watch?v=-xOw8MJhFgc",
+                                          "duration_sec":  290
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wrapped Around Your Finger (Live At The Oakland–Alameda County Coliseum, California, USA /...",
+                                          "youtube_id":  "3NEOaLxAhc0",
+                                          "url":  "https://www.youtube.com/watch?v=3NEOaLxAhc0",
+                                          "duration_sec":  330
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tea In The Sahara (Live At The Oakland–Alameda County Coliseum, California, USA / 10th...",
+                                          "youtube_id":  "YaQzi3ZT-oU",
+                                          "url":  "https://www.youtube.com/watch?v=YaQzi3ZT-oU",
+                                          "duration_sec":  274
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Spirits In The Material World (Live At The Oakland–Alameda County Coliseum, California, USA /...",
+                                          "youtube_id":  "AET_pWn8AlA",
+                                          "url":  "https://www.youtube.com/watch?v=AET_pWn8AlA",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hole In My Life (Live At The Oakland–Alameda County Coliseum, California, USA / 10th September...",
+                                          "youtube_id":  "7r027WH6Rjk",
+                                          "url":  "https://www.youtube.com/watch?v=7r027WH6Rjk",
+                                          "duration_sec":  299
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Invisible Sun (Live At The Oakland–Alameda County Coliseum, California, USA / 10th September...",
+                                          "youtube_id":  "leh5Eg0wnxY",
+                                          "url":  "https://www.youtube.com/watch?v=leh5Eg0wnxY",
+                                          "duration_sec":  336
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "One World (Not Three) (Live At The Oakland–Alameda County Coliseum, California, USA / 10th...",
+                                          "youtube_id":  "liOBuDev31E",
+                                          "url":  "https://www.youtube.com/watch?v=liOBuDev31E",
+                                          "duration_sec":  335
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Of Pain (Live At The Oakland–Alameda County Coliseum, California, USA / 10th September 1983)",
+                                          "youtube_id":  "4bX2GHoR4ds",
+                                          "url":  "https://www.youtube.com/watch?v=4bX2GHoR4ds",
+                                          "duration_sec":  384
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don’t Stand So Close To Me (Live At The Oakland–Alameda County Coliseum, California, USA /...",
+                                          "youtube_id":  "puZd_SQ4Fqk",
+                                          "url":  "https://www.youtube.com/watch?v=puZd_SQ4Fqk",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Murder By Numbers (Live At The Oakland–Alameda County Coliseum, California, USA / 10th...",
+                                          "youtube_id":  "PHWO7OSOypI",
+                                          "url":  "https://www.youtube.com/watch?v=PHWO7OSOypI",
+                                          "duration_sec":  281
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Every Breath You Take (Live At The Oakland–Alameda County Coliseum, California, USA / 10th...",
+                                          "youtube_id":  "5x9Va1GTN3c",
+                                          "url":  "https://www.youtube.com/watch?v=5x9Va1GTN3c",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Roxanne (Live At The Oakland–Alameda County Coliseum, California, USA / 10th September 1983)",
+                                          "youtube_id":  "HsIB1xPV0Qg",
+                                          "url":  "https://www.youtube.com/watch?v=HsIB1xPV0Qg",
+                                          "duration_sec":  353
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Can’t Stand Losing You (Live At The Oakland–Alameda County Coliseum, California, USA / 10th...",
+                                          "youtube_id":  "8dVeoEK6Bgg",
+                                          "url":  "https://www.youtube.com/watch?v=8dVeoEK6Bgg",
+                                          "duration_sec":  515
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Flexible Strategies",
+                       "album_id":  "OLAK5uy_n1r3qmdUsMCctylYYThO2lwFGzcfKE1w0",
+                       "artist":  "The Police",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dead End Job",
+                                          "youtube_id":  "Q8zPHoHDMsg",
+                                          "url":  "https://www.youtube.com/watch?v=Q8zPHoHDMsg",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Landlord",
+                                          "youtube_id":  "dADFOUyHwt0",
+                                          "url":  "https://www.youtube.com/watch?v=dADFOUyHwt0",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Visions Of The Night",
+                                          "youtube_id":  "j4VRn87Lpqk",
+                                          "url":  "https://www.youtube.com/watch?v=j4VRn87Lpqk",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Friends",
+                                          "youtube_id":  "NncnbgXU4KI",
+                                          "url":  "https://www.youtube.com/watch?v=NncnbgXU4KI",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "A Sermon",
+                                          "youtube_id":  "MdThnVdfcEs",
+                                          "url":  "https://www.youtube.com/watch?v=MdThnVdfcEs",
+                                          "duration_sec":  153
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Shambelle",
+                                          "youtube_id":  "1p0T_Papy1I",
+                                          "url":  "https://www.youtube.com/watch?v=1p0T_Papy1I",
+                                          "duration_sec":  311
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Flexible Strategies",
+                                          "youtube_id":  "OOXC1CMYkD8",
+                                          "url":  "https://www.youtube.com/watch?v=OOXC1CMYkD8",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Low Life",
+                                          "youtube_id":  "JcSdPjxIAGU",
+                                          "url":  "https://www.youtube.com/watch?v=JcSdPjxIAGU",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Murder By Numbers",
+                                          "youtube_id":  "gOB1ZFo-GKM",
+                                          "url":  "https://www.youtube.com/watch?v=gOB1ZFo-GKM",
+                                          "duration_sec":  274
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Truth Hits Everybody",
+                                          "youtube_id":  "cYSPPfyytCs",
+                                          "url":  "https://www.youtube.com/watch?v=cYSPPfyytCs",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Someone To Talk To",
+                                          "youtube_id":  "btY93IHgGi0",
+                                          "url":  "https://www.youtube.com/watch?v=btY93IHgGi0",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Once Upon A Daydream",
+                                          "youtube_id":  "stSEcrkUay4",
+                                          "url":  "https://www.youtube.com/watch?v=stSEcrkUay4",
+                                          "duration_sec":  213
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Police",
+                       "album_id":  "OLAK5uy_ltEQzoBDOlbLl0Ir0kSTfUFythJk_ru-w",
+                       "artist":  "The Police",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fall Out",
+                                          "youtube_id":  "8DOKTHd5NNU",
+                                          "url":  "https://www.youtube.com/watch?v=8DOKTHd5NNU",
+                                          "duration_sec":  124
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Can\u0027t Stand Losing You (Official Music Video)",
+                                          "youtube_id":  "nH0vjLwMyc4",
+                                          "url":  "https://www.youtube.com/watch?v=nH0vjLwMyc4",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Next To You (Remastered 2003)",
+                                          "youtube_id":  "4y4zg5hIjBk",
+                                          "url":  "https://www.youtube.com/watch?v=4y4zg5hIjBk",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Roxanne (Official Music Video)",
+                                          "youtube_id":  "3T1c7GkzRQQ",
+                                          "url":  "https://www.youtube.com/watch?v=3T1c7GkzRQQ",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Truth Hits Everybody (Remastered 2003)",
+                                          "youtube_id":  "6v_d0ThsgT0",
+                                          "url":  "https://www.youtube.com/watch?v=6v_d0ThsgT0",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hole In My Life (Remastered 2003)",
+                                          "youtube_id":  "qPNniQ7uuHY",
+                                          "url":  "https://www.youtube.com/watch?v=qPNniQ7uuHY",
+                                          "duration_sec":  289
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - So Lonely (Official Music Video)",
+                                          "youtube_id":  "MX6MvV8cbh8",
+                                          "url":  "https://www.youtube.com/watch?v=MX6MvV8cbh8",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Message In A Bottle (Official Music Video)",
+                                          "youtube_id":  "MbXWrmQW-OE",
+                                          "url":  "https://www.youtube.com/watch?v=MbXWrmQW-OE",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Reggatta De Blanc (Remastered 2003)",
+                                          "youtube_id":  "dprrA6vdPD4",
+                                          "url":  "https://www.youtube.com/watch?v=dprrA6vdPD4",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bring On The Night (Remastered 2003)",
+                                          "youtube_id":  "tyJ630uWd4I",
+                                          "url":  "https://www.youtube.com/watch?v=tyJ630uWd4I",
+                                          "duration_sec":  255
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Walking On The Moon (Official Music Video)",
+                                          "youtube_id":  "zPwMdZOlPo8",
+                                          "url":  "https://www.youtube.com/watch?v=zPwMdZOlPo8",
+                                          "duration_sec":  284
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Don\u0027t Stand So Close To Me (Official Music Video)",
+                                          "youtube_id":  "KNIZofPB8ZM",
+                                          "url":  "https://www.youtube.com/watch?v=KNIZofPB8ZM",
+                                          "duration_sec":  237
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Driven To Tears (Remastered 2003)",
+                                          "youtube_id":  "lNLh3-ryW4s",
+                                          "url":  "https://www.youtube.com/watch?v=lNLh3-ryW4s",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Canary In A Coalmine (Remastered 2003)",
+                                          "youtube_id":  "cZJyeOojm2A",
+                                          "url":  "https://www.youtube.com/watch?v=cZJyeOojm2A",
+                                          "duration_sec":  149
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - De Do Do Do, De Da Da Da (Official Music Video)",
+                                          "youtube_id":  "7v2GDbEmjGE",
+                                          "url":  "https://www.youtube.com/watch?v=7v2GDbEmjGE",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Voices Inside My Head (Remastered 2003)",
+                                          "youtube_id":  "i8quZ4Ruek8",
+                                          "url":  "https://www.youtube.com/watch?v=i8quZ4Ruek8",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Invisible Sun (Official Music Video)",
+                                          "youtube_id":  "1VuDjJ9KIxM",
+                                          "url":  "https://www.youtube.com/watch?v=1VuDjJ9KIxM",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Every Little Thing She Does Is Magic (Official Music Video)",
+                                          "youtube_id":  "aENX1Sf3fgQ",
+                                          "url":  "https://www.youtube.com/watch?v=aENX1Sf3fgQ",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Spirits In The Material World (Official Music Video)",
+                                          "youtube_id":  "BHOevX4DlGk",
+                                          "url":  "https://www.youtube.com/watch?v=BHOevX4DlGk",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Demolition Man (Remastered 2003)",
+                                          "youtube_id":  "8YaYQTW-xDQ",
+                                          "url":  "https://www.youtube.com/watch?v=8YaYQTW-xDQ",
+                                          "duration_sec":  355
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Every Breath You Take (Official Music Video)",
+                                          "youtube_id":  "OMOGaugKpzs",
+                                          "url":  "https://www.youtube.com/watch?v=OMOGaugKpzs",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Synchronicity I (Remastered 2003)",
+                                          "youtube_id":  "rrEIosl7WKQ",
+                                          "url":  "https://www.youtube.com/watch?v=rrEIosl7WKQ",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Wrapped Around Your Finger (Official Music Video)",
+                                          "youtube_id":  "svWINSRhQU0",
+                                          "url":  "https://www.youtube.com/watch?v=svWINSRhQU0",
+                                          "duration_sec":  305
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Walking In Your Footsteps (Remastered 2003)",
+                                          "youtube_id":  "FJxFU-bRShM",
+                                          "url":  "https://www.youtube.com/watch?v=FJxFU-bRShM",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Synchronicity II (Official Music Video)",
+                                          "youtube_id":  "o5FPPoLqkCk",
+                                          "url":  "https://www.youtube.com/watch?v=o5FPPoLqkCk",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - King Of Pain (Visualiser)",
+                                          "youtube_id":  "zebfpYp7qFM",
+                                          "url":  "https://www.youtube.com/watch?v=zebfpYp7qFM",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Murder By Numbers (Remastered 2003)",
+                                          "youtube_id":  "J-BiTi8XbxA",
+                                          "url":  "https://www.youtube.com/watch?v=J-BiTi8XbxA",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Tea In The Sahara (Visualiser)",
+                                          "youtube_id":  "GMq96oVySRI",
+                                          "url":  "https://www.youtube.com/watch?v=GMq96oVySRI",
+                                          "duration_sec":  239
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Every Breath You Take The Classics",
+                       "album_id":  "OLAK5uy_lTGbHDE1k-GM3onstM0K2tLipJrbLsDXU",
+                       "artist":  "The Police",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Roxanne (Official Music Video)",
+                                          "youtube_id":  "3T1c7GkzRQQ",
+                                          "url":  "https://www.youtube.com/watch?v=3T1c7GkzRQQ",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Can\u0027t Stand Losing You (Official Music Video)",
+                                          "youtube_id":  "nH0vjLwMyc4",
+                                          "url":  "https://www.youtube.com/watch?v=nH0vjLwMyc4",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Message In A Bottle (Official Music Video)",
+                                          "youtube_id":  "MbXWrmQW-OE",
+                                          "url":  "https://www.youtube.com/watch?v=MbXWrmQW-OE",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Walking On The Moon (Official Music Video)",
+                                          "youtube_id":  "zPwMdZOlPo8",
+                                          "url":  "https://www.youtube.com/watch?v=zPwMdZOlPo8",
+                                          "duration_sec":  284
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Don\u0027t Stand So Close To Me (Official Music Video)",
+                                          "youtube_id":  "KNIZofPB8ZM",
+                                          "url":  "https://www.youtube.com/watch?v=KNIZofPB8ZM",
+                                          "duration_sec":  237
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - De Do Do Do, De Da Da Da (Official Music Video)",
+                                          "youtube_id":  "7v2GDbEmjGE",
+                                          "url":  "https://www.youtube.com/watch?v=7v2GDbEmjGE",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Every Little Thing She Does Is Magic (Official Music Video)",
+                                          "youtube_id":  "aENX1Sf3fgQ",
+                                          "url":  "https://www.youtube.com/watch?v=aENX1Sf3fgQ",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Invisible Sun (Official Music Video)",
+                                          "youtube_id":  "1VuDjJ9KIxM",
+                                          "url":  "https://www.youtube.com/watch?v=1VuDjJ9KIxM",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Spirits In The Material World (Official Music Video)",
+                                          "youtube_id":  "BHOevX4DlGk",
+                                          "url":  "https://www.youtube.com/watch?v=BHOevX4DlGk",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Every Breath You Take (Official Music Video)",
+                                          "youtube_id":  "OMOGaugKpzs",
+                                          "url":  "https://www.youtube.com/watch?v=OMOGaugKpzs",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - King Of Pain (Visualiser)",
+                                          "youtube_id":  "zebfpYp7qFM",
+                                          "url":  "https://www.youtube.com/watch?v=zebfpYp7qFM",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Wrapped Around Your Finger (Official Music Video)",
+                                          "youtube_id":  "svWINSRhQU0",
+                                          "url":  "https://www.youtube.com/watch?v=svWINSRhQU0",
+                                          "duration_sec":  305
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Don\u0027t Stand So Close To Me \u002786 (Official Music Video)",
+                                          "youtube_id":  "VIpC3ZqdjYo",
+                                          "url":  "https://www.youtube.com/watch?v=VIpC3ZqdjYo",
+                                          "duration_sec":  293
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Message In A Bottle (New Classic Rock Mix)",
+                                          "youtube_id":  "I9Y1-BfnZhk",
+                                          "url":  "https://www.youtube.com/watch?v=I9Y1-BfnZhk",
+                                          "duration_sec":  291
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Greatest Hits",
+                       "album_id":  "OLAK5uy_n5nHDTdv8fhmEgc8BKvsJKm_bkmHCtTiw",
+                       "artist":  "The Police",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Roxanne (Official Music Video)",
+                                          "youtube_id":  "3T1c7GkzRQQ",
+                                          "url":  "https://www.youtube.com/watch?v=3T1c7GkzRQQ",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Can\u0027t Stand Losing You (Official Music Video)",
+                                          "youtube_id":  "nH0vjLwMyc4",
+                                          "url":  "https://www.youtube.com/watch?v=nH0vjLwMyc4",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - So Lonely (Official Music Video)",
+                                          "youtube_id":  "MX6MvV8cbh8",
+                                          "url":  "https://www.youtube.com/watch?v=MX6MvV8cbh8",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Message In A Bottle (Official Music Video)",
+                                          "youtube_id":  "MbXWrmQW-OE",
+                                          "url":  "https://www.youtube.com/watch?v=MbXWrmQW-OE",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Walking On The Moon (Official Music Video)",
+                                          "youtube_id":  "zPwMdZOlPo8",
+                                          "url":  "https://www.youtube.com/watch?v=zPwMdZOlPo8",
+                                          "duration_sec":  284
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - The Bed\u0027s Too Big Without You (Visualiser)",
+                                          "youtube_id":  "hOhf0ouriGM",
+                                          "url":  "https://www.youtube.com/watch?v=hOhf0ouriGM",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Don\u0027t Stand So Close To Me (Official Music Video)",
+                                          "youtube_id":  "KNIZofPB8ZM",
+                                          "url":  "https://www.youtube.com/watch?v=KNIZofPB8ZM",
+                                          "duration_sec":  237
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - De Do Do Do, De Da Da Da (Official Music Video)",
+                                          "youtube_id":  "7v2GDbEmjGE",
+                                          "url":  "https://www.youtube.com/watch?v=7v2GDbEmjGE",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Every Little Thing She Does Is Magic (Official Music Video)",
+                                          "youtube_id":  "aENX1Sf3fgQ",
+                                          "url":  "https://www.youtube.com/watch?v=aENX1Sf3fgQ",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Invisible Sun (Official Music Video)",
+                                          "youtube_id":  "1VuDjJ9KIxM",
+                                          "url":  "https://www.youtube.com/watch?v=1VuDjJ9KIxM",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Spirits In The Material World (Official Music Video)",
+                                          "youtube_id":  "BHOevX4DlGk",
+                                          "url":  "https://www.youtube.com/watch?v=BHOevX4DlGk",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Synchronicity II (Official Music Video)",
+                                          "youtube_id":  "o5FPPoLqkCk",
+                                          "url":  "https://www.youtube.com/watch?v=o5FPPoLqkCk",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Every Breath You Take (Official Music Video)",
+                                          "youtube_id":  "OMOGaugKpzs",
+                                          "url":  "https://www.youtube.com/watch?v=OMOGaugKpzs",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - King Of Pain (Visualiser)",
+                                          "youtube_id":  "zebfpYp7qFM",
+                                          "url":  "https://www.youtube.com/watch?v=zebfpYp7qFM",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Wrapped Around Your Finger (Official Music Video)",
+                                          "youtube_id":  "svWINSRhQU0",
+                                          "url":  "https://www.youtube.com/watch?v=svWINSRhQU0",
+                                          "duration_sec":  305
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Police - Tea In The Sahara (Visualiser)",
+                                          "youtube_id":  "GMq96oVySRI",
+                                          "url":  "https://www.youtube.com/watch?v=GMq96oVySRI",
+                                          "duration_sec":  239
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "De Do Do Do, De Da Da Da (Spanish Version)",
+                       "album_id":  "OLAK5uy_njHLaT1o9-lPCRUI44fJmRRUumQox-zZU",
+                       "artist":  "The Police",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "De Do Do Do, De Da Da Da (Spanish Version)",
+                                          "youtube_id":  "3OpCgWNbqZQ",
+                                          "url":  "https://www.youtube.com/watch?v=3OpCgWNbqZQ",
+                                          "duration_sec":  245
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Every Breath You Take (Demo)",
+                       "album_id":  "OLAK5uy_mcYz586-j4kcpYXkcxicBUkDSSDc_EeQ0",
+                       "artist":  "The Police",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Every Breath You Take (Demo)",
+                                          "youtube_id":  "UAsjsDalAio",
+                                          "url":  "https://www.youtube.com/watch?v=UAsjsDalAio",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Of Pain (Demo)",
+                                          "youtube_id":  "S3JvHEbc9sM",
+                                          "url":  "https://www.youtube.com/watch?v=S3JvHEbc9sM",
+                                          "duration_sec":  255
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "King Of Pain (Demo)",
+                       "album_id":  "OLAK5uy_loEjQcK9VVgJPLNPmstYZ1tpo5jhbTTcM",
+                       "artist":  "The Police",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Of Pain (Demo)",
+                                          "youtube_id":  "coFbVTUeSh0",
+                                          "url":  "https://www.youtube.com/watch?v=coFbVTUeSh0",
+                                          "duration_sec":  255
+                                      }
+                                  ]
+                   }
+               ]
+}

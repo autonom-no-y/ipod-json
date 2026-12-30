@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Arctic Monkeys discography",
+    "artist":  "Arctic Monkeys",
     "albums":  [
                    {
                        "album_title":  "Opening Night",
                        "album_id":  "OLAK5uy_lYMAZtQivcK40Lut_1W0-xbZYsofRvdLU",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -19,7 +19,7 @@
                    {
                        "album_title":  "The Car",
                        "album_id":  "OLAK5uy_m7EAYVQfbHqZbn1arsqGmztAdo8Rc0jtc",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -96,7 +96,7 @@
                    {
                        "album_title":  "Tranquility Base Hotel \u0026 Casino",
                        "album_id":  "OLAK5uy_k1mcSWx0aLWGsylsyyXaprA2arXKF-o0I",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -180,7 +180,7 @@
                    {
                        "album_title":  "AM",
                        "album_id":  "OLAK5uy_kk162BW2lzsM8QE54N8nt6dvmsM9gdn4M",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -271,7 +271,7 @@
                    {
                        "album_title":  "Suck It and See",
                        "album_id":  "OLAK5uy_mZfidlCWpfAdtEUT93_OuMU4E8L11l_dw",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -362,7 +362,7 @@
                    {
                        "album_title":  "Humbug",
                        "album_id":  "OLAK5uy_ncpdjL3_KXOnNliFvCEOTEtXGhme3Jfqo",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -439,7 +439,7 @@
                    {
                        "album_title":  "Favourite Worst Nightmare",
                        "album_id":  "OLAK5uy_nfZ17klf8vLzhRMfLlj4aeatoR2ilY6mI",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -530,7 +530,7 @@
                    {
                        "album_title":  "Whatever People Say I Am, That\u0027s What I\u0027m Not",
                        "album_id":  "OLAK5uy_nbQ-Z3A6g3hfs2F5tpbNLjdiZ8H6S4U7U",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -628,7 +628,7 @@
                    {
                        "album_title":  "Live at the Royal Albert Hall",
                        "album_id":  "OLAK5uy_m9HC7qamHo0nQHfY_5cT4JA61MG6wnzcE",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -775,7 +775,7 @@
                    {
                        "album_title":  "iTunes Festival: London 2011",
                        "album_id":  "OLAK5uy_mphMXFFrT-Bs9P-y4YnevqoHH4KuucoD0",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -824,7 +824,7 @@
                    {
                        "album_title":  "My Propeller",
                        "album_id":  "OLAK5uy_m_EbfZ28qr7g6cbEHft8pFgp_G4dcO6e0",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -859,7 +859,7 @@
                    {
                        "album_title":  "Cornerstone",
                        "album_id":  "OLAK5uy_k7OAnwrWpwF_ok_xd2a5y0IkhsB8FFh00",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -894,7 +894,7 @@
                    {
                        "album_title":  "Fluorescent Adolescent",
                        "album_id":  "OLAK5uy_mFTqpgOkI8YmEKtlW3ldgTP4bDqxK7ZVA",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -929,7 +929,7 @@
                    {
                        "album_title":  "Brianstorm",
                        "album_id":  "OLAK5uy_mdQKq9f8uODRlCZN4ud9K-BvQeZG1yH4c",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -964,7 +964,7 @@
                    {
                        "album_title":  "Who The F*** Are Arctic Monkeys?",
                        "album_id":  "OLAK5uy_mhhWdXvpTQnpWk9w-qXjVrzCLUx336yyc",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1006,7 +1006,7 @@
                    {
                        "album_title":  "I Ain\u0027t Quite Where I Think I Am",
                        "album_id":  "OLAK5uy_nDpTy8kYvJwGlmaCzTEqNZQmPyDiabuaY",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1020,7 +1020,7 @@
                    {
                        "album_title":  "Body Paint",
                        "album_id":  "OLAK5uy_nZQm8mcs08XSq0H7w1FtvNjSIjVvMUyc4",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1034,7 +1034,7 @@
                    {
                        "album_title":  "There’d Better Be A Mirrorball",
                        "album_id":  "OLAK5uy_mqbyMobStAROWOEX8Mlvbtmq7nk87_tZ8",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1048,7 +1048,7 @@
                    {
                        "album_title":  "Tranquility Base Hotel \u0026 Casino",
                        "album_id":  "OLAK5uy_mvnp5H6IZIkF-Ypxa92vUnB7JMRF3_Gbw",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1069,7 +1069,7 @@
                    {
                        "album_title":  "One For The Road",
                        "album_id":  "OLAK5uy_lQEpi-lWNZsynBgz4d7syV2s6vfw3gAxA",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1090,7 +1090,7 @@
                    {
                        "album_title":  "Why\u0027d You Only Call Me When You\u0027re High?",
                        "album_id":  "OLAK5uy_n6YRyrkhW6xItKN7arXx6VuGlNkcKG2Y4",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1111,7 +1111,7 @@
                    {
                        "album_title":  "Do I Wanna Know?",
                        "album_id":  "OLAK5uy_lDPeKnrmHul4qKbUXLgvYIAi5RX1mv2WE",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1132,7 +1132,7 @@
                    {
                        "album_title":  "R U Mine? / Electricity",
                        "album_id":  "OLAK5uy_mIVF_aGhFoxBZAZngQE_wzIlc1456Qvxg",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1153,7 +1153,7 @@
                    {
                        "album_title":  "Black Treacle",
                        "album_id":  "OLAK5uy_mHL0Dbtn3hNz1o89Rmy3O0fZgyVow5BZo",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1174,7 +1174,7 @@
                    {
                        "album_title":  "Suck It and See",
                        "album_id":  "OLAK5uy_l-aYpYFeunq0eZY1lnNC0GmuzPFhC3xyk",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1195,7 +1195,7 @@
                    {
                        "album_title":  "The Hellcat Spangled Shalalala",
                        "album_id":  "OLAK5uy_kzY6YCKfZPuffD5HddMOmptWA7p1to6VU",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1216,7 +1216,7 @@
                    {
                        "album_title":  "Don\u0027t Sit Down \u0027Cause I\u0027ve Moved Your Chair",
                        "album_id":  "OLAK5uy_mNqHab2CZVjkASItZ1RySp1DhcAQo6a8c",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1244,7 +1244,7 @@
                    {
                        "album_title":  "Crying Lightning",
                        "album_id":  "OLAK5uy_lpO1eqZcMoyrX48g6k_0IV8LmhExebYS4",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1272,7 +1272,7 @@
                    {
                        "album_title":  "Da Frame 2R / Matador",
                        "album_id":  "OLAK5uy_kjXI2wiMVDXzJEFE1i5t8AtRj85hivvN0",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1293,7 +1293,7 @@
                    {
                        "album_title":  "Leave Before The Lights Come On",
                        "album_id":  "OLAK5uy_miRjtTy-cf7kjJ1FFaxkDvlJZQmkDkL7o",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1321,7 +1321,7 @@
                    {
                        "album_title":  "When The Sun Goes Down",
                        "album_id":  "OLAK5uy_n0oeeJY8DnNfIkkBTPVzkwWsFadQYFDUA",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1342,7 +1342,7 @@
                    {
                        "album_title":  "I Bet You Look Good On The Dancefloor",
                        "album_id":  "OLAK5uy_l3vpZaE7ZdPKfz7ikFoEkEkWU03eAZKEM",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1370,7 +1370,7 @@
                    {
                        "album_title":  "Five Minutes With Arctic Monkeys",
                        "album_id":  "OLAK5uy_m3yuXcPVmJkpFMpAUMsMFl-hEuu3Z-KbA",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1391,7 +1391,7 @@
                    {
                        "album_title":  "Arabella (The Royal Albert Hall) [Live]",
                        "album_id":  "OLAK5uy_leLg0kIjmcBmuJShocL1Qt46S1Qgbv23s",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1405,7 +1405,7 @@
                    {
                        "album_title":  "505 (Live At The Royal Albert Hall)",
                        "album_id":  "OLAK5uy_ncYeMUnhkIxCdzuI2S_k3gOmBrvE1vqUc",
-                       "artist":  null,
+                       "artist":  "Arctic Monkeys",
                        "tracks":  [
                                       {
                                           "track_number":  null,

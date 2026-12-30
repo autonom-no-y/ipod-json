@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Black Sabbath discography",
+    "artist":  "Black Sabbath",
     "albums":  [
                    {
                        "album_title":  "The Sunday Show, 1970",
                        "album_id":  "OLAK5uy_m-G9Pf4ubGqV0OhmjHBIrQDyfEtjhbWjI",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -61,7 +61,7 @@
                    {
                        "album_title":  "Black Sabbath",
                        "album_id":  "OLAK5uy_k3YPTX6pPVfFpS357w_VwZENets3P-5SQ",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -103,7 +103,7 @@
                    {
                        "album_title":  "Paranoid",
                        "album_id":  "OLAK5uy_lnfEyjhuX9BNJc5UpgOQEu0gebOtPkJG4",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -166,7 +166,7 @@
                    {
                        "album_title":  "Sabbath Bloody Sabbath",
                        "album_id":  "OLAK5uy_nrdNnPdQzKIgjvVeAUGZHksBmivyA_-Fg",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -229,7 +229,7 @@
                    {
                        "album_title":  "13",
                        "album_id":  "OLAK5uy_kaj7RPLI9dC9auxpc4sauNjyIRTq68r_s",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -292,7 +292,7 @@
                    {
                        "album_title":  "Dehumanizer (2008 Remaster)",
                        "album_id":  "OLAK5uy_mnK5JEm68rJRxMg0vMzYKBY9aMDT-aZlM",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -376,7 +376,7 @@
                    {
                        "album_title":  "Cross Purposes (2024 Remaster)",
                        "album_id":  "OLAK5uy_ljjUoLJvjsDafiCeQVG15ERqoDUw8AZ0U",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -460,7 +460,7 @@
                    {
                        "album_title":  "Tyr (2024 Remaster)",
                        "album_id":  "OLAK5uy_mUUuAmibgmmxpPUveNkE2cYh4z4mOM3lo",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -530,7 +530,7 @@
                    {
                        "album_title":  "Headless Cross (2024 Remaster)",
                        "album_id":  "OLAK5uy_ndHtv7_BI2fLbhfbBme67hcswLNYN_72g",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -600,7 +600,7 @@
                    {
                        "album_title":  "The Eternal Idol (2025 Remaster)",
                        "album_id":  "OLAK5uy_kRxr7-ijhxF8hjXreI64LEEXgMeI2NqfY",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -670,7 +670,7 @@
                    {
                        "album_title":  "Seventh Star (2004 Remaster)",
                        "album_id":  "OLAK5uy_m0Ixru0eI2QZEgVs1WuL8dg0jcdDdTWpw",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -740,7 +740,7 @@
                    {
                        "album_title":  "Born Again (2004 Remaster)",
                        "album_id":  "OLAK5uy_mjoKp4nVC2ty1NTQarCYYgLvySAOYkqj0",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -810,7 +810,7 @@
                    {
                        "album_title":  "Live Evil (40th Anniversary Super Deluxe)",
                        "album_id":  "OLAK5uy_ntoANdSrTojvgQdCoc21FMCU2kq347l58",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1013,7 +1013,7 @@
                    {
                        "album_title":  "Live Evil (2008 Remaster)",
                        "album_id":  "OLAK5uy_ktcleEP9c_kzaD8aBNWCLJ05yDUict7IM",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1118,7 +1118,7 @@
                    {
                        "album_title":  "Mob Rules (2008 Remaster)",
                        "album_id":  "OLAK5uy_kG11HerUKKjNeabzcJBVXzBgfqLWFBwLk",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1188,7 +1188,7 @@
                    {
                        "album_title":  "Heaven and Hell (2008 Remaster)",
                        "album_id":  "OLAK5uy_ntUL0EtULe_HmXHacRIaRd8nvMIiJ6FRQ",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1251,7 +1251,7 @@
                    {
                        "album_title":  "Heaven and Hell (Deluxe Edition)",
                        "album_id":  "OLAK5uy_khM9z8PgzPJ1hTSNHYnuZM82uPMMoCn38",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1391,7 +1391,7 @@
                    {
                        "album_title":  "Never Say Die!",
                        "album_id":  "OLAK5uy_lc-56mQ7l3xfSxOfztZUobXVQJ7NO0Xy0",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1461,7 +1461,7 @@
                    {
                        "album_title":  "Technical Ecstasy",
                        "album_id":  "OLAK5uy_lajmq9H_KAYs_ezXi0mXYQDuUl2ywoo1Y",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1524,7 +1524,7 @@
                    {
                        "album_title":  "Sabotage (2021 Remaster)",
                        "album_id":  "OLAK5uy_kCvd9j9LDG9eJrUAr3Z84Fx6X-dneYcig",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1587,7 +1587,7 @@
                    {
                        "album_title":  "Sabotage",
                        "album_id":  "OLAK5uy_kWIbDCpszMw_OtyoikGYCUtjqwUm296TA",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1650,7 +1650,7 @@
                    {
                        "album_title":  "Vol. 4 (2021 Remaster)",
                        "album_id":  "OLAK5uy_nl4cYXDlP1Kp3zId0HJyOovXVmtMKs0mg",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1727,7 +1727,7 @@
                    {
                        "album_title":  "Master of Reality",
                        "album_id":  "OLAK5uy_kMMzX_9vTtzEq2NhqWwziqvb2RxurNVmE",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1790,7 +1790,7 @@
                    {
                        "album_title":  "The End (Live)",
                        "album_id":  "OLAK5uy_lH_7eAIMPw0nXVXrRfjzv9eHw-u7VWPDE",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1916,7 +1916,7 @@
                    {
                        "album_title":  "Reunion",
                        "album_id":  "OLAK5uy_nRaHcL74B7JfodYA4KGdhDf6nLmpQXO5E",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2049,7 +2049,7 @@
                    {
                        "album_title":  "Back To The Beginning (Live)",
                        "album_id":  "OLAK5uy_mjjd9OOmehp-lq_Y13c6jiJTLqyBJoVsY",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2161,7 +2161,7 @@
                    {
                        "album_title":  "Live Evil (Live) (2008 Remaster)",
                        "album_id":  "OLAK5uy_mlcrf-Aa-o0zBRqJAfFpRgmgQp8zncYHw",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2266,7 +2266,7 @@
                    {
                        "album_title":  "Forbidden (2024 Tony Iommi Remix)",
                        "album_id":  "OLAK5uy_lnKxNoi8zYgRWOGKz_alDD21I4cf_kSLc",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2350,7 +2350,7 @@
                    {
                        "album_title":  "The Ultimate Collection",
                        "album_id":  "OLAK5uy_lRVNnSunPzLzV6bSyEHNgd71CPoAP2x0E",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2574,7 +2574,7 @@
                    {
                        "album_title":  "Complete Studio Albums 1970 - 1978",
                        "album_id":  "OLAK5uy_mYYoq5WFutzwUv4p4X7WEGlHQi5cLrmZQ",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3029,7 +3029,7 @@
                    {
                        "album_title":  "The Rules of Hell",
                        "album_id":  "OLAK5uy_kc3xZ5DGfUA_DMjlVqws-oC01EZDMwikI",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3351,7 +3351,7 @@
                    {
                        "album_title":  "The Dio Years (Bonus Track Version)",
                        "album_id":  "OLAK5uy_mPr7_Po6wqoNhpP1iM4mMF987Dm6tuScw",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3477,7 +3477,7 @@
                    {
                        "album_title":  "Greatest Hits 1970 - 1978",
                        "album_id":  "OLAK5uy_l3U_9zgr96a4BXsSDOsgOTBzGhRsg6axQ",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3596,7 +3596,7 @@
                    {
                        "album_title":  "We Sold Our Soul for Rock \u0027N\u0027 Roll",
                        "album_id":  "OLAK5uy_kdi9X-3HYi1FXSrB7v6D_IjTD8dgx6Ef8",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3715,7 +3715,7 @@
                    {
                        "album_title":  "Vol. 4",
                        "album_id":  "OLAK5uy_nMy4pE48M1FCEa9kgCCsjiWXP2uAo-T84",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3792,7 +3792,7 @@
                    {
                        "album_title":  "Evil Eye / Get A Grip",
                        "album_id":  "OLAK5uy_kA_SntFzlnWAXcW46Ix6qgYrw0xhdb8Yg",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3813,7 +3813,7 @@
                    {
                        "album_title":  "Headless Cross / Anno Mundi (2024 Remaster)",
                        "album_id":  "OLAK5uy_llOAIpn1n6z-BH8Pj4jPlaV1l6gQE5h4A",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3834,7 +3834,7 @@
                    {
                        "album_title":  "It\u0027s Alright (2021 Remaster)",
                        "album_id":  "OLAK5uy_nx_iZKjNCuNP7fzprusL7BSALi9yPT_ZQ",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3848,7 +3848,7 @@
                    {
                        "album_title":  "Symptom Of The Universe (2021 Remaster)",
                        "album_id":  "OLAK5uy_mc6REfEKpZpS237ZZQDXjFH-I7cYyMaSg",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3862,7 +3862,7 @@
                    {
                        "album_title":  "Changes (2021 Remaster)",
                        "album_id":  "OLAK5uy_k7tgOG05UmdMRcJKPb6825OccZZWHZzdI",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3876,7 +3876,7 @@
                    {
                        "album_title":  "Tomorrow\u0027s Dream (2021 Remaster)",
                        "album_id":  "OLAK5uy_nZr5HX-sGGnazEdgQ-sybNvHvsiuBdHAM",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3890,7 +3890,7 @@
                    {
                        "album_title":  "The Devil Cried",
                        "album_id":  "OLAK5uy_noc7FiFFz0_36th1_-MATCR8QmFhNJUQA",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3904,7 +3904,7 @@
                    {
                        "album_title":  "Paranoid",
                        "album_id":  "OLAK5uy_m4KfyIFWPeZrL_fztfSPnE4a8E3-iAYv8",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3932,7 +3932,7 @@
                    {
                        "album_title":  "Heaven and Hell (Live B-Side)",
                        "album_id":  "OLAK5uy_n2il53boTz3nfpvUTozLCyGpvdFSsHblU",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3946,7 +3946,7 @@
                    {
                        "album_title":  "Lady Evil (7-inch Mono Edit)",
                        "album_id":  "OLAK5uy_mMHCUco2eRVRMIyj_YO9X1pHrYFx7T2Vg",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3960,7 +3960,7 @@
                    {
                        "album_title":  "Dirty Women (2021 Remaster)",
                        "album_id":  "OLAK5uy_km0xH-K1xcyJYUM-OGpJW3kHYs1zmdaYc",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3974,7 +3974,7 @@
                    {
                        "album_title":  "Back Street Kids (2021 Remaster)",
                        "album_id":  "OLAK5uy_mIvWsYCaO5s9AAj_sZYTaZzVha6_iP31I",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3988,7 +3988,7 @@
                    {
                        "album_title":  "Hole in the Sky (2021 Remaster)",
                        "album_id":  "OLAK5uy_nvXleBWzqArFuMzAcIGmIq8rvR5a0dtMw",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4002,7 +4002,7 @@
                    {
                        "album_title":  "Am I Going Insane (Radio) (2021 Remaster)",
                        "album_id":  "OLAK5uy_m6xWBKfaQo_s7Za3oC3LsvLBGO0FdF5qM",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4016,7 +4016,7 @@
                    {
                        "album_title":  "Snowblind (2021 Remaster)",
                        "album_id":  "OLAK5uy_mIeaGwsNuE4BGeayklxpqiw07lnfRR7Lo",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4030,7 +4030,7 @@
                    {
                        "album_title":  "Supernaut (2020 Remaster)",
                        "album_id":  "OLAK5uy_mXMhCyHehEhjABvrBQeGlmaaUygHlPoHM",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4044,7 +4044,7 @@
                    {
                        "album_title":  "Die Young (Live B-Side)",
                        "album_id":  "OLAK5uy_mTaohoFeMP32CVCK7PvBqj-i6QF4_WIeA",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4058,7 +4058,7 @@
                    {
                        "album_title":  "Neon Knights (Live at Hartford Civic Center, Hartford, CT, 8/10/1980)",
                        "album_id":  "OLAK5uy_l8BpgRKntkTgiUfmGA6bMQwc1SLnIsfJQ",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4072,7 +4072,7 @@
                    {
                        "album_title":  "Voodoo",
                        "album_id":  "OLAK5uy_nOcExBRgnOb8sr_Bxv9CDyC5eYgTunNBQ",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4086,7 +4086,7 @@
                    {
                        "album_title":  "The Mob Rules (Live at Portland Memorial Coliseum, Portland, OR, 4/22/1982)",
                        "album_id":  "OLAK5uy_mf_CF2Y04nlzxmMDEdlWy7-Oqw_LDGb-s",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4100,7 +4100,7 @@
                    {
                        "album_title":  "War Pigs (Live)",
                        "album_id":  "OLAK5uy_kJ_KZIeZ_uehNu852acj7u_gvXjAuFWXM",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4114,7 +4114,7 @@
                    {
                        "album_title":  "Bassically / N.I.B. (Live)",
                        "album_id":  "OLAK5uy_le0su7GpdbKZEr5cLc_VIBQfgKhl2VyrI",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4128,7 +4128,7 @@
                    {
                        "album_title":  "Paranoid (Live)",
                        "album_id":  "OLAK5uy_m5VKvHkqYTK-ujG2nwC_onXkclY78VD74",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4142,7 +4142,7 @@
                    {
                        "album_title":  "Children of the Sea (Live) (2023 Remaster)",
                        "album_id":  "OLAK5uy_kDgyMlZ2h_9_bH5lCs5J7cYggOLMhD1BM",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4156,7 +4156,7 @@
                    {
                        "album_title":  "The Mob Rules (Live) (2023 Remaster)",
                        "album_id":  "OLAK5uy_lnvuz718NEO4xBjD47jwo0vfLTt6XXqNU",
-                       "artist":  null,
+                       "artist":  "Black Sabbath",
                        "tracks":  [
                                       {
                                           "track_number":  null,

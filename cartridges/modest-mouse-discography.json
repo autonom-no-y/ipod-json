@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Modest Mouse discography",
+    "artist":  "Modest Mouse",
     "albums":  [
                    {
                        "album_title":  "An Eraser And A Maze",
                        "album_id":  "OLAK5uy_n8ZUmL6_-dOxL7G1TSTT-Uh-zX1vhIW00",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -117,7 +117,7 @@
                    {
                        "album_title":  "The Golden Casket",
                        "album_id":  "OLAK5uy_kwWfi0cCweCzWhtBvOZngG1OSY6ux4GXI",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -208,7 +208,7 @@
                    {
                        "album_title":  "Strangers to Ourselves",
                        "album_id":  "OLAK5uy_mNyMuVOWHhOkpR4WR7iahz-HHe0aWJDR4",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -320,7 +320,7 @@
                    {
                        "album_title":  "No One\u0027s First, And You\u0027re Next",
                        "album_id":  "OLAK5uy_kQJGTMpmSJQQXdZkNPrrKNz2G4nNLg0Vo",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -383,7 +383,7 @@
                    {
                        "album_title":  "We Were Dead Before The Ship Even Sank",
                        "album_id":  "OLAK5uy_ndpey7zkd-ommzXc0HEfVjxMkrP-qS4Ec",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -488,7 +488,7 @@
                    {
                        "album_title":  "Good News For People Who Love Bad News: 20th Anniversary Expanded Edition",
                        "album_id":  "OLAK5uy_kYCgVBdNm17cdtgaThrfPusthlFaTkUoI",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -663,7 +663,7 @@
                    {
                        "album_title":  "Good News For People Who Love Bad News",
                        "album_id":  "OLAK5uy_npjMD0PuGFqEm84aU-JcLIIrZUV7oTZqQ",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -782,7 +782,7 @@
                    {
                        "album_title":  "Everywhere and His Nasty Parlour Tricks",
                        "album_id":  "OLAK5uy_lG9162zVepALb5TffU0hG6FpRyzNXh_e8",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -845,7 +845,7 @@
                    {
                        "album_title":  "Sad Sappy Sucker",
                        "album_id":  "OLAK5uy_kT-XQiuQVd9NcPDHte4r2wIL3KUf8b1Kw",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1020,7 +1020,7 @@
                    {
                        "album_title":  "The Moon \u0026 Antarctica",
                        "album_id":  "OLAK5uy_nFdNj3q6bRRDfQOe1bUmGKu-wU4F9kjac",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1132,7 +1132,7 @@
                    {
                        "album_title":  "Building Nothing Out of Something",
                        "album_id":  "OLAK5uy_nl-NibnkBd1THqEDT83I0AFFOoHBI-mHg",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1223,7 +1223,7 @@
                    {
                        "album_title":  "The Lonesome Crowded West",
                        "album_id":  "OLAK5uy_nr1tsFCxrXrH3OBBLgAf5Yiobr_G0tBjY",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1335,7 +1335,7 @@
                    {
                        "album_title":  "The Fruit That Ate Itself",
                        "album_id":  "OLAK5uy_mIIuTjUgKF7fSiSM3yOsuSXUQ7FAXbYW4",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1405,7 +1405,7 @@
                    {
                        "album_title":  "This Is a Long Drive for Someone with Nothing to Think About",
                        "album_id":  "OLAK5uy_lAtyk3WiRW8f6wPZGL4uw7IMG4qJfqVwM",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1524,7 +1524,7 @@
                    {
                        "album_title":  "Baron Von Bullshit Rides Again",
                        "album_id":  "OLAK5uy_lHhIqaSW3hZLIQh2Rxmk9GqUTQl2uFIxk",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1601,7 +1601,7 @@
                    {
                        "album_title":  "Interstate 8 (Live)",
                        "album_id":  "OLAK5uy_lqg0Z-0aZWdrRJ9y6G-8ux9mBnF6pgq6s",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1685,7 +1685,7 @@
                    {
                        "album_title":  "Night on the Sun",
                        "album_id":  "OLAK5uy_nDUhUBM3oLy_g36cjcIOeHiKPNeTUoAsQ",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1734,7 +1734,7 @@
                    {
                        "album_title":  "Third Side of the Moon",
                        "album_id":  "OLAK5uy_lEhfZrwuO73KmUPn_vnuRXB-x4JpBsc1w",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1762,7 +1762,7 @@
                    {
                        "album_title":  "Picking Dragons\u0027 Pockets",
                        "album_id":  "OLAK5uy_mB7HEh4xZsx2XDoExbbIn2-1DHrebsxKM",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1783,7 +1783,7 @@
                    {
                        "album_title":  "Look How Far...",
                        "album_id":  "OLAK5uy_m_AFhe903tTiCdsp-6X9Au3LyFvB9z5Bs",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1797,7 +1797,7 @@
                    {
                        "album_title":  "The Sun Hasn\u0027t Left",
                        "album_id":  "OLAK5uy_kKFTg972RWKIgTSkQD9r5Zbs8GtXpZgTc",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1811,7 +1811,7 @@
                    {
                        "album_title":  "Leave a Light On",
                        "album_id":  "OLAK5uy_mjddpmM2WVbqCmpNhKTOeZJ4z4y0Wqkuw",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1825,7 +1825,7 @@
                    {
                        "album_title":  "We Are Between",
                        "album_id":  "OLAK5uy_kKTs293noxDqDPN2hYRik85CD2z5RIEFE",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1839,7 +1839,7 @@
                    {
                        "album_title":  "Ice Cream Party",
                        "album_id":  "OLAK5uy_lFdyRV9cf17Tj-viRfBVDePtP04cuOVUo",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1853,7 +1853,7 @@
                    {
                        "album_title":  "I\u0027m Still Here",
                        "album_id":  "OLAK5uy_m0NrEbTi1m_J8OmxJCO8FWtcEI7tjfgmU",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1867,7 +1867,7 @@
                    {
                        "album_title":  "Poison the Well",
                        "album_id":  "OLAK5uy_n49t0HZAMmK0QUlzDT2XAQCRSTjtmF7dM",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1881,7 +1881,7 @@
                    {
                        "album_title":  "Too Many Fiestas for Rueben / Cowboy Dan",
                        "album_id":  "OLAK5uy_kp1JX0M95DAvW3lHNy3vYBy-f5WRhkH_k",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1902,7 +1902,7 @@
                    {
                        "album_title":  "White Lies, Yellow Teeth / Buttons to Push the Buttons",
                        "album_id":  "OLAK5uy_kT19S_K2dw5Fh13XbCaDLuPgYAMsdlo0w",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1923,7 +1923,7 @@
                    {
                        "album_title":  "Whenever You See Fit",
                        "album_id":  "OLAK5uy_kBpoSKV-dgx6psauuqVD7GAdGr9JqW86w",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1951,7 +1951,7 @@
                    {
                        "album_title":  "Ocean Breathes Salty (Poolside Remix)",
                        "album_id":  "OLAK5uy_lfGWFNEde791YtNYSfxNADypBH6iW4g7Y",
-                       "artist":  null,
+                       "artist":  "Modest Mouse",
                        "tracks":  [
                                       {
                                           "track_number":  null,

@@ -4,7 +4,10 @@ param(
     [string]$OutputPath = "artist_discography.json"
 )
 
-$albumUrls = @(yt-dlp --flat-playlist --print url $ReleasesUrl)
+$channelRaw = yt-dlp --flat-playlist -J $ReleasesUrl | ConvertFrom-Json
+$channelArtist = if ($channelRaw.uploader) { $channelRaw.uploader } elseif ($channelRaw.channel) { $channelRaw.channel } else { $channelRaw.title }
+$albumUrls = @($channelRaw.entries | ForEach-Object { $_.url })
+
 if ($albumUrls.Count -eq 0) {
     throw "No album playlists were found at $ReleasesUrl."
 }
@@ -14,7 +17,7 @@ $discography = foreach ($albumUrl in $albumUrls) {
     [PSCustomObject]@{
         album_title = $albumRaw.title
         album_id = $albumRaw.id
-        artist = $albumRaw.uploader
+        artist = $channelArtist
         tracks = @($albumRaw.entries | ForEach-Object {
             [PSCustomObject]@{
                 track_number = $_.playlist_index
@@ -28,7 +31,7 @@ $discography = foreach ($albumUrl in $albumUrls) {
 }
 
 [PSCustomObject]@{
-    cartridge_title = "$($discography[0].artist) discography"
-    artist = $discography[0].artist
+    cartridge_title = "$channelArtist discography"
+    artist = $channelArtist
     albums = @($discography)
 } | ConvertTo-Json -Depth 6 | Set-Content -Path $OutputPath -Encoding UTF8

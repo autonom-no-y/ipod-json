@@ -1,0 +1,517 @@
+﻿{
+    "cartridge_title":  "TOOL discography",
+    "artist":  "TOOL",
+    "albums":  [
+                   {
+                       "album_title":  "Opiate²",
+                       "album_id":  "OLAK5uy_lRLlwn5kNYCEGzmBaXqapMxY_gHvDGXvw",
+                       "artist":  "TOOL",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Opiate² (Audio)",
+                                          "youtube_id":  "KY7cofvtbco",
+                                          "url":  "https://www.youtube.com/watch?v=KY7cofvtbco",
+                                          "duration_sec":  595
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Fear Inoculum",
+                       "album_id":  "OLAK5uy_krq_ZS_QzdAelhJqlSSkpFNDRnff6CQgs",
+                       "artist":  "TOOL",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Fear Inoculum (Audio)",
+                                          "youtube_id":  "q7DfQMPmJRI",
+                                          "url":  "https://www.youtube.com/watch?v=q7DfQMPmJRI",
+                                          "duration_sec":  623
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Pneuma (Official Audio)",
+                                          "youtube_id":  "5ClCaPmAA7s",
+                                          "url":  "https://www.youtube.com/watch?v=5ClCaPmAA7s",
+                                          "duration_sec":  715
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Litanie contre la Peur (Audio)",
+                                          "youtube_id":  "1xp6DOifzYo",
+                                          "url":  "https://www.youtube.com/watch?v=1xp6DOifzYo",
+                                          "duration_sec":  137
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Invincible (Official Audio)",
+                                          "youtube_id":  "hxsld16TjSU",
+                                          "url":  "https://www.youtube.com/watch?v=hxsld16TjSU",
+                                          "duration_sec":  766
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Legion Inoculant (Audio)",
+                                          "youtube_id":  "JIm5ysUXVok",
+                                          "url":  "https://www.youtube.com/watch?v=JIm5ysUXVok",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Descending (Audio)",
+                                          "youtube_id":  "PcSoLwFisaw",
+                                          "url":  "https://www.youtube.com/watch?v=PcSoLwFisaw",
+                                          "duration_sec":  820
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Culling Voices (Audio)",
+                                          "youtube_id":  "rj3IbZV_YQM",
+                                          "url":  "https://www.youtube.com/watch?v=rj3IbZV_YQM",
+                                          "duration_sec":  607
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Chocolate Chip Trip (Audio)",
+                                          "youtube_id":  "POdNTtDi-eA",
+                                          "url":  "https://www.youtube.com/watch?v=POdNTtDi-eA",
+                                          "duration_sec":  290
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "7empest",
+                                          "youtube_id":  "wVjcmOKTqJc",
+                                          "url":  "https://www.youtube.com/watch?v=wVjcmOKTqJc",
+                                          "duration_sec":  944
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Mockingbeat (Audio)",
+                                          "youtube_id":  "brGNqP1EBLE",
+                                          "url":  "https://www.youtube.com/watch?v=brGNqP1EBLE",
+                                          "duration_sec":  128
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "10,000 Days",
+                       "album_id":  "OLAK5uy_l7KrE4YuWhZsfCdXlLJERHyk4YlwydukA",
+                       "artist":  "TOOL",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Vicarious (Official Video)",
+                                          "youtube_id":  "h_TUP2vuaDs",
+                                          "url":  "https://www.youtube.com/watch?v=h_TUP2vuaDs",
+                                          "duration_sec":  527
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Jambi (Official Audio)",
+                                          "youtube_id":  "ed_UWFr13pU",
+                                          "url":  "https://www.youtube.com/watch?v=ed_UWFr13pU",
+                                          "duration_sec":  451
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Wings For Marie (Pt 1) (Audio)",
+                                          "youtube_id":  "BNTo34xOwoM",
+                                          "url":  "https://www.youtube.com/watch?v=BNTo34xOwoM",
+                                          "duration_sec":  373
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - 10,000 Days (Wings Pt 2) (Audio)",
+                                          "youtube_id":  "qJq9y9xPKWs",
+                                          "url":  "https://www.youtube.com/watch?v=qJq9y9xPKWs",
+                                          "duration_sec":  676
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - The Pot (Official Audio)",
+                                          "youtube_id":  "civuoU_NE38",
+                                          "url":  "https://www.youtube.com/watch?v=civuoU_NE38",
+                                          "duration_sec":  384
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Lipan Conjuring (Audio)",
+                                          "youtube_id":  "M8r5rnamdaI",
+                                          "url":  "https://www.youtube.com/watch?v=M8r5rnamdaI",
+                                          "duration_sec":  73
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Lost Keys (Blame Hofman) (Audio)",
+                                          "youtube_id":  "vvCM7Qig9qI",
+                                          "url":  "https://www.youtube.com/watch?v=vvCM7Qig9qI",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Rosetta Stoned (Audio)",
+                                          "youtube_id":  "qnlhVVwBfew",
+                                          "url":  "https://www.youtube.com/watch?v=qnlhVVwBfew",
+                                          "duration_sec":  673
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Intension (Audio)",
+                                          "youtube_id":  "LMCU-lYb0G4",
+                                          "url":  "https://www.youtube.com/watch?v=LMCU-lYb0G4",
+                                          "duration_sec":  443
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Right In Two (Official Audio)",
+                                          "youtube_id":  "bndL7wwAj0U",
+                                          "url":  "https://www.youtube.com/watch?v=bndL7wwAj0U",
+                                          "duration_sec":  538
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Viginti Tres (Audio)",
+                                          "youtube_id":  "flRx55ucBlQ",
+                                          "url":  "https://www.youtube.com/watch?v=flRx55ucBlQ",
+                                          "duration_sec":  305
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Lateralus",
+                       "album_id":  "OLAK5uy_lGJLMX42JRmpbF-DFZrUBLL7ymhQ9AiCY",
+                       "artist":  "TOOL",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - The Grudge (Official Audio)",
+                                          "youtube_id":  "3BXyEUOuNds",
+                                          "url":  "https://www.youtube.com/watch?v=3BXyEUOuNds",
+                                          "duration_sec":  517
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Eon Blue Apocalypse (Audio)",
+                                          "youtube_id":  "75hGl9stdQI",
+                                          "url":  "https://www.youtube.com/watch?v=75hGl9stdQI",
+                                          "duration_sec":  66
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - The Patient (Audio)",
+                                          "youtube_id":  "rDrhI1GUnNg",
+                                          "url":  "https://www.youtube.com/watch?v=rDrhI1GUnNg",
+                                          "duration_sec":  436
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Mantra (Audio)",
+                                          "youtube_id":  "cDuLYGYHhQk",
+                                          "url":  "https://www.youtube.com/watch?v=cDuLYGYHhQk",
+                                          "duration_sec":  75
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Schism (Official Video)",
+                                          "youtube_id":  "MM62wjLrgmA",
+                                          "url":  "https://www.youtube.com/watch?v=MM62wjLrgmA",
+                                          "duration_sec":  447
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Parabol",
+                                          "youtube_id":  "R2GFgSJpqnM",
+                                          "url":  "https://www.youtube.com/watch?v=R2GFgSJpqnM",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Parabola (Official Video)",
+                                          "youtube_id":  "-_nQhGR0K8M",
+                                          "url":  "https://www.youtube.com/watch?v=-_nQhGR0K8M",
+                                          "duration_sec":  608
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Ticks \u0026 Leeches (Audio)",
+                                          "youtube_id":  "q0BOpkA2Vs4",
+                                          "url":  "https://www.youtube.com/watch?v=q0BOpkA2Vs4",
+                                          "duration_sec":  490
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Lateralus (Official Audio)",
+                                          "youtube_id":  "Y7JG63IuaWs",
+                                          "url":  "https://www.youtube.com/watch?v=Y7JG63IuaWs",
+                                          "duration_sec":  565
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Disposition (Audio)",
+                                          "youtube_id":  "dUQjGpm5Kr8",
+                                          "url":  "https://www.youtube.com/watch?v=dUQjGpm5Kr8",
+                                          "duration_sec":  288
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Reflection (Audio)",
+                                          "youtube_id":  "4MzVuHqsNoM",
+                                          "url":  "https://www.youtube.com/watch?v=4MzVuHqsNoM",
+                                          "duration_sec":  670
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Triad (Audio)",
+                                          "youtube_id":  "JAzLQ5aeAOw",
+                                          "url":  "https://www.youtube.com/watch?v=JAzLQ5aeAOw",
+                                          "duration_sec":  398
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Faaip De Oiad (Audio)",
+                                          "youtube_id":  "7RmLkY1387A",
+                                          "url":  "https://www.youtube.com/watch?v=7RmLkY1387A",
+                                          "duration_sec":  163
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Ænima",
+                       "album_id":  "OLAK5uy_k_Z0-DYw0_cGPvZm6icNUGbefRT4wktdY",
+                       "artist":  "TOOL",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Stinkfist",
+                                          "youtube_id":  "6zpvlMp04D0",
+                                          "url":  "https://www.youtube.com/watch?v=6zpvlMp04D0",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Eulogy (Official Audio)",
+                                          "youtube_id":  "6vc9Mz2tfHM",
+                                          "url":  "https://www.youtube.com/watch?v=6vc9Mz2tfHM",
+                                          "duration_sec":  507
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - H. (Official Audio)",
+                                          "youtube_id":  "bg8vTSyHFkQ",
+                                          "url":  "https://www.youtube.com/watch?v=bg8vTSyHFkQ",
+                                          "duration_sec":  369
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Useful Idiot (Official Audio)",
+                                          "youtube_id":  "XzHd9sYXBQI",
+                                          "url":  "https://www.youtube.com/watch?v=XzHd9sYXBQI",
+                                          "duration_sec":  41
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Forty Six \u0026 2 (Official Audio)",
+                                          "youtube_id":  "GIuZUCpm9hc",
+                                          "url":  "https://www.youtube.com/watch?v=GIuZUCpm9hc",
+                                          "duration_sec":  365
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Message To Harry Manback (Official Audio)",
+                                          "youtube_id":  "l8_72NFyd-w",
+                                          "url":  "https://www.youtube.com/watch?v=l8_72NFyd-w",
+                                          "duration_sec":  115
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Hooker With A Penis (Official Audio)",
+                                          "youtube_id":  "gzrRoDd9CxM",
+                                          "url":  "https://www.youtube.com/watch?v=gzrRoDd9CxM",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Intermission (Official Audio)",
+                                          "youtube_id":  "HkM5m2tqRBE",
+                                          "url":  "https://www.youtube.com/watch?v=HkM5m2tqRBE",
+                                          "duration_sec":  58
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Jimmy (Official Audio)",
+                                          "youtube_id":  "tSvdbCDZ5UY",
+                                          "url":  "https://www.youtube.com/watch?v=tSvdbCDZ5UY",
+                                          "duration_sec":  326
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Die Eier von Satan (Official Audio)",
+                                          "youtube_id":  "82XqhHYwB-Q",
+                                          "url":  "https://www.youtube.com/watch?v=82XqhHYwB-Q",
+                                          "duration_sec":  139
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Pushit (Official Audio)",
+                                          "youtube_id":  "GGm72iNBF8E",
+                                          "url":  "https://www.youtube.com/watch?v=GGm72iNBF8E",
+                                          "duration_sec":  598
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Cesaro Summability (Official Audio)",
+                                          "youtube_id":  "TdVA360o7D8",
+                                          "url":  "https://www.youtube.com/watch?v=TdVA360o7D8",
+                                          "duration_sec":  88
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Ænema (Official Video)",
+                                          "youtube_id":  "CehYA3omb5o",
+                                          "url":  "https://www.youtube.com/watch?v=CehYA3omb5o",
+                                          "duration_sec":  406
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - (-) Ions (Official Audio)",
+                                          "youtube_id":  "smjXVkiBYmI",
+                                          "url":  "https://www.youtube.com/watch?v=smjXVkiBYmI",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Third Eye (Official Audio)",
+                                          "youtube_id":  "51fcG3sxvII",
+                                          "url":  "https://www.youtube.com/watch?v=51fcG3sxvII",
+                                          "duration_sec":  833
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Undertow",
+                       "album_id":  "OLAK5uy_kPpSQAo2ycoWy2VJY4BAqjW0lKyrsi4ro",
+                       "artist":  "TOOL",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Intolerance (Audio)",
+                                          "youtube_id":  "BS0KZaaPNsk",
+                                          "url":  "https://www.youtube.com/watch?v=BS0KZaaPNsk",
+                                          "duration_sec":  296
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Prison Sex (Official Video)",
+                                          "youtube_id":  "cUPV4OfNlt0",
+                                          "url":  "https://www.youtube.com/watch?v=cUPV4OfNlt0",
+                                          "duration_sec":  294
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Sober (Official Video)",
+                                          "youtube_id":  "nspxAG12Cpc",
+                                          "url":  "https://www.youtube.com/watch?v=nspxAG12Cpc",
+                                          "duration_sec":  306
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Bottom (Audio)",
+                                          "youtube_id":  "O7VmBC19P5M",
+                                          "url":  "https://www.youtube.com/watch?v=O7VmBC19P5M",
+                                          "duration_sec":  436
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Crawl Away (Audio)",
+                                          "youtube_id":  "WuUM2mz8Q_s",
+                                          "url":  "https://www.youtube.com/watch?v=WuUM2mz8Q_s",
+                                          "duration_sec":  332
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Swamp Song (Audio)",
+                                          "youtube_id":  "VnP2-Pc-plM",
+                                          "url":  "https://www.youtube.com/watch?v=VnP2-Pc-plM",
+                                          "duration_sec":  334
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Undertow (Audio)",
+                                          "youtube_id":  "TBIMRWGfFs0",
+                                          "url":  "https://www.youtube.com/watch?v=TBIMRWGfFs0",
+                                          "duration_sec":  324
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - 4° (Audio)",
+                                          "youtube_id":  "8NGemR1cqZQ",
+                                          "url":  "https://www.youtube.com/watch?v=8NGemR1cqZQ",
+                                          "duration_sec":  365
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Flood (Audio)",
+                                          "youtube_id":  "DZNxJWIcwCc",
+                                          "url":  "https://www.youtube.com/watch?v=DZNxJWIcwCc",
+                                          "duration_sec":  470
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Disgustipated",
+                                          "youtube_id":  "b2BKKeiYH24",
+                                          "url":  "https://www.youtube.com/watch?v=b2BKKeiYH24",
+                                          "duration_sec":  948
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Opiate",
+                       "album_id":  "OLAK5uy_lKfwlbgU4wmlqdKp4GdNO7W6vlG-fhDaM",
+                       "artist":  "TOOL",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Sweat (Audio)",
+                                          "youtube_id":  "EMESjt71SYs",
+                                          "url":  "https://www.youtube.com/watch?v=EMESjt71SYs",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Hush (Audio)",
+                                          "youtube_id":  "xH9Y3qEHAuw",
+                                          "url":  "https://www.youtube.com/watch?v=xH9Y3qEHAuw",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Part Of Me (Audio)",
+                                          "youtube_id":  "hCYOV60WWW4",
+                                          "url":  "https://www.youtube.com/watch?v=hCYOV60WWW4",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Cold And Ugly (Official Live Audio)",
+                                          "youtube_id":  "qEmfBRF0Mg0",
+                                          "url":  "https://www.youtube.com/watch?v=qEmfBRF0Mg0",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Jerk-Off (Official Live Audio)",
+                                          "youtube_id":  "matrK_WTAkQ",
+                                          "url":  "https://www.youtube.com/watch?v=matrK_WTAkQ",
+                                          "duration_sec":  267
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOOL - Opiate (Audio)",
+                                          "youtube_id":  "kpdHuo7YwBU",
+                                          "url":  "https://www.youtube.com/watch?v=kpdHuo7YwBU",
+                                          "duration_sec":  513
+                                      }
+                                  ]
+                   }
+               ]
+}

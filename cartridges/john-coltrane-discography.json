@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "John Coltrane discography",
+    "artist":  "John Coltrane",
     "albums":  [
                    {
                        "album_title":  "The Savoy Recordings (Remastered 2026)",
                        "album_id":  "OLAK5uy_kmK1irNxG1_k06UQVBjRTX1dfnCHEQHYk",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -96,7 +96,7 @@
                    {
                        "album_title":  "A Love Supreme (Monophonic Edition)",
                        "album_id":  "OLAK5uy_nOIgl-HFmQAay6xWAEjD5yr-1Tx7NokGs",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -131,7 +131,7 @@
                    {
                        "album_title":  "Great Live Moments",
                        "album_id":  "OLAK5uy_mxLjuvzyanpV5fo2wJr2oUrziqb4_Ghvw",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -236,7 +236,7 @@
                    {
                        "album_title":  "Olé Coltrane",
                        "album_id":  "OLAK5uy_nFDvJu3oj0KejLCV6D3311Hautd3fFYSA",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -264,7 +264,7 @@
                    {
                        "album_title":  "Atlantic Jazz Legends",
                        "album_id":  "OLAK5uy_kk1RvrnLPHbT7fYQJFlnRCaQi7Jmhuo1g",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -481,7 +481,7 @@
                    {
                        "album_title":  "Expression",
                        "album_id":  "OLAK5uy_muev1J2t8it2rnocar77x0RHbINmdpnKU",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -516,7 +516,7 @@
                    {
                        "album_title":  "Body And Soul",
                        "album_id":  "OLAK5uy_kBDwUo6ARShrCC4cs23ZPkH3QAmUDcdko",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -544,7 +544,7 @@
                    {
                        "album_title":  "Mating Call [RVG Remaster]",
                        "album_id":  "OLAK5uy_k-Iq_WJvs4AwtEmiGt6-8s1lIjC3SYrBA",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -593,7 +593,7 @@
                    {
                        "album_title":  "Kenny Burrell \u0026 John Coltrane",
                        "album_id":  "OLAK5uy_mx6Hd3dVM9vOXZP8lelPxxERjZJlMr3mk",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -635,7 +635,7 @@
                    {
                        "album_title":  "Giant Steps (Mono)",
                        "album_id":  "OLAK5uy_niEEn66XoBVx_z_Laxt4NVxaJC7-lXiBQ",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -691,7 +691,7 @@
                    {
                        "album_title":  "Coltrane Jazz",
                        "album_id":  "OLAK5uy_kkWxY3tYZXZ4RrbmXzjj_ArCOLkJEjaAM",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -782,7 +782,7 @@
                    {
                        "album_title":  "John Coltrane - Blue Train",
                        "album_id":  "OLAK5uy_lthrq0PrMgmbaMXePWT66AVlMYOtc7U7A",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -838,7 +838,7 @@
                    {
                        "album_title":  "Trane’s Blues - Selected Recordings",
                        "album_id":  "OLAK5uy_lYPNAi0FibeR_bcoebnZyLsD1S6LI6c4w",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -908,7 +908,7 @@
                    {
                        "album_title":  "The Avant-Garde",
                        "album_id":  "OLAK5uy_nijyCYjKhWxm2m53ayhumeRgdC3hJpqII",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -950,7 +950,7 @@
                    {
                        "album_title":  "The Believer",
                        "album_id":  "OLAK5uy_nrpR3OnfBd54z2cy18QQASzrTv-pguLqM",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -992,7 +992,7 @@
                    {
                        "album_title":  "The Complete Africa / Brass Sessions",
                        "album_id":  "OLAK5uy_moKZP6dIgP2QTAVvzP-7abPKdn7Y06ny0",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1055,7 +1055,7 @@
                    {
                        "album_title":  "Cattin\u0027 With Coltrane And Quinichette",
                        "album_id":  "OLAK5uy_mc8RqMOYcqU2pUo-FIMJdGlNqZ8DNGJIU",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1104,7 +1104,7 @@
                    {
                        "album_title":  "Bahia",
                        "album_id":  "OLAK5uy_lp4g0SdHbSKqlFjqHqtVPQZNvrE2oCVg4",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1146,7 +1146,7 @@
                    {
                        "album_title":  "The Last Trane",
                        "album_id":  "OLAK5uy_mT04MH46elHTMeBLGBwuY15KIcAhrd0kU",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1181,7 +1181,7 @@
                    {
                        "album_title":  "Soultrane",
                        "album_id":  "OLAK5uy_mRXxl6tQIajPU-abgB1iK7kUWOa-4OnrA",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1223,7 +1223,7 @@
                    {
                        "album_title":  "Reflections",
                        "album_id":  "OLAK5uy_m_iL9xZKeQ0ANyq4DpDtUWQrdoSZUHS4o",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1251,7 +1251,7 @@
                    {
                        "album_title":  "Ascension",
                        "album_id":  "OLAK5uy_l3X3_atS4erQrmg8aCDPqVslZw_l2BGCQ",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1286,7 +1286,7 @@
                    {
                        "album_title":  "The John Coltrane Quartet Plays (Expanded Edition)",
                        "album_id":  "OLAK5uy_nZIe6vyzm5ElxGJV07gayydVYYM0eBS1E",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1342,7 +1342,7 @@
                    {
                        "album_title":  "A Love Supreme: The Complete Masters (Super Deluxe Edition)",
                        "album_id":  "OLAK5uy_mTVPAscFPlvnf3xFkiLcZXiReOlBkk1-0",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1503,7 +1503,7 @@
                    {
                        "album_title":  "Black Pearls",
                        "album_id":  "OLAK5uy_nB_fadKRWdvCcD19OOWtg90H0efZU03l4",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1531,7 +1531,7 @@
                    {
                        "album_title":  "Crescent",
                        "album_id":  "OLAK5uy_ntIG3BqJHbCBYCWXkrSL4eh66W3Soshl8",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1573,7 +1573,7 @@
                    {
                        "album_title":  "Standard Coltrane",
                        "album_id":  "OLAK5uy_m58wm6D9X1z-j3pFl_bOWOMTfFDj7iJMU",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1608,7 +1608,7 @@
                    {
                        "album_title":  "Bags \u0026 Trane",
                        "album_id":  "OLAK5uy_mkVecaRdPIwmiXpP3UgMYFSLkJyFI8Ll0",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1671,7 +1671,7 @@
                    {
                        "album_title":  "Winner\u0027s Circle (2012 - Remaster)",
                        "album_id":  "OLAK5uy_nI8JKI2M7HOsD4pII7DTjzEyugn9Hh8Kw",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1734,7 +1734,7 @@
                    {
                        "album_title":  "Afro Blue Impressions (Remastered \u0026 Expanded)",
                        "album_id":  "OLAK5uy_ky8qnfFlHhNMuW9sqgN6qZ9M9u9lrqJbw",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1825,7 +1825,7 @@
                    {
                        "album_title":  "Extended Sessions: Live \u0026 Rare",
                        "album_id":  "OLAK5uy_nk9cYxkjVKnnRuzX95zupOS1hKgjrUh3A",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1986,7 +1986,7 @@
                    {
                        "album_title":  "Live At The Village Vanguard",
                        "album_id":  "OLAK5uy_lP_oHcieYkT-aL4iw5aEIdsJzL_RXbH0k",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2014,7 +2014,7 @@
                    {
                        "album_title":  "The Olatunji Concert: The Last Live Recording",
                        "album_id":  "OLAK5uy_kI71NsoUPClEdIsGLNx-dX_WVQwqTT8K4",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2042,7 +2042,7 @@
                    {
                        "album_title":  "Live At Birdland",
                        "album_id":  "OLAK5uy_lyQd93jJPuNS0RoOlElxt75ZMqjNdjuY4",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2084,7 +2084,7 @@
                    {
                        "album_title":  "The Tiberi Tapes (Live)",
                        "album_id":  "OLAK5uy_kjkMKKSbpCJFbaJte4ibm4DftD-PIprEI",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2168,7 +2168,7 @@
                    {
                        "album_title":  "Both Directions At Once: The Lost Album (Deluxe Version)",
                        "album_id":  "OLAK5uy_mHw_fVkZhHe3zlO9GxLrtJ_YJjh00jUvw",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2273,7 +2273,7 @@
                    {
                        "album_title":  "Live in Copenhagen - 1962",
                        "album_id":  "OLAK5uy_kRWZc0WA9GOJJCkyvaV8XLFnV5vmKvSDc",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2343,7 +2343,7 @@
                    {
                        "album_title":  "In Europe CD3",
                        "album_id":  "OLAK5uy_nuI8eKRNWE8eN_ixh82I9vrauBo7JAFbQ",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2392,7 +2392,7 @@
                    {
                        "album_title":  "The Complete Graz Concert",
                        "album_id":  "OLAK5uy_k4-27UHYafaWFrmSfX5HR1njDQbuGy19A",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2455,7 +2455,7 @@
                    {
                        "album_title":  "Bye Bye Blackbird",
                        "album_id":  "OLAK5uy_krUjENyS1wSiXg43MUAnR_xMBQ7fMnuTU",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2476,7 +2476,7 @@
                    {
                        "album_title":  "Concert in Japan (Live in Japan 1966 Deluxe Edition)",
                        "album_id":  "OLAK5uy_lQCBNS0f0nM1dy0lKzN1wHP1scCgSbpds",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2546,7 +2546,7 @@
                    {
                        "album_title":  "Live at the Half Note",
                        "album_id":  "OLAK5uy_m3qe4DjscsM2xReNCPKaQXnaiouMya8j8",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2609,7 +2609,7 @@
                    {
                        "album_title":  "Trane: The Atlantic Collection",
                        "album_id":  "OLAK5uy_md8L2kOojY08DCymJTvZ3-OvbwwDh7wtE",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2679,7 +2679,7 @@
                    {
                        "album_title":  "John Coltrane",
                        "album_id":  "OLAK5uy_medJbTQNSmxo1IWRBEb7sFSag0VnbYgLA",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2728,7 +2728,7 @@
                    {
                        "album_title":  "Side Steps",
                        "album_id":  "OLAK5uy_kMC6xiWkMPulpxPc-j9fuNWAbR7x-a9NQ",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3036,7 +3036,7 @@
                    {
                        "album_title":  "Fearless Leader",
                        "album_id":  "OLAK5uy_m-Bc1qC2cmmqdhEul4iSBbYaiOx1Ny0Og",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3379,7 +3379,7 @@
                    {
                        "album_title":  "More Coltrane For Lovers",
                        "album_id":  "OLAK5uy_lNejzXiPb5EBJ9QE8e1sWfb5-5OlioMRI",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3456,7 +3456,7 @@
                    {
                        "album_title":  "Timeless: John Coltrane",
                        "album_id":  "OLAK5uy_k97y9I7l5Yvxl0Fl_AomaiVikzmkduVhY",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3512,7 +3512,7 @@
                    {
                        "album_title":  "Spiritual",
                        "album_id":  "OLAK5uy_kdgPAS5FZ5p7VYTj93dPyjFUAf2XdK3Eg",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3575,7 +3575,7 @@
                    {
                        "album_title":  "The Very Best Of John Coltrane",
                        "album_id":  "OLAK5uy_luNiJcBiKT0Ae4B3Br9lNvFhXJ8OXCE-A",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3652,7 +3652,7 @@
                    {
                        "album_title":  "Coltrane For Lovers",
                        "album_id":  "OLAK5uy_nQ5OjKnUYcwR16mTpU1x1nRlf809lMVAI",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3736,7 +3736,7 @@
                    {
                        "album_title":  "Living Space",
                        "album_id":  "OLAK5uy_kKuUsvZYpB_2to704gn-GavCQVwbwWlSY",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3778,7 +3778,7 @@
                    {
                        "album_title":  "Heavyweight Champion: The Complete Atlantic Recordings",
                        "album_id":  "OLAK5uy_lgwcy1Hzi_POPiug1_BAGicEhlbxFfsq8",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4387,7 +4387,7 @@
                    {
                        "album_title":  "Turning Point",
                        "album_id":  "OLAK5uy_miL0xFPq_7B472tWonNJKVh13Ny_-C6NI",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4471,7 +4471,7 @@
                    {
                        "album_title":  "John Coltrane - Live",
                        "album_id":  "OLAK5uy_kYxOZMs-jGWQwhI-3QMJR5GbEy1hfdo8w",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4492,7 +4492,7 @@
                    {
                        "album_title":  "Giant Steps (226 bpm – Live from The Tiberi Tapes)",
                        "album_id":  "OLAK5uy_kh_s0SittgIc9o02FNkG1QgG_uJQU7o3c",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4506,7 +4506,7 @@
                    {
                        "album_title":  "Slow Dance (Remastered 2026)",
                        "album_id":  "OLAK5uy_kZXAV1UeZ15XCN8JKgQFPoDI9XlRPmUoE",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4520,7 +4520,7 @@
                    {
                        "album_title":  "Naima (2020 Remaster)",
                        "album_id":  "OLAK5uy_kpzGJly04gfwNNJ9_tW_30zDbqZX5ksto",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4534,7 +4534,7 @@
                    {
                        "album_title":  "Impressions (Live)",
                        "album_id":  "OLAK5uy_l9HSH9uiCjcXOA2iE-9BBG8X-xL70rri0",
-                       "artist":  null,
+                       "artist":  "John Coltrane",
                        "tracks":  [
                                       {
                                           "track_number":  null,

@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Weezer discography",
+    "artist":  "Weezer",
     "albums":  [
                    {
                        "album_title":  "Weezer",
                        "album_id":  "OLAK5uy_mvMXbYYCsbJog0FFuoP6BQ9-BsT2j-XnE",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -82,7 +82,7 @@
                    {
                        "album_title":  "1192",
                        "album_id":  "OLAK5uy_n91vVUoSTPID2BBKlh4nZGqSxPq4K_I5g",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -159,7 +159,7 @@
                    {
                        "album_title":  "SZNZ: Winter",
                        "album_id":  "OLAK5uy_lm1m87A0thxzR0a1qJtNVeIFgPWmV2HmM",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -215,7 +215,7 @@
                    {
                        "album_title":  "SZNZ: Autumn",
                        "album_id":  "OLAK5uy_maqfAy6crrkKRuoUgxCPPQaIyiNGPS0PM",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -271,7 +271,7 @@
                    {
                        "album_title":  "SZNZ: Summer",
                        "album_id":  "OLAK5uy_l9uFvvdrSa60jCyspiYvtTfVgsCNlRXew",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -327,7 +327,7 @@
                    {
                        "album_title":  "SZNZ: Spring",
                        "album_id":  "OLAK5uy_lM00T3J2PW-_AGTYJG2hjfq8t19IrSD7w",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -383,7 +383,7 @@
                    {
                        "album_title":  "Van Weezer",
                        "album_id":  "OLAK5uy_kFwNOm-Y_9IKwIau-gRcalDMOASduzJYU",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -460,7 +460,7 @@
                    {
                        "album_title":  "OK Human",
                        "album_id":  "OLAK5uy_m5-947oKYyeh1YCH-uX30tIGrBy40BG7g",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -551,7 +551,7 @@
                    {
                        "album_title":  "Weezer (Black Album)",
                        "album_id":  "OLAK5uy_m8I_qoqv-Yeu81OG2Iky-nILsmIyVgIrw",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -628,7 +628,7 @@
                    {
                        "album_title":  "Weezer (Teal Album)",
                        "album_id":  "OLAK5uy_nkEkDYfFVMRlXDqgR6nx4Q3ICDr3YTEdE",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -705,7 +705,7 @@
                    {
                        "album_title":  "Pacific Daydream",
                        "album_id":  "OLAK5uy_mslmHgQavD1Q3XQ8STAT82JPCMFMREPLA",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -782,7 +782,7 @@
                    {
                        "album_title":  "Weezer (White Album)",
                        "album_id":  "OLAK5uy_n1WlmzEVoR9e3rADvxl9Xt-dSVM5yZHxA",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -859,7 +859,7 @@
                    {
                        "album_title":  "Everything Will Be Alright In The End",
                        "album_id":  "OLAK5uy_lDpU4MttHB-TcA_VYoGznfDCZyHC9BPsM",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -957,7 +957,7 @@
                    {
                        "album_title":  "Hurley (Deluxe Edition)",
                        "album_id":  "OLAK5uy_kkV3AI-IT9wPeWltto24N1hCZGf306B94",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1062,7 +1062,7 @@
                    {
                        "album_title":  "Raditude",
                        "album_id":  "OLAK5uy_kvvcdwmJ8-Vis9U352iRDBlPt1egqz7n4",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1139,7 +1139,7 @@
                    {
                        "album_title":  "Weezer (Deluxe Edition)",
                        "album_id":  "OLAK5uy_lt_7u8Viqdym-dO47vnMgaLxJncUQyowI",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1258,7 +1258,7 @@
                    {
                        "album_title":  "Weezer (Red Album)",
                        "album_id":  "OLAK5uy_lrJxUa1qXW5NvVaJA7KuUm1P2Nx1NSbsA",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1335,7 +1335,7 @@
                    {
                        "album_title":  "Make Believe",
                        "album_id":  "OLAK5uy_lRqUC3JHzQI5CTCkxdhIEGjMtAd2hLJ-Q",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1426,7 +1426,7 @@
                    {
                        "album_title":  "Weezer (Deluxe Edition / Blue Album)",
                        "album_id":  "OLAK5uy_la1rPdQCDb3WQ0Mm7PvIukPE-HuXJzh5E",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1601,7 +1601,7 @@
                    {
                        "album_title":  "Maladroit",
                        "album_id":  "OLAK5uy_kauioJMpZVBK9949IFsfCgPJZN7k6_gNA",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1699,7 +1699,7 @@
                    {
                        "album_title":  "Weezer (Green Album)",
                        "album_id":  "OLAK5uy_lKV1rkLhOS0Z-ny-ywvmIAdRWtXojqsyA",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1776,7 +1776,7 @@
                    {
                        "album_title":  "Pinkerton",
                        "album_id":  "OLAK5uy_mEo-LLncm4GSVaKFiTq5JP8wA7vMucyNw",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1853,7 +1853,7 @@
                    {
                        "album_title":  "Weezer (Blue Album)",
                        "album_id":  "OLAK5uy_kbgBewntTJ9MVzxPA3RZKgI_CVs8tgQ3k",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1930,7 +1930,7 @@
                    {
                        "album_title":  "Weezer 30 (Anniversary Super Deluxe)",
                        "album_id":  "OLAK5uy_nvAhjdV_G60GHydotw1AbqqvuHdgSQIXA",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2287,7 +2287,7 @@
                    {
                        "album_title":  "Death to False Metal",
                        "album_id":  "OLAK5uy_mi6lB4BUoKR4zz4rqoEyW6z9gj2bFYOw0",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2364,7 +2364,7 @@
                    {
                        "album_title":  "Blue/Green/Red",
                        "album_id":  "OLAK5uy_n_-Z0-WibyeIMox1nnYm-ixC0bl2ms6rw",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2581,7 +2581,7 @@
                    {
                        "album_title":  "BBC Recordings",
                        "album_id":  "OLAK5uy_lV_G9sGQlP2LBSEwe6A8wEhQK-uyChWBo",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2623,7 +2623,7 @@
                    {
                        "album_title":  "C.E.O.",
                        "album_id":  "OLAK5uy_n35125zfQMwFPumHy9veYhqLLH3sfoeUo",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2637,7 +2637,7 @@
                    {
                        "album_title":  "We Might as Well Be Strangers",
                        "album_id":  "OLAK5uy_klMIpv3NSPzp5CBsvalEr39RTL2ecqAAk",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2651,7 +2651,7 @@
                    {
                        "album_title":  "Shine Again",
                        "album_id":  "OLAK5uy_nRcOBeIJPnmobJKBaoXit0JK_O--4JX-o",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2665,7 +2665,7 @@
                    {
                        "album_title":  "Superman (Garage Practice - June 1992)",
                        "album_id":  "OLAK5uy_mou69-mXn9WYVRL1K5qRw_-C0pxmYUCuc",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2679,7 +2679,7 @@
                    {
                        "album_title":  "Records",
                        "album_id":  "OLAK5uy_nxvKe0fW2xhB2fiHn3NavsqzjNdnTZfPo",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2693,7 +2693,7 @@
                    {
                        "album_title":  "Tell Me What You Want (From \"Wave Break\")",
                        "album_id":  "OLAK5uy_koAWU-S4lhAyVuTfVf8YtuYRpZdsYbqjc",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2707,7 +2707,7 @@
                    {
                        "album_title":  "All My Favorite Songs",
                        "album_id":  "OLAK5uy_ltugkCdDVbqOMObvY6iac4jwQdjH3Vx8c",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2721,7 +2721,7 @@
                    {
                        "album_title":  "I Need Some of That",
                        "album_id":  "OLAK5uy_m74j4ZapJdInlG5x7TXzg1xHaMnPbNcCk",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2735,7 +2735,7 @@
                    {
                        "album_title":  "All My Favorite Songs",
                        "album_id":  "OLAK5uy_kNaawRTLsu0VhY23I0SfLl2jvmP8-o2LE",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2749,7 +2749,7 @@
                    {
                        "album_title":  "Hero (Piano)",
                        "album_id":  "OLAK5uy_mMPirW7KAoyZVQ0rUxFQacD___rJThIVY",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2770,7 +2770,7 @@
                    {
                        "album_title":  "Hero",
                        "album_id":  "OLAK5uy_l8SQYN7m3FrTR0YEwB15PI39aRniWK9bs",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2784,7 +2784,7 @@
                    {
                        "album_title":  "The End of the Game",
                        "album_id":  "OLAK5uy_kH9DrPSFOPI4HspiVYnVQLqWFZZQYpSEY",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2798,7 +2798,7 @@
                    {
                        "album_title":  "High as a Kite",
                        "album_id":  "OLAK5uy_kDTahnEI7uE2TEp3_Z-BErcs5YRbatvpE",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2812,7 +2812,7 @@
                    {
                        "album_title":  "Living in L.A.",
                        "album_id":  "OLAK5uy_m5zrfPaDcGIkml6BCZkhHphsyEGieEq2k",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2826,7 +2826,7 @@
                    {
                        "album_title":  "Zombie Bastards",
                        "album_id":  "OLAK5uy_nIs_xbsMw2Naz5ZgRdRE7pgqlGDx9FZw8",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2840,7 +2840,7 @@
                    {
                        "album_title":  "Can\u0027t Knock the Hustle",
                        "album_id":  "OLAK5uy_nx_RgZ_XD9H_gSl431O7ceFDSLGs2snv4",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2854,7 +2854,7 @@
                    {
                        "album_title":  "Africa",
                        "album_id":  "OLAK5uy_nkghUeqnC53EGeJJmc5Mk0URNw2rKy5ZE",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2868,7 +2868,7 @@
                    {
                        "album_title":  "Rosanna",
                        "album_id":  "OLAK5uy_kis86Kx_l0vdmuxLEAlEHpeINsfSb8IM0",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2882,7 +2882,7 @@
                    {
                        "album_title":  "Happy Hour (Acoustic)",
                        "album_id":  "OLAK5uy_n-OIw9EvW8jfwU-nL_zqRpQBpAkDmB7yo",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2896,7 +2896,7 @@
                    {
                        "album_title":  "Happy Hour",
                        "album_id":  "OLAK5uy_l7yVoPbfg9J2P0VUNoxX6fvnakJz1Q3gY",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2910,7 +2910,7 @@
                    {
                        "album_title":  "Weekend Woman",
                        "album_id":  "OLAK5uy_kDelN0d1LeNiIhq9PUy0pMqqnrpXYQKFI",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2924,7 +2924,7 @@
                    {
                        "album_title":  "Beach Boys",
                        "album_id":  "OLAK5uy_lMemNaE9nwpVKIoHifB9Q8h4XnJ-d7jI0",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2938,7 +2938,7 @@
                    {
                        "album_title":  "Mexican Fender",
                        "album_id":  "OLAK5uy_nHO71SfQgA6bX4av-N8CyWi-wfhs01zPU",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2952,7 +2952,7 @@
                    {
                        "album_title":  "Feels Like Summer (Acoustic)",
                        "album_id":  "OLAK5uy_nI3J9vwbKnqV9Ev3t3s7i0W-9nc_crtTk",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2966,7 +2966,7 @@
                    {
                        "album_title":  "Feels Like Summer",
                        "album_id":  "OLAK5uy_kxmT4izqYr6ogcpy9EhBlGWBR65KbBs5Q",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2980,7 +2980,7 @@
                    {
                        "album_title":  "California Kids",
                        "album_id":  "OLAK5uy_nlm-LAE9SaZM8_mY76Rp-J6GHEvdU6dCI",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2994,7 +2994,7 @@
                    {
                        "album_title":  "L.A. Girlz",
                        "album_id":  "OLAK5uy_kMXs9kTs24r3hOUoJP27rYxbjgzZK_6rM",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3008,7 +3008,7 @@
                    {
                        "album_title":  "King of the World",
                        "album_id":  "OLAK5uy_k5uSLTfmps0_RudNL7RC_nZK2AFq6TPao",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3022,7 +3022,7 @@
                    {
                        "album_title":  "Do You Wanna Get High?",
                        "album_id":  "OLAK5uy_kRpv21YTzfMvJpHFIF3uj4O2ikxLBr6iM",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3036,7 +3036,7 @@
                    {
                        "album_title":  "Thank God for Girls",
                        "album_id":  "OLAK5uy_liNO-LAFwfHae0Ws75lj3eEp-wXF7aRnk",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3050,7 +3050,7 @@
                    {
                        "album_title":  "Like A Good Neighbor",
                        "album_id":  "OLAK5uy_kN9IOVFpkEe9Ez_wDmWVgZkwmOPZdNq9k",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3064,7 +3064,7 @@
                    {
                        "album_title":  "Represent",
                        "album_id":  "OLAK5uy_m4Rckq0CCl9AXIE5pkETG06Du1WbppqIc",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3078,7 +3078,7 @@
                    {
                        "album_title":  "Christmas With Weezer",
                        "album_id":  "OLAK5uy_k4slTUp2tUL3d1Ss2CxS9eHqJL1xka9VM",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3127,7 +3127,7 @@
                    {
                        "album_title":  "Hash Pipe",
                        "album_id":  "OLAK5uy_laO_SLr3FzED4VN3hgN6DstjdIztxBsD4",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3162,7 +3162,7 @@
                    {
                        "album_title":  "Undone - The Sweater Song (Third Practice - February 17, 1992)",
                        "album_id":  "OLAK5uy_nc8WEnHUFqxn0ZSWj9q8e7RHz5HfceiPY",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3176,7 +3176,7 @@
                    {
                        "album_title":  "All My Favorite Songs (Live from Hella Mega)",
                        "album_id":  "OLAK5uy_kmMZW0qqpJv1swvMosyjh-RUFn7OT2qnQ",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3190,7 +3190,7 @@
                    {
                        "album_title":  "Africa (RAC Remix)",
                        "album_id":  "OLAK5uy_kn9FW0IbMDwPHMmrQeQQBvEwwVQAKAFBs",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3204,7 +3204,7 @@
                    {
                        "album_title":  "Happy Hour (The Remixes)",
                        "album_id":  "OLAK5uy_ntlsjv4X_Ch4f8yXEr_mMAE-ax5uTuwl4",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3246,7 +3246,7 @@
                    {
                        "album_title":  "Happy Hour (Lefti Remix)",
                        "album_id":  "OLAK5uy_nYYZ5BTV7h82SVNahh173poUefbSwrI_Y",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3260,7 +3260,7 @@
                    {
                        "album_title":  "Beginning Of The End (Wyld Stallyns Edit / From The \"Bill \u0026 Ted Face The Music\" Soundtrack)",
                        "album_id":  "OLAK5uy_m4upbIq-Dhkc-UDSitPMJNK44ow_-dEHk",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3274,7 +3274,7 @@
                    {
                        "album_title":  "California Snow",
                        "album_id":  "OLAK5uy_l0V3dhwkXyqaUx42GbmY-9FqWvKya_diY",
-                       "artist":  null,
+                       "artist":  "Weezer",
                        "tracks":  [
                                       {
                                           "track_number":  null,

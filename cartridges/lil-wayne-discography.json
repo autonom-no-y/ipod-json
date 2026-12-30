@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Lil Wayne discography",
+    "artist":  "Lil Wayne",
     "albums":  [
                    {
                        "album_title":  "LITE (remix)",
                        "album_id":  "OLAK5uy_kdIqUzGSD_abrr56GZJCAKR7QZKx1l23g",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -19,7 +19,7 @@
                    {
                        "album_title":  "Tha Carter VI",
                        "album_id":  "OLAK5uy_nXBnLUo2hFxzRTRhpu_GGD2hzIeXO1-Yc",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -159,7 +159,7 @@
                    {
                        "album_title":  "Welcome 2 Collegrove",
                        "album_id":  "OLAK5uy_lgrIStBgOC5iWryzPNkkSPNf1Rieiy2fo",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -313,7 +313,7 @@
                    {
                        "album_title":  "Tha Fix Before Tha VI",
                        "album_id":  "OLAK5uy_kcUC9PffZZ31Xh8fwWdlnAC-SrQgtwS4U",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -390,7 +390,7 @@
                    {
                        "album_title":  "I Am Music",
                        "album_id":  "OLAK5uy_mWri1Gk7ux2zyFDqIoZz2I8brCvma8vTY",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -523,7 +523,7 @@
                    {
                        "album_title":  "Trust Fund Babies",
                        "album_id":  "OLAK5uy_mU_nyHGaqahd2Aofxy9ebUZidysqzktc0",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -600,7 +600,7 @@
                    {
                        "album_title":  "What\u0027s A Goon To A Goblin?",
                        "album_id":  "OLAK5uy_mvAySW-i7Nv0O5MJd4sJI6Xo2YJSXpx-s",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -656,7 +656,7 @@
                    {
                        "album_title":  "Funeral",
                        "album_id":  "OLAK5uy_l_9llwSsVzTP8x2SE4M768BtuQzg2RLy4",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -831,7 +831,7 @@
                    {
                        "album_title":  "Tha Carter V",
                        "album_id":  "OLAK5uy_kHWOQpDqr-xz-ODTRCqChZC0e7n-XFYdY",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -999,7 +999,7 @@
                    {
                        "album_title":  "FWA",
                        "album_id":  "OLAK5uy_l3gtC5fPXRjUv5ANQ9mtW651r0l2vzABU",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1097,7 +1097,7 @@
                    {
                        "album_title":  "I\u0027m the Best Rapper Alive",
                        "album_id":  "OLAK5uy_nB_Ff9U2MRhLWHWjPjM-e-ZWSXxl8FlFA",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1174,7 +1174,7 @@
                    {
                        "album_title":  "I Am Not A Human Being II",
                        "album_id":  "OLAK5uy_kPaQGBzy0XsosyfvR2p_Pnf0wFELhTSOA",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1279,7 +1279,7 @@
                    {
                        "album_title":  "Tha Carter IV",
                        "album_id":  "OLAK5uy_kjy6Y5zKBgualTG8xY6emlPlE8gNr-V4w",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1391,7 +1391,7 @@
                    {
                        "album_title":  "Tha Carter IV (Complete Edition)",
                        "album_id":  "OLAK5uy_mqB99oYeCR6E3MBUfuztMXKHn7OvcItcQ",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1545,7 +1545,7 @@
                    {
                        "album_title":  "Certified (Collector\u0027s Edition)",
                        "album_id":  "OLAK5uy_lCgDR5YtMOthjXAZWgg14kZn03XG2AMCQ",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1664,7 +1664,7 @@
                    {
                        "album_title":  "Tha Carter III",
                        "album_id":  "OLAK5uy_kTK5lkuQcbeHvki5IhYmVNYE0XNOKQte8",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1783,7 +1783,7 @@
                    {
                        "album_title":  "Rebirth (Deluxe)",
                        "album_id":  "OLAK5uy_m8Dn4Tue8-ZFQ59lGSfP77MrnhsTh4C2I",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1888,7 +1888,7 @@
                    {
                        "album_title":  "I Am Not A Human Being",
                        "album_id":  "OLAK5uy_lKfW9lWUkLuW6-8F69EF_eGYABuCtDw24",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1986,7 +1986,7 @@
                    {
                        "album_title":  "No Ceilings",
                        "album_id":  "OLAK5uy_nyVcSeXCsKZobe76IkhGqwGw1qhPdZwy8",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2077,7 +2077,7 @@
                    {
                        "album_title":  "Lights Out",
                        "album_id":  "OLAK5uy_koRlFs90Q90DBhDL5jH1idfkXM6CTEc80",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2217,7 +2217,7 @@
                    {
                        "album_title":  "When The North \u0026 South Collide (Unloaded)",
                        "album_id":  "OLAK5uy_k4Eh7_otXUmLHtUolENHHVBxIX1HcAv50",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2329,7 +2329,7 @@
                    {
                        "album_title":  "Like Father Like Son",
                        "album_id":  "OLAK5uy_msVtGbf7Z-NM7hDe_eS73hY69dvMhEPTY",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2511,7 +2511,7 @@
                    {
                        "album_title":  "Tha Carter II",
                        "album_id":  "OLAK5uy_mzQpLlO2PfHXReEFZL_svp0IBYIABR-Y4",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2672,7 +2672,7 @@
                    {
                        "album_title":  "Tha Carter",
                        "album_id":  "OLAK5uy_n-fPK9mMIncDBtDB8qc4fQspbUZ9ZO0nc",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2826,7 +2826,7 @@
                    {
                        "album_title":  "Tha Block Is Hot",
                        "album_id":  "OLAK5uy_mFBvkU831eg0ISOtr1NxcfwiiQ6KIlAl0",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2952,7 +2952,7 @@
                    {
                        "album_title":  "Tha Carter II: Screwed And Chopped",
                        "album_id":  "OLAK5uy_kBVgaV5FR4n8PrTX2ORi6ww7y1Q6u387U",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3099,7 +3099,7 @@
                    {
                        "album_title":  "In Concert (They Still Like Me: Lil Wayne Selection Collection)",
                        "album_id":  "OLAK5uy_kgao3fW9CExPmA8Jm4UEctnG0n2eozA-U",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3176,7 +3176,7 @@
                    {
                        "album_title":  "SUPERFLY (Original Motion Picture Soundtrack)",
                        "album_id":  "OLAK5uy_lvySaN5_vnq7TnByvSj6dQ8NMe1j2G_kY",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3344,7 +3344,7 @@
                    {
                        "album_title":  "Thief In The Night",
                        "album_id":  "OLAK5uy_kloCQmp1-__IFGLraN3r5HgnDPpIElIk0",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3393,7 +3393,7 @@
                    {
                        "album_title":  "Skateboard Weezy",
                        "album_id":  "OLAK5uy_n_9KlpXhyR686aQkFicELx6wcJkXx7RDI",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3428,7 +3428,7 @@
                    {
                        "album_title":  "Funeral Features",
                        "album_id":  "OLAK5uy_kPuSQeg3yP4iIEa_YAlMjS3GlSo6hGO8g",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3463,7 +3463,7 @@
                    {
                        "album_title":  "Weezy Flow",
                        "album_id":  "OLAK5uy_mgDei6cevegLV7_5wjYiQSryAHxR5WLrw",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3498,7 +3498,7 @@
                    {
                        "album_title":  "Weezy Workout",
                        "album_id":  "OLAK5uy_mdl2rmT7n9RbI4l-UvL_qQtpz4Alj9NPw",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3533,7 +3533,7 @@
                    {
                        "album_title":  "In Tune We Trust",
                        "album_id":  "OLAK5uy_kf5nyaFIH4DVCqnPw2e0EUmJiZ8k8H360",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3568,7 +3568,7 @@
                    {
                        "album_title":  "The Leak",
                        "album_id":  "OLAK5uy_kn7AAggwlwcli5we_NA9unhzBZZxTeAfQ",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3610,7 +3610,7 @@
                    {
                        "album_title":  "Special Ops",
                        "album_id":  "OLAK5uy_lzEScA4aMbLS9wVBfTDA7iYWA1pTwaqpQ",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3624,7 +3624,7 @@
                    {
                        "album_title":  "Working II (Radio)",
                        "album_id":  "OLAK5uy_ktdq6dizkn26XLG2fZknnfxHac0KpS8fE",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3638,7 +3638,7 @@
                    {
                        "album_title":  "Addict",
                        "album_id":  "OLAK5uy_miKoixxNOqfYQLGmWQpkCjU8Br6v4hS38",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3652,7 +3652,7 @@
                    {
                        "album_title":  "Working II",
                        "album_id":  "OLAK5uy_kAooNqiel9_cHtE5wEE5H621dGsg8zLOI",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3666,7 +3666,7 @@
                    {
                        "album_title":  "Firebomber",
                        "album_id":  "OLAK5uy_m5-PGcx3iN-kszU_yPUsE_owu8yhkzmSY",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3680,7 +3680,7 @@
                    {
                        "album_title":  "Double Back",
                        "album_id":  "OLAK5uy_ljDETRybdqZkdb6k21PHfhCmP8WklSWpU",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3694,7 +3694,7 @@
                    {
                        "album_title":  "TYRANT",
                        "album_id":  "OLAK5uy_nct325b8FenaVVPu7guyc5G9lKrltQadg",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3708,7 +3708,7 @@
                    {
                        "album_title":  "Tree",
                        "album_id":  "OLAK5uy_kL8qlopmOJ8Yl6JTNOHQnPeMoL1VdQTuE",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3722,7 +3722,7 @@
                    {
                        "album_title":  "Yoda",
                        "album_id":  "OLAK5uy_l0GqJ4q90dyrdjG6E7nZwdIZI4-PbOln8",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3736,7 +3736,7 @@
                    {
                        "album_title":  "Baby Mad At Me",
                        "album_id":  "OLAK5uy_lFmYxdmxPYlHB508Gf4i_d813r1cdItto",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3750,7 +3750,7 @@
                    {
                        "album_title":  "Pop It Off",
                        "album_id":  "OLAK5uy_kQmBnks9eniNE8G7Hpv9fRfFlD8OAKnRM",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3764,7 +3764,7 @@
                    {
                        "album_title":  "Competition",
                        "album_id":  "OLAK5uy_l5TGF7l6pCHIqlM4w_F-bfg5JjHwepVsI",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3778,7 +3778,7 @@
                    {
                        "album_title":  "Can\u0027t Hold Me Down",
                        "album_id":  "OLAK5uy_nVgl52jG7wBjfwDtXqs_NFB-V5gP1DfSE",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3792,7 +3792,7 @@
                    {
                        "album_title":  "LIFESTYLE",
                        "album_id":  "OLAK5uy_lhXxIoqP4460fzHXZkwgQSWh01FqE__Bk",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3806,7 +3806,7 @@
                    {
                        "album_title":  "Came Out A Beast",
                        "album_id":  "OLAK5uy_l6oXFQUCRf9rlNplFBVpWnDTuZhQ8BUSQ",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3820,7 +3820,7 @@
                    {
                        "album_title":  "Bless",
                        "album_id":  "OLAK5uy_lDtkgcrG-b3MKH3UKZySYRE3SVVFBou8M",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3834,7 +3834,7 @@
                    {
                        "album_title":  "Splash Brothers (Acapella)",
                        "album_id":  "OLAK5uy_ksKMiSwJfmmhjZFgGftIIUpg-8EeB_UhY",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3848,7 +3848,7 @@
                    {
                        "album_title":  "Splash Brothers (Sped Up)",
                        "album_id":  "OLAK5uy_mQuqytLie2mEDZb-cbXo3xvulMBpS73nk",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3862,7 +3862,7 @@
                    {
                        "album_title":  "Splash Brothers (Instrumental)",
                        "album_id":  "OLAK5uy_lRDg8RRcpM5wpKAtj2kS6-jDcF4XDqjvQ",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3876,7 +3876,7 @@
                    {
                        "album_title":  "Wassam Baby",
                        "album_id":  "OLAK5uy_k2I_j0y0V-wc_2u7NDu4_u4A9xk8toHx4",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3890,7 +3890,7 @@
                    {
                        "album_title":  "Long Story Short",
                        "album_id":  "OLAK5uy_lSRwKDrOZYebGUnl7AchTwoktZwHUwam0",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3904,7 +3904,7 @@
                    {
                        "album_title":  "Big Dog",
                        "album_id":  "OLAK5uy_npoCS7utq6MrZiF-KrXyKnqHVhGDXJUXQ",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3918,7 +3918,7 @@
                    {
                        "album_title":  "Presha",
                        "album_id":  "OLAK5uy_k39kY0OOf4Gux67CFooQu-bJ74mr_K--Y",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3932,7 +3932,7 @@
                    {
                        "album_title":  "Mrs. Officer (Sped Up)",
                        "album_id":  "OLAK5uy_lf9U4kte9MWpah0pEATtAy2ToB9vSqHe0",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3953,7 +3953,7 @@
                    {
                        "album_title":  "Brand New",
                        "album_id":  "OLAK5uy_n-u77TrE0BYccDkfkYA8C2k1D4MTvtcPk",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3967,7 +3967,7 @@
                    {
                        "album_title":  "Kat Food",
                        "album_id":  "OLAK5uy_lcrVZcEQh3dxHPHMPg1_0zBxOyTC3pGpQ",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3981,7 +3981,7 @@
                    {
                        "album_title":  "Main One",
                        "album_id":  "OLAK5uy_lTHpFdrdAtfNy8f0Dlq0nejUwWiJXnZI4",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3995,7 +3995,7 @@
                    {
                        "album_title":  "Main One (Sped Up)",
                        "album_id":  "OLAK5uy_mA1cqXkfXwr1Bxmu8n2xUE5AjuZd9h32s",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4016,7 +4016,7 @@
                    {
                        "album_title":  "THE FORMULA",
                        "album_id":  "OLAK5uy_mgkeFYof-RR90SWfiqJG0iUjjV8Lf0LHw",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4030,7 +4030,7 @@
                    {
                        "album_title":  "AIN\u0027T GONNA ANSWER",
                        "album_id":  "OLAK5uy_lOHhdQVMUABbVpGtUO1damo0EBFUu-UDw",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4044,7 +4044,7 @@
                    {
                        "album_title":  "Kant Nobody",
                        "album_id":  "OLAK5uy_lDHAVRdy05MkZ67FHi1JA0EXkIpfnLY3o",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4058,7 +4058,7 @@
                    {
                        "album_title":  "Miss My Dawgs",
                        "album_id":  "OLAK5uy_nefXetkjWj8njdZ-HojCkgAPBSa84awn8",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4072,7 +4072,7 @@
                    {
                        "album_title":  "Never Fake It",
                        "album_id":  "OLAK5uy_miW9XpTQe0BdlJ-2fJT-IBn6FVoFw3qbI",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4086,7 +4086,7 @@
                    {
                        "album_title":  "Ya Dig",
                        "album_id":  "OLAK5uy_lbl6clFXHXad6AbqCFVz_B3XF461zM7cU",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4107,7 +4107,7 @@
                    {
                        "album_title":  "Lonely",
                        "album_id":  "OLAK5uy_nakGbFRak2j096i2y1PiCndwqQJymAieo",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4121,7 +4121,7 @@
                    {
                        "album_title":  "Lose",
                        "album_id":  "OLAK5uy_mSzPhf6YdD9vrQ-seWiJ4kgChUX3eg8VU",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4135,7 +4135,7 @@
                    {
                        "album_title":  "GANG GANG",
                        "album_id":  "OLAK5uy_l0v9qVb3-NUZQmOwISt3gmMMvzJ_E4o98",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4149,7 +4149,7 @@
                    {
                        "album_title":  "Seeing Green",
                        "album_id":  "OLAK5uy_nNm--43p6zMHavUh8liCFwUr6qp6jBmqg",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4163,7 +4163,7 @@
                    {
                        "album_title":  "Run",
                        "album_id":  "OLAK5uy_nVBaA3gxyVcofoGMrE4FrqPOWwl4QCVK4",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4177,7 +4177,7 @@
                    {
                        "album_title":  "Oops!!!",
                        "album_id":  "OLAK5uy_n3izZgDuepUNDvaIMXAN-vGARZqjgxnZg",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4191,7 +4191,7 @@
                    {
                        "album_title":  "Ain\u0027t Got Time",
                        "album_id":  "OLAK5uy_kjyy78fG6yl6WaGCu1Dmw561xxHcUqFsE",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4205,7 +4205,7 @@
                    {
                        "album_title":  "Green And Yellow (Green Bay Packers Theme Song)",
                        "album_id":  "OLAK5uy_nbAkZvSWmTaXtQalwmGnxhQVmA2l8jB98",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4219,7 +4219,7 @@
                    {
                        "album_title":  "B.B. King Freestyle",
                        "album_id":  "OLAK5uy_mIYjWSonyYCJoqfVLhDS-e4O9Z9E1KKnk",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4233,7 +4233,7 @@
                    {
                        "album_title":  "NFL",
                        "album_id":  "OLAK5uy_nfs93QPMa_Sv-KUYv2guHvPsRyAUfu9ng",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4247,7 +4247,7 @@
                    {
                        "album_title":  "Gimme Brain",
                        "album_id":  "OLAK5uy_mOyfUP4VWWmS6H5QtSHCBwsEgoYsgDeYw",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4261,7 +4261,7 @@
                    {
                        "album_title":  "Me and My Drank",
                        "album_id":  "OLAK5uy_miL0UezbeXdJomCKddVsDDGe8akalAarw",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4275,7 +4275,7 @@
                    {
                        "album_title":  "Pussy Money Weed",
                        "album_id":  "OLAK5uy_l3hh0oMUj_pbelFZqb8TZrUMGYCj2hC6M",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4289,7 +4289,7 @@
                    {
                        "album_title":  "Talk 2 Me Crazy",
                        "album_id":  "OLAK5uy_mXfo3gXoKOn8lXO8ozyYiQYDqSQ_AOo8E",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4303,7 +4303,7 @@
                    {
                        "album_title":  "G-Code",
                        "album_id":  "OLAK5uy_lEvNYdsrKrKjYce23Q9YBgWPTjJpBBE1c",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4317,7 +4317,7 @@
                    {
                        "album_title":  "Pullin",
                        "album_id":  "OLAK5uy_kavUuG_pncp2RiHjfNRBDgBZDdT9zb7kk",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4331,7 +4331,7 @@
                    {
                        "album_title":  "In This House",
                        "album_id":  "OLAK5uy_nkCMK27ofS2bTsiJMvKc9z-6mavmztDd0",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4345,7 +4345,7 @@
                    {
                        "album_title":  "What About Me",
                        "album_id":  "OLAK5uy_lEt_WeI3uQfsiWFxuYb9Qg-zVli20e2rA",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4359,7 +4359,7 @@
                    {
                        "album_title":  "Hasta La Vista",
                        "album_id":  "OLAK5uy_kEWuyvkFpwjQN7WkpnApOC1cg-ahXH6LY",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4373,7 +4373,7 @@
                    {
                        "album_title":  "Changed It",
                        "album_id":  "OLAK5uy_khaWCnmH4jYcrxkdtmtnrj6KjHZN6INdw",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4387,7 +4387,7 @@
                    {
                        "album_title":  "No Frauds",
                        "album_id":  "OLAK5uy_nRQP6traS9FMXCSb-CyMQOexPZ4bc29J8",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4401,7 +4401,7 @@
                    {
                        "album_title":  "No Mercy",
                        "album_id":  "OLAK5uy_nZAkx54ogGO2yBMDCVq814oIrDmw8HfFE",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4415,7 +4415,7 @@
                    {
                        "album_title":  "Grateful",
                        "album_id":  "OLAK5uy_mYMMV5q0ivAZ5zDhRas831OStdmYybfZA",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4429,7 +4429,7 @@
                    {
                        "album_title":  "Off Off Off",
                        "album_id":  "OLAK5uy_npuF5DtvJvry4S9IUvJ8EXvyCyEFeu9as",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4443,7 +4443,7 @@
                    {
                        "album_title":  "Nothing but Trouble (Instagram Models) (From 808: The Music)",
                        "album_id":  "OLAK5uy_nPgIFSfB8ihAGQOs7wFrXEGc-eJTVvgPE",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4457,7 +4457,7 @@
                    {
                        "album_title":  "Fingers Hurting",
                        "album_id":  "OLAK5uy_ls7XfZU90z9J5NznfurQBxEAI59ZUuYi0",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4471,7 +4471,7 @@
                    {
                        "album_title":  "Start A Fire",
                        "album_id":  "OLAK5uy_mHPfmhDizMmnTPe3qRegmkF86WDg0r7dI",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4485,7 +4485,7 @@
                    {
                        "album_title":  "Off Day",
                        "album_id":  "OLAK5uy_lUYnM_0ktuYCTBMAwA67gQ8rS5db--sHs",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4499,7 +4499,7 @@
                    {
                        "album_title":  "Gotti",
                        "album_id":  "OLAK5uy_n27h0xFwICh2mFKK87H8HmHh6oksUIu4o",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4513,7 +4513,7 @@
                    {
                        "album_title":  "Krazy",
                        "album_id":  "OLAK5uy_l2fIWCYg6kP9GOkUl6dqd7JyCivbLJLWs",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4527,7 +4527,7 @@
                    {
                        "album_title":  "D\u0027usse",
                        "album_id":  "OLAK5uy_nCvb35-SZ9qQPRPte57cYdlvjQ4mUSV5I",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4541,7 +4541,7 @@
                    {
                        "album_title":  "Believe Me",
                        "album_id":  "OLAK5uy_nhBMQ3F1x5udV-tHSYs3javah5YeKVLs4",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4555,7 +4555,7 @@
                    {
                        "album_title":  "Grindin\u0027",
                        "album_id":  "OLAK5uy_nqComBQRUBaYnc3xITeEpLO9BSlmg8sr4",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4569,7 +4569,7 @@
                    {
                        "album_title":  "Ransom (verse)",
                        "album_id":  "OLAK5uy_n63OfsOF41LCx4GTzJz8d9eWPlzQ5sQD0",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4583,7 +4583,7 @@
                    {
                        "album_title":  "Good Kush and Alcohol (Bitches Love Me)",
                        "album_id":  "OLAK5uy_mgZYLQLvW1uybQgi0bwyV3_5bYpPg0WfM",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4597,7 +4597,7 @@
                    {
                        "album_title":  "Space Jam",
                        "album_id":  "OLAK5uy_ktITX3lxoqavQKnEYebvoZYprEB2binfk",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4611,7 +4611,7 @@
                    {
                        "album_title":  "She Will",
                        "album_id":  "OLAK5uy_m58fha29XsfonWzEHjLw0bATxhhuoMVdk",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4632,7 +4632,7 @@
                    {
                        "album_title":  "Drop The World",
                        "album_id":  "OLAK5uy_kTVCKGaAwqKM2rHzBU86-66xNRsDkjRIQ",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4646,7 +4646,7 @@
                    {
                        "album_title":  "Forever",
                        "album_id":  "OLAK5uy_mTeqQJIpRyHat5FZCPtuuarWADXkD9mnw",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4660,7 +4660,7 @@
                    {
                        "album_title":  "Down",
                        "album_id":  "OLAK5uy_n-qMRlRyUMzyagniBdf-W9ZsR5YQlhCaM",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4674,7 +4674,7 @@
                    {
                        "album_title":  "Hot Revolver",
                        "album_id":  "OLAK5uy_mxNrxeBzTlW66BErX6GK1QcNZATp-dQdg",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4688,7 +4688,7 @@
                    {
                        "album_title":  "Prom Queen",
                        "album_id":  "OLAK5uy_mWHJQBd07FKziv1ddcqaBz1x0JKDf8_ng",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4702,7 +4702,7 @@
                    {
                        "album_title":  "On Fire",
                        "album_id":  "OLAK5uy_nJEnuLOw5wInj-3HBHx6XZNSHJQdhBizo",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4716,7 +4716,7 @@
                    {
                        "album_title":  "Ma Money",
                        "album_id":  "OLAK5uy_mDqE07ZXFunnoaBcWBN1N0hkK3BqtxZ0g",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4744,7 +4744,7 @@
                    {
                        "album_title":  "Lollipop",
                        "album_id":  "OLAK5uy_lenn2hxnfEtPo2qHS4Dj29z4I47SGqtwI",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4758,7 +4758,7 @@
                    {
                        "album_title":  "A Milli",
                        "album_id":  "OLAK5uy_lb_5WVfhWR1Jc4jOrrriHSs-rUB8GlfWI",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4772,7 +4772,7 @@
                    {
                        "album_title":  "Tha Carter II (3 Pack)",
                        "album_id":  "OLAK5uy_lSEBFuIrcgfXJNH5Q_ExyhOLBJZxaZYgA",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4800,7 +4800,7 @@
                    {
                        "album_title":  "Stuntin\u0027 Like My Daddy (Radio Edit)",
                        "album_id":  "OLAK5uy_not5thFKGbljBKFnGBRV4kq6iRz0BHOik",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4814,7 +4814,7 @@
                    {
                        "album_title":  "Hustler Musik",
                        "album_id":  "OLAK5uy_mkr8rhLnAxB0USojKRvK5_TyrVXx6DDvk",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4828,7 +4828,7 @@
                    {
                        "album_title":  "Fireman",
                        "album_id":  "OLAK5uy_ncxMcX7BMp8QESfVnpmxFPtXyO-MmErRY",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4842,7 +4842,7 @@
                    {
                        "album_title":  "Bring It Back",
                        "album_id":  "OLAK5uy_lPgd0o_MYYzqFhoEMTLRVpUpOSBAWHfIM",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4863,7 +4863,7 @@
                    {
                        "album_title":  "How We Roll (Remix)",
                        "album_id":  "OLAK5uy_lUVUTCWN2kZEQ3NbJEHfFPi2sG4fm301U",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4877,7 +4877,7 @@
                    {
                        "album_title":  "A Milli (SIDEPIECE Remix)",
                        "album_id":  "OLAK5uy_nPuia6kKqtqJA57sITrC28UyF68NxrRJo",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4891,7 +4891,7 @@
                    {
                        "album_title":  "We Set The Trends (Remix)",
                        "album_id":  "OLAK5uy_lGCSSGUc3s-hR0M8-STGThIpe6ynX2xLU",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4905,7 +4905,7 @@
                    {
                        "album_title":  "Kitty Talk (Remix)",
                        "album_id":  "OLAK5uy_lqN9Z2EuOx2eoizq8xhR8rxeAaqoh4WNk",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4919,7 +4919,7 @@
                    {
                        "album_title":  "G-Code (Remix)",
                        "album_id":  "OLAK5uy_lJ9SwJRYTy2sgKYGnuFbBBg8k_Y27O28o",
-                       "artist":  null,
+                       "artist":  "Lil Wayne",
                        "tracks":  [
                                       {
                                           "track_number":  null,

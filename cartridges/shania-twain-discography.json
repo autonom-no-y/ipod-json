@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Shania Twain discography",
+    "artist":  "Shania Twain",
     "albums":  [
                    {
                        "album_title":  "Little Miss Twain - The Places I\u0027ll Go",
                        "album_id":  "OLAK5uy_n_NfFWltCzeohryagQycXlOAG03Ru4ZSA",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -159,7 +159,7 @@
                    {
                        "album_title":  "Little Miss Twain",
                        "album_id":  "OLAK5uy_krJ_Rr63Va2GqvsY9Q7HogoIxhWvo1M6g",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -271,7 +271,7 @@
                    {
                        "album_title":  "Shania: The Queen Of Country Pop",
                        "album_id":  "OLAK5uy_my8hKrAZlNtL6GNrJ2jDMbY2c3jUyU4sU",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -348,7 +348,7 @@
                    {
                        "album_title":  "Love Songs",
                        "album_id":  "OLAK5uy_n8n3hrUi_4bP07kVGXEc37d58dAT8k3yg",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -425,7 +425,7 @@
                    {
                        "album_title":  "Queen Of Me",
                        "album_id":  "OLAK5uy_laj3KVlCkAvTKaQ221cIahrxzhpFYikrA",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -516,7 +516,7 @@
                    {
                        "album_title":  "Not Just A Girl (The Highlights)",
                        "album_id":  "OLAK5uy_kItlX2ZbuWu14rm7Yj2IKGmc7Srb9JqDI",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -649,7 +649,7 @@
                    {
                        "album_title":  "Now (Deluxe)",
                        "album_id":  "OLAK5uy_leslJjH2RNdT9SMaNca0lOLqospMmcsOY",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -768,7 +768,7 @@
                    {
                        "album_title":  "Up! (Green Version)",
                        "album_id":  "OLAK5uy_nua9Vopm_f8DD68BaIfiv9fxp6I59no6g",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -908,7 +908,7 @@
                    {
                        "album_title":  "Up! (Red and Green Version)",
                        "album_id":  "OLAK5uy_kkSfk_CiLg-Y_TW6jXZtvYGpY_SmM1gnE",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1181,7 +1181,7 @@
                    {
                        "album_title":  "Up! (Red Version)",
                        "album_id":  "OLAK5uy_nqsJiDBt1NnufU7d6na8vzbTX11gH-ECo",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1321,7 +1321,7 @@
                    {
                        "album_title":  "Come On Over",
                        "album_id":  "OLAK5uy_kPPGnzUd00XdI1Rfgrwb6WEqtAIWh6i2Q",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1440,7 +1440,7 @@
                    {
                        "album_title":  "The Woman In Me",
                        "album_id":  "OLAK5uy_mVlxN-hs9LjanF4p4f5F23BVM2BwZWzjw",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1531,7 +1531,7 @@
                    {
                        "album_title":  "Shania Twain",
                        "album_id":  "OLAK5uy_k4fFSne4ZIQPjpayRCNHIuazNl-jDxOeY",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1608,7 +1608,7 @@
                    {
                        "album_title":  "Still The One: Live From Vegas",
                        "album_id":  "OLAK5uy_k4rAf2hey11qP0YVnqN86cgnXVuS1NmEo",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1748,7 +1748,7 @@
                    {
                        "album_title":  "Greatest Hits (Remastered 2023)",
                        "album_id":  "OLAK5uy_lTi3PlDiBjR7DP2u7dsp8QxPfbg4WUY38",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1916,7 +1916,7 @@
                    {
                        "album_title":  "Greatest Hits (International) [Remastered]",
                        "album_id":  "OLAK5uy_mF2lIcJRGYNFlWecxMPjrw-kR6Yk7YH2c",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2084,7 +2084,7 @@
                    {
                        "album_title":  "Greatest Hits",
                        "album_id":  "OLAK5uy_ljqC76JDe8qysw5lZhQkYUBbovjE9sx-4",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2238,7 +2238,7 @@
                    {
                        "album_title":  "Still The One",
                        "album_id":  "OLAK5uy_nuOp1bl6Z9LOkqZAtRingzzaoOnnDg9hE",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2287,7 +2287,7 @@
                    {
                        "album_title":  "Let\u0027s Go Girls!",
                        "album_id":  "OLAK5uy_lj5wI4OeXklbfsb9OJhq0lVKVQ1iU1Foc",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2336,7 +2336,7 @@
                    {
                        "album_title":  "So, You\u0027ve Got A Car",
                        "album_id":  "OLAK5uy_mGLtfV7EMv7zgGSrlVlLhL0uAuKf8psAA",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2385,7 +2385,7 @@
                    {
                        "album_title":  "Rock This Country",
                        "album_id":  "OLAK5uy_n2CHlEINQby_s8PSQbeaT7zBAqVkqu7oA",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2434,7 +2434,7 @@
                    {
                        "album_title":  "I AM WOMAN",
                        "album_id":  "OLAK5uy_mgbRYqZEKv9pF5J8SyRbsj17E9_zfaoiU",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2483,7 +2483,7 @@
                    {
                        "album_title":  "Women To The Front: Shania Twain",
                        "album_id":  "OLAK5uy_lBQRjjF89xs1gSqeCGqWktuxi3Un-aPT8",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2532,7 +2532,7 @@
                    {
                        "album_title":  "Man! I Feel Like A Woman!",
                        "album_id":  "OLAK5uy_l_J-3Nx6wz5z5h2cha72NdaXymm6prKfw",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2567,7 +2567,7 @@
                    {
                        "album_title":  "Celebrating Pride: Shania Twain",
                        "album_id":  "OLAK5uy_msiZqY-ljqKzuoU4xbaS9t79CvaojOxSo",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2616,7 +2616,7 @@
                    {
                        "album_title":  "You\u0027re Still The One (Candy Crush Version)",
                        "album_id":  "OLAK5uy_nL2IRwMINIAwKWxOF_M7DE8tL94HwdGmo",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2630,7 +2630,7 @@
                    {
                        "album_title":  "Faded Blue Jeans",
                        "album_id":  "OLAK5uy_m07jlM-F7E2ZFmjC86nVz4fRj_6HyPdGk",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2644,7 +2644,7 @@
                    {
                        "album_title":  "Little Miss Twain",
                        "album_id":  "OLAK5uy_mTfrpud45dDZoIizafhKxng9-iqau39n8",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2658,7 +2658,7 @@
                    {
                        "album_title":  "Dirty Rosie",
                        "album_id":  "OLAK5uy_lr1y2CuQE6XyH7gWyo_AYBckFDxrjsUQw",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2672,7 +2672,7 @@
                    {
                        "album_title":  "Yes, I Will",
                        "album_id":  "OLAK5uy_ki51E2oZkB6QMi1oCYJvh3Zu7YJaihvvA",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2686,7 +2686,7 @@
                    {
                        "album_title":  "Da Stanotte in Poi (From This Moment On)",
                        "album_id":  "OLAK5uy_kaX-g0an73qMzQ9ZpoafJVqO4BhBTOIoI",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2700,7 +2700,7 @@
                    {
                        "album_title":  "White Claw",
                        "album_id":  "OLAK5uy_ksd5iHHJQimycT30H5F_1Oy_3sw9lY-ZI",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2714,7 +2714,7 @@
                    {
                        "album_title":  "Giddy Up!",
                        "album_id":  "OLAK5uy_njsxcuxEZYsAcyOBNkEbD2rNxqJzqGsQo",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2728,7 +2728,7 @@
                    {
                        "album_title":  "Last Day of Summer",
                        "album_id":  "OLAK5uy_lMcrPCm2e4_V8uIb7r-G1kpDPLLcQIiAY",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2742,7 +2742,7 @@
                    {
                        "album_title":  "Waking Up Dreaming",
                        "album_id":  "OLAK5uy_mr1fGg6Azt1LFtAJdDQZQOSkXBpfq1mGQ",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2756,7 +2756,7 @@
                    {
                        "album_title":  "Whose Bed Have Your Boots Been Under?",
                        "album_id":  "OLAK5uy_kvaqilVO0LRFR54m5AuAxBQa07LLm86xo",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2784,7 +2784,7 @@
                    {
                        "album_title":  "Any Man Of Mine",
                        "album_id":  "OLAK5uy_l0MWDoLzkp3ESc2QbzVTLA-00L_L_bp14",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2812,7 +2812,7 @@
                    {
                        "album_title":  "Today Is Your Day",
                        "album_id":  "OLAK5uy_l8Y71bH8UeDLcInAFBXSd1FHPd1_hhjAU",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2826,7 +2826,7 @@
                    {
                        "album_title":  "Don\u0027t!",
                        "album_id":  "OLAK5uy_nbtAtS0OYUKM_x_SlIdJHbfWdjDWGna9o",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2854,7 +2854,7 @@
                    {
                        "album_title":  "Party For Two",
                        "album_id":  "OLAK5uy_lJpYe12VG7gr2iN9VZhtvTOQw4yDcTOVA",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2896,7 +2896,7 @@
                    {
                        "album_title":  "When",
                        "album_id":  "OLAK5uy_mTNtcrXD1wD45TSayP4m8RrpV8Y0uRN6I",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2931,7 +2931,7 @@
                    {
                        "album_title":  "Don\u0027t Be Stupid (You Know I Love You)",
                        "album_id":  "OLAK5uy_mVp3N2fIC2xjjaesR02hIw9gWZ2XMPKYU",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2959,7 +2959,7 @@
                    {
                        "album_title":  "(If You\u0027re Not In It For Love) I\u0027m Outta Here!",
                        "album_id":  "OLAK5uy_kAcn7shxwmWMsU6UktTZL3z60L9vzgfis",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2987,7 +2987,7 @@
                    {
                        "album_title":  "You\u0027re Still The One (Frank Walker Remix)",
                        "album_id":  "OLAK5uy_kVwx0nj1AM2kAJcNZcilugyrxft6vGlZ0",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3001,7 +3001,7 @@
                    {
                        "album_title":  "Giddy Up! (Malibu Babie Remix)",
                        "album_id":  "OLAK5uy_nPMF2-RTh7HAZOdNmRG_ihPRTu7iLiwM4",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3015,7 +3015,7 @@
                    {
                        "album_title":  "Man! I Feel Like A Woman! (Real Hypha Remix)",
                        "album_id":  "OLAK5uy_m5fMFXd48tI3xfFXt5kDCSgpUZse0sEWE",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3029,7 +3029,7 @@
                    {
                        "album_title":  "Forever And Ever, Amen (Radio Mix)",
                        "album_id":  "OLAK5uy_nJcLEvxk0afSUBUhLRkt1jVBoENMax0Kw",
-                       "artist":  null,
+                       "artist":  "Shania Twain",
                        "tracks":  [
                                       {
                                           "track_number":  null,

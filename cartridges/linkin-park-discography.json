@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Linkin Park discography",
+    "artist":  "Linkin Park",
     "albums":  [
                    {
                        "album_title":  "From Zero",
                        "album_id":  "OLAK5uy_llu148Ny0qF6bSApqzcVOQ9MaiCYySEG8",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -89,7 +89,7 @@
                    {
                        "album_title":  "From Zero: A Cappellas + Instrumentals",
                        "album_id":  "OLAK5uy_l0gIx_QYviaTqieARyXyONgMPQ95kypE8",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -243,7 +243,7 @@
                    {
                        "album_title":  "From Zero: A Cappellas",
                        "album_id":  "OLAK5uy_kUN7e7lKlwMyvRYE5LuR914bq_LqRueOs",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -327,7 +327,7 @@
                    {
                        "album_title":  "Papercuts",
                        "album_id":  "OLAK5uy_n3DmZ68hlohXOaCByEP2WbrDPsoAlWDdU",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -474,7 +474,7 @@
                    {
                        "album_title":  "One More Light",
                        "album_id":  "OLAK5uy_nP5MPYwON84r-9OMGg102ZAGt8SUARRew",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -551,7 +551,7 @@
                    {
                        "album_title":  "The Hunting Party: Acapellas + Instrumentals",
                        "album_id":  "OLAK5uy_lxt2DEmNSkZfiz7NOuajB-xJcyv8S48R4",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -712,7 +712,7 @@
                    {
                        "album_title":  "The Hunting Party",
                        "album_id":  "OLAK5uy_krQhYJYEucbp6ZQXZCCsDP_QbIgz186jc",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -803,7 +803,7 @@
                    {
                        "album_title":  "LIVING THINGS",
                        "album_id":  "OLAK5uy_keuUXoMTupYNEeqgTBnbkAyVrmOQ_EIX8",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -894,7 +894,7 @@
                    {
                        "album_title":  "A Thousand Suns: Around the World (Live)",
                        "album_id":  "OLAK5uy_nVxcwe43jjajvWan7bS0PEU4uuzrK1gZ0",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -971,7 +971,7 @@
                    {
                        "album_title":  "A Thousand Suns",
                        "album_id":  "OLAK5uy_mKJdxHuzkyPgNbRj-Ym57Pt6Qt4na4-LE",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1083,7 +1083,7 @@
                    {
                        "album_title":  "Minutes to Midnight",
                        "album_id":  "OLAK5uy_lvy-dvWjyT3J9mL2yOgF52IkcZ2z3OySk",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1174,7 +1174,7 @@
                    {
                        "album_title":  "Meteora 20th Anniversary Edition",
                        "album_id":  "OLAK5uy_k6lKxqAv89juVW8mVdME4A6rRLBVOdVcU",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1804,7 +1804,7 @@
                    {
                        "album_title":  "Hybrid Theory (20th Anniversary Edition)",
                        "album_id":  "OLAK5uy_mgUP3xreTPQZxnvoin0Ylo9sMGTUn1Ag8",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2371,7 +2371,7 @@
                    {
                        "album_title":  "One More Light (Live)",
                        "album_id":  "OLAK5uy_l5qC2pgUJdE2LBcHzu2bmQ6nqUzZO2iQY",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2490,7 +2490,7 @@
                    {
                        "album_title":  "Road to Revolution (Live at Milton Keynes)",
                        "album_id":  "OLAK5uy_moZreHogKqdffetTS3WBdUGhrvh76U6PQ",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2623,7 +2623,7 @@
                    {
                        "album_title":  "Live in Texas",
                        "album_id":  "OLAK5uy_lNgeLU9mEh4PBsgjxhc0u0wImDrtb3qSY",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2714,7 +2714,7 @@
                    {
                        "album_title":  "Unshatter Film Soundtrack (Live in São Paulo)",
                        "album_id":  "OLAK5uy_kSO9XcuS6Wkfi_AA0-7_mGO42M2qCcyjs",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2861,7 +2861,7 @@
                    {
                        "album_title":  "Minutes to Midnight Live Around the World",
                        "album_id":  "OLAK5uy_kiO3r3yJc5fNM_7iCwn-YcB26apyadDLk",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2952,7 +2952,7 @@
                    {
                        "album_title":  "Meteora Live Around the World",
                        "album_id":  "OLAK5uy_m3w-8uETpgOL_JnRpdjYXpkkyP3SUsUBQ",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3008,7 +3008,7 @@
                    {
                        "album_title":  "Hybrid Theory Live Around the World",
                        "album_id":  "OLAK5uy_kbmAJOMPKhPj06PacEq2MKkp0V244UhgM",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3071,7 +3071,7 @@
                    {
                        "album_title":  "RECHARGED",
                        "album_id":  "OLAK5uy_matVUb3AAP74HV3YzOMAV33D_hG_P2oOQ",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3176,7 +3176,7 @@
                    {
                        "album_title":  "Reanimation",
                        "album_id":  "OLAK5uy_kVTuOASaF1qJ5PlT2BqGMH0eznchOSpW0",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3323,7 +3323,7 @@
                    {
                        "album_title":  "Papercuts: Instrumentals",
                        "album_id":  "OLAK5uy_mrHAXIPIEfiN5vyIi9o9b7EcCfxW9XW9k",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3470,7 +3470,7 @@
                    {
                        "album_title":  "Living Things (Acapellas and Instrumentals)",
                        "album_id":  "OLAK5uy_ng1sDua7WADSApDPp3VFA1nxToXLgrJn4",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3624,7 +3624,7 @@
                    {
                        "album_title":  "A Thousand Suns: Puerta De Alcalá",
                        "album_id":  "OLAK5uy_my0knYN4NcWwaKULK_MbSsljtz1CNDAwE",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3673,7 +3673,7 @@
                    {
                        "album_title":  "Collision Course",
                        "album_id":  "OLAK5uy_lsHRp7boHKcOF0KlpQP_E4Q8rNc96bjYg",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3722,7 +3722,7 @@
                    {
                        "album_title":  "Unshatter",
                        "album_id":  "OLAK5uy_m4usjeQqr3VwIJPMNbYVmhOEnyHQtGNEE",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3736,7 +3736,7 @@
                    {
                        "album_title":  "Up From the Bottom",
                        "album_id":  "OLAK5uy_kdaxhFNAwPRnk87BwctriTEIw-4MJM_X4",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3750,7 +3750,7 @@
                    {
                        "album_title":  "Two Faced",
                        "album_id":  "OLAK5uy_lynsOXry_nfHbwPO_IDjTbrFxs1gVtKGQ",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3764,7 +3764,7 @@
                    {
                        "album_title":  "Over Each Other",
                        "album_id":  "OLAK5uy_naACB0vojuBB_6VdRcKJvl4tP_Hp5EkcY",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3778,7 +3778,7 @@
                    {
                        "album_title":  "Heavy Is the Crown",
                        "album_id":  "OLAK5uy_nb2gGmPEMkZHLcNUvIUenBWsHXagfSbHo",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3792,7 +3792,7 @@
                    {
                        "album_title":  "The Emptiness Machine",
                        "album_id":  "OLAK5uy_mzxKnuQxUgBuFV5kNdaRAwMxjsaE_MOGw",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3806,7 +3806,7 @@
                    {
                        "album_title":  "Friendly Fire: A Cappella + Instrumental",
                        "album_id":  "OLAK5uy_mDSANgxSGrjewbBPt9UGsJbSwBMdhazLY",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3827,7 +3827,7 @@
                    {
                        "album_title":  "Friendly Fire",
                        "album_id":  "OLAK5uy_ndKHKysHKeHKCLmHRc5hcx0xfiX4ErcJU",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3841,7 +3841,7 @@
                    {
                        "album_title":  "Lost (PLZ Tethered Version)",
                        "album_id":  "OLAK5uy_nvZMY_7VIWYR_njr4yqWXg97zIray2HFE",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3862,7 +3862,7 @@
                    {
                        "album_title":  "Fighting Myself",
                        "album_id":  "OLAK5uy_lwTErgan3cvf7LeQ0ggiG3DTBAAEF7gxQ",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3876,7 +3876,7 @@
                    {
                        "album_title":  "Lost",
                        "album_id":  "OLAK5uy_ktoZYBzB2KeABU_k9PWWQ8DGeAzvvNn0U",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3890,7 +3890,7 @@
                    {
                        "album_title":  "One Step Closer (100 gecs Reanimation)",
                        "album_id":  "OLAK5uy_k7tBzCzVUHVubOn7T3LINFOHYIr1O2uyc",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3904,7 +3904,7 @@
                    {
                        "album_title":  "In the End (Demo)",
                        "album_id":  "OLAK5uy_ktWIia0WQD-0mHK6JEpi_4roCOwnxRE4s",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3918,7 +3918,7 @@
                    {
                        "album_title":  "She Couldn\u0027t",
                        "album_id":  "OLAK5uy_mIgbByKrKSbUXT8MH-r5TXyxRfpdJSYak",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3932,7 +3932,7 @@
                    {
                        "album_title":  "Invisible",
                        "album_id":  "OLAK5uy_m0vrQ72suS-kgdfvbR4KBAGeX7YPirVEk",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3946,7 +3946,7 @@
                    {
                        "album_title":  "Good Goodbye (feat. Pusha T and Stormzy)",
                        "album_id":  "OLAK5uy_mIoGER7cve6UwyP5mJnNZGYqMETrE4GjE",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3960,7 +3960,7 @@
                    {
                        "album_title":  "Battle Symphony",
                        "album_id":  "OLAK5uy_n-rb3I4G1Rt5ZSlqql_mGi901Mz3wbz34",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3974,7 +3974,7 @@
                    {
                        "album_title":  "Not Alone",
                        "album_id":  "OLAK5uy_l3q1L47xeVssd1pEiKypXXvBhLlCnSERs",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3988,7 +3988,7 @@
                    {
                        "album_title":  "Waiting for the End",
                        "album_id":  "OLAK5uy_lCCf-r0QhIg0ZxNvCAF0pYFC6vtbREkfs",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4009,7 +4009,7 @@
                    {
                        "album_title":  "The Catalyst",
                        "album_id":  "OLAK5uy_la0ZoVnCVP39Kisl2fcUzJnBZGgzFAuo0",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4023,7 +4023,7 @@
                    {
                        "album_title":  "Leave out All the Rest",
                        "album_id":  "OLAK5uy_lTxre_RTO71aVH87d86ysM3W8keZ6EnHE",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4051,7 +4051,7 @@
                    {
                        "album_title":  "Numb / Encore: MTV Ultimate Mash-Ups Presents Collision Course",
                        "album_id":  "OLAK5uy_mePqHjs46JLfgV9y_xD8HEajq1GfbPoPI",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4072,7 +4072,7 @@
                    {
                        "album_title":  "Heavy Is the Crown - Unshatter Film Soundtrack (Live in São Paulo)",
                        "album_id":  "OLAK5uy_mOY3uPXLPhxuo1LzFnoj48SXYs5A_ddzo",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4086,7 +4086,7 @@
                    {
                        "album_title":  "Faint - Unshatter Film Soundtrack (Live in São Paulo)",
                        "album_id":  "OLAK5uy_mRoKf506oLh2Dt3poq_JJtqfOYpSVwquc",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4100,7 +4100,7 @@
                    {
                        "album_title":  "What I\u0027ve Done - Unshatter Film Soundtrack (Live in São Paulo)",
                        "album_id":  "OLAK5uy_mkAfyB3oggVJFBSMg9m8EZwDc-XOC-oak",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4114,7 +4114,7 @@
                    {
                        "album_title":  "Somewhere I Belong - Unshatter Film Soundtrack (Live in São Paulo)",
                        "album_id":  "OLAK5uy_l4Z1PDPJbdDeOfo0wP5HthBnf5kbikCcU",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4128,7 +4128,7 @@
                    {
                        "album_title":  "QWERTY (Live in Tokyo, 2006)",
                        "album_id":  "OLAK5uy_nAxg-8CQBFIs8m8Ar5AGvsSvAAbrmW7ts",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4156,7 +4156,7 @@
                    {
                        "album_title":  "Sharp Edges (One More Light Live)",
                        "album_id":  "OLAK5uy_lBuQA3cGC8n35Rg6JYJAi69uJolVrXEFk",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4170,7 +4170,7 @@
                    {
                        "album_title":  "Crawling (One More Light) [Live]",
                        "album_id":  "OLAK5uy_mDmMlsK3W9jPMZFUsPrIO1TwVDHanAiRo",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4184,7 +4184,7 @@
                    {
                        "album_title":  "New Divide (Live)",
                        "album_id":  "OLAK5uy_nyF8D0kDtb3MpeC5NXNTaIdXWXMkaHISE",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4198,7 +4198,7 @@
                    {
                        "album_title":  "One More Light (Steve Aoki Chester Forever Remix)",
                        "album_id":  "OLAK5uy_lHWfzOMTxVy3WRBfYxM83m7WSMF8MFo4k",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4212,7 +4212,7 @@
                    {
                        "album_title":  "Darker Than The Light That Never Bleeds (Chester Forever Steve Aoki Remix)",
                        "album_id":  "OLAK5uy_lATbDyTmwDyT5ObZnyMphLbDqH6C35hJ0",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4226,7 +4226,7 @@
                    {
                        "album_title":  "Heavy (Disero Remix)",
                        "album_id":  "OLAK5uy_l_7zF1MPX3Ocbw0u3f7S-PXt6qdafgfs0",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4240,7 +4240,7 @@
                    {
                        "album_title":  "A LIGHT THAT NEVER COMES REMIX",
                        "album_id":  "OLAK5uy_lYMWcrHfZZ8jvSy9nbEjNIHHFz5TTbewA",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4296,7 +4296,7 @@
                    {
                        "album_title":  "Waiting for the End (Remix)",
                        "album_id":  "OLAK5uy_ktt1sqMIcGW4jMfKsSxQASbrLxUqOSd18",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4324,7 +4324,7 @@
                    {
                        "album_title":  "Iridescent (from Transformers 3: Dark of the Moon)",
                        "album_id":  "OLAK5uy_lw6I83o2_dDrbzNN33lDb68D0adSjF7lo",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4338,7 +4338,7 @@
                    {
                        "album_title":  "New Divide",
                        "album_id":  "OLAK5uy_kmPqQ7ubH9Dxrr-7GOMNJ7UT9UEZyNyUY",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4352,7 +4352,7 @@
                    {
                        "album_title":  "Dirt Off Your Shoulder / Lying From You (MTV Ultimate Mash-Ups Presents Collision Course)",
                        "album_id":  "OLAK5uy_leFgpfnP1aPSj8DwyOr8XMmar1SYhiQWk",
-                       "artist":  null,
+                       "artist":  "Linkin Park",
                        "tracks":  [
                                       {
                                           "track_number":  null,

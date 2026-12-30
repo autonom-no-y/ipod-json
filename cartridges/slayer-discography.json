@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Slayer discography",
+    "artist":  "Slayer",
     "albums":  [
                    {
                        "album_title":  "Repentless",
                        "album_id":  "OLAK5uy_lIQFQ9lIXWnEdczqcOHHX7qs3I9bAcOyM",
-                       "artist":  null,
+                       "artist":  "Slayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -96,7 +96,7 @@
                    {
                        "album_title":  "World Painted Blood",
                        "album_id":  "OLAK5uy_nb40c296Jt8R1tRSJ1JOk0QOJ9FHJuwB4",
-                       "artist":  null,
+                       "artist":  "Slayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -180,7 +180,7 @@
                    {
                        "album_title":  "Christ Illusion",
                        "album_id":  "OLAK5uy_mAnZEU-Ch-u23-ZX0ERMmCj5VZ8DUfJXU",
-                       "artist":  null,
+                       "artist":  "Slayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -257,7 +257,7 @@
                    {
                        "album_title":  "God Hates Us All",
                        "album_id":  "OLAK5uy_mSVi-u6f2jV5_ed-Zxv5koYBjqfx3_DRI",
-                       "artist":  null,
+                       "artist":  "Slayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -355,7 +355,7 @@
                    {
                        "album_title":  "Diabolus In Musica",
                        "album_id":  "OLAK5uy_khLqZg2s2bVXti9WPpUxDoeE_-PISI0V8",
-                       "artist":  null,
+                       "artist":  "Slayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -439,7 +439,7 @@
                    {
                        "album_title":  "Undisputed Attitude",
                        "album_id":  "OLAK5uy_ksInm0KQdrR4mG2CJYV55P1gUDW2BqULY",
-                       "artist":  null,
+                       "artist":  "Slayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -544,7 +544,7 @@
                    {
                        "album_title":  "Divine Intervention",
                        "album_id":  "OLAK5uy_n2obnnV2_HcOXlBbwl1Qe-L3U9LZf6U4c",
-                       "artist":  null,
+                       "artist":  "Slayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -621,7 +621,7 @@
                    {
                        "album_title":  "Seasons In The Abyss",
                        "album_id":  "OLAK5uy_ngrpL63PeSWGR9yNU3cozWOEpesq5XRtE",
-                       "artist":  null,
+                       "artist":  "Slayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -698,7 +698,7 @@
                    {
                        "album_title":  "South Of Heaven",
                        "album_id":  "OLAK5uy_mbXSr6j7jvbIh26_xvtuWqY5Z84BcpxIM",
-                       "artist":  null,
+                       "artist":  "Slayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -775,7 +775,7 @@
                    {
                        "album_title":  "Reign In Blood",
                        "album_id":  "OLAK5uy_lIYI8hpqoH81AyIctRKJInb2Tr0nR2vCE",
-                       "artist":  null,
+                       "artist":  "Slayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -852,7 +852,7 @@
                    {
                        "album_title":  "Reign In Blood",
                        "album_id":  "OLAK5uy_keU_xMz-Pu0JPZ1aYA08OTLIZgBaYSLWg",
-                       "artist":  null,
+                       "artist":  "Slayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -943,7 +943,7 @@
                    {
                        "album_title":  "Hell Awaits (40th Anniversary Edition)",
                        "album_id":  "OLAK5uy_kqIAsaz1cNUziU-3x142m20OYyvintuEo",
-                       "artist":  null,
+                       "artist":  "Slayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1125,7 +1125,7 @@
                    {
                        "album_title":  "Live Undead",
                        "album_id":  "OLAK5uy_k5CkzNFu5fgtOq5E3XG6N9cLpbmzf_gr4",
-                       "artist":  null,
+                       "artist":  "Slayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1181,7 +1181,7 @@
                    {
                        "album_title":  "Show No Mercy",
                        "album_id":  "OLAK5uy_kgV4Bq-oIvTC-GIv9l170F0BSj7ePeiD0",
-                       "artist":  null,
+                       "artist":  "Slayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1258,7 +1258,7 @@
                    {
                        "album_title":  "Live: Decade Of Aggression",
                        "album_id":  "OLAK5uy_kYmJRIAwwjOHL4BPSJfMPtOK2X3bd3Grs",
-                       "artist":  null,
+                       "artist":  "Slayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1412,7 +1412,7 @@
                    {
                        "album_title":  "The Repentless Killogy (Live at the Forum in Inglewood, CA)",
                        "album_id":  "OLAK5uy_kuAuyi8LuOq4DSvtLJymf2zhTCZGEgsG0",
-                       "artist":  null,
+                       "artist":  "Slayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1566,7 +1566,7 @@
                    {
                        "album_title":  "Live Undead / Haunting the Chapel",
                        "album_id":  "OLAK5uy_m-hj6rPDG9Qm4zhJlBhnKBqmTBuo_JqD8",
-                       "artist":  null,
+                       "artist":  "Slayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1650,7 +1650,7 @@
                    {
                        "album_title":  "Soundtrack To The Apocalypse",
                        "album_id":  "OLAK5uy_kSqSqFCkat4u9t3pt9YdOWyPlVflQvz8k",
-                       "artist":  null,
+                       "artist":  "Slayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2056,7 +2056,7 @@
                    {
                        "album_title":  "Haunting the Chapel",
                        "album_id":  "OLAK5uy_mZXrQQiE2mOi_IadCg6qdCstnKjL2Wey0",
-                       "artist":  null,
+                       "artist":  "Slayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2091,7 +2091,7 @@
                    {
                        "album_title":  "When the Stillness Comes",
                        "album_id":  "OLAK5uy_nb36vePuxSGfCunvtm_gW13IIkpwcRcO0",
-                       "artist":  null,
+                       "artist":  "Slayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2112,7 +2112,7 @@
                    {
                        "album_title":  "Implode (Early Version)",
                        "album_id":  "OLAK5uy_mbVrrKAX6q5mItyUm1n_QcbqP5msHHNAc",
-                       "artist":  null,
+                       "artist":  "Slayer",
                        "tracks":  [
                                       {
                                           "track_number":  null,

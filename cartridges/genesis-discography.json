@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Genesis discography",
+    "artist":  "Genesis",
     "albums":  [
                    {
                        "album_title":  "The Lamb Lies Down On Broadway (50th Anniversary Deluxe Edition)",
                        "album_id":  "OLAK5uy_kCSQKj3QXCzWo-EKuvTAjr4j9YEGIeodE",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -348,7 +348,7 @@
                    {
                        "album_title":  "Calling All Stations (2007 Remaster)",
                        "album_id":  "OLAK5uy_m7lWksMqfNMw2UJC5C8D81Fmypx8xCCSc",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -432,7 +432,7 @@
                    {
                        "album_title":  "We Can\u0027t Dance (2007 Remaster)",
                        "album_id":  "OLAK5uy_nugcDSW99odpq2cjxLhqxp03Wj_pfKkio",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -523,7 +523,7 @@
                    {
                        "album_title":  "Duke",
                        "album_id":  "OLAK5uy_muupyEk22qLRsOm6F5GNzFR3TiyiMUJ4M",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -614,7 +614,7 @@
                    {
                        "album_title":  "Invisible Touch (2007 Remaster)",
                        "album_id":  "OLAK5uy_kSuRYdMa1N5VchHRcr5qSLo8AsFcXNwos",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -677,7 +677,7 @@
                    {
                        "album_title":  "Genesis (2007 Remaster)",
                        "album_id":  "OLAK5uy_kHRLfBQUF_0QymcIJhE18UQBTix328DYk",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -747,7 +747,7 @@
                    {
                        "album_title":  "Abacab (2007 Remaster)",
                        "album_id":  "OLAK5uy_m8JrDGEMcsaFwHwpgxvS2ZKglgwH0qgsY",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -817,7 +817,7 @@
                    {
                        "album_title":  "And Then There Were Three (2007 Remaster)",
                        "album_id":  "OLAK5uy_n4aiSDl6yFMH7MxkDYWHPeAIDEeGjeoFI",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -901,7 +901,7 @@
                    {
                        "album_title":  "Wind \u0026 Wuthering (2007 Remaster)",
                        "album_id":  "OLAK5uy_nndFXmscps4l23lwA_4NTLnFvCI82fJAk",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -971,7 +971,7 @@
                    {
                        "album_title":  "A Trick of the Tail (2007 Remaster)",
                        "album_id":  "OLAK5uy_neSb2AOuPbfizISwI1Gdqmf22S3DXSTEE",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1034,7 +1034,7 @@
                    {
                        "album_title":  "The Lamb Lies Down on Broadway (2007 Stereo Mix)",
                        "album_id":  "OLAK5uy_lJCA3U2TL11PYx7z3L41Ifqem9fThVAkc",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1202,7 +1202,7 @@
                    {
                        "album_title":  "Selling England by the Pound (2007 Stereo Mix)",
                        "album_id":  "OLAK5uy_kkgAn92SdFt_nUYmDjGo8jyKGKnQ_AM8Q",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1265,7 +1265,7 @@
                    {
                        "album_title":  "Foxtrot (2007 Stereo Mix)",
                        "album_id":  "OLAK5uy_k0bleLZ3R61H51E9BmjWGGlihhx3klflQ",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1314,7 +1314,7 @@
                    {
                        "album_title":  "Nursery Cryme",
                        "album_id":  "OLAK5uy_kcdTV9DHP8chjWvVCDONrizSnps-SWcyw",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1370,7 +1370,7 @@
                    {
                        "album_title":  "Trespass",
                        "album_id":  "OLAK5uy_m2um6JJtb9lm6BiJroG2oZ7cczBlltsyk",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1419,7 +1419,7 @@
                    {
                        "album_title":  "From Genesis to Revelation",
                        "album_id":  "OLAK5uy_myhrTopAWTfsIaDl-BcvSzF3j3Qo1tljk",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1573,7 +1573,7 @@
                    {
                        "album_title":  "From Genesis To Revelation (2026 Mix)",
                        "album_id":  "OLAK5uy_ly4sK9Vq5TvIpp-ESe-un7qNjrLqovsFA",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1699,7 +1699,7 @@
                    {
                        "album_title":  "Seconds Out (Live)",
                        "album_id":  "OLAK5uy_n5fEZlnleotRCHEZwlKlINmd2CsnPKAdM",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1790,7 +1790,7 @@
                    {
                        "album_title":  "The Way We Walk, Vol. 2: The Longs (Live)",
                        "album_id":  "OLAK5uy_ny8pv9m70c9YkDoHlV2eGShpm9vLLQCCM",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1839,7 +1839,7 @@
                    {
                        "album_title":  "Three Sides Live",
                        "album_id":  "OLAK5uy_mlU-kiTGCiHlfsZ5tdCQXVXmZO8DFgW_w",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1937,7 +1937,7 @@
                    {
                        "album_title":  "Genesis Live",
                        "album_id":  "OLAK5uy_npuRaPLD0WtYumiNB5J_w1lpAu8i_s8I4",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1979,7 +1979,7 @@
                    {
                        "album_title":  "Live Over Europe, 2007",
                        "album_id":  "OLAK5uy_lK-ga2HdDDu2JSMSG9vp_pA6WhkqpPYqQ",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2133,7 +2133,7 @@
                    {
                        "album_title":  "The Way We Walk, Vol. 1: The Shorts (Live)",
                        "album_id":  "OLAK5uy_mZIhikCufuXo8EYHNgaOleKoLkVHbGy7A",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2217,7 +2217,7 @@
                    {
                        "album_title":  "The Last Domino?",
                        "album_id":  "OLAK5uy_nq8S4G9HOp9yBTaGRHM0g4OVRK-Ux1IKg",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2413,7 +2413,7 @@
                    {
                        "album_title":  "R-Kive",
                        "album_id":  "OLAK5uy_nUX1WBzC4O4Qw2aPI7E38pOZWJrRWcr44",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2679,7 +2679,7 @@
                    {
                        "album_title":  "Turn It on Again: The Hits (The Tour Edition)",
                        "album_id":  "OLAK5uy_ky-wgE5O3kGHPT-g_YPqEG694zshRkfWo",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2924,7 +2924,7 @@
                    {
                        "album_title":  "Archive #2 (1976 - 1992)",
                        "album_id":  "OLAK5uy_lvjhoIsDC-zukXwBpfS86fY_YhpM-mn9A",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3169,7 +3169,7 @@
                    {
                        "album_title":  "Turn It on Again: The Hits",
                        "album_id":  "OLAK5uy_lTyu-HeCcVDtE2IbDEJSRAcopf8ou8h3k",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3302,7 +3302,7 @@
                    {
                        "album_title":  "Platinum Collection",
                        "album_id":  "OLAK5uy_nwqgMlyj6oAmwy1OkCbGaBG3duxOhsgHs",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3589,7 +3589,7 @@
                    {
                        "album_title":  "Archive #1 (1967 - 1975)",
                        "album_id":  "OLAK5uy_kushs4cemsyi45bVouP3lePrXAI75S7XM",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3960,7 +3960,7 @@
                    {
                        "album_title":  "Fly on a Windshield (2025 Remaster)",
                        "album_id":  "OLAK5uy_mT0WfzaCKHqU5ofkdWz1bdb9eT-CqlUII",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3974,7 +3974,7 @@
                    {
                        "album_title":  "In the Cage (2025 Remaster)",
                        "album_id":  "OLAK5uy_kkhqW3aunA9m1RAT2VisGVGld9VZha_a8",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3988,7 +3988,7 @@
                    {
                        "album_title":  "Back in N.Y.C. (2025 Remaster)",
                        "album_id":  "OLAK5uy_lwlaLaGmdqbPEz63ELm8tWgHmgQTKvzOI",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4002,7 +4002,7 @@
                    {
                        "album_title":  "The Lamb Lies Down on Broadway (2025 Remaster)",
                        "album_id":  "OLAK5uy_ncjEdJFsI8mPyC1EYOBx_L4MlZ0y7uUy8",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4016,7 +4016,7 @@
                    {
                        "album_title":  "I Can\u0027t Dance / On the Shoreline",
                        "album_id":  "OLAK5uy_muNnO5QZ0TdNUZEoDyOUiLGhpZy9EJua8",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4037,7 +4037,7 @@
                    {
                        "album_title":  "Follow You Follow Me (Single Version) / Inside \u0026 Out",
                        "album_id":  "OLAK5uy_lVsc5fhip0XIEYvzjIb1j3JejXzfZxI6Y",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4058,7 +4058,7 @@
                    {
                        "album_title":  "That\u0027s All / Second Home by the Sea",
                        "album_id":  "OLAK5uy_lvPkF_aKT1ttVpBzaa58UNxzfE-GuHqbI",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4079,7 +4079,7 @@
                    {
                        "album_title":  "Invisible Touch / The Last Domino",
                        "album_id":  "OLAK5uy_lfoDFEMFixioXqQF4VfWimVEyFFaznM8U",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4100,7 +4100,7 @@
                    {
                        "album_title":  "In Too Deep / I\u0027d Rather Be You",
                        "album_id":  "OLAK5uy_nvyoi-HPU24cc6LbmTphI06eH7NPm3jVI",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4121,7 +4121,7 @@
                    {
                        "album_title":  "The Serpent (2026 Mix)",
                        "album_id":  "OLAK5uy_m_umd4F4VTeYalrZM2_Kobb9xo-FkzCiI",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4142,7 +4142,7 @@
                    {
                        "album_title":  "In Limbo (2026 Mix)",
                        "album_id":  "OLAK5uy_nzCt4C5RDMBQ6Aqs-JNbC1-BwZ1O3hk7Y",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4156,7 +4156,7 @@
                    {
                        "album_title":  "Watcher of the Skies (Live at the Shrine Auditorium, Los Angeles, CA, 1/24/75) (2025 Remaster)",
                        "album_id":  "OLAK5uy_lD_WI2NXZJJUt8gloXdpqQHvrIL8TWXvU",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4170,7 +4170,7 @@
                    {
                        "album_title":  "The Carpet Crawlers (Live at the Shrine Auditorium, Los Angeles, CA, 1/24/75) (2025 Remaster)",
                        "album_id":  "OLAK5uy_miCm83KR6FM6YtiPWsZWzPvDRwtzT6sUs",
-                       "artist":  null,
+                       "artist":  "Genesis",
                        "tracks":  [
                                       {
                                           "track_number":  null,

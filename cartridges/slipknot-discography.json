@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Slipknot discography",
+    "artist":  "Slipknot",
     "albums":  [
                    {
                        "album_title":  "Arsenal",
                        "album_id":  "OLAK5uy_nTHU6_QLaNStMMSzEJcDwwus9YqZbC_BU",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -19,7 +19,7 @@
                    {
                        "album_title":  "The End, So Far",
                        "album_id":  "OLAK5uy_lE2wWe8dAGFUlGyKn0olTL8EVOZADTe-Q",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -110,7 +110,7 @@
                    {
                        "album_title":  "We Are Not Your Kind",
                        "album_id":  "OLAK5uy_k0voqAMErjYWLKExWDMZFEWpInRV-fW5w",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -215,7 +215,7 @@
                    {
                        "album_title":  ".5: The Gray Chapter",
                        "album_id":  "OLAK5uy_l7XxNku8D95Pnr7UVC8IyBTdP_3kdxSd8",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -320,7 +320,7 @@
                    {
                        "album_title":  "All Hope Is Gone",
                        "album_id":  "OLAK5uy_klXI4yDt8Qiu5RsSAxi9LBPOqkhX8rFfo",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -432,7 +432,7 @@
                    {
                        "album_title":  "Vol. 3 The Subliminal Verses",
                        "album_id":  "OLAK5uy_m-IDnPGDj1vK5j46Uyx0rWIlVz1l6GvTI",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -537,7 +537,7 @@
                    {
                        "album_title":  "Iowa",
                        "album_id":  "OLAK5uy_koce7px0VmK1rsB31P4t9cKuVaa5hKpto",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -642,7 +642,7 @@
                    {
                        "album_title":  "Slipknot",
                        "album_id":  "OLAK5uy_ng4bRghc6r9fe2wceefMVTa_uuSDUhuVE",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -754,7 +754,7 @@
                    {
                        "album_title":  "Day Of The Gusano (Live)",
                        "album_id":  "OLAK5uy_mnSktLqYdZZpKyQjpkWEUoTlGC-zBYbWA",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -880,7 +880,7 @@
                    {
                        "album_title":  "9.0 Live",
                        "album_id":  "OLAK5uy_m1O7YZaekeEPxqsvw6GnsJ8ZlNiN_esJE",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1055,7 +1055,7 @@
                    {
                        "album_title":  "The Studio Album Collection (1999 - 2008)",
                        "album_id":  "OLAK5uy_lnY2oYtaj22XbSEY8pd3r6Gpw6LZpvDxI",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1447,7 +1447,7 @@
                    {
                        "album_title":  "Antennas to Hell",
                        "album_id":  "OLAK5uy_nk362wYADM5eN4wEPRArD1KXVm4kmT1o8",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1587,7 +1587,7 @@
                    {
                        "album_title":  "Adderall",
                        "album_id":  "OLAK5uy_laJUfCzCicnL3vUN58nR-CpiMUGeTNbqY",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1636,7 +1636,7 @@
                    {
                        "album_title":  "Me Inside (Demo)",
                        "album_id":  "OLAK5uy_nobMmkiHvpCAiwRyxSP4Itlpcovi-37fw",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1650,7 +1650,7 @@
                    {
                        "album_title":  "Prosthetics (Demo)",
                        "album_id":  "OLAK5uy_lyfyTmQRmR6SOBb--u_DEsKcUaDDrhMMc",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1664,7 +1664,7 @@
                    {
                        "album_title":  "Bone Church",
                        "album_id":  "OLAK5uy_n6Ky6jtDzv0GzeKLNFHF5BjHjC0DeXRYw",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1678,7 +1678,7 @@
                    {
                        "album_title":  "Yen",
                        "album_id":  "OLAK5uy_nLNtpg320R8r6zDqNwXOm8luzynV1u9II",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1692,7 +1692,7 @@
                    {
                        "album_title":  "The Dying Song (Time To Sing)",
                        "album_id":  "OLAK5uy_k6U5FMzw7HcZ_Qhu_eMh1abYE4OTIfxFQ",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1706,7 +1706,7 @@
                    {
                        "album_title":  "The Chapeltown Rag",
                        "album_id":  "OLAK5uy_mseKcH6iyzSaPGKgezBnMW1hWZrHtMlYQ",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1720,7 +1720,7 @@
                    {
                        "album_title":  "Birth Of The Cruel",
                        "album_id":  "OLAK5uy_mxJNDRQ1wWmFHf0759JeNyoEoirfB5buc",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1734,7 +1734,7 @@
                    {
                        "album_title":  "Solway Firth",
                        "album_id":  "OLAK5uy_kBq4Aq9lAMPXGSCdDoj3ysRtq0jfrK6B0",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1748,7 +1748,7 @@
                    {
                        "album_title":  "Unsainted",
                        "album_id":  "OLAK5uy_lKSTerno5PfuZE4ZLSplUi_-3_4G-s2Ak",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1762,7 +1762,7 @@
                    {
                        "album_title":  "All Out Life",
                        "album_id":  "OLAK5uy_kIE7QAPBBuXaNvT1cQBm8HlEVzD_hGJBQ",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1776,7 +1776,7 @@
                    {
                        "album_title":  "Skeptic",
                        "album_id":  "OLAK5uy_kGrFjmBq7hFF9-fYlbXDDwSy5CQA9728M",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1790,7 +1790,7 @@
                    {
                        "album_title":  "Killpop",
                        "album_id":  "OLAK5uy_lALcK-Mzu1mldqvpIaPiDESsqqE0805zk",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1804,7 +1804,7 @@
                    {
                        "album_title":  "AOV",
                        "album_id":  "OLAK5uy_kjZhYIJm3UBvGxyRHeuUt--pQ03HHxF80",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1818,7 +1818,7 @@
                    {
                        "album_title":  "Sarcastrophe",
                        "album_id":  "OLAK5uy_lT85Dds_2MFZ31qS-rhurmEt9JjVirCB8",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1832,7 +1832,7 @@
                    {
                        "album_title":  "XIX",
                        "album_id":  "OLAK5uy_k9a5Y18YrecmjsJa06htpyz-Ul6TYD-Ls",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1846,7 +1846,7 @@
                    {
                        "album_title":  "The Devil in I",
                        "album_id":  "OLAK5uy_nAkNLW_u01L6U3jvTVUNzrjf3PPdlKJ_0",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1860,7 +1860,7 @@
                    {
                        "album_title":  "The Negative One",
                        "album_id":  "OLAK5uy_lx5q2qxDEi5SuhoU47il4XUVg-slmJiCw",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1874,7 +1874,7 @@
                    {
                        "album_title":  "Psychosocial (Live)",
                        "album_id":  "OLAK5uy_kpiZ1kt63F7czKQEYrSPUXHKOiP2Wl4O8",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1888,7 +1888,7 @@
                    {
                        "album_title":  "Before I Forget (Live)",
                        "album_id":  "OLAK5uy_lRLuDH5_EptPnCCTFMYj0goKurjY0Sw8o",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1902,7 +1902,7 @@
                    {
                        "album_title":  "Surfacing (Live)",
                        "album_id":  "OLAK5uy_n2QJ6JgLa1Z33esxhZmhXoHmJIOjEg0go",
-                       "artist":  null,
+                       "artist":  "Slipknot",
                        "tracks":  [
                                       {
                                           "track_number":  null,

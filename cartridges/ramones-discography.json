@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Ramones discography",
+    "artist":  "Ramones",
     "albums":  [
                    {
                        "album_title":  "It\u0027s Alive (Live; 40th Anniversary Deluxe Edition)",
                        "album_id":  "OLAK5uy_nZhzR28BllZePFhxLynCxJPrJAKP87m48",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -775,7 +775,7 @@
                    {
                        "album_title":  "Pleasant Dreams",
                        "album_id":  "OLAK5uy_mW0ANd4HKJP6Fp2vhASJSC6acJY791_-E",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -866,7 +866,7 @@
                    {
                        "album_title":  "Rocket to Russia",
                        "album_id":  "OLAK5uy_kU0pdMo6g-QhykR0_Y-tbELwcLYPF6fpM",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -971,7 +971,7 @@
                    {
                        "album_title":  "Adios Amigos",
                        "album_id":  "OLAK5uy_mG2SYsXbWDv0Nqj7GRXTVtnFMzzARVepc",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1069,7 +1069,7 @@
                    {
                        "album_title":  "Acid Eaters",
                        "album_id":  "OLAK5uy_kzHiglI065oXA2AB_vskDYNzY3_FoFUzs",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1160,7 +1160,7 @@
                    {
                        "album_title":  "Mondo Bizarro",
                        "album_id":  "OLAK5uy_n8BItkUC9rHWA2KGzlwzDqj4FGJgIm8o0",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1258,7 +1258,7 @@
                    {
                        "album_title":  "Brain Drain",
                        "album_id":  "OLAK5uy_nYAvLrUJLMBVTVtd0Z_noqxt8loozOj18",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1349,7 +1349,7 @@
                    {
                        "album_title":  "Halfway to Sanity",
                        "album_id":  "OLAK5uy_nyEteK-AOb10taYR2yCb9LCvUaebLbpDA",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1440,7 +1440,7 @@
                    {
                        "album_title":  "Animal Boy",
                        "album_id":  "OLAK5uy_mZOetcULwOyKLL5Cqm4DHXdy_qLWSQdD8",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1531,7 +1531,7 @@
                    {
                        "album_title":  "Too Tough to Die",
                        "album_id":  "OLAK5uy_npyeSoF3b14UxRoUnUj9Z9FatiMiRgPP0",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1629,7 +1629,7 @@
                    {
                        "album_title":  "Subterranean Jungle",
                        "album_id":  "OLAK5uy_kn6uzffGGQJrdOjlxcOQxoKtK0zmsMJB4",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1720,7 +1720,7 @@
                    {
                        "album_title":  "End of the Century",
                        "album_id":  "OLAK5uy_lMwDvBXu6RlSNi8dqdjg5OoXRF301sN0I",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1811,7 +1811,7 @@
                    {
                        "album_title":  "Road to Ruin",
                        "album_id":  "OLAK5uy_mqnkI2fjIVJWANUmpfmC8ShEJtjSgra2k",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1902,7 +1902,7 @@
                    {
                        "album_title":  "Leave Home",
                        "album_id":  "OLAK5uy_kgm7e4ggKHA9Se62tG2sM0fji2L8y7ii0",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2014,7 +2014,7 @@
                    {
                        "album_title":  "We\u0027re Outta Here!",
                        "album_id":  "OLAK5uy_leKqx7jMlSZpTlldPruSfbZ4RE-A-kbVc",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2245,7 +2245,7 @@
                    {
                        "album_title":  "Greatest Hits Live",
                        "album_id":  "OLAK5uy_msFR3oP2b5rcloCeHYy7_dUFZpkjo2s4U",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2378,7 +2378,7 @@
                    {
                        "album_title":  "Loco Live",
                        "album_id":  "OLAK5uy_n0oTc-Pi_eaHsHxTT4RovdmmieN6HHQpM",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2609,7 +2609,7 @@
                    {
                        "album_title":  "It\u0027s Alive",
                        "album_id":  "OLAK5uy_l_5lZ180lirjTxKhLX3wNIrEmtRxYyDtY",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2812,7 +2812,7 @@
                    {
                        "album_title":  "Ramones (40th Anniversary Deluxe Edition; 2016 Remaster)",
                        "album_id":  "OLAK5uy_kLYXzWrEvAL-1ydH3JBDtvj07t7dRwSqs",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3365,7 +3365,7 @@
                    {
                        "album_title":  "The Sire Years 1976 - 1981",
                        "album_id":  "OLAK5uy_kxiVKwk6Qc1PadV73lvWuSOkCDF9pUhyo",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3925,7 +3925,7 @@
                    {
                        "album_title":  "Greatest Hits",
                        "album_id":  "OLAK5uy_mEFQLo-wugTDY5LaSDgqr76Za27eBwC0k",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4072,7 +4072,7 @@
                    {
                        "album_title":  "Weird Tales of The Ramones (1976 - 1996)",
                        "album_id":  "OLAK5uy_mPyeNuQ8rXgzJYkMTBwyT8Re-AANgfDuI",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4674,7 +4674,7 @@
                    {
                        "album_title":  "Mania",
                        "album_id":  "OLAK5uy_mqiVrDVaE1VRGXB1DwxVz6lYietiOThlM",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4891,7 +4891,7 @@
                    {
                        "album_title":  "Road to Ruin (40th Anniversary Deluxe Edition)",
                        "album_id":  "OLAK5uy_nCtT09OJwLySeftvjqJnMJwFtHCuaZe_o",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5458,7 +5458,7 @@
                    {
                        "album_title":  "Leathers from New York",
                        "album_id":  "OLAK5uy_mIJutQ-aTx1oJoTHPTtyEkF9K2evUfWZU",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5493,7 +5493,7 @@
                    {
                        "album_title":  "Spider-Man",
                        "album_id":  "OLAK5uy_k6VY_J_awVmwzwvLep_OoaXWhqhEq3KLw",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5514,7 +5514,7 @@
                    {
                        "album_title":  "Don\u0027t Come Close (40th Anniversary Road Revisited Mix)",
                        "album_id":  "OLAK5uy_kCypveApcMQ_V2mEmuK3xv-TjAJ1nJglc",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5528,7 +5528,7 @@
                    {
                        "album_title":  "S.L.U.G. (2018 Mix)",
                        "album_id":  "OLAK5uy_kYWbU5RCFm7oOuKj4g7cfC2lMwEffMLmM",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5542,7 +5542,7 @@
                    {
                        "album_title":  "Do You Wanna Dance? (Tracking Mix)",
                        "album_id":  "OLAK5uy_nH_FoU7g_n6rzRg_zIGCKo__AobkyL5A4",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5556,7 +5556,7 @@
                    {
                        "album_title":  "Why Is It Always This Way?",
                        "album_id":  "OLAK5uy_l4Qp7bW1sWsLlPGzREXhGfdvp22ZIFCwM",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5570,7 +5570,7 @@
                    {
                        "album_title":  "Gabba Gabba Hey",
                        "album_id":  "OLAK5uy_mR-uhSOHeo0QsO2xxC8ddqxhO5qEdTRfk",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5591,7 +5591,7 @@
                    {
                        "album_title":  "Hey Ho Let\u0027s Go",
                        "album_id":  "OLAK5uy_nvhZpGPcnr_p5JBY5S4gi78Er-jZ2P_uM",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5612,7 +5612,7 @@
                    {
                        "album_title":  "Pet Sematary (feat. George Dalton)",
                        "album_id":  "OLAK5uy_kuVoPoCUMdt46GXduoft1Bsnl7JZpjkP0",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5626,7 +5626,7 @@
                    {
                        "album_title":  "Rockaway Beach (Live at Friars, Aylesbury, Buckinghamshire, 12/30/77)",
                        "album_id":  "OLAK5uy_lzLNCKxaP3CL45kTckH9EShIouAotql5Y",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5640,7 +5640,7 @@
                    {
                        "album_title":  "Here Today, Gone Tomorrow (Live at Victoria Hall, Stoke-On-Trent, Staffordshire, 12/29/77)",
                        "album_id":  "OLAK5uy_nFaBc64hQ2pQ3yHC4SSu94WSCe8DtIY8g",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5654,7 +5654,7 @@
                    {
                        "album_title":  "Blitzkrieg Bop (Live at Top Rank, Birmingham, Warwickshire, 12/28/77)",
                        "album_id":  "OLAK5uy_mgo73LiJd_S-d3XUR0hh-ryFD3MIK-f1w",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5668,7 +5668,7 @@
                    {
                        "album_title":  "Sheena Is a Punk Rocker (Live at The Palladium, New York, NY 12/31/79)",
                        "album_id":  "OLAK5uy_lqSK7RGX8uKrQ3f9jDnfFWOaKSHrD5s08",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5682,7 +5682,7 @@
                    {
                        "album_title":  "Gimme Gimme Shock Treatment (Live at The Palladium, New York, NY 12/31/79)",
                        "album_id":  "OLAK5uy_l1hA64ufU7aemcnqsX3ZOiM6BpAPsri9E",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5696,7 +5696,7 @@
                    {
                        "album_title":  "Rockaway Beach (Live at Apollo Centre, Glasgow, Scotland, 12/19/1977)",
                        "album_id":  "OLAK5uy_nO7JgUkyyY7HEJNWvRgwsG47IgotLBuvA",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5710,7 +5710,7 @@
                    {
                        "album_title":  "I Wanna Be Sedated (Take 2; Basic Rough Mix)",
                        "album_id":  "OLAK5uy_lXfqw7LM1Hv1T06PReoQf5wHxcxhKlCIk",
-                       "artist":  null,
+                       "artist":  "Ramones",
                        "tracks":  [
                                       {
                                           "track_number":  null,

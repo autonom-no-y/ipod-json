@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Sonic Youth discography",
+    "artist":  "Sonic Youth",
     "albums":  [
                    {
                        "album_title":  "Hold That Tiger",
                        "album_id":  "OLAK5uy_nCBVY4vgaFn28jGSpBWDP5HN8-NNvsfjA",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -138,7 +138,7 @@
                    {
                        "album_title":  "Walls Have Ears",
                        "album_id":  "OLAK5uy_kfhmx3obZMXhzCkjQNFEaOfSk6Yo2vspM",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -264,7 +264,7 @@
                    {
                        "album_title":  "In/Out/In",
                        "album_id":  "OLAK5uy_kqORitYkI3e-B3V4WVpT5evHbKkI5M1uo",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -306,7 +306,7 @@
                    {
                        "album_title":  "Battery Park, NYC: July 4th 2008",
                        "album_id":  "OLAK5uy_kKp7SaMID8cDPi4M4YRFg_LbwEqdnU5DA",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -383,7 +383,7 @@
                    {
                        "album_title":  "Confusion Is Sex (Plus Kill Yr. Idols)",
                        "album_id":  "OLAK5uy_nSpUaZY7vN5mYSqpq3RF7B3AaUePfLVZo",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -481,7 +481,7 @@
                    {
                        "album_title":  "The Eternal",
                        "album_id":  "OLAK5uy_mLSmINNePlrwarKC7OWvwg0g4485Muwzo",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -572,7 +572,7 @@
                    {
                        "album_title":  "Andre Sider Af Sonic Youth (Syr 8)",
                        "album_id":  "OLAK5uy_mibgSBy7Y5MFSF0HXDvXO5jkOCPU86EGc",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -586,7 +586,7 @@
                    {
                        "album_title":  "J\u0027accuse Ted Hughes / Agnes B. Musique (Syr 7)",
                        "album_id":  "OLAK5uy_m2IU7N1up_mRIhPMu82Tp8qdHILIfW-Cs",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -607,7 +607,7 @@
                    {
                        "album_title":  "Rather Ripped",
                        "album_id":  "OLAK5uy_mZ49fiNbJSgP6AYciMjDcydsvcpOU7j-k",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -698,7 +698,7 @@
                    {
                        "album_title":  "Koncertas Stan Brakhage Prisiminimui (Syr 6)",
                        "album_id":  "OLAK5uy_mymUOIBJt63CWhnXNvmFWPCMO1RsR4NlI",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -726,7 +726,7 @@
                    {
                        "album_title":  "Sonic Nurse",
                        "album_id":  "OLAK5uy_neOVx46PbmTzxng3cNU5Lyki1GaE-_2YQ",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -803,7 +803,7 @@
                    {
                        "album_title":  "Murray St.",
                        "album_id":  "OLAK5uy_lHvR7NiFNJkpoojVSfpIKE1fB24G_8baw",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -859,7 +859,7 @@
                    {
                        "album_title":  "NYC Ghosts \u0026 Flowers",
                        "album_id":  "OLAK5uy_nnlEqg4EB2NDKzoAlf7tTDzUxZne7_DFE",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -922,7 +922,7 @@
                    {
                        "album_title":  "Silver Session (For Jason Knuth)",
                        "album_id":  "OLAK5uy_kdCDn7i0balRdlzKzOWZqhCEFoYevNdRY",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -985,7 +985,7 @@
                    {
                        "album_title":  "Invito Al Cielo (Syr 3)",
                        "album_id":  "OLAK5uy_mkf4oU4GXyDf9eQfnfxwWRzDhQKoDXM4Q",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1013,7 +1013,7 @@
                    {
                        "album_title":  "A Thousand Leaves",
                        "album_id":  "OLAK5uy_mH1rZnMeLDC8hjC_jj1jpHRLfCYJMLmsg",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1097,7 +1097,7 @@
                    {
                        "album_title":  "Washing Machine",
                        "album_id":  "OLAK5uy_kpp2qO7WBcF3fQ45UgFhk6sVn0aD0dT_8",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1181,7 +1181,7 @@
                    {
                        "album_title":  "Experimental Jet Set, Trash And No Star",
                        "album_id":  "OLAK5uy_mej5rfwm7wQ6_ZUBdUUmC7Sazl5oHtRQ8",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1286,7 +1286,7 @@
                    {
                        "album_title":  "Dirty",
                        "album_id":  "OLAK5uy_mRv54yAB1WMX3Zs83jcUhIwUroS1IXLTY",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1398,7 +1398,7 @@
                    {
                        "album_title":  "Goo",
                        "album_id":  "OLAK5uy_luBDI0DIBeOK0z2VEMT76TgTy9GJbx2iU",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1482,7 +1482,7 @@
                    {
                        "album_title":  "Daydream Nation (Deluxe Edition)",
                        "album_id":  "OLAK5uy_mK18PzUWQHeWodBb3fKKJQOBTHmKGaztY",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1727,7 +1727,7 @@
                    {
                        "album_title":  "The Whitey Album",
                        "album_id":  "OLAK5uy_nc1V7zHNhX6nfEHd84eGmHOKT7Ti6w1eA",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1853,7 +1853,7 @@
                    {
                        "album_title":  "Sister",
                        "album_id":  "OLAK5uy_kL9B-y6ejDJ-nY5xH-ZFBk-Uj_5RPm7Jc",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1937,7 +1937,7 @@
                    {
                        "album_title":  "Evol",
                        "album_id":  "OLAK5uy_kQ0zczkB7Q3fXCUBnR5VEJZUX07RiIPf0",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2014,7 +2014,7 @@
                    {
                        "album_title":  "Bad Moon Rising",
                        "album_id":  "OLAK5uy_nja-vK2SsXwFXx3xv1YpUGR0dZIeLq3l0",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2105,7 +2105,7 @@
                    {
                        "album_title":  "Sonic Youth",
                        "album_id":  "OLAK5uy_nhvjajVILRbgFfdCngPEGNcTeOsFhKzZ4",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2203,7 +2203,7 @@
                    {
                        "album_title":  "Live in Moscow (April, 1989)",
                        "album_id":  "OLAK5uy_k4swOUWNBOmTd6NoT3OUZ1mOheqftjEAA",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2301,7 +2301,7 @@
                    {
                        "album_title":  "Smart Bar - Chicago (Live; 1995)",
                        "album_id":  "OLAK5uy_kTIuOeHHvPmdloGOMaGdmsHwEFRFdSjZI",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2406,7 +2406,7 @@
                    {
                        "album_title":  "Live at the Continental Club (Live / 1986)",
                        "album_id":  "OLAK5uy_l48h6S3TasDcuDWm-DnwJ2mq9b9WehDiM",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2504,7 +2504,7 @@
                    {
                        "album_title":  "Live in Brooklyn, Ny.",
                        "album_id":  "OLAK5uy_mHFaUxDX4QgrTr6-pbOkkNSO-rqG_p0nE",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2630,7 +2630,7 @@
                    {
                        "album_title":  "Live in Venlo, Holland (Live; 1983)",
                        "album_id":  "OLAK5uy_lXKqZdR6Wy04OFmdVjWiemw2keWpdVtkg",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2707,7 +2707,7 @@
                    {
                        "album_title":  "Spinhead Sessions",
                        "album_id":  "OLAK5uy_mo25mu_Ee_GBwpo7-zJ-ps4wrenGtsY2U",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2763,7 +2763,7 @@
                    {
                        "album_title":  "The Destroyed Room",
                        "album_id":  "OLAK5uy_lCPvG3HVGDD1dxFFz-k0UUbwmfVMZehgI",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2847,7 +2847,7 @@
                    {
                        "album_title":  "Goodbye 20th Century (Syr 4)",
                        "album_id":  "OLAK5uy_kNm7hPBkU3eoOD8z5kOYfNGfNwZ4bThPc",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2945,7 +2945,7 @@
                    {
                        "album_title":  "Master-Dik",
                        "album_id":  "OLAK5uy_kZ550aStoi03j-jbam0J17vRmyxpibCB8",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3015,7 +3015,7 @@
                    {
                        "album_title":  "Simon Werner a Disparu (Original Motion Picture Soundtrack)",
                        "album_id":  "OLAK5uy_kfXxOUraz66SPVb8hmAizapjQlAtT4RZk",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3113,7 +3113,7 @@
                    {
                        "album_title":  "Slaapkammers Met Slagroom (Syr 2)",
                        "album_id":  "OLAK5uy_nu6S3B5_lWLrLtM39tp5Dn9AG1xYKIojE",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3141,7 +3141,7 @@
                    {
                        "album_title":  "Anagrama (Syr 1)",
                        "album_id":  "OLAK5uy_mABF6wkTwSxLct8tsD0HViv-OE8G8c2Xs",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3176,7 +3176,7 @@
                    {
                        "album_title":  "In \u0026 Out",
                        "album_id":  "OLAK5uy_kBYN207Uvfn52zjR2Lmd5cflWUUw1DcbY",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3190,7 +3190,7 @@
                    {
                        "album_title":  "Star Power (2009; Acoustic)",
                        "album_id":  "OLAK5uy_lYWkY9Ti-VhVWAcDv03fdttlcntH2f2LA",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3204,7 +3204,7 @@
                    {
                        "album_title":  "Beautiful Plateau",
                        "album_id":  "OLAK5uy_k6nixOnJEWl-oUi6shWtkGyj-ahUuZG68",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3218,7 +3218,7 @@
                    {
                        "album_title":  "Santa Doesn\u0027t Cop Out On Dope",
                        "album_id":  "OLAK5uy_m4EZIIAU2FXlJHaG37sR34NBq3fJ89-jg",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3232,7 +3232,7 @@
                    {
                        "album_title":  "The Diamond Sea",
                        "album_id":  "OLAK5uy_mTbmaK0qxFISZJE1eZn23lCnFPUuaaY_E",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3260,7 +3260,7 @@
                    {
                        "album_title":  "Cotton Crown / P.C.H. (Live; 1987)",
                        "album_id":  "OLAK5uy_k029Az47jLQWF0ogY48sibc7-J_7z2sSI",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3281,7 +3281,7 @@
                    {
                        "album_title":  "Dirty Boots",
                        "album_id":  "OLAK5uy_lfhC73FQu6qpF4lBu5qRg4OZW2MGjC_HE",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3330,7 +3330,7 @@
                    {
                        "album_title":  "Death Valley \u002769 / Brave Men Run (In My Family)",
                        "album_id":  "OLAK5uy_meNCVozwotIdJFXjVCwdSWhIoFykX0GD8",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3351,7 +3351,7 @@
                    {
                        "album_title":  "Kotton Krown (Live)",
                        "album_id":  "OLAK5uy_mTz7AGl0KRYh1q1dz_mQr-23p6DBTypBM",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3365,7 +3365,7 @@
                    {
                        "album_title":  "Pacific Coast Highway (Live)",
                        "album_id":  "OLAK5uy_l7lvy1FhkijJpGxDYq8WfdL5Xx5blQC1o",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3379,7 +3379,7 @@
                    {
                        "album_title":  "Expressway to Yr. Skull (Live)",
                        "album_id":  "OLAK5uy_nhndu2W_moSlhADVT7NNZiueKKPBOjAAM",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3393,7 +3393,7 @@
                    {
                        "album_title":  "Brave Men Run (In My Family) [Live in Brooklyn, Ny]",
                        "album_id":  "OLAK5uy_lKyVjS5ojLiS5OeeFyZxw2Beyxxe_4Ro0",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3407,7 +3407,7 @@
                    {
                        "album_title":  "Death Valley \u002769 (Live in Brooklyn, Ny)",
                        "album_id":  "OLAK5uy_kytan6nPT4biE_Nc7m4gPPdFpBwDBKFyM",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3421,7 +3421,7 @@
                    {
                        "album_title":  "Bull In The Heather (Battery Park, NYC: July 4th 2008)",
                        "album_id":  "OLAK5uy_km3vTTwhScPmuI5N6w5u4X4cG8YK3ycYE",
-                       "artist":  null,
+                       "artist":  "Sonic Youth",
                        "tracks":  [
                                       {
                                           "track_number":  null,

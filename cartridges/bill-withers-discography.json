@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Bill Withers discography",
+    "artist":  "Bill Withers",
     "albums":  [
                    {
                        "album_title":  "Lovely Day (Austin Millz Remix)",
                        "album_id":  "OLAK5uy_lx-GIX_IFpDP1jPOQwtFqqsro74ePAMBY",
-                       "artist":  null,
+                       "artist":  "Bill Withers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -19,7 +19,7 @@
                    {
                        "album_title":  "Watching You Watching Me",
                        "album_id":  "OLAK5uy_npSr352osUqVuj14RPaX6q509wNuSPX3Q",
-                       "artist":  null,
+                       "artist":  "Bill Withers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -96,7 +96,7 @@
                    {
                        "album_title":  "\u0027Bout Love",
                        "album_id":  "OLAK5uy_lB5W8wEmQyyxmP-3f4DF9_F3vzPcEPjlk",
-                       "artist":  null,
+                       "artist":  "Bill Withers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -159,7 +159,7 @@
                    {
                        "album_title":  "Menagerie",
                        "album_id":  "OLAK5uy_nxE8qdo26euqO1DtduAP6R_-I4ODVwBO4",
-                       "artist":  null,
+                       "artist":  "Bill Withers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -229,7 +229,7 @@
                    {
                        "album_title":  "Naked \u0026 Warm",
                        "album_id":  "OLAK5uy_kDG6r6cgWUH0dQO0BhTbpjn3afkXdzj8A",
-                       "artist":  null,
+                       "artist":  "Bill Withers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -292,7 +292,7 @@
                    {
                        "album_title":  "Making Music",
                        "album_id":  "OLAK5uy_n31rYS1tB66wbbCv3uJ4n9Iok5E0EbBjg",
-                       "artist":  null,
+                       "artist":  "Bill Withers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -369,7 +369,7 @@
                    {
                        "album_title":  "\u0027Justments",
                        "album_id":  "OLAK5uy_k0Uu9ylDEX5gHg7QpJn8BQjMVr6XcyW1E",
-                       "artist":  null,
+                       "artist":  "Bill Withers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -446,7 +446,7 @@
                    {
                        "album_title":  "Still Bill",
                        "album_id":  "OLAK5uy_lxgycegurQBhiebYjsB6sTh8O3O3wpThQ",
-                       "artist":  null,
+                       "artist":  "Bill Withers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -523,7 +523,7 @@
                    {
                        "album_title":  "Just As I Am",
                        "album_id":  "OLAK5uy_nDG4omMV9XdvUIhMsuMVqjSKaCxGiUanY",
-                       "artist":  null,
+                       "artist":  "Bill Withers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -614,7 +614,7 @@
                    {
                        "album_title":  "Bill Withers Live At Carnegie Hall",
                        "album_id":  "OLAK5uy_lA4bGACxZna4gg1ubuZiPO0sV_ZAfXjio",
-                       "artist":  null,
+                       "artist":  "Bill Withers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -719,7 +719,7 @@
                    {
                        "album_title":  "The Ultimate Collection",
                        "album_id":  "OLAK5uy_kGRoEeQGV_WRynOcc7AcFeeQ-A8tjHB1k",
-                       "artist":  null,
+                       "artist":  "Bill Withers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -859,7 +859,7 @@
                    {
                        "album_title":  "The Essential Bill Withers",
                        "album_id":  "OLAK5uy_mRzjYcvxK4pQyNYlzdk3tA1gHQ6SvFJqA",
-                       "artist":  null,
+                       "artist":  "Bill Withers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1104,7 +1104,7 @@
                    {
                        "album_title":  "Lean on Me: The Best of Bill Withers",
                        "album_id":  "OLAK5uy_nAO2Yt7YbMDXmv3A-z542bVM0DKKqyCIw",
-                       "artist":  null,
+                       "artist":  "Bill Withers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1237,7 +1237,7 @@
                    {
                        "album_title":  "Lovely Day",
                        "album_id":  "OLAK5uy_kTsHk1wOHsA24CSh5JkNk0wzGsQeT6M2g",
-                       "artist":  null,
+                       "artist":  "Bill Withers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1251,7 +1251,7 @@
                    {
                        "album_title":  "The Gift of Giving / Let Us Love",
                        "album_id":  "OLAK5uy_k1Y-mvfhp_sa7X6DusLPSqPpGmUAGsqoU",
-                       "artist":  null,
+                       "artist":  "Bill Withers",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1272,7 +1272,7 @@
                    {
                        "album_title":  "Ain\u0027t No Sunshine (Lido Remix)",
                        "album_id":  "OLAK5uy_kT-qKp_XyGqfngK38xX5XuxbSIVL3Fd38",
-                       "artist":  null,
+                       "artist":  "Bill Withers",
                        "tracks":  [
                                       {
                                           "track_number":  null,

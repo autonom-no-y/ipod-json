@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Blink 182 discography",
+    "artist":  "Blink 182",
     "albums":  [
                    {
                        "album_title":  "Take Off Your Pants And Jacket (25 Year Anniversary Edition)",
                        "album_id":  "OLAK5uy_mD0Fq8Z8V5NBsCu9BESM8LIrnaB2bT25U",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -145,7 +145,7 @@
                    {
                        "album_title":  "ONE MORE TIME... PART-2",
                        "album_id":  "OLAK5uy_kOQeM7ejogoyYzz0KIPYIqNHxrz_uxc0o",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -341,7 +341,7 @@
                    {
                        "album_title":  "ONE MORE TIME...",
                        "album_id":  "OLAK5uy_lpL3pr6vrIl8e63VGBnaZacP7VBGGLsA8",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -467,7 +467,7 @@
                    {
                        "album_title":  "NINE",
                        "album_id":  "OLAK5uy_kFuTlXi9J6jGFaypXnCHapx8chRUhCcOE",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -579,7 +579,7 @@
                    {
                        "album_title":  "California",
                        "album_id":  "OLAK5uy_lVg9Zi94ESg7RzrhnfoScvmypsgMzsfc4",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -698,7 +698,7 @@
                    {
                        "album_title":  "Neighborhoods (Deluxe)",
                        "album_id":  "OLAK5uy_mJ7saA4W1l_cl5D-YVDfyRCvVBR4WDtmE",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -803,7 +803,7 @@
                    {
                        "album_title":  "blink-182",
                        "album_id":  "OLAK5uy_m9aSGGTzbIQUyl9to6su-V7XOeFvNVsoE",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -922,7 +922,7 @@
                    {
                        "album_title":  "Take Off Your Pants And Jacket",
                        "album_id":  "OLAK5uy_nJ0Ei8vGJNbOm_YA26V5dOT6z3sJdX7Dc",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1020,7 +1020,7 @@
                    {
                        "album_title":  "Enema Of The State",
                        "album_id":  "OLAK5uy_ku1eCIHSQXftkjdy1pDCmCHYLyHza-agY",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1111,7 +1111,7 @@
                    {
                        "album_title":  "Buddha",
                        "album_id":  "OLAK5uy_lCIFSnyO2sRmcCVoP0dhzjUtsBPYunu7w",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1216,7 +1216,7 @@
                    {
                        "album_title":  "Dude Ranch",
                        "album_id":  "OLAK5uy_nnIlbdcZ5m_PS03nzr5Fx-Zl56_zkdNTQ",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1328,7 +1328,7 @@
                    {
                        "album_title":  "Cheshire Cat",
                        "album_id":  "OLAK5uy_mGaJCGv6CnM9SEOyGmRU-q8I7TWoeocyY",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1447,7 +1447,7 @@
                    {
                        "album_title":  "The Mark, Tom And Travis Show (The Enema Strikes Back!) (Live)",
                        "album_id":  "OLAK5uy_mEqvmnsmxbHgCr1W3B8GCu6ieQLviZVPo",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1601,7 +1601,7 @@
                    {
                        "album_title":  "Enema Of The State / Take Off Your Pants And Jacket / Blink-182",
                        "album_id":  "OLAK5uy_lX1Tw5dpHqov9lznPunkPzDvwQAPkVjmU",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1888,7 +1888,7 @@
                    {
                        "album_title":  "Greatest Hits",
                        "album_id":  "OLAK5uy_mTHK1MSR0NZzZcblWO3HeLogj09fgcAGw",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2014,7 +2014,7 @@
                    {
                        "album_title":  "Dogs Eating Dogs",
                        "album_id":  "OLAK5uy_k_vC6ajgqJq-VOx9kEgWRlTH--X-jMgUc",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2056,7 +2056,7 @@
                    {
                        "album_title":  "ALL IN MY HEAD / NO FUN",
                        "album_id":  "OLAK5uy_mPaEtYXH-p2GD3LQ6Q-SNV-3Ka_ztuyEQ",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2077,7 +2077,7 @@
                    {
                        "album_title":  "YOU DON\u0027T KNOW WHAT YOU\u0027VE GOT",
                        "album_id":  "OLAK5uy_lDRvMKZpFf434SaajSi1hLgh_r9FRXD50",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2091,7 +2091,7 @@
                    {
                        "album_title":  "FELL IN LOVE",
                        "album_id":  "OLAK5uy_kCAhH0xBZyI99P8d0_XILw1SNixSJNQFo",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2105,7 +2105,7 @@
                    {
                        "album_title":  "DANCE WITH ME",
                        "album_id":  "OLAK5uy_m9t8IIDW7UG70G2X9cpRvj8_3W5EEBR4M",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2119,7 +2119,7 @@
                    {
                        "album_title":  "ONE MORE TIME / MORE THAN YOU KNOW",
                        "album_id":  "OLAK5uy_nmOS3mpbDkkMKO6KgzO4ZiXmmX1AtNaFU",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2140,7 +2140,7 @@
                    {
                        "album_title":  "EDGING",
                        "album_id":  "OLAK5uy_kcydEhkgotZVdCmc_I50hBFwXWnzoSat0",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2154,7 +2154,7 @@
                    {
                        "album_title":  "Quarantine",
                        "album_id":  "OLAK5uy_knI06-wTenqZU8JGrOoSREzEkrNqR82j0",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2168,7 +2168,7 @@
                    {
                        "album_title":  "Not Another Christmas Song",
                        "album_id":  "OLAK5uy_lfgOry20ll09eGiSL98D4XCvYRhpqhRP0",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2182,7 +2182,7 @@
                    {
                        "album_title":  "I Really Wish I Hated You",
                        "album_id":  "OLAK5uy_nL-B-qYnvK9noVHSBrHPL3Caa2_h9bI4c",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2196,7 +2196,7 @@
                    {
                        "album_title":  "What\u0027s My Age Again? / A Milli",
                        "album_id":  "OLAK5uy_mlOYY6_wEJtDRLnlrUhfipO5SN1RWfEys",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2210,7 +2210,7 @@
                    {
                        "album_title":  "Darkside",
                        "album_id":  "OLAK5uy_m7M3-d0546OxnLtGg4lQwpvRp89t_M-VQ",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2224,7 +2224,7 @@
                    {
                        "album_title":  "Happy Days",
                        "album_id":  "OLAK5uy_nZLCRKODjvnbW7hupNPxX7AeOIMEc_ZlY",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2238,7 +2238,7 @@
                    {
                        "album_title":  "Generational Divide",
                        "album_id":  "OLAK5uy_m3b153irYj8zqQ6Ps-asNEufPrdYNjzVI",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2252,7 +2252,7 @@
                    {
                        "album_title":  "Blame It On My Youth",
                        "album_id":  "OLAK5uy_leORbkoBXLRCM7xIoG6FULx2TMX-UOq2I",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2266,7 +2266,7 @@
                    {
                        "album_title":  "I Won\u0027t Be Home For Christmas",
                        "album_id":  "OLAK5uy_n5pLDK8WIbjsD2XSVYKwTvZN26UY3aZyI",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2301,7 +2301,7 @@
                    {
                        "album_title":  "What\u0027s My Age Again?",
                        "album_id":  "OLAK5uy_nbh2041qoKx8mpbcX37nLGKXskT09wOR8",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2329,7 +2329,7 @@
                    {
                        "album_title":  "Bored To Death (Steve Aoki Remix)",
                        "album_id":  "OLAK5uy_lSfEVE5EM2uA7yPz9zk9Bo-BPzrOBX6Ik",
-                       "artist":  null,
+                       "artist":  "Blink 182",
                        "tracks":  [
                                       {
                                           "track_number":  null,

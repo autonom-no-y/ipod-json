@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Metallica discography",
+    "artist":  "Metallica",
     "albums":  [
                    {
                        "album_title":  "ReLoad",
                        "album_id":  "OLAK5uy_lzL_3XY4sLrCPYnO5TCcNmM8HjgQwJpdc",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -103,7 +103,7 @@
                    {
                        "album_title":  "72 Seasons",
                        "album_id":  "OLAK5uy_n6uvWtPMQKdHnMVkv7_cHg5cccUOY7C80",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -194,7 +194,7 @@
                    {
                        "album_title":  "The Metallica Blacklist",
                        "album_id":  "OLAK5uy_lTrCGiOj_YP01MQs-D7HozyxxdW1xVyOM",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -572,7 +572,7 @@
                    {
                        "album_title":  "Hardwired…To Self-Destruct (Deluxe)",
                        "album_id":  "OLAK5uy_ndJLvgguaqPkzIzdqUvbIRySGfcTbmxzk",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -761,7 +761,7 @@
                    {
                        "album_title":  "Metallica Through The Never (Music from the Motion Picture)",
                        "album_id":  "OLAK5uy_m4yXqBLSy50x-RloAhtXchxEDMwfWHyHE",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -880,7 +880,7 @@
                    {
                        "album_title":  "Lulu",
                        "album_id":  "OLAK5uy_mhTpBaeexBZoz6gK6Yo2jHfEvMFsGlTzA",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -957,7 +957,7 @@
                    {
                        "album_title":  "Death Magnetic",
                        "album_id":  "OLAK5uy_n0TUfvlyGxmK7I2oJBSKwKfQjs0TQ1MGY",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1034,7 +1034,7 @@
                    {
                        "album_title":  "St. Anger",
                        "album_id":  "OLAK5uy_nvaYLo9AG_rZyqkXzYlkJfLjBuZS84bIU",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1118,7 +1118,7 @@
                    {
                        "album_title":  "ReLoad (Remastered Deluxe Box Set)",
                        "album_id":  "OLAK5uy_l0cRbaAapBawamh_0BxB4sjN479cwjV6w",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2679,7 +2679,7 @@
                    {
                        "album_title":  "Load",
                        "album_id":  "OLAK5uy_lIqFdCRq6WvruFjR5gMmkOmQ4CsJGxLNk",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2784,7 +2784,7 @@
                    {
                        "album_title":  "Load (Remastered Deluxe Box Set)",
                        "album_id":  "OLAK5uy_mDbYS-7ygsRcy0BdvwAoWyHZsMkHVtYZs",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4422,7 +4422,7 @@
                    {
                        "album_title":  "Metallica (Remastered Deluxe Box Set)",
                        "album_id":  "OLAK5uy_n6qV_Irfy-lQYLkohKDpGO_6DqlE4t7H0",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5780,7 +5780,7 @@
                    {
                        "album_title":  "...And Justice for All",
                        "album_id":  "OLAK5uy_nt8hGIqOQDTBh-yxvHnzhA2CoeNAaHnFk",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5850,7 +5850,7 @@
                    {
                        "album_title":  "Master of Puppets",
                        "album_id":  "OLAK5uy_lHtcjdo7MU4A3Tt3MuErEdEOOqs4UgngE",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5913,7 +5913,7 @@
                    {
                        "album_title":  "Ride The Lightning",
                        "album_id":  "OLAK5uy_k4yeBNbCJLDBeqj_QsTlpRoncOxmGLQDo",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5976,7 +5976,7 @@
                    {
                        "album_title":  "Kill \u0027Em All",
                        "album_id":  "OLAK5uy_ldzMFmDA1sFzoH15lmeU29A5DVgi9RAM8",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6053,7 +6053,7 @@
                    {
                        "album_title":  "Helping Hands…Live \u0026 Acoustic At The Masonic",
                        "album_id":  "OLAK5uy_m9nTYFbSshoWqhyIRe-32zK7Qirripldo",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6144,7 +6144,7 @@
                    {
                        "album_title":  "S\u0026M 2",
                        "album_id":  "OLAK5uy_kk8e2nZ8vPfY6sYvVAQByjHit_3QdoJQw",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6305,7 +6305,7 @@
                    {
                        "album_title":  "Some Kind Of Monster",
                        "album_id":  "OLAK5uy_kj0eFNFK1hlAn7zldRf9VffbrihugKd_I",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6368,7 +6368,7 @@
                    {
                        "album_title":  "S\u0026M",
                        "album_id":  "OLAK5uy_lVmYRHBrJ576VByPiRFn1nn1Tzo3Gs334",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6522,7 +6522,7 @@
                    {
                        "album_title":  "Woodstock 1994 (Live)",
                        "album_id":  "OLAK5uy_lLAGPAWypz-XnZQ5OB5cATZ__7J-NoCQU",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6627,7 +6627,7 @@
                    {
                        "album_title":  "Live S**t: Binge \u0026 Purge",
                        "album_id":  "OLAK5uy_mx0jG876GllTlC3ICcGGsRKmMqnB3Eb2E",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6802,7 +6802,7 @@
                    {
                        "album_title":  "The Metallica Collection",
                        "album_id":  "OLAK5uy_noQheeqvpZhjwWA-5SVhf8SSwcLBw8Dkw",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7894,7 +7894,7 @@
                    {
                        "album_title":  "Garage, Inc.",
                        "album_id":  "OLAK5uy_mlZzDHsRy0jc_M1umWzCRW3dLFh42leLQ",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8090,7 +8090,7 @@
                    {
                        "album_title":  "Beyond Magnetic",
                        "album_id":  "OLAK5uy_kzvFAfSQ5l0M6-gAEh9eb3v1mNv7TrHuE",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8125,7 +8125,7 @@
                    {
                        "album_title":  "The $5.98 EP - Garage Days Re-Revisited",
                        "album_id":  "OLAK5uy_nY9pxRhzUoTlSxvcRD5Yp2tz0j84VWd0w",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8167,7 +8167,7 @@
                    {
                        "album_title":  "Fixer (\"Fixxxer\" July \u002797 Rough Mix)",
                        "album_id":  "OLAK5uy_mguTE7al0jZMz5XcYELSG8umU_d3qvxqc",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8181,7 +8181,7 @@
                    {
                        "album_title":  "Fixer (\"Fixxxer\" September \u002795 Rough Mix)",
                        "album_id":  "OLAK5uy_mN-3QzokH2Agv0avYc3BnVMofSH7VVIwQ",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8195,7 +8195,7 @@
                    {
                        "album_title":  "Voodoo Queen (\"Fixxxer\" Vocal Idea)",
                        "album_id":  "OLAK5uy_mm5wgXaEMc9xl3udmV-m_z34WtwyBDSMA",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8209,7 +8209,7 @@
                    {
                        "album_title":  "Fuel (Take 2 - May 18th, 1995)",
                        "album_id":  "OLAK5uy_mcrW7kBZngkUxfNkE4O3xtPC59Jg5Ab4g",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8223,7 +8223,7 @@
                    {
                        "album_title":  "Memory (\"The Memory Remains\" Take 18 - November 6th, 1995)",
                        "album_id":  "OLAK5uy_mEwMS_msA0QNx6RudCAPuactcAI424BwE",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8237,7 +8237,7 @@
                    {
                        "album_title":  "72 Seasons",
                        "album_id":  "OLAK5uy_kpUA8mD20_GfQuLFmtYY-MCy1eOR6Xx7Y",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8251,7 +8251,7 @@
                    {
                        "album_title":  "If Darkness Had a Son",
                        "album_id":  "OLAK5uy_lD7C6fAATDhlPcMg9nGTeSNE5Pg-fxqmo",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8265,7 +8265,7 @@
                    {
                        "album_title":  "Screaming Suicide",
                        "album_id":  "OLAK5uy_l034TbELm6O4fKG_OD43H3TROFKsxWLNM",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8279,7 +8279,7 @@
                    {
                        "album_title":  "Lux Æterna",
                        "album_id":  "OLAK5uy_lixw5J972RjjKhGCSk8-up7dRkRHOxhzk",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8293,7 +8293,7 @@
                    {
                        "album_title":  "Blackened 2020",
                        "album_id":  "OLAK5uy_l5pcPXdZf8cnrzFTqNfHyweduM-x2ljas",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8307,7 +8307,7 @@
                    {
                        "album_title":  "I Disappear",
                        "album_id":  "OLAK5uy_nRLZlvlIUL5yMlrKBgpaGSfsXqBiQ6Mms",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8321,7 +8321,7 @@
                    {
                        "album_title":  "Fixxxer",
                        "album_id":  "OLAK5uy_nZkgL0vLd2hKf5SAQrpcyPgeA7ylTCSnU",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8335,7 +8335,7 @@
                    {
                        "album_title":  "Fuel",
                        "album_id":  "OLAK5uy_lQrGNLtUjRS5LggX1_tT-zMY40C1vYcdY",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8349,7 +8349,7 @@
                    {
                        "album_title":  "The Memory Remains",
                        "album_id":  "OLAK5uy_k5p9YHQYU21B6busU2pjA2fn-OhgoaHNw",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8363,7 +8363,7 @@
                    {
                        "album_title":  "Enter Sandman",
                        "album_id":  "OLAK5uy_lSQZvsrFmzFAoXURiueZqDy3pO9m4I7lk",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8377,7 +8377,7 @@
                    {
                        "album_title":  "Fuel (Live at Reading Festival, Reading, England - August 24th, 1997)",
                        "album_id":  "OLAK5uy_l7eNynCbvbIA9vKGByPjwfXJnqUH50QW0",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8391,7 +8391,7 @@
                    {
                        "album_title":  "The Memory Remains (Live at Brisbane Entertainment Centre, Brisbane, Australia - April 20th, 1998)",
                        "album_id":  "OLAK5uy_kRt_4aDa7ZrVE9uL76IZ8oTIBsvSDYNcU",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8405,7 +8405,7 @@
                    {
                        "album_title":  "Too Far Gone? (Live at MetLife Stadium, East Rutherford, NJ – August 6, 2023)",
                        "album_id":  "OLAK5uy_lJdE7cd1xWiyUBPAv2HpCuGDu2qZiVG8c",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8419,7 +8419,7 @@
                    {
                        "album_title":  "For Whom The Bell Tolls (Live)",
                        "album_id":  "OLAK5uy_n5BkdVfdU2HTEZYq4rcpkciWIftcGtq50",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8433,7 +8433,7 @@
                    {
                        "album_title":  "All Within My Hands (Live) [Radio Edit]",
                        "album_id":  "OLAK5uy_kDs78diJd77b8naoCBO-MUbfSz93pPpOA",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8447,7 +8447,7 @@
                    {
                        "album_title":  "Moth Into Flame (Live)",
                        "album_id":  "OLAK5uy_lrw2MqLhLn6HTIScrdG_Pf-g-V8oCgjxs",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8461,7 +8461,7 @@
                    {
                        "album_title":  "Nothing Else Matters (Live)",
                        "album_id":  "OLAK5uy_mbaVsFV3OGKhw8-Dep17bDfG0bbclCsBM",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8475,7 +8475,7 @@
                    {
                        "album_title":  "Fuel (Unreleased Boymerang Viper Mix)",
                        "album_id":  "OLAK5uy_kLqqI1kP3UhIbfPSwyj_nVAQ1fBMksr2s",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8489,7 +8489,7 @@
                    {
                        "album_title":  "Fuel (\"Fuel for Fire\" October \u002795 Rough Mix)",
                        "album_id":  "OLAK5uy_lyxXJd_n17RPOpBdFwV6t4NvP4p07Gsyg",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -8503,7 +8503,7 @@
                    {
                        "album_title":  "Memory (\"The Memory Remains\" Instrumental Mix)",
                        "album_id":  "OLAK5uy_l9q63xWTmB8kIxVwI5F1sht3ff5dOVV4U",
-                       "artist":  null,
+                       "artist":  "Metallica",
                        "tracks":  [
                                       {
                                           "track_number":  null,

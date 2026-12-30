@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Alice In Chains discography",
+    "artist":  "Alice In Chains",
     "albums":  [
                    {
                        "album_title":  "This Is Mongol (Warrior Souls)",
                        "album_id":  "OLAK5uy_lLxwJNph257oEuDjtSAfkezdEF7yeuzFQ",
-                       "artist":  null,
+                       "artist":  "Alice In Chains",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -19,7 +19,7 @@
                    {
                        "album_title":  "Rainier Fog",
                        "album_id":  "OLAK5uy_lbP7YAspOuElWJe9kfoJ-vPqNeRn_I0y0",
-                       "artist":  null,
+                       "artist":  "Alice In Chains",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -96,7 +96,7 @@
                    {
                        "album_title":  "The Devil Put Dinosaurs Here",
                        "album_id":  "OLAK5uy_njAfDRAADIA9pljmG_ImT2_5sth8NFniw",
-                       "artist":  null,
+                       "artist":  "Alice In Chains",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -187,7 +187,7 @@
                    {
                        "album_title":  "Black Gives Way To Blue",
                        "album_id":  "OLAK5uy_lD2eIc-wJwhMald8A1dLtSTN5E6yUzc1E",
-                       "artist":  null,
+                       "artist":  "Alice In Chains",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -285,7 +285,7 @@
                    {
                        "album_title":  "Alice In Chains",
                        "album_id":  "OLAK5uy_kGHVHsBVbxP0iDsdEpmWDH7IoSLbAbwkw",
-                       "artist":  null,
+                       "artist":  "Alice In Chains",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -376,7 +376,7 @@
                    {
                        "album_title":  "Jar Of Flies",
                        "album_id":  "OLAK5uy_ndJwCxZARO_vbjIJfG0b9E2JoyfMYlhmU",
-                       "artist":  null,
+                       "artist":  "Alice In Chains",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -432,7 +432,7 @@
                    {
                        "album_title":  "Dirt (2022 Remaster)",
                        "album_id":  "OLAK5uy_lJLgS_rNiB-OeoZDfdvfjW5AO5aoauBqE",
-                       "artist":  null,
+                       "artist":  "Alice In Chains",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -530,7 +530,7 @@
                    {
                        "album_title":  "Facelift",
                        "album_id":  "OLAK5uy_mhVFxahE2WQ97taBQOY6s0zl2FyCWqXvA",
-                       "artist":  null,
+                       "artist":  "Alice In Chains",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -621,7 +621,7 @@
                    {
                        "album_title":  "Live",
                        "album_id":  "OLAK5uy_n5WOYNQ8S7QDc1tkHSoBaEUEiE2bRo1rs",
-                       "artist":  null,
+                       "artist":  "Alice In Chains",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -719,7 +719,7 @@
                    {
                        "album_title":  "Unplugged",
                        "album_id":  "OLAK5uy_lsdZYMkY5p8X8OwiHRLJJSY_FqKbU6Qoo",
-                       "artist":  null,
+                       "artist":  "Alice In Chains",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -817,7 +817,7 @@
                    {
                        "album_title":  "The Essential Alice In Chains",
                        "album_id":  "OLAK5uy_kmhRHyyBgKmYFWxpqeAryPqrWAsvLfXgY",
-                       "artist":  null,
+                       "artist":  "Alice In Chains",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1020,7 +1020,7 @@
                    {
                        "album_title":  "Greatest Hits",
                        "album_id":  "OLAK5uy_le9VDGwyHeMKP5TsNMlvtj98faVWokJJw",
-                       "artist":  null,
+                       "artist":  "Alice In Chains",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1097,7 +1097,7 @@
                    {
                        "album_title":  "Music Bank",
                        "album_id":  "OLAK5uy_lP0rI-cYNsW3oAYbZOcOmmiAiAtz5dhb4",
-                       "artist":  null,
+                       "artist":  "Alice In Chains",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1440,7 +1440,7 @@
                    {
                        "album_title":  "Nothing Safe - The Best Of The Box",
                        "album_id":  "OLAK5uy_lZ9Pyzb267NgnWkZXzWq56ukoShb1Dh9Y",
-                       "artist":  null,
+                       "artist":  "Alice In Chains",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1552,7 +1552,7 @@
                    {
                        "album_title":  "Sap",
                        "album_id":  "OLAK5uy_nOOE9Sio69EtqbtW4ABTMTKkUhZs9Umhg",
-                       "artist":  null,
+                       "artist":  "Alice In Chains",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1594,7 +1594,7 @@
                    {
                        "album_title":  "Never Fade",
                        "album_id":  "OLAK5uy_no_27rOKVfkMlHODo-FKLm2_oGuGn6JM4",
-                       "artist":  null,
+                       "artist":  "Alice In Chains",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1608,7 +1608,7 @@
                    {
                        "album_title":  "So Far Under",
                        "album_id":  "OLAK5uy_mukrKqa3a4aYVs-63fJeICqUNSFwPHbFg",
-                       "artist":  null,
+                       "artist":  "Alice In Chains",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1622,7 +1622,7 @@
                    {
                        "album_title":  "The One You Know",
                        "album_id":  "OLAK5uy_n5RgrFY4iEytOPem9I7FmzxgYy3EmWZRY",
-                       "artist":  null,
+                       "artist":  "Alice In Chains",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1636,7 +1636,7 @@
                    {
                        "album_title":  "Tears",
                        "album_id":  "OLAK5uy_mWeT3yrRweRXuOr96xKKYa6W9FyYPfwPU",
-                       "artist":  null,
+                       "artist":  "Alice In Chains",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1650,7 +1650,7 @@
                    {
                        "album_title":  "Again",
                        "album_id":  "OLAK5uy_lzAOrFK-w4MMOP-jpaYoFXI4OZV11_vQs",
-                       "artist":  null,
+                       "artist":  "Alice In Chains",
                        "tracks":  [
                                       {
                                           "track_number":  null,

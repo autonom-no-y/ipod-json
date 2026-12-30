@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Queen discography",
+    "artist":  "Queen",
     "albums":  [
                    {
                        "album_title":  "Thank God It\u0027s Christmas... Again!",
                        "album_id":  "OLAK5uy_lQU0a7ru4HWCz4CZfYtNmYCl0dkxEvCrs",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -40,7 +40,7 @@
                    {
                        "album_title":  "Queen Budapest",
                        "album_id":  "OLAK5uy_lkeanfgWm7MFZyuwc32NYWK6-6NqHCqWM",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -236,7 +236,7 @@
                    {
                        "album_title":  "Acoustic",
                        "album_id":  "OLAK5uy_nwIUJyJT1ZX929yJOVNCEKAhyCMhHIfO4",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -313,7 +313,7 @@
                    {
                        "album_title":  "B-Sides",
                        "album_id":  "OLAK5uy_lh7i7wCyp3VUKVM_BhtbOUSD5hZaAA3O8",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -404,7 +404,7 @@
                    {
                        "album_title":  "Rock N Roll",
                        "album_id":  "OLAK5uy_mJjfnyn8eAOoLqLVquSYk1AZk35gJjVHc",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -481,7 +481,7 @@
                    {
                        "album_title":  "Slightly Mad",
                        "album_id":  "OLAK5uy_k5kXeEhHD63eGNeZSlagu_D6F07ESB1HI",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -572,7 +572,7 @@
                    {
                        "album_title":  "Ballads",
                        "album_id":  "OLAK5uy_mOjHVCISDFdJ7Hg3fTMprh4_hwUanK8Ms",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -649,7 +649,7 @@
                    {
                        "album_title":  "Funk",
                        "album_id":  "OLAK5uy_liG1NBjGzxx3cZWzxeffB4BkYlzd6Kokc",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -733,7 +733,7 @@
                    {
                        "album_title":  "Anthems",
                        "album_id":  "OLAK5uy_lmX4T7FDv4JfQh8rvzwpuTBY27pXw0f3k",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -810,7 +810,7 @@
                    {
                        "album_title":  "Pop",
                        "album_id":  "OLAK5uy_kws52Zo2wsSl43-8j7LfmrdIsMy_c6mpk",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -887,7 +887,7 @@
                    {
                        "album_title":  "Riffs",
                        "album_id":  "OLAK5uy_kJxu6hvAI0pIbgLzBk2BzHgPeOTltTisM",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -964,7 +964,7 @@
                    {
                        "album_title":  "Heavy",
                        "album_id":  "OLAK5uy_mmbkgTEmB2odfVAKl2PJZJQWIbNfvHKAY",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1041,7 +1041,7 @@
                    {
                        "album_title":  "Epic",
                        "album_id":  "OLAK5uy_kTb7gutt1uM4XKtB6vJycdFMLT7HrXiMs",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1132,7 +1132,7 @@
                    {
                        "album_title":  "On Air",
                        "album_id":  "OLAK5uy_l2hW_fmH4DdmmRGLg2n0Osg_SpS5F6toQ",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1307,7 +1307,7 @@
                    {
                        "album_title":  "A Night At The Odeon",
                        "album_id":  "OLAK5uy_nNdrHQdIxPoc1YaWl0H25mfXuPhBcJIDY",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1447,7 +1447,7 @@
                    {
                        "album_title":  "Queen Forever",
                        "album_id":  "OLAK5uy_n2AOj_NVygZSFjWeifI-wZY7txbu_rbDQ",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1594,7 +1594,7 @@
                    {
                        "album_title":  "Deep Cuts (Vol. 3 / 1984-1995)",
                        "album_id":  "OLAK5uy_mlUPocGgTybZkgjVfLFT1v8q30irUWlqc",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1706,7 +1706,7 @@
                    {
                        "album_title":  "Deep Cuts (Vol. 2 / 1977-1982)",
                        "album_id":  "OLAK5uy_m52bDRhp6vNuzzzRQQtztbUBaRXh5O8SA",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1811,7 +1811,7 @@
                    {
                        "album_title":  "Deep Cuts (Vol. 1 / 1973-1976)",
                        "album_id":  "OLAK5uy_kntp7c5BZ30leypHs4uYqXiZve6gc7MVM",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1916,7 +1916,7 @@
                    {
                        "album_title":  "The Cosmos Rocks",
                        "album_id":  "OLAK5uy_nuYlDj9R2mlpBdL7shUjqRrLmYvtGnOr4",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2021,7 +2021,7 @@
                    {
                        "album_title":  "Queen Rock Montreal",
                        "album_id":  "OLAK5uy_ngDKxjbAVJtwxQp-GF4fXz4sxD6USi0iw",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2224,7 +2224,7 @@
                    {
                        "album_title":  "Return of the Champions",
                        "album_id":  "OLAK5uy_nMkEg1vcl-DFZAKTVu2lqkOzeV1BU6c9o",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2420,7 +2420,7 @@
                    {
                        "album_title":  "Made In Heaven",
                        "album_id":  "OLAK5uy_lFfyu-gKvT7zo6zhAOqfrtZlMZCx-1TUA",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2518,7 +2518,7 @@
                    {
                        "album_title":  "Innuendo",
                        "album_id":  "OLAK5uy_kaxgX1Yy7YabIASM7xgdysAvCdGtSYsBQ",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2609,7 +2609,7 @@
                    {
                        "album_title":  "The Miracle (Collector\u0027s Edition)",
                        "album_id":  "OLAK5uy_l95NnXZs1iWQdoJmG1y3bWkgTr-0nYkUg",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2945,7 +2945,7 @@
                    {
                        "album_title":  "The Miracle",
                        "album_id":  "OLAK5uy_m9qa4pFUz_NnGfJF4-h7t0cTZoV9pRiOg",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3022,7 +3022,7 @@
                    {
                        "album_title":  "A Kind Of Magic",
                        "album_id":  "OLAK5uy_klnUgN4XgnI_qzSKZ65OLdYuB400taTyE",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3092,7 +3092,7 @@
                    {
                        "album_title":  "The Works",
                        "album_id":  "OLAK5uy_mjKADgPtFVjRfThZQ5nYxQj1ZhR9LeuYA",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3162,7 +3162,7 @@
                    {
                        "album_title":  "Hot Space",
                        "album_id":  "OLAK5uy_mz-04yMszPD7TSgivv8EQTj7qN9HBd2jw",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3246,7 +3246,7 @@
                    {
                        "album_title":  "The Game",
                        "album_id":  "OLAK5uy_nO7vqV-chkyojWUhP7rmHXNcn0wbQR8pk",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3323,7 +3323,7 @@
                    {
                        "album_title":  "Live Killers",
                        "album_id":  "OLAK5uy_mBKTedO5TMheWrEjdq1d8D8HWGzxW61Ig",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3484,7 +3484,7 @@
                    {
                        "album_title":  "Jazz",
                        "album_id":  "OLAK5uy_kNsagWvBHXYyg0iCJOq-VR_CopWcXhivA",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3582,7 +3582,7 @@
                    {
                        "album_title":  "News Of The World",
                        "album_id":  "OLAK5uy_k99lifUIuI5U0p97QBqmyI-MsGI_00ofE",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3666,7 +3666,7 @@
                    {
                        "album_title":  "A Day At The Races",
                        "album_id":  "OLAK5uy_kEQVjpxquQq3ergC8-lMz7vTOowq9NrvY",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3743,7 +3743,7 @@
                    {
                        "album_title":  "A Night At The Opera",
                        "album_id":  "OLAK5uy_lkLfpVlNIpYIH74sg1L0MM5uHMHzyQRQM",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3834,7 +3834,7 @@
                    {
                        "album_title":  "Sheer Heart Attack",
                        "album_id":  "OLAK5uy_kV900S2oNSUfebxvOofKyTgMS1wzaM6EM",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3932,7 +3932,7 @@
                    {
                        "album_title":  "Queen II",
                        "album_id":  "OLAK5uy_m-kN0ArRE9yOJgrkmWMejbVdZqIHNFZYI",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4016,7 +4016,7 @@
                    {
                        "album_title":  "Queen II (Collector\u0027s Edition)",
                        "album_id":  "OLAK5uy_nH4BTMs8tcbZG8jQb2mHCuLn2I4uRuozc",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4429,7 +4429,7 @@
                    {
                        "album_title":  "Queen II (2026 Mix)",
                        "album_id":  "OLAK5uy_n1eBge9lgYGlmb8xdDxS-wbTjLkEk9uDM",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4513,7 +4513,7 @@
                    {
                        "album_title":  "Queen I (2024 Mix)",
                        "album_id":  "OLAK5uy_kwgdt5rFITS5WJEL8SDhj0Zzy6OQsErFs",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4597,7 +4597,7 @@
                    {
                        "album_title":  "Queen I (Collector\u0027s Edition)",
                        "album_id":  "OLAK5uy_nkESVIKySEnckhAHRq2frt5mZ2AOhc8oA",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5045,7 +5045,7 @@
                    {
                        "album_title":  "Queen",
                        "album_id":  "OLAK5uy_mQxTEPeOEB7zTjpVlVjHnMZVdQp4rN6zo",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5122,7 +5122,7 @@
                    {
                        "album_title":  "Live Around the World",
                        "album_id":  "OLAK5uy_lrPM9kAYU2qZseIZNjHwcbVxh0S130pp0",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5269,7 +5269,7 @@
                    {
                        "album_title":  "Live At Fire Fight Australia",
                        "album_id":  "OLAK5uy_lkebRiak5cddydY7dMRF1_PeVOoWXTGuc",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5325,7 +5325,7 @@
                    {
                        "album_title":  "Live at the Rainbow",
                        "album_id":  "OLAK5uy_lY6JI1gUPZ6P-GngkUNi5dM724xitjb3s",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5500,7 +5500,7 @@
                    {
                        "album_title":  "On Fire: Live At The Bowl",
                        "album_id":  "OLAK5uy_nOlp2hTkUZ0wQbx7ozAaghMGcglTt_-LM",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5682,7 +5682,7 @@
                    {
                        "album_title":  "Live at Wembley Stadium",
                        "album_id":  "OLAK5uy_loZp8lpzv08MaSpopNOqRS6EgtKUJ13yg",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5885,7 +5885,7 @@
                    {
                        "album_title":  "Greatest Hits In Japan",
                        "album_id":  "OLAK5uy_nUevgKWPhRt1qsDmm25TGPhfZBgpnQ8sk",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5976,7 +5976,7 @@
                    {
                        "album_title":  "Greatest Hits - We Will Rock You Edition",
                        "album_id":  "OLAK5uy_kLfU7VrkT2tZEZ6G29Jl8hFxF--4zuDHM",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6116,7 +6116,7 @@
                    {
                        "album_title":  "The Platinum Collection",
                        "album_id":  "OLAK5uy_ntGatm5SxHg0WAIQpKJYZFe66hZQm3RCo",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6480,7 +6480,7 @@
                    {
                        "album_title":  "Greatest Hits III",
                        "album_id":  "OLAK5uy_lp36qjOssdaEciKNN70w2-U0kq_unb6Qw",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6606,7 +6606,7 @@
                    {
                        "album_title":  "Greatest Hits II",
                        "album_id":  "OLAK5uy_lO9AJMStyAwHW7TD25gMCMHKkgezN2E4w",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6732,7 +6732,7 @@
                    {
                        "album_title":  "Greatest Hits",
                        "album_id":  "OLAK5uy_n1S9SFF3w5tkGqLUIc3lHIoKwXkwyybSg",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6858,7 +6858,7 @@
                    {
                        "album_title":  "Bohemian Rhapsody (The Original Soundtrack)",
                        "album_id":  "OLAK5uy_mWm-F03zcMQKfqghaEG_XPsR6jxEYAIKo",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7019,7 +7019,7 @@
                    {
                        "album_title":  "Flash Gordon (Original Soundtrack)",
                        "album_id":  "OLAK5uy_kgi4UjVOyjrHHgg-V7lMItzgzHwNaJhJo",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7152,7 +7152,7 @@
                    {
                        "album_title":  "Flash Gordon (Original Soundtrack - Deluxe Edition)",
                        "album_id":  "OLAK5uy_kxhiRQZ1zb9P3xuYSfvoz9rA7TXA22jBg",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7327,7 +7327,7 @@
                    {
                        "album_title":  "Seven Seas of Rhye (2026 Mix)",
                        "album_id":  "OLAK5uy_lj7k-5RJLiAU-rjhW2RYbyFi9qMPnKIEQ",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7341,7 +7341,7 @@
                    {
                        "album_title":  "Modern Times Rock \u0027n\u0027 Roll (2024 Mix)",
                        "album_id":  "OLAK5uy_k0DKYMV6VjIMrpYFYFblyMT2EIqnvTifc",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7355,7 +7355,7 @@
                    {
                        "album_title":  "The Night Comes Down (2024 Mix)",
                        "album_id":  "OLAK5uy_lr4P_UeQI08OMBopBl6Q5Ly_4ClKDePio",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7369,7 +7369,7 @@
                    {
                        "album_title":  "We Will Rock You (Megan Thee Stallion Version)",
                        "album_id":  "OLAK5uy_mCfQcqVAA260fiM9uehvQYrunAZq0ESQ0",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7383,7 +7383,7 @@
                    {
                        "album_title":  "Face It Alone",
                        "album_id":  "OLAK5uy_miaNynhkIBiIUeOTC3TxFJGzWSX1K4dHA",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7397,7 +7397,7 @@
                    {
                        "album_title":  "Who Wants To Live Forever",
                        "album_id":  "OLAK5uy_maud0Wq-lWP6yjy6oEWaC51HemW2NrajI",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7411,7 +7411,7 @@
                    {
                        "album_title":  "You Are The Champions (In Support Of The Covid-19 Solidarity Response Fund)",
                        "album_id":  "OLAK5uy_lx1_8eunJPo5kogB6rP3YlRms9EUEjknk",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7425,7 +7425,7 @@
                    {
                        "album_title":  "We Are the Champions (Raw Sessions Version)",
                        "album_id":  "OLAK5uy_lvYr_Sybg-F2qgINuvBkgj4DqGXHRhZa0",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7439,7 +7439,7 @@
                    {
                        "album_title":  "We Will Rock You (Raw Sessions Version)",
                        "album_id":  "OLAK5uy_m21ue5DYARCqDyjprC_bdMQy4Q_SK7eZA",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7453,7 +7453,7 @@
                    {
                        "album_title":  "We Will Rock You (Fast) (BBC Session / October 28th 1977, Maida Vale 4 Studio)",
                        "album_id":  "OLAK5uy_mI8Z9WKmG3qaAWuASoGUb7vBjT21SaX5k",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7467,7 +7467,7 @@
                    {
                        "album_title":  "Let Me In Your Heart Again (William Orbit Mix)",
                        "album_id":  "OLAK5uy_nbbpWrl00XBFDdA6TPyVMmIyTmuEqfDhk",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7481,7 +7481,7 @@
                    {
                        "album_title":  "We Will Rock You VonLichten",
                        "album_id":  "OLAK5uy_mv-0ZFQs2i09Mz4QLMmdPQNNy6auUtj3Q",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7495,7 +7495,7 @@
                    {
                        "album_title":  "Machines (or \u0027Back To Humans\u0027)",
                        "album_id":  "OLAK5uy_mJci8qaMhtah-k23iFSEY2ykMY3WwwZAE",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7509,7 +7509,7 @@
                    {
                        "album_title":  "Flash / Football Fight",
                        "album_id":  "OLAK5uy_lv_Y2T5nDKhOj5x37I2sD81QVP8LuLs4Q",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7530,7 +7530,7 @@
                    {
                        "album_title":  "Another One Bites The Dust / Dragon Attack",
                        "album_id":  "OLAK5uy_kftaUyOzKtN0_Wd-THi17AnBonIRQyItw",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7551,7 +7551,7 @@
                    {
                        "album_title":  "Don\u0027t Stop Me Now / In Only Seven Days",
                        "album_id":  "OLAK5uy_kfa6ZkP7_6CHQuuAikGEd02a7u8aOuOiM",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7572,7 +7572,7 @@
                    {
                        "album_title":  "Fat Bottomed Girls / Bicycle Race",
                        "album_id":  "OLAK5uy_nTiJHm3IYmRaOpGx0FFcNgSrZGu6C8DSs",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7593,7 +7593,7 @@
                    {
                        "album_title":  "We Are The Champions / We Will Rock You",
                        "album_id":  "OLAK5uy_ncaSJLKPt1fQ9DaOAhy4Ex2qlVZtyD_IY",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7614,7 +7614,7 @@
                    {
                        "album_title":  "Crazy Little Thing Called Love (Live in Budapest)",
                        "album_id":  "OLAK5uy_nu0LtNf1lWnr92Lv0zVSVacmw-dJNc-iA",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7628,7 +7628,7 @@
                    {
                        "album_title":  "Tie Your Mother Down (Live in Budapest)",
                        "album_id":  "OLAK5uy_nv4d_HvgJajGOf6iLpdKiQet6gnw-aJvc",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7642,7 +7642,7 @@
                    {
                        "album_title":  "Who Wants to Live Forever (Live in Budapest)",
                        "album_id":  "OLAK5uy_njgKQqyAA6P8o9S0ZSZIxWtA6ZVt7GLE4",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7656,7 +7656,7 @@
                    {
                        "album_title":  "Radio Ga Ga (Live in Budapest)",
                        "album_id":  "OLAK5uy_kbynZck8EtKqyxdRwLf5Tjdt4dyDzwTRw",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7670,7 +7670,7 @@
                    {
                        "album_title":  "I Was Born To Love You (Live at Summer Sonic, Tokyo, Japan, 2014)",
                        "album_id":  "OLAK5uy_nvZgBPlf_sGz8QZkwUeThWizRlsnhVDpw",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7684,7 +7684,7 @@
                    {
                        "album_title":  "The Show Must Go On (Live at The O2, London, UK / 04/07/2018)",
                        "album_id":  "OLAK5uy_nYlC5sljSnlRuVJNFlPkYmX-O0HdJnUmw",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7698,7 +7698,7 @@
                    {
                        "album_title":  "Crazy Little Thing Called Love / We Will Rock You (Live)",
                        "album_id":  "OLAK5uy_llRxt_9qYLf1tD1PUm2MdKKQRZTQSoXR0",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7719,7 +7719,7 @@
                    {
                        "album_title":  "Who Wants to Live Forever (Stranger Things Remix)",
                        "album_id":  "OLAK5uy_knso0nUxV-sVcRLQFn2Dp8UD1aDbYnLCY",
-                       "artist":  null,
+                       "artist":  "Queen",
                        "tracks":  [
                                       {
                                           "track_number":  null,

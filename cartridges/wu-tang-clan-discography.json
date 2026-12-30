@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Wu Tang Clan discography",
+    "artist":  "Wu Tang Clan",
     "albums":  [
                    {
                        "album_title":  "Black Samson: The Saga Continues",
                        "album_id":  "OLAK5uy_mvDwOknobAoZ9fYPAESiKPAR-gDLnxHaI",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -82,7 +82,7 @@
                    {
                        "album_title":  "Black Samson, the Bastard Swordsman (Instrumental)",
                        "album_id":  "OLAK5uy_nFFJqG-e2pxzpgULTMfeKy31ZOLw_07aM",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -180,7 +180,7 @@
                    {
                        "album_title":  "Black Samson, the Bastard Swordsman",
                        "album_id":  "OLAK5uy_manc-kxS93yt1szHJQcysMeYkTD6RT7Q4",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -271,7 +271,7 @@
                    {
                        "album_title":  "The Saga Continues",
                        "album_id":  "OLAK5uy_m7FIIuMvb1_1wF6Bb9H2mT9fd30ZGd3bc",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -404,7 +404,7 @@
                    {
                        "album_title":  "A Better Tomorrow",
                        "album_id":  "OLAK5uy_n8tO6Tsj0L_c6LTMJ_biNX2xRhw3VdyFQ",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -516,7 +516,7 @@
                    {
                        "album_title":  "Legendary Weapons (Instrumental Version)",
                        "album_id":  "OLAK5uy_l-Y5YQLWHZAWDcpH3psJq9MjLV3yRnYTI",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -621,7 +621,7 @@
                    {
                        "album_title":  "Legendary Weapons",
                        "album_id":  "OLAK5uy_l-SvDEpmAb5asIazWvTiekKtEmCrqxN9w",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -726,7 +726,7 @@
                    {
                        "album_title":  "Wu-Tang Meets the Indie Culture Vol. 2: Enter the Dubstep",
                        "album_id":  "OLAK5uy_m4ZRhd913vvb5X0ixVF_oK4YM9jM237K4",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -866,7 +866,7 @@
                    {
                        "album_title":  "Wu-Tang Meets The Indie Culture Instrumentals",
                        "album_id":  "OLAK5uy_mJSJeu0TbqeZ-GEx3kt5k48OxgDKQ-10Q",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -971,7 +971,7 @@
                    {
                        "album_title":  "8 Diagrams",
                        "album_id":  "OLAK5uy_kC7NZeaQltXTZ11n-ksKvvy2OMxqDKSU0",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1076,7 +1076,7 @@
                    {
                        "album_title":  "Wu-Tang Meets The Indie Culture",
                        "album_id":  "OLAK5uy_lFu0lC_b3IjAm0uO7hSVi-1vxALoTvp2c",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1216,7 +1216,7 @@
                    {
                        "album_title":  "Disciples of the 36 Chambers: Chapter 1 (Live)",
                        "album_id":  "OLAK5uy_m11Hmic2YN9ElD8UHVj6NVTotGwPiEcCk",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1412,7 +1412,7 @@
                    {
                        "album_title":  "Iron Flag",
                        "album_id":  "OLAK5uy_noACAZA7Zu_uUOWkEpzds9lxfPMuCw00M",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1510,7 +1510,7 @@
                    {
                        "album_title":  "The W",
                        "album_id":  "OLAK5uy_l6MP5i86k_BYN0bkit_jsQFAbVwB_e8LE",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1608,7 +1608,7 @@
                    {
                        "album_title":  "Wu-Tang Forever",
                        "album_id":  "OLAK5uy_lUqq-5c0mZGQuPi1XXvzstroE9Pchy58Y",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1804,7 +1804,7 @@
                    {
                        "album_title":  "Enter The Wu-Tang (36 Chambers) [Expanded Edition]",
                        "album_id":  "OLAK5uy_mwIcbpishw-MNTuqBIcnsAxiFXl2dXKnI",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1916,7 +1916,7 @@
                    {
                        "album_title":  "Enter the Wu-Tang (36 Chambers)",
                        "album_id":  "OLAK5uy_lRxaF6d3E73gsvVtuaF0TCp1bNiAa0xyk",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1986,7 +1986,7 @@
                    {
                        "album_title":  "Reunited - The Remixes",
                        "album_id":  "OLAK5uy_laGtek7L7gA5FIdXjWUd70T4ipXTTjoYw",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2035,7 +2035,7 @@
                    {
                        "album_title":  "Method Man",
                        "album_id":  "OLAK5uy_k0EqoPuoCJZ6GHC1qQxQX7T2uzBK8gULA",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2126,7 +2126,7 @@
                    {
                        "album_title":  "The Essential Wu-Tang Clan",
                        "album_id":  "OLAK5uy_mU8KjOWot88-i8bHxbMowq075L6_P_RSs",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2336,7 +2336,7 @@
                    {
                        "album_title":  "Wu Tang Vs. Shaolin Masters",
                        "album_id":  "OLAK5uy_lXd1UAAU4Hpf1yvIcaV479g7F9uDmFbCY",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2518,7 +2518,7 @@
                    {
                        "album_title":  "Dreddy Kruger Presents: Think Differently Music - Wu-Tang Meets The Indie Culture The Lost Files",
                        "album_id":  "OLAK5uy_kEN2sa43BH6QvJjwHko9oACH1IqwDBN8A",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2665,7 +2665,7 @@
                    {
                        "album_title":  "Masta Killa Presents: The Next Chamber",
                        "album_id":  "OLAK5uy_kT9k-al_NzcOdLLF7r8l3D3Xu_bquCV44",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2770,7 +2770,7 @@
                    {
                        "album_title":  "Wu Music Group presents Pollen: The Swarm, Pt. 3",
                        "album_id":  "OLAK5uy_k3Lb2wrsqnh_ejUPvKN3tHkeaqgK4s0Mw",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2882,7 +2882,7 @@
                    {
                        "album_title":  "Wu: The Story Of The Wu-Tang Clan",
                        "album_id":  "OLAK5uy_mRqJUzQpIYE7elGNZ17lqNXrqwcSL--E8",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3001,7 +3001,7 @@
                    {
                        "album_title":  "Legend Of The Wu-Tang: Wu-Tang Clan\u0027s Greatest Hits",
                        "album_id":  "OLAK5uy_kipz7ASFXuZBvtPoT-4b922N11H9wvGnw",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3106,7 +3106,7 @@
                    {
                        "album_title":  "Wu-Tang Collective",
                        "album_id":  "OLAK5uy_kx6bnvIzUYNI5UiVuabmgTMG4QoEjfPW4",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3211,7 +3211,7 @@
                    {
                        "album_title":  "Wu-Chronicles: Chapter 2",
                        "album_id":  "OLAK5uy_kgB6FBxx71IeoaBq3v7Jkyrifm39EiB30",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3337,7 +3337,7 @@
                    {
                        "album_title":  "Wu-Chronicles",
                        "album_id":  "OLAK5uy_nVZEdP-YOWFOYfMDGS6eIBdueRBGXBGws",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3456,7 +3456,7 @@
                    {
                        "album_title":  "Wu-Tang Killa Bees: The Swarm",
                        "album_id":  "OLAK5uy_kVQYwu7odKXlLO0Bo7GVg_mVOjAh9hVbU",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3561,7 +3561,7 @@
                    {
                        "album_title":  "Of Mics and Men (Music from the Showtime Documentary Series)",
                        "album_id":  "OLAK5uy_mTqfzACzvGQZPnwLJylJHa-6sM7QQyBew",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3617,7 +3617,7 @@
                    {
                        "album_title":  "Soundtracks from the Shaolin Temple",
                        "album_id":  "OLAK5uy_n1fDcYtoqr_ABR9GwwbvTC9G18V8dhwiE",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3771,7 +3771,7 @@
                    {
                        "album_title":  "Lyrical Swords - EP",
                        "album_id":  "OLAK5uy_mcr03jcDyrLgjgmkGfM2P-CF6vEHmmYdc",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3827,7 +3827,7 @@
                    {
                        "album_title":  "Preservation",
                        "album_id":  "OLAK5uy_naR7jxb8RV8m0ssgp5F56ddoUQie3CmHc",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3862,7 +3862,7 @@
                    {
                        "album_title":  "Gravel Pit",
                        "album_id":  "OLAK5uy_mRlDMapga0Ht0tMsaDG8TTDm2-WzK8Mmw",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3897,7 +3897,7 @@
                    {
                        "album_title":  "C.R.E.A.M. (Cash Rules Everything Around Me)",
                        "album_id":  "OLAK5uy_kgv9ZSlNYGySfT3Wn7YHwxEO7cZHg41ro",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3932,7 +3932,7 @@
                    {
                        "album_title":  "Protect Ya Neck",
                        "album_id":  "OLAK5uy_ny4Zycy-1LatmPgkosWLpkb4h9Y5uZjo8",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3981,7 +3981,7 @@
                    {
                        "album_title":  "Knowledge My Wisdom",
                        "album_id":  "OLAK5uy_kYkD7Z0pm6uKQZprkmPUAIPohx2eYmhwo",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3995,7 +3995,7 @@
                    {
                        "album_title":  "God Body",
                        "album_id":  "OLAK5uy_lAa3v1gL5yi_GKbeXK9PH1PhwSlI50LiE",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4009,7 +4009,7 @@
                    {
                        "album_title":  "MYSTERY OF RAW",
                        "album_id":  "OLAK5uy_m58_NE9LAAF4zCcLIM39rnYkseStBJ3gA",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4023,7 +4023,7 @@
                    {
                        "album_title":  "Czariana Grande",
                        "album_id":  "OLAK5uy_mdi2XXdJyhkHlsHUhlaRN7loC_eFGXi-Q",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4037,7 +4037,7 @@
                    {
                        "album_title":  "Warriors Two, Cooley High",
                        "album_id":  "OLAK5uy_mD4Z9goFiSHzu2DZK58qDCYXYISC38FR8",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4051,7 +4051,7 @@
                    {
                        "album_title":  "Mandingo",
                        "album_id":  "OLAK5uy_kXndMH5MF4m-J83xy3LP0kf-pg20ivnJw",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4065,7 +4065,7 @@
                    {
                        "album_title":  "Claudine",
                        "album_id":  "OLAK5uy_nGz18IxHK4vWBKAGhoLuy57qaVq4LmOug",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4079,7 +4079,7 @@
                    {
                        "album_title":  "Uzi (Pinky Ring) (slowed + reverb)",
                        "album_id":  "OLAK5uy_mkcNSAjA3EfuB5234lbvYQZnclUs0vCAI",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4093,7 +4093,7 @@
                    {
                        "album_title":  "Protect Ya Neck (Shao Lin Version - slowed + reverb)",
                        "album_id":  "OLAK5uy_mOEC7ZwZGE11XN0gcbPoOYpEM3NSCjXhw",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4107,7 +4107,7 @@
                    {
                        "album_title":  "Hi",
                        "album_id":  "OLAK5uy_nbt8CdFTFqc5lOgCHMVNCezE717Bm_fS8",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4121,7 +4121,7 @@
                    {
                        "album_title":  "My Only One",
                        "album_id":  "OLAK5uy_myR1yLUFOIVnpbEkniwFxZ06rRCK3P9Fo",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4135,7 +4135,7 @@
                    {
                        "album_title":  "Lesson Learn\u0027d",
                        "album_id":  "OLAK5uy_m6_LdN6L9LLRvIbHSxa4ko5C3yOCq8i6U",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4149,7 +4149,7 @@
                    {
                        "album_title":  "People Say",
                        "album_id":  "OLAK5uy_m85DR6cK8Q9B1mzrOjPn6PoAmxPODxqPs",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4163,7 +4163,7 @@
                    {
                        "album_title":  "People Say",
                        "album_id":  "OLAK5uy_lF0xVtOYQfq09YDFtWcEv-lSiXldoe27E",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4177,7 +4177,7 @@
                    {
                        "album_title":  "Ruckus in B Minor",
                        "album_id":  "OLAK5uy_lUddObEyV1zzc1zgwwLFIhv8yHAL43YQw",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4191,7 +4191,7 @@
                    {
                        "album_title":  "Ron O\u0027Neal",
                        "album_id":  "OLAK5uy_lUJkUPbSikxG_wCrIE8RAA7bZppLTjiXw",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4205,7 +4205,7 @@
                    {
                        "album_title":  "Keep Watch",
                        "album_id":  "OLAK5uy_m2NOqe82kxteIvrJXJO6m4wauj-Szfrf4",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4219,7 +4219,7 @@
                    {
                        "album_title":  "225 Rounds",
                        "album_id":  "OLAK5uy_nG1GmVWBOXA0oFwae8rSjP6xY5nXNpce8",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4233,7 +4233,7 @@
                    {
                        "album_title":  "The Heart Gently Weeps",
                        "album_id":  "OLAK5uy_nP94y8B9uyKom2-iFu3oPo3A9aDN-GSsg",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4247,7 +4247,7 @@
                    {
                        "album_title":  "Biochemical Equation",
                        "album_id":  "OLAK5uy_kxTIUzynBXZ0vidyNZixODaX71sqGWRMQ",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4275,7 +4275,7 @@
                    {
                        "album_title":  "Gravel Pit (slowed + reverb)",
                        "album_id":  "OLAK5uy_mn3FS5aUy_B51K-sBksaZQa07IWjyVaII",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4289,7 +4289,7 @@
                    {
                        "album_title":  "It\u0027s Yourz",
                        "album_id":  "OLAK5uy_mrWbnYHrd1KtLKp29Y6uXbwrhS1mzOwCA",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4310,7 +4310,7 @@
                    {
                        "album_title":  "Triumph (slowed + reverb)",
                        "album_id":  "OLAK5uy_k5vKaWnsv3IQQ36O0gIIjkij1XrZHvk_s",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4324,7 +4324,7 @@
                    {
                        "album_title":  "Triumph",
                        "album_id":  "OLAK5uy_mgmOOJGGIZfcsWaYvRuLvF5atvi--H858",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4345,7 +4345,7 @@
                    {
                        "album_title":  "Da Mystery of Chessboxin\u0027",
                        "album_id":  "OLAK5uy_nqMtGybPKLTM1W3_wNnRt8gSgUfXWGgQk",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4373,7 +4373,7 @@
                    {
                        "album_title":  "Wu-Tang Clan Ain\u0027t Nuthing Ta F\u0027 Wit",
                        "album_id":  "OLAK5uy_mV8sn0TTZNwj2zKcUyfrrml_HrW2GKSe0",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4394,7 +4394,7 @@
                    {
                        "album_title":  "C.R.E.A.M. (Call of Duty: Modern Warfare 4 Remix)",
                        "album_id":  "OLAK5uy_ndTpffmL0iGv3JXXxb5MFRiJrrIJ9N8Lg",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4408,7 +4408,7 @@
                    {
                        "album_title":  "Hi (UNKLE Reconstruction)",
                        "album_id":  "OLAK5uy_nG8LHhilCHEtTBeK6sfmSOuQQFHIFmh4A",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4422,7 +4422,7 @@
                    {
                        "album_title":  "Pearl Harbor (REMIX)",
                        "album_id":  "OLAK5uy_nNG4bTWHw2OujvRoqaHd5B0RO4dviAlPg",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4436,7 +4436,7 @@
                    {
                        "album_title":  "Hood Go Bang! (Remix)",
                        "album_id":  "OLAK5uy_lu8kUkeXePLVo4YKMUdUPR2DyzCs9RxVw",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4450,7 +4450,7 @@
                    {
                        "album_title":  "Can It Be All So Simple",
                        "album_id":  "OLAK5uy_kDS9sitWO9-M9eGbx5XWCjtc1hCGi1nxo",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4478,7 +4478,7 @@
                    {
                        "album_title":  "Sinners (Mo\u0027 Better Blues)",
                        "album_id":  "OLAK5uy_msU5ND-DmsjpmL2vO3qtzY256dD3pF814",
-                       "artist":  null,
+                       "artist":  "Wu Tang Clan",
                        "tracks":  [
                                       {
                                           "track_number":  null,

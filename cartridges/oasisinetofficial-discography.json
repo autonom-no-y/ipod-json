@@ -1,0 +1,2631 @@
+﻿{
+    "cartridge_title":  "Oasis discography",
+    "artist":  "Oasis",
+    "albums":  [
+                   {
+                       "album_title":  "Acquiesce (Live from Wembley Stadium, 28 September ’25)",
+                       "album_id":  "OLAK5uy_nu9rFl2N_HOynjDT6d7QWuB0aMxzkA2hw",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Acquiesce (Live from Wembley Stadium, 28 September ’25)",
+                                          "youtube_id":  "t0BFye8j43s",
+                                          "url":  "https://www.youtube.com/watch?v=t0BFye8j43s",
+                                          "duration_sec":  251
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "(What\u0027s The Story) Morning Glory?",
+                       "album_id":  "OLAK5uy_l9CkN0eiuGfZFd1UvBVEcpEbt4C9Vt8Zo",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Hello (Official Lyric Video)",
+                                          "youtube_id":  "7HF1Sfos3v4",
+                                          "url":  "https://www.youtube.com/watch?v=7HF1Sfos3v4",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Roll With It (Official HD Remastered Video)",
+                                          "youtube_id":  "DrARl0dzd-0",
+                                          "url":  "https://www.youtube.com/watch?v=DrARl0dzd-0",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Wonderwall (Official Video)",
+                                          "youtube_id":  "6hzrDeceEKc",
+                                          "url":  "https://www.youtube.com/watch?v=6hzrDeceEKc",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Don\u0027t Look Back In Anger (Official Video)",
+                                          "youtube_id":  "r8OipmKFDeM",
+                                          "url":  "https://www.youtube.com/watch?v=r8OipmKFDeM",
+                                          "duration_sec":  288
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Hey Now! (Official Lyric Video)",
+                                          "youtube_id":  "Rl5DRpBqs4Q",
+                                          "url":  "https://www.youtube.com/watch?v=Rl5DRpBqs4Q",
+                                          "duration_sec":  347
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Swamp Song (Except 1) (Remastered)",
+                                          "youtube_id":  "rO24y0KRFfY",
+                                          "url":  "https://www.youtube.com/watch?v=rO24y0KRFfY",
+                                          "duration_sec":  45
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Some Might Say (Official HD Remastered Video)",
+                                          "youtube_id":  "oxOjIj18I9E",
+                                          "url":  "https://www.youtube.com/watch?v=oxOjIj18I9E",
+                                          "duration_sec":  262
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Cast No Shadow (Official Lyric Video)",
+                                          "youtube_id":  "p28UH0fY-7Y",
+                                          "url":  "https://www.youtube.com/watch?v=p28UH0fY-7Y",
+                                          "duration_sec":  301
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - She\u0027s Electric (Official Lyric Video)",
+                                          "youtube_id":  "h9JZWhjQDvc",
+                                          "url":  "https://www.youtube.com/watch?v=h9JZWhjQDvc",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Morning Glory (Official HD Remastered Video)",
+                                          "youtube_id":  "Wm54XyLwBAk",
+                                          "url":  "https://www.youtube.com/watch?v=Wm54XyLwBAk",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Swamp Song (Except 2) (Remastered)",
+                                          "youtube_id":  "uQP7S_rE7-s",
+                                          "url":  "https://www.youtube.com/watch?v=uQP7S_rE7-s",
+                                          "duration_sec":  41
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Champagne Supernova (Official Video)",
+                                          "youtube_id":  "tI-5uv4wryI",
+                                          "url":  "https://www.youtube.com/watch?v=tI-5uv4wryI",
+                                          "duration_sec":  449
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Definitely Maybe",
+                       "album_id":  "OLAK5uy_lwRxjnG6q9zPRti_3Av0_iN22rYyFa9Vk",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Rock \u0027N\u0027 Roll Star (Official HD Remastered Video)",
+                                          "youtube_id":  "3aatEBIZHNU",
+                                          "url":  "https://www.youtube.com/watch?v=3aatEBIZHNU",
+                                          "duration_sec":  277
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Shakermaker (Official HD Remastered Video)",
+                                          "youtube_id":  "3FpNw3286y8",
+                                          "url":  "https://www.youtube.com/watch?v=3FpNw3286y8",
+                                          "duration_sec":  309
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Live Forever (Official HD Remastered Video)",
+                                          "youtube_id":  "TDe1DqxwJoc",
+                                          "url":  "https://www.youtube.com/watch?v=TDe1DqxwJoc",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Up In The Sky (Official Lyric Video)",
+                                          "youtube_id":  "wKkgoi8_mgE",
+                                          "url":  "https://www.youtube.com/watch?v=wKkgoi8_mgE",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Columbia (Official Lyric Video)",
+                                          "youtube_id":  "7QyF5UdhBJI",
+                                          "url":  "https://www.youtube.com/watch?v=7QyF5UdhBJI",
+                                          "duration_sec":  378
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Supersonic (Official HD Remastered Video)",
+                                          "youtube_id":  "BJKpUH2kJQg",
+                                          "url":  "https://www.youtube.com/watch?v=BJKpUH2kJQg",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Bring It On Down (Official Lyric Video)",
+                                          "youtube_id":  "GQbT1CqlLvo",
+                                          "url":  "https://www.youtube.com/watch?v=GQbT1CqlLvo",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Cigarettes \u0026 Alcohol (Official HD Remastered Video)",
+                                          "youtube_id":  "SaeLKhRnkhQ",
+                                          "url":  "https://www.youtube.com/watch?v=SaeLKhRnkhQ",
+                                          "duration_sec":  289
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Digsy\u0027s Dinner (Official Lyric Video)",
+                                          "youtube_id":  "t7U2opOC2p8",
+                                          "url":  "https://www.youtube.com/watch?v=t7U2opOC2p8",
+                                          "duration_sec":  154
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Slide Away (Official Visualiser)",
+                                          "youtube_id":  "X5QBFoDhaH4",
+                                          "url":  "https://www.youtube.com/watch?v=X5QBFoDhaH4",
+                                          "duration_sec":  393
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Married With Children (Official Lyric Video)",
+                                          "youtube_id":  "EOoidN2s5qY",
+                                          "url":  "https://www.youtube.com/watch?v=EOoidN2s5qY",
+                                          "duration_sec":  196
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Dig Out Your Soul",
+                       "album_id":  "OLAK5uy_n6bKwCC-yUNhQ4d96Tqj7b4Q1kR4iKYBU",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bag It Up",
+                                          "youtube_id":  "AAVz6-s9MYo",
+                                          "url":  "https://www.youtube.com/watch?v=AAVz6-s9MYo",
+                                          "duration_sec":  281
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Turning",
+                                          "youtube_id":  "wOEfgOZxN44",
+                                          "url":  "https://www.youtube.com/watch?v=wOEfgOZxN44",
+                                          "duration_sec":  305
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Waiting For The Rapture",
+                                          "youtube_id":  "CO1UIJShJ7E",
+                                          "url":  "https://www.youtube.com/watch?v=CO1UIJShJ7E",
+                                          "duration_sec":  183
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - The Shock Of The Lightning (Official Video)",
+                                          "youtube_id":  "87IQhui_Yy8",
+                                          "url":  "https://www.youtube.com/watch?v=87IQhui_Yy8",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - I\u0027m Outta Time",
+                                          "youtube_id":  "bPm6f1HNzgw",
+                                          "url":  "https://www.youtube.com/watch?v=bPm6f1HNzgw",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "[Get Off Your] High Horse Lady",
+                                          "youtube_id":  "Mp7o4dvqMww",
+                                          "url":  "https://www.youtube.com/watch?v=Mp7o4dvqMww",
+                                          "duration_sec":  247
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Falling Down (Official Video)",
+                                          "youtube_id":  "TEzmU7YSXJs",
+                                          "url":  "https://www.youtube.com/watch?v=TEzmU7YSXJs",
+                                          "duration_sec":  299
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "To Be Where There\u0027s Life",
+                                          "youtube_id":  "ZlnUtrlWvZ4",
+                                          "url":  "https://www.youtube.com/watch?v=ZlnUtrlWvZ4",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ain\u0027t Got Nothin\u0027",
+                                          "youtube_id":  "c7UJqtkH-0E",
+                                          "url":  "https://www.youtube.com/watch?v=c7UJqtkH-0E",
+                                          "duration_sec":  135
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Nature Of Reality",
+                                          "youtube_id":  "uHWiuCPcNUw",
+                                          "url":  "https://www.youtube.com/watch?v=uHWiuCPcNUw",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Soldier On",
+                                          "youtube_id":  "Y1cYaXvUhA4",
+                                          "url":  "https://www.youtube.com/watch?v=Y1cYaXvUhA4",
+                                          "duration_sec":  291
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Don\u0027t Believe The Truth",
+                       "album_id":  "OLAK5uy_kYQehvGEasEdsZSs6RReyds_PBuPHfhKc",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turn Up The Sun",
+                                          "youtube_id":  "8MTgXPG3n3M",
+                                          "url":  "https://www.youtube.com/watch?v=8MTgXPG3n3M",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mucky Fingers",
+                                          "youtube_id":  "wwrSa0_0NzA",
+                                          "url":  "https://www.youtube.com/watch?v=wwrSa0_0NzA",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Lyla (Official Video)",
+                                          "youtube_id":  "oQZQ5MHehes",
+                                          "url":  "https://www.youtube.com/watch?v=oQZQ5MHehes",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love Like A Bomb",
+                                          "youtube_id":  "ENuR3Qmu8oM",
+                                          "url":  "https://www.youtube.com/watch?v=ENuR3Qmu8oM",
+                                          "duration_sec":  173
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - The Importance Of Being Idle  (Official Video)",
+                                          "youtube_id":  "jySfU10IQu4",
+                                          "url":  "https://www.youtube.com/watch?v=jySfU10IQu4",
+                                          "duration_sec":  237
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Meaning Of Soul",
+                                          "youtube_id":  "aAUOv3lYaIc",
+                                          "url":  "https://www.youtube.com/watch?v=aAUOv3lYaIc",
+                                          "duration_sec":  103
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Guess God Thinks I\u0027m Abel",
+                                          "youtube_id":  "lexG4QGaLbo",
+                                          "url":  "https://www.youtube.com/watch?v=lexG4QGaLbo",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Part Of The Queue",
+                                          "youtube_id":  "X1qz2I60108",
+                                          "url":  "https://www.youtube.com/watch?v=X1qz2I60108",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Keep The Dream Alive",
+                                          "youtube_id":  "WM5PDIf0M60",
+                                          "url":  "https://www.youtube.com/watch?v=WM5PDIf0M60",
+                                          "duration_sec":  346
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "A Bell Will Ring",
+                                          "youtube_id":  "q8-2_N4WrHk",
+                                          "url":  "https://www.youtube.com/watch?v=q8-2_N4WrHk",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Let There Be Love (Official Video)",
+                                          "youtube_id":  "3TqJa0RZOUc",
+                                          "url":  "https://www.youtube.com/watch?v=3TqJa0RZOUc",
+                                          "duration_sec":  285
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Heathen Chemistry",
+                       "album_id":  "OLAK5uy_mdS3KZZleTyzNvlJwWyVVnWedH6OjFjCM",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - The Hindu Times (Official Video)",
+                                          "youtube_id":  "Wp5zZ5cdu98",
+                                          "url":  "https://www.youtube.com/watch?v=Wp5zZ5cdu98",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Force Of Nature",
+                                          "youtube_id":  "laLTLdDwX2E",
+                                          "url":  "https://www.youtube.com/watch?v=laLTLdDwX2E",
+                                          "duration_sec":  292
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hung In A Bad Place",
+                                          "youtube_id":  "G5XhXGxpPEE",
+                                          "url":  "https://www.youtube.com/watch?v=G5XhXGxpPEE",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Stop Crying Your Heart Out (Official Video)",
+                                          "youtube_id":  "dhZUsNJ-LQU",
+                                          "url":  "https://www.youtube.com/watch?v=dhZUsNJ-LQU",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Songbird (Official Visualiser)",
+                                          "youtube_id":  "BEGWD_4t3qQ",
+                                          "url":  "https://www.youtube.com/watch?v=BEGWD_4t3qQ",
+                                          "duration_sec":  129
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Little By Little (Official Video)",
+                                          "youtube_id":  "tM1RS_5IAiE",
+                                          "url":  "https://www.youtube.com/watch?v=tM1RS_5IAiE",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "A Quick Peep",
+                                          "youtube_id":  "PMsvkezNpFM",
+                                          "url":  "https://www.youtube.com/watch?v=PMsvkezNpFM",
+                                          "duration_sec":  78
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "[Probably] All In My Mind",
+                                          "youtube_id":  "b4-QVuW1fAw",
+                                          "url":  "https://www.youtube.com/watch?v=b4-QVuW1fAw",
+                                          "duration_sec":  242
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "She Is Love",
+                                          "youtube_id":  "RvPqpSk4X6M",
+                                          "url":  "https://www.youtube.com/watch?v=RvPqpSk4X6M",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Born On A Different Cloud",
+                                          "youtube_id":  "SnnGhsS22qk",
+                                          "url":  "https://www.youtube.com/watch?v=SnnGhsS22qk",
+                                          "duration_sec":  369
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Better Man",
+                                          "youtube_id":  "oS-HbbYOH78",
+                                          "url":  "https://www.youtube.com/watch?v=oS-HbbYOH78",
+                                          "duration_sec":  2283
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Standing On The Shoulder Of Giants",
+                       "album_id":  "OLAK5uy_mTV8fAw_w4D-HJMEsgh9KYmhh5yp7z_RA",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fuckin\u0027 in the Bushes",
+                                          "youtube_id":  "hQONUdzwfC4",
+                                          "url":  "https://www.youtube.com/watch?v=hQONUdzwfC4",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Go Let It Out (Official Video)",
+                                          "youtube_id":  "-6X0rOC32AA",
+                                          "url":  "https://www.youtube.com/watch?v=-6X0rOC32AA",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Who Feels Love? (Official Video)",
+                                          "youtube_id":  "HyPl3n1rYu0",
+                                          "url":  "https://www.youtube.com/watch?v=HyPl3n1rYu0",
+                                          "duration_sec":  341
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Put Yer Money Where Yer Mouth Is",
+                                          "youtube_id":  "WZadIjoaIvo",
+                                          "url":  "https://www.youtube.com/watch?v=WZadIjoaIvo",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Little James",
+                                          "youtube_id":  "ZcmsedcnpsY",
+                                          "url":  "https://www.youtube.com/watch?v=ZcmsedcnpsY",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gas Panic!",
+                                          "youtube_id":  "uVHTZKEc1ro",
+                                          "url":  "https://www.youtube.com/watch?v=uVHTZKEc1ro",
+                                          "duration_sec":  369
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Where Did It All Go Wrong? (Official Video)",
+                                          "youtube_id":  "pPHCLOaA5Ms",
+                                          "url":  "https://www.youtube.com/watch?v=pPHCLOaA5Ms",
+                                          "duration_sec":  267
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Sunday Morning Call (Official Video)",
+                                          "youtube_id":  "-51-0Mx_n0w",
+                                          "url":  "https://www.youtube.com/watch?v=-51-0Mx_n0w",
+                                          "duration_sec":  333
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Can See A Liar",
+                                          "youtube_id":  "HAF61EEvKXw",
+                                          "url":  "https://www.youtube.com/watch?v=HAF61EEvKXw",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Roll It Over",
+                                          "youtube_id":  "pleeYqFVR4E",
+                                          "url":  "https://www.youtube.com/watch?v=pleeYqFVR4E",
+                                          "duration_sec":  392
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Masterplan (Remastered Edition)",
+                       "album_id":  "OLAK5uy_lf4nRhTAp_zeOtJ0oZYdwt6Oq16RTyNmA",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Acquiesce",
+                                          "youtube_id":  "N7xdHY8HK9Y",
+                                          "url":  "https://www.youtube.com/watch?v=N7xdHY8HK9Y",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Underneath The Sky (Official Visualiser)",
+                                          "youtube_id":  "KwTVRemzwLs",
+                                          "url":  "https://www.youtube.com/watch?v=KwTVRemzwLs",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Talk Tonight (Official Lyric Video)",
+                                          "youtube_id":  "bb6e2Brz9Nw",
+                                          "url":  "https://www.youtube.com/watch?v=bb6e2Brz9Nw",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Going Nowhere (Official Visualiser)",
+                                          "youtube_id":  "by7bxBXMwYI",
+                                          "url":  "https://www.youtube.com/watch?v=by7bxBXMwYI",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Fade Away (Official Lyric Video)",
+                                          "youtube_id":  "PkBYZdZ3RoI",
+                                          "url":  "https://www.youtube.com/watch?v=PkBYZdZ3RoI",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - The Swamp Song (Official Visualiser)",
+                                          "youtube_id":  "ea67ah2C9yc",
+                                          "url":  "https://www.youtube.com/watch?v=ea67ah2C9yc",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - I Am The Walrus (Official Visualiser)",
+                                          "youtube_id":  "uPs3oCDpvXc",
+                                          "url":  "https://www.youtube.com/watch?v=uPs3oCDpvXc",
+                                          "duration_sec":  386
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Listen Up (Official Lyric Video)",
+                                          "youtube_id":  "fpxGFlN6njc",
+                                          "url":  "https://www.youtube.com/watch?v=fpxGFlN6njc",
+                                          "duration_sec":  381
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Rockin\u0027 Chair (Official Lyric Video)",
+                                          "youtube_id":  "w7491BIpGZA",
+                                          "url":  "https://www.youtube.com/watch?v=w7491BIpGZA",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Half The World Away (Official Lyric Video)",
+                                          "youtube_id":  "Tiqxn3iOmxY",
+                                          "url":  "https://www.youtube.com/watch?v=Tiqxn3iOmxY",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - (It\u0027s Good) To Be Free (Official Visualiser)",
+                                          "youtube_id":  "pzS7k24kl5g",
+                                          "url":  "https://www.youtube.com/watch?v=pzS7k24kl5g",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Stay Young (Official Visualiser)",
+                                          "youtube_id":  "Hxsvl-Nb_M4",
+                                          "url":  "https://www.youtube.com/watch?v=Hxsvl-Nb_M4",
+                                          "duration_sec":  306
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Headshrinker (Official Visualiser)",
+                                          "youtube_id":  "4EhiVJVaNqQ",
+                                          "url":  "https://www.youtube.com/watch?v=4EhiVJVaNqQ",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - The Masterplan",
+                                          "youtube_id":  "dPPi2D6GK7A",
+                                          "url":  "https://www.youtube.com/watch?v=dPPi2D6GK7A",
+                                          "duration_sec":  332
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Be Here Now (Deluxe Remastered Edition)",
+                       "album_id":  "OLAK5uy_nqhqz8GP2n5DJB-jpMnl-ydnDQwx0Y5BY",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - D’You Know What I Mean? (Official Video)",
+                                          "youtube_id":  "GjwRIjrC4io",
+                                          "url":  "https://www.youtube.com/watch?v=GjwRIjrC4io",
+                                          "duration_sec":  444
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Big Mouth (Remastered)",
+                                          "youtube_id":  "4nQLTE0blQg",
+                                          "url":  "https://www.youtube.com/watch?v=4nQLTE0blQg",
+                                          "duration_sec":  312
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Magic Pie (Remastered)",
+                                          "youtube_id":  "G90sQgCqiII",
+                                          "url":  "https://www.youtube.com/watch?v=G90sQgCqiII",
+                                          "duration_sec":  431
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Stand By Me (Official Video)",
+                                          "youtube_id":  "maTP315XZCQ",
+                                          "url":  "https://www.youtube.com/watch?v=maTP315XZCQ",
+                                          "duration_sec":  358
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Hope, I Think, I Know (Remastered)",
+                                          "youtube_id":  "mNNcC8zVVRY",
+                                          "url":  "https://www.youtube.com/watch?v=mNNcC8zVVRY",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Girl In The Dirty Shirt (Remastered)",
+                                          "youtube_id":  "MG-vNh3CdTc",
+                                          "url":  "https://www.youtube.com/watch?v=MG-vNh3CdTc",
+                                          "duration_sec":  350
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fade In-Out (Remastered)",
+                                          "youtube_id":  "P6Pk7nAeEJo",
+                                          "url":  "https://www.youtube.com/watch?v=P6Pk7nAeEJo",
+                                          "duration_sec":  412
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Don\u0027t Go Away",
+                                          "youtube_id":  "Ab1nJg4RKw0",
+                                          "url":  "https://www.youtube.com/watch?v=Ab1nJg4RKw0",
+                                          "duration_sec":  288
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Be Here Now (Remastered)",
+                                          "youtube_id":  "vn-X88PgIaU",
+                                          "url":  "https://www.youtube.com/watch?v=vn-X88PgIaU",
+                                          "duration_sec":  313
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - All Around The World (Official Video)",
+                                          "youtube_id":  "bdT8ixdxPX4",
+                                          "url":  "https://www.youtube.com/watch?v=bdT8ixdxPX4",
+                                          "duration_sec":  423
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Gettin\u0027 Better (Man!!)",
+                                          "youtube_id":  "iFRQ3_Yoyys",
+                                          "url":  "https://www.youtube.com/watch?v=iFRQ3_Yoyys",
+                                          "duration_sec":  424
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All Around The World (Reprise)",
+                                          "youtube_id":  "bumc2SSw5KU",
+                                          "url":  "https://www.youtube.com/watch?v=bumc2SSw5KU",
+                                          "duration_sec":  125
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Stay Young (Official Visualiser)",
+                                          "youtube_id":  "Hxsvl-Nb_M4",
+                                          "url":  "https://www.youtube.com/watch?v=Hxsvl-Nb_M4",
+                                          "duration_sec":  306
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Fame (Remastered)",
+                                          "youtube_id":  "2jgj_SUAUyM",
+                                          "url":  "https://www.youtube.com/watch?v=2jgj_SUAUyM",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Flashbax (Remastered)",
+                                          "youtube_id":  "8rQwODCazEw",
+                                          "url":  "https://www.youtube.com/watch?v=8rQwODCazEw",
+                                          "duration_sec":  310
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "[I Got] The Fever",
+                                          "youtube_id":  "Moso6VdOkNY",
+                                          "url":  "https://www.youtube.com/watch?v=Moso6VdOkNY",
+                                          "duration_sec":  316
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Sister Lover (Remastered)",
+                                          "youtube_id":  "70sftaOknvY",
+                                          "url":  "https://www.youtube.com/watch?v=70sftaOknvY",
+                                          "duration_sec":  360
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Going Nowhere (Official Visualiser)",
+                                          "youtube_id":  "by7bxBXMwYI",
+                                          "url":  "https://www.youtube.com/watch?v=by7bxBXMwYI",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stand By Me (Live at Bonehead\u0027s Outtake)",
+                                          "youtube_id":  "YbxBfojU6u8",
+                                          "url":  "https://www.youtube.com/watch?v=YbxBfojU6u8",
+                                          "duration_sec":  363
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Untitled (Demo)",
+                                          "youtube_id":  "kZujmrsEOMo",
+                                          "url":  "https://www.youtube.com/watch?v=kZujmrsEOMo",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Help! (Live in LA)",
+                                          "youtube_id":  "JM8ORI2e60s",
+                                          "url":  "https://www.youtube.com/watch?v=JM8ORI2e60s",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Setting Sun (Live Radio Broadcast)",
+                                          "youtube_id":  "via6LN3jexo",
+                                          "url":  "https://www.youtube.com/watch?v=via6LN3jexo",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "If We Shadows (Demo)",
+                                          "youtube_id":  "JADtCrZtXEo",
+                                          "url":  "https://www.youtube.com/watch?v=JADtCrZtXEo",
+                                          "duration_sec":  294
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Go Away (Demo)",
+                                          "youtube_id":  "NN8i0RA_vCY",
+                                          "url":  "https://www.youtube.com/watch?v=NN8i0RA_vCY",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - My Big Mouth (Live At Knebworth Park)",
+                                          "youtube_id":  "IqbPBWQNkzM",
+                                          "url":  "https://www.youtube.com/watch?v=IqbPBWQNkzM",
+                                          "duration_sec":  323
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - D\u0027You Know What I Mean? (Official HD Remastered Video)",
+                                          "youtube_id":  "jyJU2136ym4",
+                                          "url":  "https://www.youtube.com/watch?v=jyJU2136ym4",
+                                          "duration_sec":  345
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "D\u0027You Know What I Mean? (Mustique Demo)",
+                                          "youtube_id":  "Ur7SVXBPg8k",
+                                          "url":  "https://www.youtube.com/watch?v=Ur7SVXBPg8k",
+                                          "duration_sec":  436
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Big Mouth (Mustique Demo)",
+                                          "youtube_id":  "N1Cu3246KVI",
+                                          "url":  "https://www.youtube.com/watch?v=N1Cu3246KVI",
+                                          "duration_sec":  318
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Sister Lover (Mustique Demo)",
+                                          "youtube_id":  "ffnimOGI2Lg",
+                                          "url":  "https://www.youtube.com/watch?v=ffnimOGI2Lg",
+                                          "duration_sec":  370
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Stand By Me Mustique Demo (Official Audio)",
+                                          "youtube_id":  "sgJQsYKQDAk",
+                                          "url":  "https://www.youtube.com/watch?v=sgJQsYKQDAk",
+                                          "duration_sec":  364
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Hope, I Think, I Know (Mustique Demo)",
+                                          "youtube_id":  "KoZif2bmW6g",
+                                          "url":  "https://www.youtube.com/watch?v=KoZif2bmW6g",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Girl In The Dirty Shirt (Mustique Demo)",
+                                          "youtube_id":  "_r_0zDJ4D6Q",
+                                          "url":  "https://www.youtube.com/watch?v=_r_0zDJ4D6Q",
+                                          "duration_sec":  324
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Go Away (Mustique Demo)",
+                                          "youtube_id":  "SozaMHKkgtc",
+                                          "url":  "https://www.youtube.com/watch?v=SozaMHKkgtc",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Trip Inside (Be Here Now)",
+                                          "youtube_id":  "jMYvrBX_Ijo",
+                                          "url":  "https://www.youtube.com/watch?v=jMYvrBX_Ijo",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fade In-Out (Mustique Demo)",
+                                          "youtube_id":  "ZqnbSTHVaHs",
+                                          "url":  "https://www.youtube.com/watch?v=ZqnbSTHVaHs",
+                                          "duration_sec":  363
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stay Young (Mustique Demo)",
+                                          "youtube_id":  "P86swDCOiHc",
+                                          "url":  "https://www.youtube.com/watch?v=P86swDCOiHc",
+                                          "duration_sec":  297
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Angel Child (Demo)",
+                                          "youtube_id":  "nrcwScW1MmI",
+                                          "url":  "https://www.youtube.com/watch?v=nrcwScW1MmI",
+                                          "duration_sec":  269
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Fame (Mustique Demo)",
+                                          "youtube_id":  "GRIn4JqD7AE",
+                                          "url":  "https://www.youtube.com/watch?v=GRIn4JqD7AE",
+                                          "duration_sec":  286
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All Around The World (Mustique Demo)",
+                                          "youtube_id":  "8d_YEbr9tnM",
+                                          "url":  "https://www.youtube.com/watch?v=8d_YEbr9tnM",
+                                          "duration_sec":  391
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Gettin\u0027 Better (Man!!)",
+                                          "youtube_id":  "CDKLXJ2afmU",
+                                          "url":  "https://www.youtube.com/watch?v=CDKLXJ2afmU",
+                                          "duration_sec":  398
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "(What\u0027s The Story) Morning Glory? (30th Anniversary Deluxe Edition)",
+                       "album_id":  "OLAK5uy_nwLPEdSExVnJ7A8AFfYWWjbk3kVGhynGE",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Hello (Official Lyric Video)",
+                                          "youtube_id":  "7HF1Sfos3v4",
+                                          "url":  "https://www.youtube.com/watch?v=7HF1Sfos3v4",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Roll With It (Official HD Remastered Video)",
+                                          "youtube_id":  "DrARl0dzd-0",
+                                          "url":  "https://www.youtube.com/watch?v=DrARl0dzd-0",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Wonderwall (Official Video)",
+                                          "youtube_id":  "6hzrDeceEKc",
+                                          "url":  "https://www.youtube.com/watch?v=6hzrDeceEKc",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Don\u0027t Look Back In Anger (Official Video)",
+                                          "youtube_id":  "r8OipmKFDeM",
+                                          "url":  "https://www.youtube.com/watch?v=r8OipmKFDeM",
+                                          "duration_sec":  288
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Hey Now! (Official Lyric Video)",
+                                          "youtube_id":  "Rl5DRpBqs4Q",
+                                          "url":  "https://www.youtube.com/watch?v=Rl5DRpBqs4Q",
+                                          "duration_sec":  347
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Swamp Song (Excerpt 1) (Remastered)",
+                                          "youtube_id":  "rOd06fQPFoA",
+                                          "url":  "https://www.youtube.com/watch?v=rOd06fQPFoA",
+                                          "duration_sec":  45
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Some Might Say (Official HD Remastered Video)",
+                                          "youtube_id":  "oxOjIj18I9E",
+                                          "url":  "https://www.youtube.com/watch?v=oxOjIj18I9E",
+                                          "duration_sec":  262
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Cast No Shadow (Official Lyric Video)",
+                                          "youtube_id":  "p28UH0fY-7Y",
+                                          "url":  "https://www.youtube.com/watch?v=p28UH0fY-7Y",
+                                          "duration_sec":  301
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - She\u0027s Electric (Official Lyric Video)",
+                                          "youtube_id":  "h9JZWhjQDvc",
+                                          "url":  "https://www.youtube.com/watch?v=h9JZWhjQDvc",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Morning Glory (Official HD Remastered Video)",
+                                          "youtube_id":  "Wm54XyLwBAk",
+                                          "url":  "https://www.youtube.com/watch?v=Wm54XyLwBAk",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Swamp Song (Excerpt 2) (Remastered)",
+                                          "youtube_id":  "kXVN5s9NcRA",
+                                          "url":  "https://www.youtube.com/watch?v=kXVN5s9NcRA",
+                                          "duration_sec":  40
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Champagne Supernova (Official Video)",
+                                          "youtube_id":  "tI-5uv4wryI",
+                                          "url":  "https://www.youtube.com/watch?v=tI-5uv4wryI",
+                                          "duration_sec":  449
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - ‘Cast No Shadow (Unplugged)’ Official Visualiser",
+                                          "youtube_id":  "uIDRGRrxffI",
+                                          "url":  "https://www.youtube.com/watch?v=uIDRGRrxffI",
+                                          "duration_sec":  301
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - ‘Morning Glory (Unplugged)’ Official Visualiser",
+                                          "youtube_id":  "6wSLbaNqOWE",
+                                          "url":  "https://www.youtube.com/watch?v=6wSLbaNqOWE",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - \u0027Wonderwall (Unplugged)’ Official Visualiser",
+                                          "youtube_id":  "aYhiKv75r28",
+                                          "url":  "https://www.youtube.com/watch?v=aYhiKv75r28",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Acquiesce (Unplugged)",
+                                          "youtube_id":  "ql2k9RyzoH8",
+                                          "url":  "https://www.youtube.com/watch?v=ql2k9RyzoH8",
+                                          "duration_sec":  242
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Champagne Supernova (Unplugged)",
+                                          "youtube_id":  "XqbIhwe432A",
+                                          "url":  "https://www.youtube.com/watch?v=XqbIhwe432A",
+                                          "duration_sec":  389
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Knebworth 1996 (Live)",
+                       "album_id":  "OLAK5uy_lDcCgpUol3MP_f6vJRzsZoNHZaTEtZerY",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Columbia (Live at Knebworth, 10 August \u002796)",
+                                          "youtube_id":  "_QKfaWTpFrs",
+                                          "url":  "https://www.youtube.com/watch?v=_QKfaWTpFrs",
+                                          "duration_sec":  288
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Acquiesce (Live at Knebworth, 10 August ’96)",
+                                          "youtube_id":  "M25MPBI-utA",
+                                          "url":  "https://www.youtube.com/watch?v=M25MPBI-utA",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Supersonic (Live at Knebworth, 10 August \u002796)",
+                                          "youtube_id":  "qoJqyyv0TQ0",
+                                          "url":  "https://www.youtube.com/watch?v=qoJqyyv0TQ0",
+                                          "duration_sec":  310
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hello (Live at Knebworth, 11 August \u002796)",
+                                          "youtube_id":  "n2fk6HJ3Jts",
+                                          "url":  "https://www.youtube.com/watch?v=n2fk6HJ3Jts",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "OASIS  - Some Might Say (Live at Knebworth) [Sunday 11th August, 1996]",
+                                          "youtube_id":  "jj_jJl5bBfU",
+                                          "url":  "https://www.youtube.com/watch?v=jj_jJl5bBfU",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Roll With It (Live at Knebworth, 11 August \u002796)",
+                                          "youtube_id":  "CtpvbS4j2p8",
+                                          "url":  "https://www.youtube.com/watch?v=CtpvbS4j2p8",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Slide Away (Live at Knebworth, 11 August \u002796)",
+                                          "youtube_id":  "XFQaCAQUGG8",
+                                          "url":  "https://www.youtube.com/watch?v=XFQaCAQUGG8",
+                                          "duration_sec":  348
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Morning Glory (Live at Knebworth, 11 August \u002796)",
+                                          "youtube_id":  "_XuSzpFCqHo",
+                                          "url":  "https://www.youtube.com/watch?v=_XuSzpFCqHo",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Round Are Way (Live at Knebworth, 10 August \u002796)",
+                                          "youtube_id":  "2VJrJYGlWEk",
+                                          "url":  "https://www.youtube.com/watch?v=2VJrJYGlWEk",
+                                          "duration_sec":  288
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cigarettes \u0026 Alcohol (Live at Knebworth, 10 August \u002796)",
+                                          "youtube_id":  "PUfNVjynWuI",
+                                          "url":  "https://www.youtube.com/watch?v=PUfNVjynWuI",
+                                          "duration_sec":  283
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Whatever (Live at Knebworth, 10 August \u002796)",
+                                          "youtube_id":  "7WzmlPmxIco",
+                                          "url":  "https://www.youtube.com/watch?v=7WzmlPmxIco",
+                                          "duration_sec":  360
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cast No Shadow (Live at Knebworth, 10 August \u002796)",
+                                          "youtube_id":  "EnplR7EpkNk",
+                                          "url":  "https://www.youtube.com/watch?v=EnplR7EpkNk",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Wonderwall (Live at Knebworth, 10 August ’96)",
+                                          "youtube_id":  "Ve1EbKsNCdw",
+                                          "url":  "https://www.youtube.com/watch?v=Ve1EbKsNCdw",
+                                          "duration_sec":  247
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Masterplan (Live at Knebworth, 10 August \u002796)",
+                                          "youtube_id":  "XwwUmWnZw58",
+                                          "url":  "https://www.youtube.com/watch?v=XwwUmWnZw58",
+                                          "duration_sec":  281
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Look Back In Anger (Live at Knebworth, 11 August \u002796)",
+                                          "youtube_id":  "8UYLLA88yM4",
+                                          "url":  "https://www.youtube.com/watch?v=8UYLLA88yM4",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Big Mouth (Live at Knebworth, 10 August \u002796)",
+                                          "youtube_id":  "CTAoTY9OX0E",
+                                          "url":  "https://www.youtube.com/watch?v=CTAoTY9OX0E",
+                                          "duration_sec":  311
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Gettin\u0027 Better (Man!!) (Live at Knebworth, 11 August \u002796)",
+                                          "youtube_id":  "U1hoRCLiW7Q",
+                                          "url":  "https://www.youtube.com/watch?v=U1hoRCLiW7Q",
+                                          "duration_sec":  357
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Live Forever (Live At Knebworth) Taken from the cinematic documentary \u0027Oasis Knebworth 1996\u0027",
+                                          "youtube_id":  "ZVyuB1hhaMk",
+                                          "url":  "https://www.youtube.com/watch?v=ZVyuB1hhaMk",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Champagne Supernova (Live at Knebworth, 11 August \u002796)",
+                                          "youtube_id":  "P_tkqnuVj0E",
+                                          "url":  "https://www.youtube.com/watch?v=P_tkqnuVj0E",
+                                          "duration_sec":  447
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - I Am The Walrus (Live at Knebworth, 11 August ’96)",
+                                          "youtube_id":  "Ram8JeA3khI",
+                                          "url":  "https://www.youtube.com/watch?v=Ram8JeA3khI",
+                                          "duration_sec":  380
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Familiar To Millions (Live)",
+                       "album_id":  "OLAK5uy_l8arTtv1ifFFE_0vNvPklxdgoSkC9cHxA",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Go Let It Out (Live at Wembley Stadium, July 2000)",
+                                          "youtube_id":  "_gsVKNO2r9c",
+                                          "url":  "https://www.youtube.com/watch?v=_gsVKNO2r9c",
+                                          "duration_sec":  333
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Who Feels Love? (Live at Wembley Stadium, July 2000)",
+                                          "youtube_id":  "th9u4t3mqtk",
+                                          "url":  "https://www.youtube.com/watch?v=th9u4t3mqtk",
+                                          "duration_sec":  360
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Supersonic (Live at Wembley Stadium, July 2000)",
+                                          "youtube_id":  "xUtTyoUcfyo",
+                                          "url":  "https://www.youtube.com/watch?v=xUtTyoUcfyo",
+                                          "duration_sec":  271
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Shakermaker (Live at Wembley Stadium, July 2000)",
+                                          "youtube_id":  "7vfjwxdXt40",
+                                          "url":  "https://www.youtube.com/watch?v=7vfjwxdXt40",
+                                          "duration_sec":  313
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Acquiesce (Live at Wembley Stadium, July 2000)",
+                                          "youtube_id":  "-y8DR2JgnRM",
+                                          "url":  "https://www.youtube.com/watch?v=-y8DR2JgnRM",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gas Panic! (Live at Wembley Stadium, July 2000)",
+                                          "youtube_id":  "708a7aYtvO8",
+                                          "url":  "https://www.youtube.com/watch?v=708a7aYtvO8",
+                                          "duration_sec":  482
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Roll With It (Live at Wembley Stadium, July 2000)",
+                                          "youtube_id":  "DpZO7meyhhc",
+                                          "url":  "https://www.youtube.com/watch?v=DpZO7meyhhc",
+                                          "duration_sec":  284
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wonderwall (Live at Wembley Stadium, July 2000)",
+                                          "youtube_id":  "Fv3okdFlj14",
+                                          "url":  "https://www.youtube.com/watch?v=Fv3okdFlj14",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cigarettes \u0026 Alcohol (Live at Wembley Stadium, July 2000)",
+                                          "youtube_id":  "pkQCwrklcNg",
+                                          "url":  "https://www.youtube.com/watch?v=pkQCwrklcNg",
+                                          "duration_sec":  413
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Look Back In Anger (Live at Wembley Stadium, July 2000)",
+                                          "youtube_id":  "Sa8RnuUN4fw",
+                                          "url":  "https://www.youtube.com/watch?v=Sa8RnuUN4fw",
+                                          "duration_sec":  328
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Live Forever (Live at Wembley Stadium, July 2000)",
+                                          "youtube_id":  "KpldmX78CEM",
+                                          "url":  "https://www.youtube.com/watch?v=KpldmX78CEM",
+                                          "duration_sec":  310
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Champagne Supernova (Live at Wembley Stadium, July 2000)",
+                                          "youtube_id":  "1dsyF5VNDho",
+                                          "url":  "https://www.youtube.com/watch?v=1dsyF5VNDho",
+                                          "duration_sec":  393
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rock \u0027n\u0027 Roll Star (Live at Wembley Stadium, July 2000)",
+                                          "youtube_id":  "Wu-HLCXOTCA",
+                                          "url":  "https://www.youtube.com/watch?v=Wu-HLCXOTCA",
+                                          "duration_sec":  447
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Stop The Clocks",
+                       "album_id":  "OLAK5uy_lJSz-ZNwSd_IpbQcXBVnAOIk_-nDe62iQ",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Rock \u0027N\u0027 Roll Star (Official HD Remastered Video)",
+                                          "youtube_id":  "3aatEBIZHNU",
+                                          "url":  "https://www.youtube.com/watch?v=3aatEBIZHNU",
+                                          "duration_sec":  277
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Some Might Say (Official HD Remastered Video)",
+                                          "youtube_id":  "oxOjIj18I9E",
+                                          "url":  "https://www.youtube.com/watch?v=oxOjIj18I9E",
+                                          "duration_sec":  262
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Talk Tonight (Official Lyric Video)",
+                                          "youtube_id":  "bb6e2Brz9Nw",
+                                          "url":  "https://www.youtube.com/watch?v=bb6e2Brz9Nw",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Lyla (Official Video)",
+                                          "youtube_id":  "oQZQ5MHehes",
+                                          "url":  "https://www.youtube.com/watch?v=oQZQ5MHehes",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - The Importance Of Being Idle  (Official Video)",
+                                          "youtube_id":  "jySfU10IQu4",
+                                          "url":  "https://www.youtube.com/watch?v=jySfU10IQu4",
+                                          "duration_sec":  237
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Wonderwall (Official Video)",
+                                          "youtube_id":  "6hzrDeceEKc",
+                                          "url":  "https://www.youtube.com/watch?v=6hzrDeceEKc",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Slide Away (Official Visualiser)",
+                                          "youtube_id":  "X5QBFoDhaH4",
+                                          "url":  "https://www.youtube.com/watch?v=X5QBFoDhaH4",
+                                          "duration_sec":  393
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Cigarettes \u0026 Alcohol (Official HD Remastered Video)",
+                                          "youtube_id":  "SaeLKhRnkhQ",
+                                          "url":  "https://www.youtube.com/watch?v=SaeLKhRnkhQ",
+                                          "duration_sec":  289
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - The Masterplan",
+                                          "youtube_id":  "dPPi2D6GK7A",
+                                          "url":  "https://www.youtube.com/watch?v=dPPi2D6GK7A",
+                                          "duration_sec":  332
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Live Forever (Official HD Remastered Video)",
+                                          "youtube_id":  "TDe1DqxwJoc",
+                                          "url":  "https://www.youtube.com/watch?v=TDe1DqxwJoc",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Acquiesce",
+                                          "youtube_id":  "N7xdHY8HK9Y",
+                                          "url":  "https://www.youtube.com/watch?v=N7xdHY8HK9Y",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Supersonic (Official HD Remastered Video)",
+                                          "youtube_id":  "BJKpUH2kJQg",
+                                          "url":  "https://www.youtube.com/watch?v=BJKpUH2kJQg",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Half The World Away (Official Lyric Video)",
+                                          "youtube_id":  "Tiqxn3iOmxY",
+                                          "url":  "https://www.youtube.com/watch?v=Tiqxn3iOmxY",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Go Let It Out (Official Video)",
+                                          "youtube_id":  "-6X0rOC32AA",
+                                          "url":  "https://www.youtube.com/watch?v=-6X0rOC32AA",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Songbird (Official Visualiser)",
+                                          "youtube_id":  "BEGWD_4t3qQ",
+                                          "url":  "https://www.youtube.com/watch?v=BEGWD_4t3qQ",
+                                          "duration_sec":  129
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Morning Glory (Official HD Remastered Video)",
+                                          "youtube_id":  "Wm54XyLwBAk",
+                                          "url":  "https://www.youtube.com/watch?v=Wm54XyLwBAk",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Champagne Supernova (Official Video)",
+                                          "youtube_id":  "tI-5uv4wryI",
+                                          "url":  "https://www.youtube.com/watch?v=tI-5uv4wryI",
+                                          "duration_sec":  449
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Don\u0027t Look Back In Anger (Official Video)",
+                                          "youtube_id":  "r8OipmKFDeM",
+                                          "url":  "https://www.youtube.com/watch?v=r8OipmKFDeM",
+                                          "duration_sec":  288
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Masterplan",
+                       "album_id":  "OLAK5uy_mpB4tvOcET2AIka7OtoIXEVBq60cIoORA",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Acquiesce",
+                                          "youtube_id":  "N7xdHY8HK9Y",
+                                          "url":  "https://www.youtube.com/watch?v=N7xdHY8HK9Y",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Underneath The Sky (Official Visualiser)",
+                                          "youtube_id":  "KwTVRemzwLs",
+                                          "url":  "https://www.youtube.com/watch?v=KwTVRemzwLs",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Talk Tonight (Official Lyric Video)",
+                                          "youtube_id":  "bb6e2Brz9Nw",
+                                          "url":  "https://www.youtube.com/watch?v=bb6e2Brz9Nw",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Going Nowhere (Official Visualiser)",
+                                          "youtube_id":  "by7bxBXMwYI",
+                                          "url":  "https://www.youtube.com/watch?v=by7bxBXMwYI",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Fade Away (Official Lyric Video)",
+                                          "youtube_id":  "PkBYZdZ3RoI",
+                                          "url":  "https://www.youtube.com/watch?v=PkBYZdZ3RoI",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - The Swamp Song (Official Visualiser)",
+                                          "youtube_id":  "ea67ah2C9yc",
+                                          "url":  "https://www.youtube.com/watch?v=ea67ah2C9yc",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - I Am The Walrus (Official Visualiser)",
+                                          "youtube_id":  "uPs3oCDpvXc",
+                                          "url":  "https://www.youtube.com/watch?v=uPs3oCDpvXc",
+                                          "duration_sec":  386
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Listen Up (Official Lyric Video)",
+                                          "youtube_id":  "fpxGFlN6njc",
+                                          "url":  "https://www.youtube.com/watch?v=fpxGFlN6njc",
+                                          "duration_sec":  381
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Rockin\u0027 Chair (Official Lyric Video)",
+                                          "youtube_id":  "w7491BIpGZA",
+                                          "url":  "https://www.youtube.com/watch?v=w7491BIpGZA",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Half The World Away (Official Lyric Video)",
+                                          "youtube_id":  "Tiqxn3iOmxY",
+                                          "url":  "https://www.youtube.com/watch?v=Tiqxn3iOmxY",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - (It\u0027s Good) To Be Free (Official Visualiser)",
+                                          "youtube_id":  "pzS7k24kl5g",
+                                          "url":  "https://www.youtube.com/watch?v=pzS7k24kl5g",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Stay Young (Official Visualiser)",
+                                          "youtube_id":  "Hxsvl-Nb_M4",
+                                          "url":  "https://www.youtube.com/watch?v=Hxsvl-Nb_M4",
+                                          "duration_sec":  306
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Headshrinker (Official Visualiser)",
+                                          "youtube_id":  "4EhiVJVaNqQ",
+                                          "url":  "https://www.youtube.com/watch?v=4EhiVJVaNqQ",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - The Masterplan",
+                                          "youtube_id":  "dPPi2D6GK7A",
+                                          "url":  "https://www.youtube.com/watch?v=dPPi2D6GK7A",
+                                          "duration_sec":  332
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Falling Down - EP",
+                       "album_id":  "OLAK5uy_kv8d_xY50NCrajP9z-IYH899LdmJrRKFM",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Falling Down (Official Video)",
+                                          "youtube_id":  "TEzmU7YSXJs",
+                                          "url":  "https://www.youtube.com/watch?v=TEzmU7YSXJs",
+                                          "duration_sec":  299
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Those Swollen Hand Blues",
+                                          "youtube_id":  "0--G8s5TVdM",
+                                          "url":  "https://www.youtube.com/watch?v=0--G8s5TVdM",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Falling Down (Demo)",
+                                          "youtube_id":  "8N-vFIo7NBk",
+                                          "url":  "https://www.youtube.com/watch?v=8N-vFIo7NBk",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Falling Down (The Gibb Mix)",
+                                          "youtube_id":  "RmhY6CWcM-I",
+                                          "url":  "https://www.youtube.com/watch?v=RmhY6CWcM-I",
+                                          "duration_sec":  311
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Falling Down (The Prodigy Version)",
+                                          "youtube_id":  "US3Mx2ZbF1g",
+                                          "url":  "https://www.youtube.com/watch?v=US3Mx2ZbF1g",
+                                          "duration_sec":  271
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Stop The Clocks EP",
+                       "album_id":  "OLAK5uy_mahZrZJ1G_N9Ggd6AUuNK-vWcGGV2m4NI",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Acquiesce",
+                                          "youtube_id":  "N7xdHY8HK9Y",
+                                          "url":  "https://www.youtube.com/watch?v=N7xdHY8HK9Y",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cigarettes \u0026 Alcohol (Demo)",
+                                          "youtube_id":  "0BcH1USY8GE",
+                                          "url":  "https://www.youtube.com/watch?v=0BcH1USY8GE",
+                                          "duration_sec":  279
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Some Might Say (Live in \u002795, Venue Unknown)",
+                                          "youtube_id":  "v-D0MgIgvh8",
+                                          "url":  "https://www.youtube.com/watch?v=v-D0MgIgvh8",
+                                          "duration_sec":  316
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - The Masterplan",
+                                          "youtube_id":  "dPPi2D6GK7A",
+                                          "url":  "https://www.youtube.com/watch?v=dPPi2D6GK7A",
+                                          "duration_sec":  332
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "All Around The World",
+                       "album_id":  "OLAK5uy_k-MuUH2jj8eEuTUqRwGFNXTrciR0W11nw",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - All Around The World (Official Video)",
+                                          "youtube_id":  "bdT8ixdxPX4",
+                                          "url":  "https://www.youtube.com/watch?v=bdT8ixdxPX4",
+                                          "duration_sec":  423
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Fame",
+                                          "youtube_id":  "iVVmKVNZJiY",
+                                          "url":  "https://www.youtube.com/watch?v=iVVmKVNZJiY",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Flashbax",
+                                          "youtube_id":  "Msi00dHWgXg",
+                                          "url":  "https://www.youtube.com/watch?v=Msi00dHWgXg",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Street Fighting Man",
+                                          "youtube_id":  "1gg945FEE6Y",
+                                          "url":  "https://www.youtube.com/watch?v=1gg945FEE6Y",
+                                          "duration_sec":  235
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Stand By Me",
+                       "album_id":  "OLAK5uy_n3X6aPN3fxde-08oarml4cmJjygGxH820",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Stand By Me (Official Video)",
+                                          "youtube_id":  "maTP315XZCQ",
+                                          "url":  "https://www.youtube.com/watch?v=maTP315XZCQ",
+                                          "duration_sec":  358
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "[I Got] The Fever",
+                                          "youtube_id":  "HGLusH0-vwE",
+                                          "url":  "https://www.youtube.com/watch?v=HGLusH0-vwE",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Sister Lover",
+                                          "youtube_id":  "KJBTQYwNTWc",
+                                          "url":  "https://www.youtube.com/watch?v=KJBTQYwNTWc",
+                                          "duration_sec":  359
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Going Nowhere (Official Visualiser)",
+                                          "youtube_id":  "by7bxBXMwYI",
+                                          "url":  "https://www.youtube.com/watch?v=by7bxBXMwYI",
+                                          "duration_sec":  280
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "D\u0027You Know What I Mean?",
+                       "album_id":  "OLAK5uy_mwRTyH8-D6R7SpiLzNlVY82Wi_tltI-j0",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - D’You Know What I Mean? (Official Video)",
+                                          "youtube_id":  "GjwRIjrC4io",
+                                          "url":  "https://www.youtube.com/watch?v=GjwRIjrC4io",
+                                          "duration_sec":  444
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Stay Young (Official Visualiser)",
+                                          "youtube_id":  "Hxsvl-Nb_M4",
+                                          "url":  "https://www.youtube.com/watch?v=Hxsvl-Nb_M4",
+                                          "duration_sec":  306
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Angel Child (Demo)",
+                                          "youtube_id":  "nrcwScW1MmI",
+                                          "url":  "https://www.youtube.com/watch?v=nrcwScW1MmI",
+                                          "duration_sec":  269
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Heroes",
+                                          "youtube_id":  "PQqYBkhLpew",
+                                          "url":  "https://www.youtube.com/watch?v=PQqYBkhLpew",
+                                          "duration_sec":  250
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Don\u0027t Look Back In Anger",
+                       "album_id":  "OLAK5uy_m6uDfywVeJWC_Pvkn4WqLjRnSguerGi8I",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Don\u0027t Look Back In Anger (Official Video)",
+                                          "youtube_id":  "r8OipmKFDeM",
+                                          "url":  "https://www.youtube.com/watch?v=r8OipmKFDeM",
+                                          "duration_sec":  288
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Step Out (Official Lyric Video)",
+                                          "youtube_id":  "Vwu2uGQFCzk",
+                                          "url":  "https://www.youtube.com/watch?v=Vwu2uGQFCzk",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Underneath The Sky (Official Visualiser)",
+                                          "youtube_id":  "KwTVRemzwLs",
+                                          "url":  "https://www.youtube.com/watch?v=KwTVRemzwLs",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cum On Feel The Noize",
+                                          "youtube_id":  "R0O__830PvI",
+                                          "url":  "https://www.youtube.com/watch?v=R0O__830PvI",
+                                          "duration_sec":  310
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Wonderwall",
+                       "album_id":  "OLAK5uy_lJj7RLh4J-DzkdrtYYvhSVJiOp9P4_2sA",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Wonderwall (Official Video)",
+                                          "youtube_id":  "6hzrDeceEKc",
+                                          "url":  "https://www.youtube.com/watch?v=6hzrDeceEKc",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Round Are Way (Official Lyric Video)",
+                                          "youtube_id":  "g9fI4Xeqv30",
+                                          "url":  "https://www.youtube.com/watch?v=g9fI4Xeqv30",
+                                          "duration_sec":  345
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - The Swamp Song (Official Visualiser)",
+                                          "youtube_id":  "ea67ah2C9yc",
+                                          "url":  "https://www.youtube.com/watch?v=ea67ah2C9yc",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - The Masterplan",
+                                          "youtube_id":  "dPPi2D6GK7A",
+                                          "url":  "https://www.youtube.com/watch?v=dPPi2D6GK7A",
+                                          "duration_sec":  332
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Roll With It",
+                       "album_id":  "OLAK5uy_k_3jnKdsjWFH7VP1ADUjHxfbisu2sOwFg",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Roll With It (Official HD Remastered Video)",
+                                          "youtube_id":  "DrARl0dzd-0",
+                                          "url":  "https://www.youtube.com/watch?v=DrARl0dzd-0",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - It\u0027s Better People (Official Lyric Video)",
+                                          "youtube_id":  "ksgLSghiPx8",
+                                          "url":  "https://www.youtube.com/watch?v=ksgLSghiPx8",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Rockin\u0027 Chair (Official Lyric Video)",
+                                          "youtube_id":  "w7491BIpGZA",
+                                          "url":  "https://www.youtube.com/watch?v=w7491BIpGZA",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Live Forever (Live at Glastonbury \u002795)",
+                                          "youtube_id":  "9w0-OlP-jig",
+                                          "url":  "https://www.youtube.com/watch?v=9w0-OlP-jig",
+                                          "duration_sec":  281
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Some Might Say",
+                       "album_id":  "OLAK5uy_lN0NZgOf9KZxPwrcgJ_4x64OKfHmfRkRc",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Some Might Say (Official HD Remastered Video)",
+                                          "youtube_id":  "oxOjIj18I9E",
+                                          "url":  "https://www.youtube.com/watch?v=oxOjIj18I9E",
+                                          "duration_sec":  262
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Talk Tonight (Official Lyric Video)",
+                                          "youtube_id":  "bb6e2Brz9Nw",
+                                          "url":  "https://www.youtube.com/watch?v=bb6e2Brz9Nw",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Acquiesce",
+                                          "youtube_id":  "N7xdHY8HK9Y",
+                                          "url":  "https://www.youtube.com/watch?v=N7xdHY8HK9Y",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Headshrinker (Official Visualiser)",
+                                          "youtube_id":  "4EhiVJVaNqQ",
+                                          "url":  "https://www.youtube.com/watch?v=4EhiVJVaNqQ",
+                                          "duration_sec":  278
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Whatever",
+                       "album_id":  "OLAK5uy_lWDTewq45gxsKYz8bxaZn9d5wXZsyDqsU",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Whatever (Official Video)",
+                                          "youtube_id":  "EHfx9LXzxpw",
+                                          "url":  "https://www.youtube.com/watch?v=EHfx9LXzxpw",
+                                          "duration_sec":  382
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - (It\u0027s Good) To Be Free (Official Visualiser)",
+                                          "youtube_id":  "pzS7k24kl5g",
+                                          "url":  "https://www.youtube.com/watch?v=pzS7k24kl5g",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Half The World Away (Official Lyric Video)",
+                                          "youtube_id":  "Tiqxn3iOmxY",
+                                          "url":  "https://www.youtube.com/watch?v=Tiqxn3iOmxY",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Slide Away (Official Visualiser)",
+                                          "youtube_id":  "X5QBFoDhaH4",
+                                          "url":  "https://www.youtube.com/watch?v=X5QBFoDhaH4",
+                                          "duration_sec":  393
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Cigarettes \u0026 Alcohol",
+                       "album_id":  "OLAK5uy_mbPFDNWkJxMi9PqZSj2W-Y3KPpFFuWKNQ",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Cigarettes \u0026 Alcohol (Official HD Remastered Video)",
+                                          "youtube_id":  "SaeLKhRnkhQ",
+                                          "url":  "https://www.youtube.com/watch?v=SaeLKhRnkhQ",
+                                          "duration_sec":  289
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Am The Walrus (Live at Glasgow Cathouse June \u002794)",
+                                          "youtube_id":  "--s5X4KtnPs",
+                                          "url":  "https://www.youtube.com/watch?v=--s5X4KtnPs",
+                                          "duration_sec":  495
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Listen Up (Official Lyric Video)",
+                                          "youtube_id":  "fpxGFlN6njc",
+                                          "url":  "https://www.youtube.com/watch?v=fpxGFlN6njc",
+                                          "duration_sec":  381
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Fade Away (Official Lyric Video)",
+                                          "youtube_id":  "PkBYZdZ3RoI",
+                                          "url":  "https://www.youtube.com/watch?v=PkBYZdZ3RoI",
+                                          "duration_sec":  257
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Live Forever",
+                       "album_id":  "OLAK5uy_mrTMvPxEkZ8DIjie3E_-AweMJCVlh2K0k",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Live Forever (Official HD Remastered Video)",
+                                          "youtube_id":  "TDe1DqxwJoc",
+                                          "url":  "https://www.youtube.com/watch?v=TDe1DqxwJoc",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Up In The Sky (Acoustic)",
+                                          "youtube_id":  "Riojol7vOE4",
+                                          "url":  "https://www.youtube.com/watch?v=Riojol7vOE4",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cloudburst",
+                                          "youtube_id":  "N4E1bA-4wzA",
+                                          "url":  "https://www.youtube.com/watch?v=N4E1bA-4wzA",
+                                          "duration_sec":  322
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Supersonic (Live April \u002794)",
+                                          "youtube_id":  "YPYphnd5yI8",
+                                          "url":  "https://www.youtube.com/watch?v=YPYphnd5yI8",
+                                          "duration_sec":  313
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Shakermaker",
+                       "album_id":  "OLAK5uy_lsMriz_jRDmzjVrSCgRvGcJN8BX5tHOAM",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Shakermaker (Official HD Remastered Video)",
+                                          "youtube_id":  "3FpNw3286y8",
+                                          "url":  "https://www.youtube.com/watch?v=3FpNw3286y8",
+                                          "duration_sec":  309
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "D\u0027Yer Wanna Be a Spaceman?",
+                                          "youtube_id":  "Rfqo0BAwny4",
+                                          "url":  "https://www.youtube.com/watch?v=Rfqo0BAwny4",
+                                          "duration_sec":  162
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Alive (8 Track Demo)",
+                                          "youtube_id":  "CSBMUgV5gsc",
+                                          "url":  "https://www.youtube.com/watch?v=CSBMUgV5gsc",
+                                          "duration_sec":  237
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bring It On Down (Live)",
+                                          "youtube_id":  "TlBXLuBMyEY",
+                                          "url":  "https://www.youtube.com/watch?v=TlBXLuBMyEY",
+                                          "duration_sec":  258
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Supersonic",
+                       "album_id":  "OLAK5uy_nCA2863PSrJBY9Lc9y2ypMhhE0Mzx5Fps",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Supersonic (Official HD Remastered Video)",
+                                          "youtube_id":  "BJKpUH2kJQg",
+                                          "url":  "https://www.youtube.com/watch?v=BJKpUH2kJQg",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Take Me Away",
+                                          "youtube_id":  "EdHBIho4SiA",
+                                          "url":  "https://www.youtube.com/watch?v=EdHBIho4SiA",
+                                          "duration_sec":  271
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Will Believe (Live)",
+                                          "youtube_id":  "6oC_Hp1vp-4",
+                                          "url":  "https://www.youtube.com/watch?v=6oC_Hp1vp-4",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Columbia (White Label Demo)",
+                                          "youtube_id":  "Zm0aw5Xzfjc",
+                                          "url":  "https://www.youtube.com/watch?v=Zm0aw5Xzfjc",
+                                          "duration_sec":  326
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Morning Glory (Unplugged)",
+                       "album_id":  "OLAK5uy_kaYhKtlhBjdfHqVOutMsASbrNM3T4Wc1w",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - ‘Morning Glory (Unplugged)’ Official Visualiser",
+                                          "youtube_id":  "6wSLbaNqOWE",
+                                          "url":  "https://www.youtube.com/watch?v=6wSLbaNqOWE",
+                                          "duration_sec":  278
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Acquiesce (Unplugged)",
+                       "album_id":  "OLAK5uy_l7bei80ZiKazFj4Gpc2a03vxrjeCjPK0o",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Acquiesce (Unplugged)",
+                                          "youtube_id":  "9a9YOCuCDgM",
+                                          "url":  "https://www.youtube.com/watch?v=9a9YOCuCDgM",
+                                          "duration_sec":  242
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Sad Song (Mauldeth Road West Demo, Nov \u002792)",
+                       "album_id":  "OLAK5uy_n341BD2qfgPW0Yyogcc1wXs7plRQ74fj8",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Sad Song (Mauldeth Road West Demo, Nov \u002792) [Official Lyric Video]",
+                                          "youtube_id":  "S1xm-P6Rpk8",
+                                          "url":  "https://www.youtube.com/watch?v=S1xm-P6Rpk8",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Up In the Sky (Monnow Valley Version) [Newly Mixed By Noel Gallagher] (Official Lyric Video)",
+                                          "youtube_id":  "KAFevrrhnEI",
+                                          "url":  "https://www.youtube.com/watch?v=KAFevrrhnEI",
+                                          "duration_sec":  298
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Columbia (Sawmills Outtake) [Official Lyric Video]",
+                                          "youtube_id":  "QVjjrOZDKNo",
+                                          "url":  "https://www.youtube.com/watch?v=QVjjrOZDKNo",
+                                          "duration_sec":  438
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Up In The Sky (Monnow Valley Version)",
+                       "album_id":  "OLAK5uy_nkaNltjqpe_kmAR5nNGHRAzeBLI6C3p-4",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Up In the Sky (Monnow Valley Version) [Newly Mixed By Noel Gallagher] (Official Lyric Video)",
+                                          "youtube_id":  "KAFevrrhnEI",
+                                          "url":  "https://www.youtube.com/watch?v=KAFevrrhnEI",
+                                          "duration_sec":  298
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Columbia (Sawmills Outtake) [Official Lyric Video]",
+                                          "youtube_id":  "QVjjrOZDKNo",
+                                          "url":  "https://www.youtube.com/watch?v=QVjjrOZDKNo",
+                                          "duration_sec":  438
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Columbia (Sawmills Outtake)",
+                       "album_id":  "OLAK5uy_mFBoR6g0hVHN-_IZvEM-fJiEDi95mcnnM",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Columbia (Sawmills Outtake) [Official Lyric Video]",
+                                          "youtube_id":  "QVjjrOZDKNo",
+                                          "url":  "https://www.youtube.com/watch?v=QVjjrOZDKNo",
+                                          "duration_sec":  438
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Don\u0027t Stop... (Demo)",
+                       "album_id":  "OLAK5uy_nD5Hi859NwV-KDurD9LN_FAyF-1N35_oc",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Don\u0027t Stop... (Demo)",
+                                          "youtube_id":  "6BPDktJNBwE",
+                                          "url":  "https://www.youtube.com/watch?v=6BPDktJNBwE",
+                                          "duration_sec":  297
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Shock Of The Lightning",
+                       "album_id":  "OLAK5uy_l4FF62EsI9mAZjyluJ91M0wCv1n2GQo70",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - The Shock Of The Lightning (Official Video)",
+                                          "youtube_id":  "87IQhui_Yy8",
+                                          "url":  "https://www.youtube.com/watch?v=87IQhui_Yy8",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Falling Down (The Chemical Brothers Remix)",
+                                          "youtube_id":  "RCtutSq28P8",
+                                          "url":  "https://www.youtube.com/watch?v=RCtutSq28P8",
+                                          "duration_sec":  269
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Lord Don\u0027t Slow Me Down",
+                       "album_id":  "OLAK5uy_mbA1IHkL9f1qLoTCaCFtjJudAHNUR5AD8",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lord Don\u0027t Slow Me Down",
+                                          "youtube_id":  "WW_Tk9H2vtQ",
+                                          "url":  "https://www.youtube.com/watch?v=WW_Tk9H2vtQ",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Meaning Of Soul (Live At City Of Manchester Stadium \u002705)",
+                                          "youtube_id":  "KiXpVM_3v8c",
+                                          "url":  "https://www.youtube.com/watch?v=KiXpVM_3v8c",
+                                          "duration_sec":  153
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Look Back In Anger (Live At City Of Manchester Stadium \u002705)",
+                                          "youtube_id":  "6GgPqEGdqU0",
+                                          "url":  "https://www.youtube.com/watch?v=6GgPqEGdqU0",
+                                          "duration_sec":  339
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Let There Be Love",
+                       "album_id":  "OLAK5uy_lBHbfmOHTpb1zwF_S7ktECl4Pi7G3B-qg",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Let There Be Love (Official Video)",
+                                          "youtube_id":  "3TqJa0RZOUc",
+                                          "url":  "https://www.youtube.com/watch?v=3TqJa0RZOUc",
+                                          "duration_sec":  285
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sittin\u0027 Here In Silence (On My Own)",
+                                          "youtube_id":  "8psCMGkK7mQ",
+                                          "url":  "https://www.youtube.com/watch?v=8psCMGkK7mQ",
+                                          "duration_sec":  119
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rock \u0027n\u0027 Roll Star (Live at City of Manchester Stadium July \u002705)",
+                                          "youtube_id":  "AXmRLkD8zy4",
+                                          "url":  "https://www.youtube.com/watch?v=AXmRLkD8zy4",
+                                          "duration_sec":  468
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Importance Of Being Idle",
+                       "album_id":  "OLAK5uy_lIBp7eWBpDljm8JbLjbfaqn-WYomEIPFg",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - The Importance Of Being Idle  (Official Video)",
+                                          "youtube_id":  "jySfU10IQu4",
+                                          "url":  "https://www.youtube.com/watch?v=jySfU10IQu4",
+                                          "duration_sec":  237
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pass Me Down The Wine",
+                                          "youtube_id":  "GjP8Hul0OVY",
+                                          "url":  "https://www.youtube.com/watch?v=GjP8Hul0OVY",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Quiet Ones",
+                                          "youtube_id":  "Ufeh6ksv3WE",
+                                          "url":  "https://www.youtube.com/watch?v=Ufeh6ksv3WE",
+                                          "duration_sec":  122
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Lyla",
+                       "album_id":  "OLAK5uy_nzxMYmGGvCqBAqNS_2gA0K0WZa-nZ7cYI",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Lyla (Official Video)",
+                                          "youtube_id":  "oQZQ5MHehes",
+                                          "url":  "https://www.youtube.com/watch?v=oQZQ5MHehes",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Eyeball Tickler",
+                                          "youtube_id":  "oE65BbKSLMY",
+                                          "url":  "https://www.youtube.com/watch?v=oE65BbKSLMY",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Won\u0027t Let You Down",
+                                          "youtube_id":  "mi_ZXlPZRH4",
+                                          "url":  "https://www.youtube.com/watch?v=mi_ZXlPZRH4",
+                                          "duration_sec":  169
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Songbird",
+                       "album_id":  "OLAK5uy_kIkaLDnzzSpOpIrm7-zh3Ennzg3oZh7Ek",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Songbird (Official Visualiser)",
+                                          "youtube_id":  "BEGWD_4t3qQ",
+                                          "url":  "https://www.youtube.com/watch?v=BEGWD_4t3qQ",
+                                          "duration_sec":  129
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "[You\u0027ve Got] The Heart Of A Star",
+                                          "youtube_id":  "gwPCBL0-zDc",
+                                          "url":  "https://www.youtube.com/watch?v=gwPCBL0-zDc",
+                                          "duration_sec":  323
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Columbia (Live)",
+                                          "youtube_id":  "FhTkpDwQZAI",
+                                          "url":  "https://www.youtube.com/watch?v=FhTkpDwQZAI",
+                                          "duration_sec":  289
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Little By Little",
+                       "album_id":  "OLAK5uy_kLKzjW9vIzep149PAsc561MFfGI7WKOD8",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Little By Little (Official Video)",
+                                          "youtube_id":  "tM1RS_5IAiE",
+                                          "url":  "https://www.youtube.com/watch?v=tM1RS_5IAiE",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "She Is Love",
+                                          "youtube_id":  "yzWiO2tbUn0",
+                                          "url":  "https://www.youtube.com/watch?v=yzWiO2tbUn0",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Generation",
+                                          "youtube_id":  "l0GbS0EDW1k",
+                                          "url":  "https://www.youtube.com/watch?v=l0GbS0EDW1k",
+                                          "duration_sec":  246
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Stop Crying Your Heart Out",
+                       "album_id":  "OLAK5uy_lC7cvpKHZ5yQ8JjYEZ1Jj3hmio-liSbAk",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Stop Crying Your Heart Out (Official Video)",
+                                          "youtube_id":  "dhZUsNJ-LQU",
+                                          "url":  "https://www.youtube.com/watch?v=dhZUsNJ-LQU",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Thank You For The Good Times",
+                                          "youtube_id":  "ERRpjR11BWo",
+                                          "url":  "https://www.youtube.com/watch?v=ERRpjR11BWo",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Shout It Out Loud",
+                                          "youtube_id":  "eUdMw48-jMo",
+                                          "url":  "https://www.youtube.com/watch?v=eUdMw48-jMo",
+                                          "duration_sec":  261
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Hindu Times",
+                       "album_id":  "OLAK5uy_mV8rIMgEKqPLaKJypvb7wQNrSctI7eqEg",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - The Hindu Times (Official Video)",
+                                          "youtube_id":  "Wp5zZ5cdu98",
+                                          "url":  "https://www.youtube.com/watch?v=Wp5zZ5cdu98",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Just Getting Older",
+                                          "youtube_id":  "KdBuquumqLs",
+                                          "url":  "https://www.youtube.com/watch?v=KdBuquumqLs",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Idler\u0027s Dream",
+                                          "youtube_id":  "_25hOdPWLc8",
+                                          "url":  "https://www.youtube.com/watch?v=_25hOdPWLc8",
+                                          "duration_sec":  178
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Sunday Morning Call",
+                       "album_id":  "OLAK5uy_l3fL_Dx9e0dPUwTIu8FRMuEjhKyAKO9yI",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Sunday Morning Call (Official Video)",
+                                          "youtube_id":  "-51-0Mx_n0w",
+                                          "url":  "https://www.youtube.com/watch?v=-51-0Mx_n0w",
+                                          "duration_sec":  333
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Carry Us All",
+                                          "youtube_id":  "2B6b5NRfplA",
+                                          "url":  "https://www.youtube.com/watch?v=2B6b5NRfplA",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Full On",
+                                          "youtube_id":  "ri43r1oOCI4",
+                                          "url":  "https://www.youtube.com/watch?v=ri43r1oOCI4",
+                                          "duration_sec":  257
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Who Feels Love?",
+                       "album_id":  "OLAK5uy_nOh_kB5BKrciei86GqOghRA03JU-0QOEg",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Who Feels Love? (Official Video)",
+                                          "youtube_id":  "HyPl3n1rYu0",
+                                          "url":  "https://www.youtube.com/watch?v=HyPl3n1rYu0",
+                                          "duration_sec":  341
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "One Way Road",
+                                          "youtube_id":  "CbRRq8BDhYM",
+                                          "url":  "https://www.youtube.com/watch?v=CbRRq8BDhYM",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Helter Skelter",
+                                          "youtube_id":  "oRjmsd6xMQM",
+                                          "url":  "https://www.youtube.com/watch?v=oRjmsd6xMQM",
+                                          "duration_sec":  352
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Go Let It Out",
+                       "album_id":  "OLAK5uy_mDsJnRh91TbymcPU9qdu9LAKUUqGK8ARI",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Go Let It Out (Official Video)",
+                                          "youtube_id":  "-6X0rOC32AA",
+                                          "url":  "https://www.youtube.com/watch?v=-6X0rOC32AA",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Let\u0027s All Make Believe",
+                                          "youtube_id":  "Nzn5uOv5gHs",
+                                          "url":  "https://www.youtube.com/watch?v=Nzn5uOv5gHs",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "[As Long As They\u0027ve Got] Cigarettes In Hell",
+                                          "youtube_id":  "WnO9WqYUgN8",
+                                          "url":  "https://www.youtube.com/watch?v=WnO9WqYUgN8",
+                                          "duration_sec":  262
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Wonderwall (Live from Dublin, 16 August \u002725)",
+                       "album_id":  "OLAK5uy_lnIEmnp-sCVdcqOI2dajxo3UtCrL2vhE0",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Wonderwall (Live from Dublin, 16 August \u002725)",
+                                          "youtube_id":  "x1YEzb_2r0M",
+                                          "url":  "https://www.youtube.com/watch?v=x1YEzb_2r0M",
+                                          "duration_sec":  262
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Bring It On Down (Live from Edinburgh, 9 August \u002725)",
+                       "album_id":  "OLAK5uy_kOF06GOMS9Ovo1rrbY7FcBBtwPhc8e9yI",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Bring It On Down (Live from Edinburgh, 9 August \u002725) (Official Visualiser)",
+                                          "youtube_id":  "o2hn3p7Tcuc",
+                                          "url":  "https://www.youtube.com/watch?v=o2hn3p7Tcuc",
+                                          "duration_sec":  239
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Little By Little (Live from London, 2 August \u002725)",
+                       "album_id":  "OLAK5uy_nzK_6wXpENr1vx9KLlzvwA5pglwdn2FYM",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Little By Little (Live from London, 2 August \u002725) (Official Visualiser)",
+                                          "youtube_id":  "s-HQ14tI4XA",
+                                          "url":  "https://www.youtube.com/watch?v=s-HQ14tI4XA",
+                                          "duration_sec":  288
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Cigarettes \u0026 Alcohol (Live from Manchester, 11 July \u002725)",
+                       "album_id":  "OLAK5uy_nUybgL-erEt2g6xS-U6RO-EVXasfguCO0",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Cigarettes \u0026 Alcohol (Live from Manchester, 11 July \u002725) (Official Visualiser)",
+                                          "youtube_id":  "l045b_PlWHE",
+                                          "url":  "https://www.youtube.com/watch?v=l045b_PlWHE",
+                                          "duration_sec":  266
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Slide Away (Live from Cardiff, 4 July \u002725)",
+                       "album_id":  "OLAK5uy_mhlUc36-C3Eec9OIyC2aJBRFQig8LqbjA",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Slide Away (Live from Cardiff, 4 July \u002725) (Official Visualiser)",
+                                          "youtube_id":  "P7yS26LVcLs",
+                                          "url":  "https://www.youtube.com/watch?v=P7yS26LVcLs",
+                                          "duration_sec":  383
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Supersonic (Live at The Limelight, Belfast - 4th September \u002794)",
+                       "album_id":  "OLAK5uy_kJpmpY6EAoSdd_wqN-5IC-lH8hQ-V-1gs",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - ‘Supersonic (Live at the Limelight, Belfast 4th September ‘94)’ (Official Visualiser)",
+                                          "youtube_id":  "fLlVfb3Pdto",
+                                          "url":  "https://www.youtube.com/watch?v=fLlVfb3Pdto",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Supersonic (Official HD Remastered Video)",
+                                          "youtube_id":  "BJKpUH2kJQg",
+                                          "url":  "https://www.youtube.com/watch?v=BJKpUH2kJQg",
+                                          "duration_sec":  270
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Wonderwall (Live at Knebworth, 10 August \u002796)",
+                       "album_id":  "OLAK5uy_lyB7hKVo15JczZw3TZm8y5ch-p1JVlyAg",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Wonderwall (Live at Knebworth, 10 August ’96)",
+                                          "youtube_id":  "Ve1EbKsNCdw",
+                                          "url":  "https://www.youtube.com/watch?v=Ve1EbKsNCdw",
+                                          "duration_sec":  247
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Some Might Say (Live at Knebworth, 11 August \u002796)",
+                       "album_id":  "OLAK5uy_kSiz-B5ZWxjI3GRbeeffc9d4xJPZeJe6A",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "OASIS  - Some Might Say (Live at Knebworth) [Sunday 11th August, 1996]",
+                                          "youtube_id":  "jj_jJl5bBfU",
+                                          "url":  "https://www.youtube.com/watch?v=jj_jJl5bBfU",
+                                          "duration_sec":  315
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Champagne Supernova (Live at Knebworth, 11 August \u002796)",
+                       "album_id":  "OLAK5uy_l_xY3gB84cdP53LLMmzMEln00BTdHevb4",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Champagne Supernova (Live at Knebworth, 11 August \u002796)",
+                                          "youtube_id":  "UupseTbH1CQ",
+                                          "url":  "https://www.youtube.com/watch?v=UupseTbH1CQ",
+                                          "duration_sec":  447
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Live Forever (Live at Knebworth, 10 August \u002796)",
+                       "album_id":  "OLAK5uy_mrHE7tHFJtTUe6E9mO8Tjyo8MpVgSdemk",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - Live Forever (Live At Knebworth) Taken from the cinematic documentary \u0027Oasis Knebworth 1996\u0027",
+                                          "youtube_id":  "ZVyuB1hhaMk",
+                                          "url":  "https://www.youtube.com/watch?v=ZVyuB1hhaMk",
+                                          "duration_sec":  270
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "I\u0027m Outta Time",
+                       "album_id":  "OLAK5uy_mcGrQPR-cp--m-MrbXp7KwsByp5ZAivn0",
+                       "artist":  "Oasis",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oasis - I\u0027m Outta Time",
+                                          "youtube_id":  "bPm6f1HNzgw",
+                                          "url":  "https://www.youtube.com/watch?v=bPm6f1HNzgw",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027m Outta Time (Remix)",
+                                          "youtube_id":  "0Jcx5NI8u_Q",
+                                          "url":  "https://www.youtube.com/watch?v=0Jcx5NI8u_Q",
+                                          "duration_sec":  375
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Shock Of The Lightning (The Jagz Kooner Remix)",
+                                          "youtube_id":  "zFOcJuoRwNE",
+                                          "url":  "https://www.youtube.com/watch?v=zFOcJuoRwNE",
+                                          "duration_sec":  401
+                                      }
+                                  ]
+                   }
+               ]
+}

@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Jimi Hendrix discography",
+    "artist":  "Jimi Hendrix",
     "albums":  [
                    {
                        "album_title":  "Magic Boy: The Jimi Hendrix Experience Live At Berkeley [First Show]",
                        "album_id":  "OLAK5uy_kJ2x4EudiWo7Qxu6gIgv9CR1AGqjXzUAY",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -89,7 +89,7 @@
                    {
                        "album_title":  "Bold As Love",
                        "album_id":  "OLAK5uy_mub5N7OwVVKjlS6TQq866zoTOwfyAnZf8",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -558,7 +558,7 @@
                    {
                        "album_title":  "Electric Lady Studios: A Jimi Hendrix Vision",
                        "album_id":  "OLAK5uy_nR73t5mrJlv7e9Wu_AbRwdnjIPmnNfyD8",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -838,7 +838,7 @@
                    {
                        "album_title":  "Winterland",
                        "album_id":  "OLAK5uy_nS_W02L1p_pnqwORfBYHQs2ZutfF5ssyU",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1132,7 +1132,7 @@
                    {
                        "album_title":  "The Cry of Love",
                        "album_id":  "OLAK5uy_lXfd31ikE-X75T10pQ3MiHA_iPXWkxpHw",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1209,7 +1209,7 @@
                    {
                        "album_title":  "Electric Ladyland",
                        "album_id":  "OLAK5uy_mYWPkHE6zV6px1NrufGZgni8KPoqsvC34",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1328,7 +1328,7 @@
                    {
                        "album_title":  "Axis: Bold As Love",
                        "album_id":  "OLAK5uy_lWur3SpNnxqZ_ad3ovCDjRSTCmjYYR6i8",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1426,7 +1426,7 @@
                    {
                        "album_title":  "Are You Experienced",
                        "album_id":  "OLAK5uy_nDSwZRsfyAwg6G0nBW7oleWiz41Z7OezU",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1552,7 +1552,7 @@
                    {
                        "album_title":  "Live At Monterey",
                        "album_id":  "OLAK5uy_mrQO_i51HXadZr25aW4UDpQRPfZzcu_gk",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1629,7 +1629,7 @@
                    {
                        "album_title":  "Blue Wild Angel: Jimi Hendrix At The Isle Of Wight",
                        "album_id":  "OLAK5uy_lRXIEtWRChXppzema9-37j3-1fbhI3k-g",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1762,7 +1762,7 @@
                    {
                        "album_title":  "Live At Berkeley",
                        "album_id":  "OLAK5uy_kx1J7uuowfgjTymPoYw9bGKR9xftMjIiA",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1853,7 +1853,7 @@
                    {
                        "album_title":  "Hendrix In The West",
                        "album_id":  "OLAK5uy_lt6RRoZh0r1EXO0OOK7J4avqDwuVnnYXo",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1937,7 +1937,7 @@
                    {
                        "album_title":  "BBC Sessions",
                        "album_id":  "OLAK5uy_nFVdVPVpEhOzUVwOkbYYspJ6DvhKoGQJE",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2210,7 +2210,7 @@
                    {
                        "album_title":  "Band Of Gypsys (50th Anniversary / Live At Fillmore East, 1970)",
                        "album_id":  "OLAK5uy_mWB91gjyeVvcKcqkA7P2hRcihYHAqvtXA",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2259,7 +2259,7 @@
                    {
                        "album_title":  "Live at Woodstock",
                        "album_id":  "OLAK5uy_n8La7SbqENqDeQKikBPlxEUSUtc_AHP-A",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2378,7 +2378,7 @@
                    {
                        "album_title":  "Jimi Hendrix Experience: Live At The Hollywood Bowl: August 18, 1967",
                        "album_id":  "OLAK5uy_mkSf7LpNM8kqInSUfEImi9jbAg9sPYXDI",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2455,7 +2455,7 @@
                    {
                        "album_title":  "Los Angeles Forum - April 26, 1969 (Live)",
                        "album_id":  "OLAK5uy_mCqUTQpWIiJyL4h01ALeNW-mlkFwi9L-Q",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2539,7 +2539,7 @@
                    {
                        "album_title":  "Freedom: Atlanta Pop Festival (Live)",
                        "album_id":  "OLAK5uy_m97hpj2bdArbkRvX_MT8c_6z7q0dxXkx8",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2658,7 +2658,7 @@
                    {
                        "album_title":  "Live In Maui",
                        "album_id":  "OLAK5uy_nR5YZqzMQYSdhYPsgHcTTA9WdgxOiYInM",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2805,7 +2805,7 @@
                    {
                        "album_title":  "Songs For Groovy Children: The Fillmore East Concerts",
                        "album_id":  "OLAK5uy_mDxw64usjTdssp-ixm53e11thm2LMs2No",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3113,7 +3113,7 @@
                    {
                        "album_title":  "People, Hell \u0026 Angels",
                        "album_id":  "OLAK5uy_lH7dpeE478JOMH8FnFf7se-Eh3xrEMnGE",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3204,7 +3204,7 @@
                    {
                        "album_title":  "Both Sides of the Sky",
                        "album_id":  "OLAK5uy_kDVcfQWT4ngN6d5G1xt21X4EhbxorYrvY",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3302,7 +3302,7 @@
                    {
                        "album_title":  "Rainbow Bridge",
                        "album_id":  "OLAK5uy_k5NovWmlWMUO1OZEOL3kwYymzsjkjH9ow",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3365,7 +3365,7 @@
                    {
                        "album_title":  "Miami Pop Festival",
                        "album_id":  "OLAK5uy_kI9kB0Dy23ADd-nsAd-Lep59hyWrd-DJA",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3449,7 +3449,7 @@
                    {
                        "album_title":  "First Rays Of The New Rising Sun",
                        "album_id":  "OLAK5uy_mjuuNRM73QUrI1jodWNnC1n2zC1wjCqk0",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3575,7 +3575,7 @@
                    {
                        "album_title":  "Smash Hits",
                        "album_id":  "OLAK5uy_k23NUl96Q56i0QVfquqEq4ZqFBDwB4Q5w",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3666,7 +3666,7 @@
                    {
                        "album_title":  "West Coast Seattle Boy: The Jimi Hendrix Anthology",
                        "album_id":  "OLAK5uy_lYSKnNxVin6iPw3yBEtWnM8PBDwc9AeYw",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4086,7 +4086,7 @@
                    {
                        "album_title":  "Valleys Of Neptune",
                        "album_id":  "OLAK5uy_lXD5edDr_tims4168wJC7sji22G5TeXNY",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4177,7 +4177,7 @@
                    {
                        "album_title":  "Voodoo Child: The Jimi Hendrix Collection",
                        "album_id":  "OLAK5uy_lX4Floj4FGuWV3BYGnpAHP2ycxkqPBeUc",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4394,7 +4394,7 @@
                    {
                        "album_title":  "The Jimi Hendrix Experience (Deluxe Reissue)",
                        "album_id":  "OLAK5uy_nr_RlzUckdNOsp_uWvAChLl52D3xkpSiw",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4821,7 +4821,7 @@
                    {
                        "album_title":  "South Saturn Delta",
                        "album_id":  "OLAK5uy_l0ebbXO46sMQ2Y_KV-X-8RrEdxvl3b4H8",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4933,7 +4933,7 @@
                    {
                        "album_title":  "Experience Hendrix: The Best Of Jimi Hendrix",
                        "album_id":  "OLAK5uy_kgJvbc7UscDfvSRR0fbxsfRqSX5iXUS4Y",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5080,7 +5080,7 @@
                    {
                        "album_title":  "Blues",
                        "album_id":  "OLAK5uy_lwNlG5KASFF8t6Ea5wdoBil7oARJ9ImL8",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5164,7 +5164,7 @@
                    {
                        "album_title":  "One Rainy Wish (Alternate Version)",
                        "album_id":  "OLAK5uy_mPHeY_KQakRBlyom59z-rXAjUHF4o7iz4",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5178,7 +5178,7 @@
                    {
                        "album_title":  "You Got Me Floatin\u0027 (Take 1)",
                        "album_id":  "OLAK5uy_lPdFqQ9LnMVQQsQLjy6N65rXhJMAHfbI4",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5192,7 +5192,7 @@
                    {
                        "album_title":  "Burning of the Midnight Lamp (Take 30)",
                        "album_id":  "OLAK5uy_kPF_wDK8irMco-r_uPiux8KzA4m9bLbbY",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5206,7 +5206,7 @@
                    {
                        "album_title":  "Stone Free / Up From The Skies (Demo)",
                        "album_id":  "OLAK5uy_l2F0DHrByFfhng0GqZtDf3LgehgHmH_ZQ",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5220,7 +5220,7 @@
                    {
                        "album_title":  "Angel",
                        "album_id":  "OLAK5uy_l0vEDRaiPKkeDzhX3UKqM5vEFW70TjlJ8",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5234,7 +5234,7 @@
                    {
                        "album_title":  "Doriella du Fontaine",
                        "album_id":  "OLAK5uy_mWa_U2X1M7osG1UM9uH5Brcp4do4aEhws",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5255,7 +5255,7 @@
                    {
                        "album_title":  "Message To Love (Live At Berkeley - 1st Show)",
                        "album_id":  "OLAK5uy_luWW7PfZwCst9nc3_MietwXQkRO7NKjuU",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5269,7 +5269,7 @@
                    {
                        "album_title":  "Ezy Ryder (Live At Berkeley - 1st Show)",
                        "album_id":  "OLAK5uy_m4qEhn-7GW5Gadhdcodo19TjxcDluAQ7o",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5283,7 +5283,7 @@
                    {
                        "album_title":  "Voodoo Child (Slight Return) (Live At Berkeley - 1st Show)",
                        "album_id":  "OLAK5uy_kLXbO5SErX7SP153i4ugxVkbAeyJH80JE",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5297,7 +5297,7 @@
                    {
                        "album_title":  "Sgt. Pepper\u0027s Lonely Hearts Club Band (Live at The Hollywood Bowl, Hollywood, CA - August 18, 1967)",
                        "album_id":  "OLAK5uy_mBdx_VbHK7vmc1mCBv2GEI9zXeede2c4U",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5311,7 +5311,7 @@
                    {
                        "album_title":  "Killing Floor (Live at The Hollywood Bowl, Hollywood, CA - August 18, 1967)",
                        "album_id":  "OLAK5uy_lEUXvBCrjnhF0iyqxZoHO5S-Wp47nE6g4",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5325,7 +5325,7 @@
                    {
                        "album_title":  "Merry Christmas And Happy New Year",
                        "album_id":  "OLAK5uy_mDXFjOwF6ZRhbtAs_mZM7LQ9ZmuvjA_sM",
-                       "artist":  null,
+                       "artist":  "Jimi Hendrix",
                        "tracks":  [
                                       {
                                           "track_number":  null,

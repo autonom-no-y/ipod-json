@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Bob Dylan discography",
+    "artist":  "Bob Dylan",
     "albums":  [
                    {
                        "album_title":  "Going, Going, Gone (Live at Tarrant County Convention Center Arena, Fort Worth, TX - May 16, 1976)",
                        "album_id":  "OLAK5uy_nbL3HtGaoY6DefgoGHyAPxk_MCtVVPXOY",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -19,7 +19,7 @@
                    {
                        "album_title":  "The Very Best Of",
                        "album_id":  "OLAK5uy_kn5NIF99mIeVW7bZ5lQDGQgX311oprKx4",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -187,7 +187,7 @@
                    {
                        "album_title":  "Shadow Kingdom",
                        "album_id":  "OLAK5uy_lOLX23uCwamzIug95b9kzDs6j44IFDpsw",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -292,7 +292,7 @@
                    {
                        "album_title":  "Rough and Rowdy Ways",
                        "album_id":  "OLAK5uy_kqAopNs8YTdcVv-aTY0fBZqiEWI4jmtgI",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -369,7 +369,7 @@
                    {
                        "album_title":  "Wfmt Chicago Radio Interview 1963",
                        "album_id":  "OLAK5uy_n4KSzXsZGwRryeSiBMiJrJg4QqJnihXY8",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -467,7 +467,7 @@
                    {
                        "album_title":  "Triplicate",
                        "album_id":  "OLAK5uy_nJ1T7SLooitsTvQ47Qee6uRhKDxAqA7oU",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -684,7 +684,7 @@
                    {
                        "album_title":  "Fallen Angels",
                        "album_id":  "OLAK5uy_k3UMABfgm_DsAyig5aHVHHlScLZHfUOEw",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -775,7 +775,7 @@
                    {
                        "album_title":  "Modern Times",
                        "album_id":  "OLAK5uy_k2iEaF5d7L3FaBYyaf2c1DrdFCJXyoA2k",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -852,7 +852,7 @@
                    {
                        "album_title":  "Love And Theft",
                        "album_id":  "OLAK5uy_kXM-1wfUC-W03ScZ2AuO5MeiyqWFneUqk",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -943,7 +943,7 @@
                    {
                        "album_title":  "Time Out Of Mind",
                        "album_id":  "OLAK5uy_kTw8fsbuQcxHecb7BZb7wZu-J5Tl8m8Go",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1027,7 +1027,7 @@
                    {
                        "album_title":  "World Gone Wrong",
                        "album_id":  "OLAK5uy_lgeCBiWnI5MxYiGSc5YBFTLCaAdsxZGE8",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1104,7 +1104,7 @@
                    {
                        "album_title":  "Good As I Been To You",
                        "album_id":  "OLAK5uy_kkk64qKAfdtaAEYY46Y9b_5i8InJtnCfc",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1202,7 +1202,7 @@
                    {
                        "album_title":  "Under The Red Sky",
                        "album_id":  "OLAK5uy_l9DsDKaMgjKJ3ulX6H-gLmTXQFPx14NfY",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1279,7 +1279,7 @@
                    {
                        "album_title":  "Down In The Groove",
                        "album_id":  "OLAK5uy_n9MpWS51BSiL8_L65KHzcP1iPOTTzaJug",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1356,7 +1356,7 @@
                    {
                        "album_title":  "Empire Burlesque",
                        "album_id":  "OLAK5uy_nBg6FlO0HoAalLKKuo4xBj1zWq1sACP3Q",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1433,7 +1433,7 @@
                    {
                        "album_title":  "Infidels",
                        "album_id":  "OLAK5uy_kpEPSiqASVUWYaNjTnqo0ZZ8uH-RVE6ck",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1496,7 +1496,7 @@
                    {
                        "album_title":  "Slow Train Coming",
                        "album_id":  "OLAK5uy_kHTdvaGF_ahynnv5eIb9aomdr3_25sFvQ",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1566,7 +1566,7 @@
                    {
                        "album_title":  "Hard Rain (Live)",
                        "album_id":  "OLAK5uy_mXqH2jZaxxEDzxg-udHl9FbyJVJpi9qqI",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1636,7 +1636,7 @@
                    {
                        "album_title":  "Desire",
                        "album_id":  "OLAK5uy_kitFurptBQpLvbLfXDCUx0gyHj6UdWn_4",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1706,7 +1706,7 @@
                    {
                        "album_title":  "Blood On The Tracks",
                        "album_id":  "OLAK5uy_lvz0faaZfaiCiyx9wWnvEl84d__8vIUT8",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1783,7 +1783,7 @@
                    {
                        "album_title":  "Planet Waves",
                        "album_id":  "OLAK5uy_mvvwJT67oLQnfoPcVqYMjsTycLHS1nCKk",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1867,7 +1867,7 @@
                    {
                        "album_title":  "Dylan (1973)",
                        "album_id":  "OLAK5uy_kJeqUQ_HGqn7Tus4f7CcaFEHl5v8X81gQ",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1937,7 +1937,7 @@
                    {
                        "album_title":  "New Morning",
                        "album_id":  "OLAK5uy_mWMq49pGDWvzHkTA78Kqw9YpPb7INGuK4",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2028,7 +2028,7 @@
                    {
                        "album_title":  "Nashville Skyline",
                        "album_id":  "OLAK5uy_k7RFXzJVIrZJuX3lkezse6UNXE4i1wzN8",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2105,7 +2105,7 @@
                    {
                        "album_title":  "Highway 61 Revisited",
                        "album_id":  "OLAK5uy_meM95pUg2yLGBqXFqRySrIJtQ3ypExyPc",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2175,7 +2175,7 @@
                    {
                        "album_title":  "Bringing It All Back Home",
                        "album_id":  "OLAK5uy_kE7qNEra9ki9Y5ujekyHQWWpEfp8n8d4w",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2259,7 +2259,7 @@
                    {
                        "album_title":  "The Times They Are A-Changin\u0027",
                        "album_id":  "OLAK5uy_lcamEMu9kMlvUfqV5vCkFgZK3FcM5o7p4",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2336,7 +2336,7 @@
                    {
                        "album_title":  "The Best of The Bootleg Series",
                        "album_id":  "OLAK5uy_kWq52zQPzfEL1ks4yMhF3yvSqC7kg7tgQ",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2539,7 +2539,7 @@
                    {
                        "album_title":  "The Rolling Thunder Revue: The 1975 Live Recordings (Sampler)",
                        "album_id":  "OLAK5uy_laWVmIN4GN7FP9rkKjdfPWarbaMoXoqeo",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2616,7 +2616,7 @@
                    {
                        "album_title":  "Live 1962-1966 - Rare Performances From The Copyright Collections",
                        "album_id":  "OLAK5uy_mCn0d_jchoBWQ3lq45egPkXOPpmfjCvGk",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2826,7 +2826,7 @@
                    {
                        "album_title":  "Bob Dylan In Concert: Brandeis University 1963 (Live)",
                        "album_id":  "OLAK5uy_kMkisAGPrt6NdEtVLeuTilm0iS5_V_CxU",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2882,7 +2882,7 @@
                    {
                        "album_title":  "Live 1966 \"The Royal Albert Hall Concert\" The Bootleg Series Vol. 4",
                        "album_id":  "OLAK5uy_mclFzVdm9QwThIc5TjryzlBMrF03JjMAo",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2994,7 +2994,7 @@
                    {
                        "album_title":  "MTV Unplugged (Live)",
                        "album_id":  "OLAK5uy_lA5qvs8nv3tZSHDvaUXmido1gVnQMNWnY",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3078,7 +3078,7 @@
                    {
                        "album_title":  "Real Live",
                        "album_id":  "OLAK5uy_mVq5JBLUscxn__zTqr72ZXUpx61MuyhLY",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3155,7 +3155,7 @@
                    {
                        "album_title":  "The Bootleg Series, Vol. 5 - Bob Dylan Live 1975: The Rolling Thunder Revue",
                        "album_id":  "OLAK5uy_nQ_R7wRbvbgI8TFpSkzaCxLKi-09hmbTI",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3316,7 +3316,7 @@
                    {
                        "album_title":  "The Real Royal Albert Hall 1966 Concert (Live)",
                        "album_id":  "OLAK5uy_lD71yWSEORWo0-6RkEtLBNjqwEAjCVq2I",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3428,7 +3428,7 @@
                    {
                        "album_title":  "The 1974 Live Recordings Sampler",
                        "album_id":  "OLAK5uy_lxugVtcFMmB0yW-QB0ejMDnKEeSCEzV1Y",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3575,7 +3575,7 @@
                    {
                        "album_title":  "The Complete Budokan 1978 (Live)",
                        "album_id":  "OLAK5uy_nCtYY64Y1ixTtpLJEncnUjszHMIAnEBCc",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3988,7 +3988,7 @@
                    {
                        "album_title":  "Bob Dylan At Budokan (Live)",
                        "album_id":  "OLAK5uy_lI6f1rCZAagyYDw5FxwX6QhuOq9vKgscM",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4149,7 +4149,7 @@
                    {
                        "album_title":  "No Direction Home: Bootleg Volume 7 (Movie Soundtrack)",
                        "album_id":  "OLAK5uy_lEV7-lCV0XoihAELHv7XUlhrY7doDC5Do",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4352,7 +4352,7 @@
                    {
                        "album_title":  "Fragments - Time Out of Mind Sessions (1996-1997): The Bootleg Series, Vol. 17 (Deluxe Edition)",
                        "album_id":  "OLAK5uy_mKBs9ZkLo6Y8gjg__ljQD_w5F8J-AaEiQ",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4779,7 +4779,7 @@
                    {
                        "album_title":  "Fragments - Time Out of Mind Sessions (1996-1997): The Bootleg Series, Vol. 17",
                        "album_id":  "OLAK5uy_kBEJBURrdLZjwV7o4J-c6phcLz0QDyF6o",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4947,7 +4947,7 @@
                    {
                        "album_title":  "Springtime in New York: The Bootleg Series, Vol. 16 / 1980-1985",
                        "album_id":  "OLAK5uy_km9O8m-IQ8KO33eOX15KIUmuTA4WyZuAw",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5129,7 +5129,7 @@
                    {
                        "album_title":  "Travelin\u0027 Thru, 1967 - 1969: The Bootleg Series, Vol. 15 (Sampler)",
                        "album_id":  "OLAK5uy_mQKD-nrqT4wWgTphLWUpQvoFpD_meoKXQ",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5241,7 +5241,7 @@
                    {
                        "album_title":  "More Blood, More Tracks: The Bootleg Series, Vol. 14 (Sampler)",
                        "album_id":  "OLAK5uy_ltU-gNEkT8BHI33nkVOhCQzjKUeeSyEGQ",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5318,7 +5318,7 @@
                    {
                        "album_title":  "Baby Please Don’t Go",
                        "album_id":  "OLAK5uy_l_79rKLD8TERezso7Gz9aPsDbQGpkdxTY",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5465,7 +5465,7 @@
                    {
                        "album_title":  "The Essential Bob Dylan",
                        "album_id":  "OLAK5uy_ndCkWLNw2jdJByx91fybiPCiNyHZYF558",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5696,7 +5696,7 @@
                    {
                        "album_title":  "Side Tracks",
                        "album_id":  "OLAK5uy_l2C7_zXlg4EtElfY7blMtirkekloowKIY",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5920,7 +5920,7 @@
                    {
                        "album_title":  "Another Self Portrait (1969-1971): The Bootleg Series, Vol. 10 (Deluxe Edition)",
                        "album_id":  "OLAK5uy_nJOYCtd-Ow9QTiSrc-DfZefBM7lZ8zRbs",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6298,7 +6298,7 @@
                    {
                        "album_title":  "Tell Tale Signs: The Bootleg Series Vol. 8 (Deluxe Edition)",
                        "album_id":  "OLAK5uy_lFOHaOxvZLSe62v7nxUx1wyV0e4lggps0",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6578,7 +6578,7 @@
                    {
                        "album_title":  "The Bootleg Series Volumes 1-3    (Rare And Unreleased)  1961-1991",
                        "album_id":  "OLAK5uy_lnbBbSNSpQ6GogFZ-87kOrKepcnHP0SfQ",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6991,7 +6991,7 @@
                    {
                        "album_title":  "Biograph",
                        "album_id":  "OLAK5uy_kbsWSg38lQO8AoF9AGG9u7VIc9BCQCARM",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7369,7 +7369,7 @@
                    {
                        "album_title":  "Bob Dylan\u0027s Greatest Hits Volume II",
                        "album_id":  "OLAK5uy_m85r58VP4ZeT4nK6jhNb3CXVBYzH-91JI",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7523,7 +7523,7 @@
                    {
                        "album_title":  "The Witmark Demos: 1962-1964 (The Bootleg Series Vol. 9)",
                        "album_id":  "OLAK5uy_lvCAW1qDgHeMMrlQ9C9ZOXJnZW4dEarIg",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7859,7 +7859,7 @@
                    {
                        "album_title":  "Don\u0027t Fence Me In",
                        "album_id":  "OLAK5uy_n1UlWOw4iEPM89ZGdw7AQvWcwahoPjB0E",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7873,7 +7873,7 @@
                    {
                        "album_title":  "Murder Most Foul",
                        "album_id":  "OLAK5uy_nmvxJfLGo-miHvjWdikTwzyBfjzzzLpxI",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7887,7 +7887,7 @@
                    {
                        "album_title":  "Melancholy Mood",
                        "album_id":  "OLAK5uy_k8-ml4nnXXu4FsaTwLBgB6BNlJ_f4CoNU",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7901,7 +7901,7 @@
                    {
                        "album_title":  "Most Likely You Go Your Way (And I\u0027ll Go Mine) (Mark Ronson Re-Version)",
                        "album_id":  "OLAK5uy_lrOBtyixd3zccDzJ1ewbEOdlOPYHa1jYM",
-                       "artist":  null,
+                       "artist":  "Bob Dylan",
                        "tracks":  [
                                       {
                                           "track_number":  null,

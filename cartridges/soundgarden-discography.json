@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Soundgarden discography",
+    "artist":  "Soundgarden",
     "albums":  [
                    {
                        "album_title":  "Badmotorfinger (Super Deluxe Edition)",
                        "album_id":  "OLAK5uy_ndoUiv6CfHEQrPwnEDRdpVQDXnsZMtgbI",
-                       "artist":  null,
+                       "artist":  "Soundgarden",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -341,7 +341,7 @@
                    {
                        "album_title":  "King Animal",
                        "album_id":  "OLAK5uy_kUprGd5Uccn-sHM34ECRa34-EP7r7aLkc",
-                       "artist":  null,
+                       "artist":  "Soundgarden",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -439,7 +439,7 @@
                    {
                        "album_title":  "Live On I-5",
                        "album_id":  "OLAK5uy_ms-tJ70ajijiQH_IMMwupsSAGNmMXKq1k",
-                       "artist":  null,
+                       "artist":  "Soundgarden",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -600,7 +600,7 @@
                    {
                        "album_title":  "Live On I-5",
                        "album_id":  "OLAK5uy_m_OJHRCWY8Cp5gZ4-lFoPuddDC0b3wv5o",
-                       "artist":  null,
+                       "artist":  "Soundgarden",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -761,7 +761,7 @@
                    {
                        "album_title":  "Telephantasm (Deluxe Edition)",
                        "album_id":  "OLAK5uy_l3WKKc78vCTr3MFreBx0u4RZl7SxNkYng",
-                       "artist":  null,
+                       "artist":  "Soundgarden",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -936,7 +936,7 @@
                    {
                        "album_title":  "Down On The Upside",
                        "album_id":  "OLAK5uy_lftjYvPBsttR-_IrgFiie3MMsFdiCmBIo",
-                       "artist":  null,
+                       "artist":  "Soundgarden",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1055,7 +1055,7 @@
                    {
                        "album_title":  "Superunknown (20th Anniversary)",
                        "album_id":  "OLAK5uy_kJxFpCNIHxeAUoovlRmuOOTZGZAuE79yY",
-                       "artist":  null,
+                       "artist":  "Soundgarden",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1167,7 +1167,7 @@
                    {
                        "album_title":  "Screaming Life/Fopp",
                        "album_id":  "OLAK5uy_kRDDV1Ps9PXnR5qNd1N-A6XIaPtco1cL0",
-                       "artist":  null,
+                       "artist":  "Soundgarden",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1251,7 +1251,7 @@
                    {
                        "album_title":  "Louder Than Love",
                        "album_id":  "OLAK5uy_kn3bQAXAk7oxnSvHmcIKCsHWs-qYuEz2Q",
-                       "artist":  null,
+                       "artist":  "Soundgarden",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1342,7 +1342,7 @@
                    {
                        "album_title":  "Ultramega OK (Expanded Reissue)",
                        "album_id":  "OLAK5uy_mfXgfWm-svwXgIBrD4FJ-H7u15CA739cU",
-                       "artist":  null,
+                       "artist":  "Soundgarden",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1482,7 +1482,7 @@
                    {
                        "album_title":  "Live On I-5",
                        "album_id":  "OLAK5uy_m3DFhmDLohKPu_IZ9hljaowX-318afhmg",
-                       "artist":  null,
+                       "artist":  "Soundgarden",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1608,7 +1608,7 @@
                    {
                        "album_title":  "Live From The Artists Den",
                        "album_id":  "OLAK5uy_nKrj6PWeM4J1HEIZP2rnK2TnXf5z9ZIvQ",
-                       "artist":  null,
+                       "artist":  "Soundgarden",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1818,7 +1818,7 @@
                    {
                        "album_title":  "Echo Of Miles: Scattered Tracks Across The Path",
                        "album_id":  "OLAK5uy_kToMhVpiRnK0OHZGlaGSODdkUqIIFECD0",
-                       "artist":  null,
+                       "artist":  "Soundgarden",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2175,7 +2175,7 @@
                    {
                        "album_title":  "Echo Of Miles: The Originals",
                        "album_id":  "OLAK5uy_mI0GUCbtzOHV5etOFKXbn_BbSoLkESQJM",
-                       "artist":  null,
+                       "artist":  "Soundgarden",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2280,7 +2280,7 @@
                    {
                        "album_title":  "A-Sides",
                        "album_id":  "OLAK5uy_mbVGBT4LFkBfDzh-pJPdxNvhf8Uslt1cM",
-                       "artist":  null,
+                       "artist":  "Soundgarden",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2406,7 +2406,7 @@
                    {
                        "album_title":  "Birth Ritual (Studio Outtake)",
                        "album_id":  "OLAK5uy_mn9VM6wXycmX5m_aq8zRMIK9kAPsXVcbI",
-                       "artist":  null,
+                       "artist":  "Soundgarden",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2420,7 +2420,7 @@
                    {
                        "album_title":  "Rusty Cage (Studio Outtake)",
                        "album_id":  "OLAK5uy_mDWcOlaTO9abhz5OL3ktLPijPbJvmPc2Q",
-                       "artist":  null,
+                       "artist":  "Soundgarden",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2434,7 +2434,7 @@
                    {
                        "album_title":  "The Telephantasm",
                        "album_id":  "OLAK5uy_mQ9UXRHVQo-UZyZifTCbiimmbr5RH9HoU",
-                       "artist":  null,
+                       "artist":  "Soundgarden",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2448,7 +2448,7 @@
                    {
                        "album_title":  "Black Hole Sun/New Damage/Blind Dogs",
                        "album_id":  "OLAK5uy_lrvhLlyDwcdmSwDkas9RHsxiYzZS7g7ME",
-                       "artist":  null,
+                       "artist":  "Soundgarden",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2476,7 +2476,7 @@
                    {
                        "album_title":  "Searching With My Good Eye Closed (Live At The Paramount Theatre, Seattle / 1992)",
                        "album_id":  "OLAK5uy_l6GHeOyk8wUnaLDCP1mmDPizcObL0TDro",
-                       "artist":  null,
+                       "artist":  "Soundgarden",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2490,7 +2490,7 @@
                    {
                        "album_title":  "Spoonman (Remix By Steve Aoki)",
                        "album_id":  "OLAK5uy_kf2BC2GI_83dZagosa096pUvj9on97Plk",
-                       "artist":  null,
+                       "artist":  "Soundgarden",
                        "tracks":  [
                                       {
                                           "track_number":  null,

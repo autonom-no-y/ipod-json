@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Simon And Garfunkel discography",
+    "artist":  "Simon And Garfunkel",
     "albums":  [
                    {
                        "album_title":  "Live At Carnegie Hall 1969",
                        "album_id":  "OLAK5uy_ldUTas-7Ds-fScIGT4MW7qjqAp9Kf2_sI",
-                       "artist":  null,
+                       "artist":  "Simon And Garfunkel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -40,7 +40,7 @@
                    {
                        "album_title":  "Bridge Over Troubled Water",
                        "album_id":  "OLAK5uy_lF6Ssr_qLb3dnu-dBKTweziKkr72nuLH8",
-                       "artist":  null,
+                       "artist":  "Simon And Garfunkel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -124,7 +124,7 @@
                    {
                        "album_title":  "Bookends",
                        "album_id":  "OLAK5uy_lDsVgTWEdCIGjIJQcctjy1iw-IlLKHR1Y",
-                       "artist":  null,
+                       "artist":  "Simon And Garfunkel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -215,7 +215,7 @@
                    {
                        "album_title":  "The Graduate",
                        "album_id":  "OLAK5uy_mQCkmNPjzEK14ykfHX2V7zpJTH6kaX-cE",
-                       "artist":  null,
+                       "artist":  "Simon And Garfunkel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -320,7 +320,7 @@
                    {
                        "album_title":  "Parsley, Sage, Rosemary And Thyme",
                        "album_id":  "OLAK5uy_mZD7tBRq3ksawSxWZap3YOl5jfs7ewsFA",
-                       "artist":  null,
+                       "artist":  "Simon And Garfunkel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -411,7 +411,7 @@
                    {
                        "album_title":  "Parsley, Sage, Rosemary And Thyme",
                        "album_id":  "OLAK5uy_nsoNCCE9a4_MHaKQYCiNhIpcFZmr9simE",
-                       "artist":  null,
+                       "artist":  "Simon And Garfunkel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -502,7 +502,7 @@
                    {
                        "album_title":  "Sounds Of Silence",
                        "album_id":  "OLAK5uy_ndR342tuMJO4yBVPdLjKL6eqa0y9odSyY",
-                       "artist":  null,
+                       "artist":  "Simon And Garfunkel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -586,7 +586,7 @@
                    {
                        "album_title":  "Wednesday Morning, 3 A.M.",
                        "album_id":  "OLAK5uy_kRzmU325_Yw2Z-WAw20uLo9uMLCjbvPVQ",
-                       "artist":  null,
+                       "artist":  "Simon And Garfunkel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -677,7 +677,7 @@
                    {
                        "album_title":  "Live 1969",
                        "album_id":  "OLAK5uy_nBaTEoMdakzNmjAJ9N4eXH980NJYr6t14",
-                       "artist":  null,
+                       "artist":  "Simon And Garfunkel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -803,7 +803,7 @@
                    {
                        "album_title":  "Old Friends Live On Stage",
                        "album_id":  "OLAK5uy_kG3Ktq6cCZix1nDTHD3A6_U2msOWqtcNA",
-                       "artist":  null,
+                       "artist":  "Simon And Garfunkel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -985,7 +985,7 @@
                    {
                        "album_title":  "Live From New York City, 1967",
                        "album_id":  "OLAK5uy_mh3d1qjh7j9uJb0Kd6WcRiWsDY5Wr208k",
-                       "artist":  null,
+                       "artist":  "Simon And Garfunkel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1125,7 +1125,7 @@
                    {
                        "album_title":  "The Concert in Central Park (Live)",
                        "album_id":  "OLAK5uy_lV1SdtEcfyeqrv1_fieCPgvSDXXNgWku0",
-                       "artist":  null,
+                       "artist":  "Simon And Garfunkel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1265,7 +1265,7 @@
                    {
                        "album_title":  "Simon \u0026 Garfunkel - Concertgebouw Amsterdam 1970",
                        "album_id":  "OLAK5uy_lWJe3YCxIuVTf-EDGsxvlzG3VK62z_suY",
-                       "artist":  null,
+                       "artist":  "Simon And Garfunkel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1412,7 +1412,7 @@
                    {
                        "album_title":  "The Essential Simon \u0026 Garfunkel",
                        "album_id":  "OLAK5uy_kidAmTRI71exR08pTuy_8NIu8tzF9iZHA",
-                       "artist":  null,
+                       "artist":  "Simon And Garfunkel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1650,7 +1650,7 @@
                    {
                        "album_title":  "The Best Of Simon \u0026 Garfunkel",
                        "album_id":  "OLAK5uy_kGQViERfbKyW6z64KbXNw9LQDsi3bE25s",
-                       "artist":  null,
+                       "artist":  "Simon And Garfunkel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1797,7 +1797,7 @@
                    {
                        "album_title":  "Old Friends",
                        "album_id":  "OLAK5uy_kTfDPuHtC5e7la40G3-YQd5bmm4TlEe5U",
-                       "artist":  null,
+                       "artist":  "Simon And Garfunkel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2217,7 +2217,7 @@
                    {
                        "album_title":  "Greatest Hits",
                        "album_id":  "OLAK5uy_mCB7W0hzu4s61-OmXSVUpALalm91lSfe8",
-                       "artist":  null,
+                       "artist":  "Simon And Garfunkel",
                        "tracks":  [
                                       {
                                           "track_number":  null,

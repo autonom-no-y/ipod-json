@@ -1,0 +1,713 @@
+﻿{
+    "cartridge_title":  "Steve Lacy discography",
+    "artist":  "Steve Lacy",
+    "albums":  [
+                   {
+                       "album_title":  "Oh yeah?",
+                       "album_id":  "OLAK5uy_ksxzZ7banYmi1e8lxJZOrbbQmqDR_2pUY",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - oh yeah? (Visualizer)",
+                                          "youtube_id":  "yGHEis32s2Y",
+                                          "url":  "https://www.youtube.com/watch?v=yGHEis32s2Y",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - is it cool? (Audio) ft. SZA",
+                                          "youtube_id":  "ZYsA1raHnS0",
+                                          "url":  "https://www.youtube.com/watch?v=ZYsA1raHnS0",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - the feeling (Official Video)",
+                                          "youtube_id":  "Qw20tg1v7Fc",
+                                          "url":  "https://www.youtube.com/watch?v=Qw20tg1v7Fc",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - pure colour (Visualizer) ft. Erykah Badu",
+                                          "youtube_id":  "YwaWd6slszg",
+                                          "url":  "https://www.youtube.com/watch?v=YwaWd6slszg",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - show you me (Visualizer)",
+                                          "youtube_id":  "wo5ArzGNKTI",
+                                          "url":  "https://www.youtube.com/watch?v=wo5ArzGNKTI",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - doom (Official Video)",
+                                          "youtube_id":  "b7wODfsPcN8",
+                                          "url":  "https://www.youtube.com/watch?v=b7wODfsPcN8",
+                                          "duration_sec":  294
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - nothing (Visualizer)",
+                                          "youtube_id":  "PbD5tyvPycw",
+                                          "url":  "https://www.youtube.com/watch?v=PbD5tyvPycw",
+                                          "duration_sec":  151
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - lovesexdrugbomb (Visualizer) ft. Cecile Believe",
+                                          "youtube_id":  "eIbt6H4XIiw",
+                                          "url":  "https://www.youtube.com/watch?v=eIbt6H4XIiw",
+                                          "duration_sec":  238
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "nice shoes / in your world",
+                                          "youtube_id":  "1CFU-OT3YNA",
+                                          "url":  "https://www.youtube.com/watch?v=1CFU-OT3YNA",
+                                          "duration_sec":  544
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - bebe (Visualizer)",
+                                          "youtube_id":  "iZGRJHr68Fc",
+                                          "url":  "https://www.youtube.com/watch?v=iZGRJHr68Fc",
+                                          "duration_sec":  167
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Gemini Rights",
+                       "album_id":  "OLAK5uy_lW4sY0wTMFlsX_L5DIDORfoAcPlfuvCCw",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Static (Visualizer)",
+                                          "youtube_id":  "jeeA2MyGXBE",
+                                          "url":  "https://www.youtube.com/watch?v=jeeA2MyGXBE",
+                                          "duration_sec":  158
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Helmet (Official Video)",
+                                          "youtube_id":  "D8X0WV-asv4",
+                                          "url":  "https://www.youtube.com/watch?v=D8X0WV-asv4",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Mercury (Official Video)",
+                                          "youtube_id":  "OHaQyv9Plv4",
+                                          "url":  "https://www.youtube.com/watch?v=OHaQyv9Plv4",
+                                          "duration_sec":  151
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Buttons (Visualizer)",
+                                          "youtube_id":  "YNEq7cZXroM",
+                                          "url":  "https://www.youtube.com/watch?v=YNEq7cZXroM",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Bad Habit (Official Video)",
+                                          "youtube_id":  "VF-FGf_ZZiI",
+                                          "url":  "https://www.youtube.com/watch?v=VF-FGf_ZZiI",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy, Matt Martians - 2Gether (Enterlude) (Visualizer)",
+                                          "youtube_id":  "9Cav1a7pe-0",
+                                          "url":  "https://www.youtube.com/watch?v=9Cav1a7pe-0",
+                                          "duration_sec":  51
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Cody Freestyle (Visualizer)",
+                                          "youtube_id":  "SlZtVv9xPxU",
+                                          "url":  "https://www.youtube.com/watch?v=SlZtVv9xPxU",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Amber (Visualizer)",
+                                          "youtube_id":  "ydOLMwwA7x8",
+                                          "url":  "https://www.youtube.com/watch?v=ydOLMwwA7x8",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Sunshine (Official Video) ft. Fousheé",
+                                          "youtube_id":  "RC8u7RJe-TE",
+                                          "url":  "https://www.youtube.com/watch?v=RC8u7RJe-TE",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Give You the World (Visualizer)",
+                                          "youtube_id":  "dXjkN4-iTU4",
+                                          "url":  "https://www.youtube.com/watch?v=dXjkN4-iTU4",
+                                          "duration_sec":  275
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Lo-Fis",
+                       "album_id":  "OLAK5uy_lBaQvK44VR3dXHexr-2uYHo1c1fvpcXzc",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Atomic Vomit",
+                                          "youtube_id":  "TjpwJvHzVfM",
+                                          "url":  "https://www.youtube.com/watch?v=TjpwJvHzVfM",
+                                          "duration_sec":  90
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "When I",
+                                          "youtube_id":  "pJHZ51YR028",
+                                          "url":  "https://www.youtube.com/watch?v=pJHZ51YR028",
+                                          "duration_sec":  61
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Thats No Fun",
+                                          "youtube_id":  "gIH_2qlMz9I",
+                                          "url":  "https://www.youtube.com/watch?v=gIH_2qlMz9I",
+                                          "duration_sec":  162
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cocky Girl",
+                                          "youtube_id":  "Lc7I_1kV3-c",
+                                          "url":  "https://www.youtube.com/watch?v=Lc7I_1kV3-c",
+                                          "duration_sec":  54
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Uuuu",
+                                          "youtube_id":  "7nyUr79pCd8",
+                                          "url":  "https://www.youtube.com/watch?v=7nyUr79pCd8",
+                                          "duration_sec":  91
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Jars of It",
+                                          "youtube_id":  "55s8H1DTil0",
+                                          "url":  "https://www.youtube.com/watch?v=55s8H1DTil0",
+                                          "duration_sec":  145
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bars. 16",
+                                          "youtube_id":  "bZMiqf-i1bA",
+                                          "url":  "https://www.youtube.com/watch?v=bZMiqf-i1bA",
+                                          "duration_sec":  47
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Infrunami",
+                                          "youtube_id":  "Ol0-9Ob-QNk",
+                                          "url":  "https://www.youtube.com/watch?v=Ol0-9Ob-QNk",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hummer",
+                                          "youtube_id":  "ZzGkvg6E5g4",
+                                          "url":  "https://www.youtube.com/watch?v=ZzGkvg6E5g4",
+                                          "duration_sec":  72
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "4real",
+                                          "youtube_id":  "G81DTbqzIoc",
+                                          "url":  "https://www.youtube.com/watch?v=G81DTbqzIoc",
+                                          "duration_sec":  144
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Think I Should",
+                                          "youtube_id":  "jy5DioKnub0",
+                                          "url":  "https://www.youtube.com/watch?v=jy5DioKnub0",
+                                          "duration_sec":  100
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daze",
+                                          "youtube_id":  "oDj2ReKtNOo",
+                                          "url":  "https://www.youtube.com/watch?v=oDj2ReKtNOo",
+                                          "duration_sec":  73
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Out of Me Head",
+                                          "youtube_id":  "Z-3X0kNDMxQ",
+                                          "url":  "https://www.youtube.com/watch?v=Z-3X0kNDMxQ",
+                                          "duration_sec":  142
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Donchano",
+                                          "youtube_id":  "1Nd6nfBtSLs",
+                                          "url":  "https://www.youtube.com/watch?v=1Nd6nfBtSLs",
+                                          "duration_sec":  99
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Song",
+                                          "youtube_id":  "-OTx-y12mqE",
+                                          "url":  "https://www.youtube.com/watch?v=-OTx-y12mqE",
+                                          "duration_sec":  67
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Apollo XXI",
+                       "album_id":  "OLAK5uy_mDM33z_ChwmuXytUoFmNoP9ZwPRk-Mi3A",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Only If (Official Audio)",
+                                          "youtube_id":  "ODQLN3ghuj4",
+                                          "url":  "https://www.youtube.com/watch?v=ODQLN3ghuj4",
+                                          "duration_sec":  101
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Like Me (Official Audio)",
+                                          "youtube_id":  "B51T9xidovw",
+                                          "url":  "https://www.youtube.com/watch?v=B51T9xidovw",
+                                          "duration_sec":  545
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Playground (Official Video)",
+                                          "youtube_id":  "g_ICWul5hqQ",
+                                          "url":  "https://www.youtube.com/watch?v=g_ICWul5hqQ",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Basement Jack (Official Audio)",
+                                          "youtube_id":  "hVemKitrKQ8",
+                                          "url":  "https://www.youtube.com/watch?v=hVemKitrKQ8",
+                                          "duration_sec":  110
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Guide (Official Audio)",
+                                          "youtube_id":  "zPaS59yCcjk",
+                                          "url":  "https://www.youtube.com/watch?v=zPaS59yCcjk",
+                                          "duration_sec":  142
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Lay Me Down (Official Audio)",
+                                          "youtube_id":  "TPxjMjh4jEU",
+                                          "url":  "https://www.youtube.com/watch?v=TPxjMjh4jEU",
+                                          "duration_sec":  184
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Hate CD (Official Audio)",
+                                          "youtube_id":  "k_LHO8Hobmk",
+                                          "url":  "https://www.youtube.com/watch?v=k_LHO8Hobmk",
+                                          "duration_sec":  161
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy -  In Lust We Trust (Official Audio)",
+                                          "youtube_id":  "Ks4Tydeo1_o",
+                                          "url":  "https://www.youtube.com/watch?v=Ks4Tydeo1_o",
+                                          "duration_sec":  121
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Love 2 Fast (Official Audio)",
+                                          "youtube_id":  "HMa5LnRuWRQ",
+                                          "url":  "https://www.youtube.com/watch?v=HMa5LnRuWRQ",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Amandla\u0027s Interlude (Official Audio)",
+                                          "youtube_id":  "hs65JwOadb8",
+                                          "url":  "https://www.youtube.com/watch?v=hs65JwOadb8",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - N Side (Official Audio)",
+                                          "youtube_id":  "udOf9cPnR1A",
+                                          "url":  "https://www.youtube.com/watch?v=udOf9cPnR1A",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Outro Freestyle/4ever (Official Audio)",
+                                          "youtube_id":  "PUQfNBzMjiw",
+                                          "url":  "https://www.youtube.com/watch?v=PUQfNBzMjiw",
+                                          "duration_sec":  375
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Live Without Your Love (Remixes)",
+                       "album_id":  "OLAK5uy_kFrgVPnkghkv0NiJ2zYqzs8PxmuRlLYTw",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love Regenerator, Steve Lacy - Live Without Your Love (Mark Broom Remix) [Audio]",
+                                          "youtube_id":  "B8yS8jWUYRo",
+                                          "url":  "https://www.youtube.com/watch?v=B8yS8jWUYRo",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love Regenerator, Steve Lacy - Live Without Your Love (Solardo Remix) [Audio]",
+                                          "youtube_id":  "bVEz5q5bpv8",
+                                          "url":  "https://www.youtube.com/watch?v=bVEz5q5bpv8",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love Regenerator, Steve Lacy - Live Without Your Love (MK Remix) [Audio]",
+                                          "youtube_id":  "A3i-mBordGw",
+                                          "url":  "https://www.youtube.com/watch?v=A3i-mBordGw",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love Regenerator, Steve Lacy - Live Without Your Love (Honey Dijon\u0027s Love Unlimited Remix) [Audio]",
+                                          "youtube_id":  "asiBZyz-BGM",
+                                          "url":  "https://www.youtube.com/watch?v=asiBZyz-BGM",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love Regenerator, Steve Lacy - Live Without Your Love (Mark Broom\u0027s Acid Mix) [Audio]",
+                                          "youtube_id":  "jVwbXNR-4Hk",
+                                          "url":  "https://www.youtube.com/watch?v=jVwbXNR-4Hk",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love Regenerator, Steve Lacy - Live Without Your Love (Mark Broom\u0027s Dub Mix) [Audio]",
+                                          "youtube_id":  "HOqrYIXs4RY",
+                                          "url":  "https://www.youtube.com/watch?v=HOqrYIXs4RY",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love Regenerator, Steve Lacy - Live Without Your Love (Solardo Ball Bass Remix) [Audio]",
+                                          "youtube_id":  "qsmwOECso3Y",
+                                          "url":  "https://www.youtube.com/watch?v=qsmwOECso3Y",
+                                          "duration_sec":  210
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Steve Lacy\u0027s Demo",
+                       "album_id":  "OLAK5uy_lBV2xCS5uDlpbeCyDkz5rvQPVK6gDEoGE",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Looks",
+                                          "youtube_id":  "QhpFOH2Cpak",
+                                          "url":  "https://www.youtube.com/watch?v=QhpFOH2Cpak",
+                                          "duration_sec":  92
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "STEVE LACY - RYD / DARK RED",
+                                          "youtube_id":  "x-OzspEcQG8",
+                                          "url":  "https://www.youtube.com/watch?v=x-OzspEcQG8",
+                                          "duration_sec":  369
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "STEVE LACY - RYD / DARK RED",
+                                          "youtube_id":  "x-OzspEcQG8",
+                                          "url":  "https://www.youtube.com/watch?v=x-OzspEcQG8",
+                                          "duration_sec":  369
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Thangs",
+                                          "youtube_id":  "CECbJ-D7sFk",
+                                          "url":  "https://www.youtube.com/watch?v=CECbJ-D7sFk",
+                                          "duration_sec":  111
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Haterlovin",
+                                          "youtube_id":  "xzkMKa_BJYc",
+                                          "url":  "https://www.youtube.com/watch?v=xzkMKa_BJYc",
+                                          "duration_sec":  117
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Some",
+                                          "youtube_id":  "Wz_5AFguGCU",
+                                          "url":  "https://www.youtube.com/watch?v=Wz_5AFguGCU",
+                                          "duration_sec":  181
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "is it cool?",
+                       "album_id":  "OLAK5uy_na6EZNydvwx-g9mUaKTQw7dFV5XHz_bgw",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - is it cool? (Audio) ft. SZA",
+                                          "youtube_id":  "ZYsA1raHnS0",
+                                          "url":  "https://www.youtube.com/watch?v=ZYsA1raHnS0",
+                                          "duration_sec":  176
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "the feeling",
+                       "album_id":  "OLAK5uy_mOWCNhClYMtENcdMH0_6989D94n3hcmAg",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - the feeling (Official Video)",
+                                          "youtube_id":  "Qw20tg1v7Fc",
+                                          "url":  "https://www.youtube.com/watch?v=Qw20tg1v7Fc",
+                                          "duration_sec":  276
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Nice Shoes",
+                       "album_id":  "OLAK5uy_nYkItOB2kAA8jZMzDaJSHbIc60ZvLh2ao",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Nice Shoes (Lyric Video)",
+                                          "youtube_id":  "-p7B8EKRRNc",
+                                          "url":  "https://www.youtube.com/watch?v=-p7B8EKRRNc",
+                                          "duration_sec":  196
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Bad Habit (Sped Up)",
+                       "album_id":  "OLAK5uy_liO2kcNY8ZUYEjDuuZMyMgyG-G6WyXqKg",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bad Habit (Sped Up)",
+                                          "youtube_id":  "wOYwIZWvM-w",
+                                          "url":  "https://www.youtube.com/watch?v=wOYwIZWvM-w",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Bad Habit (Official Video)",
+                                          "youtube_id":  "VF-FGf_ZZiI",
+                                          "url":  "https://www.youtube.com/watch?v=VF-FGf_ZZiI",
+                                          "duration_sec":  243
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Sunshine",
+                       "album_id":  "OLAK5uy_kweTYE90oQtxgUlQwrQMOGWONq08qI3O4",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Sunshine (Official Video) ft. Fousheé",
+                                          "youtube_id":  "RC8u7RJe-TE",
+                                          "url":  "https://www.youtube.com/watch?v=RC8u7RJe-TE",
+                                          "duration_sec":  226
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Bad Habit",
+                       "album_id":  "OLAK5uy_nhaj2t33sqwfAFCPE6RdSH8rLeKJneKB4",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Bad Habit (Official Video)",
+                                          "youtube_id":  "VF-FGf_ZZiI",
+                                          "url":  "https://www.youtube.com/watch?v=VF-FGf_ZZiI",
+                                          "duration_sec":  243
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Mercury",
+                       "album_id":  "OLAK5uy_kx8agjO5NmLS3kAm6s-dzj_hmR1Gjr_nA",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Mercury (Official Video)",
+                                          "youtube_id":  "OHaQyv9Plv4",
+                                          "url":  "https://www.youtube.com/watch?v=OHaQyv9Plv4",
+                                          "duration_sec":  151
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Live Without Your Love (with Steve Lacy)",
+                       "album_id":  "OLAK5uy_mxnYniWFu_oNB-N-wL4I3VrHx4qnXvhko",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love Regenerator, Steve Lacy - Live Without Your Love (Extended Mix)",
+                                          "youtube_id":  "GrCATjUNBQ8",
+                                          "url":  "https://www.youtube.com/watch?v=GrCATjUNBQ8",
+                                          "duration_sec":  378
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Playground",
+                       "album_id":  "OLAK5uy_mKA_hdPdL_huDXR_EZAsd-aaZlOzcSUDU",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - Playground (Official Video)",
+                                          "youtube_id":  "g_ICWul5hqQ",
+                                          "url":  "https://www.youtube.com/watch?v=g_ICWul5hqQ",
+                                          "duration_sec":  217
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "N Side",
+                       "album_id":  "OLAK5uy_nf6TYv9UqstmvtCa2kYBJcTPCBpEbxFEI",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Lacy - N Side (Official Audio)",
+                                          "youtube_id":  "udOf9cPnR1A",
+                                          "url":  "https://www.youtube.com/watch?v=udOf9cPnR1A",
+                                          "duration_sec":  225
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Dark Red",
+                       "album_id":  "OLAK5uy_lNwmAqKa02Yaud66UpfeoRSujNAEmyNQY",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "STEVE LACY - RYD / DARK RED",
+                                          "youtube_id":  "x-OzspEcQG8",
+                                          "url":  "https://www.youtube.com/watch?v=x-OzspEcQG8",
+                                          "duration_sec":  369
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Some",
+                       "album_id":  "OLAK5uy_mgYC5kq1DXL1LlXMQu2JhK5dG2UgP-J2M",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Some",
+                                          "youtube_id":  "VYgGH3qdQsU",
+                                          "url":  "https://www.youtube.com/watch?v=VYgGH3qdQsU",
+                                          "duration_sec":  119
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "C U Girl",
+                       "album_id":  "OLAK5uy_nkDsSN7kuj7GyT65x5Ojt27uBnaHE1l8M",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "C U Girl",
+                                          "youtube_id":  "t0fn0Q0DB0E",
+                                          "url":  "https://www.youtube.com/watch?v=t0fn0Q0DB0E",
+                                          "duration_sec":  130
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Live Without Your Love (Solardo Remix)",
+                       "album_id":  "OLAK5uy_n9X9Xe5MpVab3w5N95Inb-_-BXbZ6ytqo",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love Regenerator, Steve Lacy - Live Without Your Love (Solardo Remix) [Audio]",
+                                          "youtube_id":  "bVEz5q5bpv8",
+                                          "url":  "https://www.youtube.com/watch?v=bVEz5q5bpv8",
+                                          "duration_sec":  204
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Live Without Your Love (MK Remix)",
+                       "album_id":  "OLAK5uy_k_3VTAFRFTJYXlt1KZR1FNBcKhNAOuiF4",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love Regenerator, Steve Lacy - Live Without Your Love (MK Remix) [Audio]",
+                                          "youtube_id":  "A3i-mBordGw",
+                                          "url":  "https://www.youtube.com/watch?v=A3i-mBordGw",
+                                          "duration_sec":  221
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Live Without Your Love (Honey Dijon\u0027s Love Unlimited Remix)",
+                       "album_id":  "OLAK5uy_nyLFxIotmOVsMQ2HfOcU5tvlFnIl-jQCA",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love Regenerator, Steve Lacy - Live Without Your Love (Honey Dijon\u0027s Love Unlimited Remix) [Audio]",
+                                          "youtube_id":  "asiBZyz-BGM",
+                                          "url":  "https://www.youtube.com/watch?v=asiBZyz-BGM",
+                                          "duration_sec":  202
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Live Without Your Love (Mark Broom Remix)",
+                       "album_id":  "OLAK5uy_kvOmmy52nhHDP78HRU4T8iFP0Pae6OGgI",
+                       "artist":  "Steve Lacy",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love Regenerator, Steve Lacy - Live Without Your Love (Mark Broom Remix) [Audio]",
+                                          "youtube_id":  "B8yS8jWUYRo",
+                                          "url":  "https://www.youtube.com/watch?v=B8yS8jWUYRo",
+                                          "duration_sec":  198
+                                      }
+                                  ]
+                   }
+               ]
+}

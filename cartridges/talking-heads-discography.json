@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Talking Heads discography",
+    "artist":  "Talking Heads",
     "albums":  [
                    {
                        "album_title":  "Heaven (Live at Berklee Performance Center, Boston, MA, 8/24/1979)",
                        "album_id":  "OLAK5uy_lh8o9_HIX0hWT3w40SaAxOUlR4WYU9aYA",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -19,7 +19,7 @@
                    {
                        "album_title":  "The Name of This Band Member is Chris",
                        "album_id":  "OLAK5uy_l_LMdQotPkSIYSzjhUK7TXJk5Xqtg_Fkg",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -96,7 +96,7 @@
                    {
                        "album_title":  "The Name of This Band Member is David",
                        "album_id":  "OLAK5uy_l6GSXwEGurlHRCgO_h-zRocQ-ekiFJPv8",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -173,7 +173,7 @@
                    {
                        "album_title":  "The Name of This Band Member is Jerry",
                        "album_id":  "OLAK5uy_mH_lGNVFEky_92vK0_2cBWShHTyL7NsTg",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -250,7 +250,7 @@
                    {
                        "album_title":  "The Name of This Band Member is Tina",
                        "album_id":  "OLAK5uy_l_VJZG357gvfVpY42ZNEzxIHo6pfhBteE",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -327,7 +327,7 @@
                    {
                        "album_title":  "Tentative Decisions: Demos \u0026 Live",
                        "album_id":  "OLAK5uy_mJibFMyx_uvWzYkNCDPnizBURJyyuUzFo",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -649,7 +649,7 @@
                    {
                        "album_title":  "Live WCOZ \u002777",
                        "album_id":  "OLAK5uy_naKJNV1hu8QNGuOK8iJ3sZpUDd6snl2YM",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -754,7 +754,7 @@
                    {
                        "album_title":  "Remain in Light",
                        "album_id":  "OLAK5uy_ldZpfPljmwhO4m7Eu8HUTylyh1uHT4wyY",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -817,7 +817,7 @@
                    {
                        "album_title":  "Naked",
                        "album_id":  "OLAK5uy_lteR3VGN__PCuTOhW6ip9p1LgAmlCNes8",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -908,7 +908,7 @@
                    {
                        "album_title":  "True Stories",
                        "album_id":  "OLAK5uy_lV66D1tWxW_Zg-mJlf6RIXKaGla_iBChA",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -978,7 +978,7 @@
                    {
                        "album_title":  "Little Creatures",
                        "album_id":  "OLAK5uy_lEQSMtgInPbxLK8E_mABa1cVGB02-7zeI",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1048,7 +1048,7 @@
                    {
                        "album_title":  "Speaking in Tongues",
                        "album_id":  "OLAK5uy_nYHzD9LEtWIKxLhNm8OfmtIJ2Pu324MfU",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1118,7 +1118,7 @@
                    {
                        "album_title":  "Fear of Music",
                        "album_id":  "OLAK5uy_lgik5ng6XF3i-0uW4egzHLjZKg5doISjw",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1202,7 +1202,7 @@
                    {
                        "album_title":  "More Songs About Buildings and Food",
                        "album_id":  "OLAK5uy_n_gEQw6O2o2nGKHwtrBd_qrbZ9s1vs3dg",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1286,7 +1286,7 @@
                    {
                        "album_title":  "Talking Heads \u002777",
                        "album_id":  "OLAK5uy_nLmj1zsoFPl5-iCxExSa1Lih1VXVtVJjo",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1370,7 +1370,7 @@
                    {
                        "album_title":  "Talking Heads: 77 (Super Deluxe Edition) (2024 Remaster)",
                        "album_id":  "OLAK5uy_nnlAoROFISaq0H3Nx-OCdmaHhKAY9ZCQU",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1629,7 +1629,7 @@
                    {
                        "album_title":  "Stop Making Sense",
                        "album_id":  "OLAK5uy_ncdaBONQVq2qTXgmqN9yFNc9AqIuRt_OY",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1748,7 +1748,7 @@
                    {
                        "album_title":  "Live on Tour \u002778",
                        "album_id":  "OLAK5uy_nJYFwnG8Wg-nf3b0AQ540nyUnLhY4R3ic",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1832,7 +1832,7 @@
                    {
                        "album_title":  "Stop Making Sense (Deluxe Edition) (Live)",
                        "album_id":  "OLAK5uy_m5-g_rhzx5foT7n9fhDb3dhAEhhF5l_hQ",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1965,7 +1965,7 @@
                    {
                        "album_title":  "Bonus Rarities \u0026 Outtakes",
                        "album_id":  "OLAK5uy_m-IRYFWPkTbqYfMA1h7VX3mbKze1mZbHg",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2098,7 +2098,7 @@
                    {
                        "album_title":  "The Best of Talking Heads",
                        "album_id":  "OLAK5uy_nmwlZYSNZFedB_vwQXO-h-FbKYYfc33mc",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2231,7 +2231,7 @@
                    {
                        "album_title":  "The Name of This Band Is Talking Heads (Expanded 2004 Remaster)",
                        "album_id":  "OLAK5uy_ku-SnYi9uFsJ7JvLiD2ZKyfTLTxm3swgk",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2469,7 +2469,7 @@
                    {
                        "album_title":  "Once in a Lifetime: The Talking Heads Box (2003 Remaster)",
                        "album_id":  "OLAK5uy_l06806WE5Lo82GQLJMtjbFGNXYrNL_jm4",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2861,7 +2861,7 @@
                    {
                        "album_title":  "Popular Favorites 1976 - 1992 / Sand in the Vaseline",
                        "album_id":  "OLAK5uy_ks0VnNJ02SgEBAOUPF-vpJcQm8JreUHTQ",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3099,7 +3099,7 @@
                    {
                        "album_title":  "Psycho Killer (September 1975 Demo)",
                        "album_id":  "OLAK5uy_nd18OkYdOhEyztdtkSiAq7yv2tax3HHlg",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3113,7 +3113,7 @@
                    {
                        "album_title":  "Love Goes to a Building on Fire (CBS/Columbia Demo)",
                        "album_id":  "OLAK5uy_mSc1x0PynTgUyHGDpx3-lIvt1PrxT-5Ww",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3127,7 +3127,7 @@
                    {
                        "album_title":  "Psycho Killer (Sped Up)",
                        "album_id":  "OLAK5uy_kkHaGuRccjc9kw3xznrHN--npljoF9MCw",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3141,7 +3141,7 @@
                    {
                        "album_title":  "And She Was / And She Was (E.T. Version)",
                        "album_id":  "OLAK5uy_nOcTTW0N0Y2O0cbSl0_L0QTYOJ4lb79Ro",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3162,7 +3162,7 @@
                    {
                        "album_title":  "Burning Down the House / I Get Wild / Wild Gravity",
                        "album_id":  "OLAK5uy_lm9rxoVzBvWFd1NKx8r16PHekUuLmR9aQ",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3183,7 +3183,7 @@
                    {
                        "album_title":  "Once in a Lifetime / This Must Be the Place (Naïve Melody) [Live at the Pantages Theatre, December 1983]",
                        "album_id":  "OLAK5uy_l4yXq4eni33zJ4qP9R-dXAAmqjWzerPPM",
-                       "artist":  null,
+                       "artist":  "Talking Heads",
                        "tracks":  [
                                       {
                                           "track_number":  null,

@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Eric Clapton discography",
+    "artist":  "Eric Clapton",
     "albums":  [
                    {
                        "album_title":  "Silent Night (Reimagined)",
                        "album_id":  "OLAK5uy_kxt_4hPvqyHIjlIqBXJdNDXr_GmycxG2s",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -19,7 +19,7 @@
                    {
                        "album_title":  "The Road To Escondido: Enhanced Edition",
                        "album_id":  "OLAK5uy_kzm-MUz-ugfWI2HeQQ3PdclgDG02pRaeI",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -166,7 +166,7 @@
                    {
                        "album_title":  "Meanwhile",
                        "album_id":  "OLAK5uy_lqUce4ZN_x-U5DlVhUKnbHu2QXmlmDvZA",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -271,7 +271,7 @@
                    {
                        "album_title":  "Rarities 2001-2010",
                        "album_id":  "OLAK5uy_mCd5V6189NGuEUgwRswfgL6Ew0JyI2OCM",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -334,7 +334,7 @@
                    {
                        "album_title":  "Rarities 1983-1998",
                        "album_id":  "OLAK5uy_n-npoHrSIbHSLNYs9yQJTUjpGjD5qSi_Y",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -397,7 +397,7 @@
                    {
                        "album_title":  "Happy Xmas",
                        "album_id":  "OLAK5uy_luw8fw2S9bJ83x_w8-V07ePCS-u9dOjSc",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -502,7 +502,7 @@
                    {
                        "album_title":  "I Still Do",
                        "album_id":  "OLAK5uy_kQgRgbTEDNuOIeY09QwQHhZ62cFqrREz8",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -593,7 +593,7 @@
                    {
                        "album_title":  "Eric Clapton \u0026 Friends - The Breeze (An Appreciation of JJ Cale)",
                        "album_id":  "OLAK5uy_ma_gcsMMeyttHP5t3lp_Nlzu5XPbFt9D8",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -712,7 +712,7 @@
                    {
                        "album_title":  "Old Sock",
                        "album_id":  "OLAK5uy_n0xtRksxZOwFNZUtVY3OwNw2HzSVe05Uc",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -803,7 +803,7 @@
                    {
                        "album_title":  "Slowhand 35th Anniversary",
                        "album_id":  "OLAK5uy_kZNn5D2zxz5xjTlftFJ6nz9nvte9aoJ1A",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -873,7 +873,7 @@
                    {
                        "album_title":  "Clapton",
                        "album_id":  "OLAK5uy_k7DKgrB1OZaSdvuhmMLd8oTTHRAx0lOhI",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -992,7 +992,7 @@
                    {
                        "album_title":  "The Road to Escondido",
                        "album_id":  "OLAK5uy_l2BhO7puMrhhjK22cYSM0fT6jYyjWn9Sw",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1097,7 +1097,7 @@
                    {
                        "album_title":  "Back Home",
                        "album_id":  "OLAK5uy_lc8-ORYpi553r8DPX_D7IJANAqnvhW-kU",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1195,7 +1195,7 @@
                    {
                        "album_title":  "Me and Mr. Johnson",
                        "album_id":  "OLAK5uy_k6mQ3u06rsG0y7ogsuOs5zDUDUo5kn9EE",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1300,7 +1300,7 @@
                    {
                        "album_title":  "Reptile",
                        "album_id":  "OLAK5uy_mbVpU4gMyOEL3IIhixvq6bRF3xpgM_XHw",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1405,7 +1405,7 @@
                    {
                        "album_title":  "Riding With The King",
                        "album_id":  "OLAK5uy_nxjscnnmPVk_VAcGvrnPFX_Fj0915bRA8",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1496,7 +1496,7 @@
                    {
                        "album_title":  "Pilgrim",
                        "album_id":  "OLAK5uy_kW5ULc1HGtIch2k1sr_3pkgTZ03_Ek43Q",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1601,7 +1601,7 @@
                    {
                        "album_title":  "From the Cradle",
                        "album_id":  "OLAK5uy_lYfoB5cevDd2UO7s4zwrVZVt6Q0YHwaD0",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1720,7 +1720,7 @@
                    {
                        "album_title":  "Journeyman",
                        "album_id":  "OLAK5uy_n6jULWJZLREKFEjvNvBj0uAJFhgyleAhU",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1811,7 +1811,7 @@
                    {
                        "album_title":  "August",
                        "album_id":  "OLAK5uy_mhtZe6VKIimX-gkDCswB5buSF9t7LG63w",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1902,7 +1902,7 @@
                    {
                        "album_title":  "Behind the Sun",
                        "album_id":  "OLAK5uy_mTfvxERhkMMv2HzkE6gocQecY6yQj-PDQ",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1986,7 +1986,7 @@
                    {
                        "album_title":  "Money and Cigarettes (2007 Remaster)",
                        "album_id":  "OLAK5uy_n7TLUWUKVbjey5EeRo0SBGbpB9kwWtvCA",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2063,7 +2063,7 @@
                    {
                        "album_title":  "Another Ticket",
                        "album_id":  "OLAK5uy_lOJY12JTARn6pgDbNKkY3OgLSg9YV_P-0",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2133,7 +2133,7 @@
                    {
                        "album_title":  "Backless",
                        "album_id":  "OLAK5uy_nsTrJOETJ7VuGIjLTUNkpbQO8JJPTNkqQ",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2210,7 +2210,7 @@
                    {
                        "album_title":  "No Reason To Cry",
                        "album_id":  "OLAK5uy_lci-G0pkv8YctgETzdS0sKcGMK-oXaBZE",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2294,7 +2294,7 @@
                    {
                        "album_title":  "There\u0027s One In Every Crowd",
                        "album_id":  "OLAK5uy_n-ImQSfft4MZtPvIYbRu5q6d3kggcHSdU",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2371,7 +2371,7 @@
                    {
                        "album_title":  "461 Ocean Boulevard",
                        "album_id":  "OLAK5uy_mRNqiK0VmtIOAB6WT9y9AkbOUwSa-0WiY",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2448,7 +2448,7 @@
                    {
                        "album_title":  "Eric Clapton",
                        "album_id":  "OLAK5uy_kJC-O85Guq-AB1LLwDtcNA_xk4o1tvGvk",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2532,7 +2532,7 @@
                    {
                        "album_title":  "Blues Breakers",
                        "album_id":  "OLAK5uy_lN0EVnPVy-yIdeqjG10RKV9xJ7L0zOcNI",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2707,7 +2707,7 @@
                    {
                        "album_title":  "Crossroads 2 (Live In The Seventies)",
                        "album_id":  "OLAK5uy_nKapT_RQfHgzBFDDe18N7hFi41_2JF500",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2959,7 +2959,7 @@
                    {
                        "album_title":  "Timepieces, Volume 2: Live In The \u002770s",
                        "album_id":  "OLAK5uy_n0mYCYh90bJYuaa96CT448OMu9hvEh25Q",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3022,7 +3022,7 @@
                    {
                        "album_title":  "To Save A Child: An Intimate Live Concert",
                        "album_id":  "OLAK5uy_kxsZtZJMGv3Q_PcmaL7n13jGT6pohMz9Y",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3113,7 +3113,7 @@
                    {
                        "album_title":  "Nothing But the Blues (Live)",
                        "album_id":  "OLAK5uy_n6uqo802qzTnk8ksvcX8OTUBI8C8j2S5s",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3239,7 +3239,7 @@
                    {
                        "album_title":  "The Lady In The Balcony: Lockdown Sessions (Live)",
                        "album_id":  "OLAK5uy_l5ddKTm6GbJqpqzOcQb10dYI_H2BXL-VY",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3365,7 +3365,7 @@
                    {
                        "album_title":  "Live in San Diego",
                        "album_id":  "OLAK5uy_kFbpJJVu4MNgb93IxIeqb0pQ7mS5y65Nk",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3484,7 +3484,7 @@
                    {
                        "album_title":  "Unplugged (Deluxe Edition) (Live)",
                        "album_id":  "OLAK5uy_mpgdhC3iy6oSO0glB47L-Txq7r08nFrG0",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3631,7 +3631,7 @@
                    {
                        "album_title":  "Live from Madison Square Garden",
                        "album_id":  "OLAK5uy_lFJwslH3A_4BBR8YDY8qejiCkU5FJBuls",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3785,7 +3785,7 @@
                    {
                        "album_title":  "One More Car, One More Rider (Live)",
                        "album_id":  "OLAK5uy_n9Kn3YPPSFv1aJUjzvWtRcWfPiM9Biyzg",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3925,7 +3925,7 @@
                    {
                        "album_title":  "Unplugged (Live)",
                        "album_id":  "OLAK5uy_kvMGTvDxvXP9CQLGSWRrUbTg-jhLQCM7k",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4030,7 +4030,7 @@
                    {
                        "album_title":  "Just One Night",
                        "album_id":  "OLAK5uy_lBvkPcnrR-f_TDOYYJHWlfsR0BB50t6cM",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4135,7 +4135,7 @@
                    {
                        "album_title":  "E.C. Was Here",
                        "album_id":  "OLAK5uy_mzakYJLw5XVJFBFcTG51TcVpV0GZjutHI",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4184,7 +4184,7 @@
                    {
                        "album_title":  "Eric Clapton\u0027s Rainbow Concert",
                        "album_id":  "OLAK5uy_nviEDJqbfS_0YiQK_cfJdSJGHpL76X_Eo",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4289,7 +4289,7 @@
                    {
                        "album_title":  "Give Me Strength: The ‘74/’75 Studio Recordings",
                        "album_id":  "OLAK5uy_npXLgaiwxruzw_7LgX7Nw_RMiIHXYqyek",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4541,7 +4541,7 @@
                    {
                        "album_title":  "Chronicles",
                        "album_id":  "OLAK5uy_lk5semLfeRPPwLqouWh2-kosvtx5cD4jM",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4730,7 +4730,7 @@
                    {
                        "album_title":  "The Best Of Eric Clapton 20th Century Masters The Millennium Collection",
                        "album_id":  "OLAK5uy_ndS9wEZU2hZwu0PRZHbccl8EX67ACR1Xs",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4814,7 +4814,7 @@
                    {
                        "album_title":  "Clapton Chronicles: The Best of Eric Clapton",
                        "album_id":  "OLAK5uy_lg4on9M_EH0UmT9kcu7TjgkBQXpG2Za5k",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4919,7 +4919,7 @@
                    {
                        "album_title":  "Eric Clapton Blues",
                        "album_id":  "OLAK5uy_l-jkzHDMtAdnOuLojTYMiB-vsKfgjxC-8",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5101,7 +5101,7 @@
                    {
                        "album_title":  "The Cream Of Clapton",
                        "album_id":  "OLAK5uy_lH-qlVmf3pK4JLmNcxp6uCEKjIX5aG26A",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5241,7 +5241,7 @@
                    {
                        "album_title":  "Timepieces: The Best Of Eric Clapton",
                        "album_id":  "OLAK5uy_ncaTaN1YcvBQHWnu9sWr7T13ywvjOQtag",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5325,7 +5325,7 @@
                    {
                        "album_title":  "Rush (Music from the Motion Picture Soundtrack)",
                        "album_id":  "OLAK5uy_n_XqNrjanRh0iLsI-LzdlxwSFbuRLgijw",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5402,7 +5402,7 @@
                    {
                        "album_title":  "Sessions for Robert J",
                        "album_id":  "OLAK5uy_kA16RhS6tnU3_gZOfqHRPl9oE8ha3URbk",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5437,7 +5437,7 @@
                    {
                        "album_title":  "Roll On (Bonus Track)",
                        "album_id":  "OLAK5uy_n3cEovxbz-cQ7BQ36uXbrNhz2DZAArm5w",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5451,7 +5451,7 @@
                    {
                        "album_title":  "Forever (Bonus Track)",
                        "album_id":  "OLAK5uy_lQ4jMn3JWKMVndaXe6lwOzv-mo6hp2m48",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5465,7 +5465,7 @@
                    {
                        "album_title":  "One Woman",
                        "album_id":  "OLAK5uy_kzuaAx7rWAjSMTAzVYZ5EnYmcHmevkyW8",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5479,7 +5479,7 @@
                    {
                        "album_title":  "Prayer of a Child",
                        "album_id":  "OLAK5uy_niuqhM49rYN9yQshdfmkJiGp4j8NcJpCo",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5493,7 +5493,7 @@
                    {
                        "album_title":  "Nothing But The Whole Wide World",
                        "album_id":  "OLAK5uy_nqEdsEN8jyW-TB-HPceXuHfgHmQpWbKz8",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5507,7 +5507,7 @@
                    {
                        "album_title":  "Always On My Mind",
                        "album_id":  "OLAK5uy_ng-18qtKfLSOgeOCNjKLBwHBQ3t3k5TnY",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5521,7 +5521,7 @@
                    {
                        "album_title":  "Moon River / How Could We Know",
                        "album_id":  "OLAK5uy_mVlc-2ntK542PKP3gQEtJwQcpRqSdqXCs",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5542,7 +5542,7 @@
                    {
                        "album_title":  "Moon River",
                        "album_id":  "OLAK5uy_lgPOS-lm2ei6vL0ErpnPLEYTKFfyewwkY",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5556,7 +5556,7 @@
                    {
                        "album_title":  "Pompous Fool",
                        "album_id":  "OLAK5uy_ktvjVJ37mKg8itpzVo4u3uBoFI8CjrSME",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5570,7 +5570,7 @@
                    {
                        "album_title":  "Heart of a Child",
                        "album_id":  "OLAK5uy_mgkK9xboi-_tuILlaPLZ6v_9P0gtJbBLk",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5584,7 +5584,7 @@
                    {
                        "album_title":  "This Has Gotta Stop",
                        "album_id":  "OLAK5uy_ngl35RPOdLvg85JYumNO-vz8Y-rVrpwBM",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5598,7 +5598,7 @@
                    {
                        "album_title":  "This Has Gotta Stop",
                        "album_id":  "OLAK5uy_lrvlqMV3ejdfDMRpxm7hcghYOXoj-uKso",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5612,7 +5612,7 @@
                    {
                        "album_title":  "The Rebels",
                        "album_id":  "OLAK5uy_nMQlVEYYlp1q8iLLOzzPzHITH46U2sAII",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5626,7 +5626,7 @@
                    {
                        "album_title":  "Stand and Deliver",
                        "album_id":  "OLAK5uy_nX2JENUEOPlEBvb_b4s4ZB96r9Xc1qqq8",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5640,7 +5640,7 @@
                    {
                        "album_title":  "I Shot The Sheriff (Full Length Version)",
                        "album_id":  "OLAK5uy_mKZP7H2qktp_kcKPOgyPKGDhSJhBmmEsI",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5654,7 +5654,7 @@
                    {
                        "album_title":  "No Sympathy",
                        "album_id":  "OLAK5uy_n4CGpJFNmyV-KqwfelGNqI9iopDEDBoRE",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5668,7 +5668,7 @@
                    {
                        "album_title":  "Come On In My Kitchen (Electric Version)",
                        "album_id":  "OLAK5uy_nIE8k9WpePr4grvs9b8JIQSobOEibfYTk",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5682,7 +5682,7 @@
                    {
                        "album_title":  "It Makes No Difference (Live at Crypto.com Arena, Los Angeles, CA, 9/24/2023)",
                        "album_id":  "OLAK5uy_k60MhahcSyydB8d-YZtxBK291Vy5l3eTo",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5696,7 +5696,7 @@
                    {
                        "album_title":  "It Hurts Me Too (Live at the Fillmore, San Francisco, 1994)",
                        "album_id":  "OLAK5uy_n4hRb-ftpbTUImrTrEJN9lff-l9y5Xn1E",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5710,7 +5710,7 @@
                    {
                        "album_title":  "Motherless Child (Live at the Fillmore, San Francisco, 1994)",
                        "album_id":  "OLAK5uy_lApRZ77vZz5OMwzTnhBC5aZ37A1FhjhAM",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5724,7 +5724,7 @@
                    {
                        "album_title":  "Have You Ever Loved a Woman (Live at the Fillmore, San Francisco, 1994)",
                        "album_id":  "OLAK5uy_mth5PrDBAJAMPKembEBz3IPNU31foxCfU",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5738,7 +5738,7 @@
                    {
                        "album_title":  "After Midnight (Live)",
                        "album_id":  "OLAK5uy_kKBL-3jT8GpIu5kWNYRR6-ZuVWI-c_bQg",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5752,7 +5752,7 @@
                    {
                        "album_title":  "Every Little Thing (Damian \u0026 Stephen Marley Remixes)",
                        "album_id":  "OLAK5uy_lxGqBzbXEPf6dFMHrtYAUf3TBhf14HJ5o",
-                       "artist":  null,
+                       "artist":  "Eric Clapton",
                        "tracks":  [
                                       {
                                           "track_number":  null,

@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Billy Joel discography",
+    "artist":  "Billy Joel",
     "albums":  [
                    {
                        "album_title":  "Turnstiles (50th Anniversary Edition)",
                        "album_id":  "OLAK5uy_n2JcYZqvZRAqT2bNwyfYyoMkrjMG62xLs",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -481,7 +481,7 @@
                    {
                        "album_title":  "And So It Goes",
                        "album_id":  "OLAK5uy_kFXlpSHRY6KUZCOdVTtbJfVDBJSVT4QD4",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1573,7 +1573,7 @@
                    {
                        "album_title":  "50 Years of the Piano Man",
                        "album_id":  "OLAK5uy_mIKKH4Q37VwgBrLXbw2Ab1G2ewLmRgH9U",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1930,7 +1930,7 @@
                    {
                        "album_title":  "Fantasies \u0026 Delusions (Opus 1-10 Music for Solo Piano)",
                        "album_id":  "OLAK5uy_lKAadJaLXdHTgO2uHd-0Rt7r59Rrnuu9g",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2021,7 +2021,7 @@
                    {
                        "album_title":  "River Of Dreams",
                        "album_id":  "OLAK5uy_kqB_p1vWrPWP64zq0TM0txIW6NBAZUXjg",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2098,7 +2098,7 @@
                    {
                        "album_title":  "Storm Front",
                        "album_id":  "OLAK5uy_nOWy19MKHtvNxw8rOxVJUOd-INu67SJ78",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2175,7 +2175,7 @@
                    {
                        "album_title":  "The Bridge",
                        "album_id":  "OLAK5uy_k61n54J4-XKrpfh-f7dGFDd94IhC2VNzk",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2245,7 +2245,7 @@
                    {
                        "album_title":  "An Innocent Man",
                        "album_id":  "OLAK5uy_lRa7HurgdkSyvm5r6qd6m7v22lPF5TBAE",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2322,7 +2322,7 @@
                    {
                        "album_title":  "The Nylon Curtain",
                        "album_id":  "OLAK5uy_nGESvKNwKJvp8BIl2LJXcnavLnp-sBxlU",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2392,7 +2392,7 @@
                    {
                        "album_title":  "Glass Houses",
                        "album_id":  "OLAK5uy_naQ8NVDZbq5V0AScu-AkLe2pZK5XmAOWE",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2469,7 +2469,7 @@
                    {
                        "album_title":  "52nd Street",
                        "album_id":  "OLAK5uy_lGD1T6895hdOE_rzXVvvKeb1bFUdOyBhM",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2539,7 +2539,7 @@
                    {
                        "album_title":  "The Stranger",
                        "album_id":  "OLAK5uy_ly8yTtEcPk3FkOU9pOURpiy4QegQ4u6iM",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2609,7 +2609,7 @@
                    {
                        "album_title":  "Turnstiles",
                        "album_id":  "OLAK5uy_lkGJUARNpJE3EQ8yrzKq5K2DujUgANg_o",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2672,7 +2672,7 @@
                    {
                        "album_title":  "Streetlife Serenade",
                        "album_id":  "OLAK5uy_lt1p-DvXTfceLDsqIuuVBGXGyWFVGA2OU",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2749,7 +2749,7 @@
                    {
                        "album_title":  "Piano Man",
                        "album_id":  "OLAK5uy_ncwOYVA4HfGvjNq3YVtV27lnWtGzdChvg",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2826,7 +2826,7 @@
                    {
                        "album_title":  "Cold Spring Harbor",
                        "album_id":  "OLAK5uy_lxNe3YO5hGSrkg_Tv1sU2X4Xf4fIrcGvo",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2903,7 +2903,7 @@
                    {
                        "album_title":  "Live Through the Years",
                        "album_id":  "OLAK5uy_nVwkn_TAeP1B1toEPuELIWLKys82IUXqI",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3050,7 +3050,7 @@
                    {
                        "album_title":  "Live At Shea Stadium",
                        "album_id":  "OLAK5uy_k4K7ZqeEvS4RZ_awJEvUMraWu400iB8rg",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3232,7 +3232,7 @@
                    {
                        "album_title":  "12 Gardens Live",
                        "album_id":  "OLAK5uy_lIJk5Fu70R-_hXwrmKvQQDnnMK8KHY8OY",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3477,7 +3477,7 @@
                    {
                        "album_title":  "2000 Years - The Millennium Concert",
                        "album_id":  "OLAK5uy_l-IXbMOko-Mtp-xcWEflLfO6rimTD1ilY",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3659,7 +3659,7 @@
                    {
                        "album_title":  "Songs In the Attic",
                        "album_id":  "OLAK5uy_kZ0ROsD034ES8fzxZ8qJ245sqGce1CuqM",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3743,7 +3743,7 @@
                    {
                        "album_title":  "Live at The Great American Music Hall",
                        "album_id":  "OLAK5uy_nN4POx49EPykC_Xo__01zvmpQ3yCqC8OY",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3876,7 +3876,7 @@
                    {
                        "album_title":  "Live at Yankee Stadium",
                        "album_id":  "OLAK5uy_kPt_547MGJytzeFIZYGDtpaVWx4b1wA3I",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4037,7 +4037,7 @@
                    {
                        "album_title":  "A Matter of Trust - The Bridge to Russia: The Music (Live)",
                        "album_id":  "OLAK5uy_lddDcTj8eOhjY1vdU65jjeoG1hhCPzSPk",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4233,7 +4233,7 @@
                    {
                        "album_title":  "Kohuept (Live)",
                        "album_id":  "OLAK5uy_nvO3tUZrAdj_J0WI_nwcQWWXiNlFEytuk",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4352,7 +4352,7 @@
                    {
                        "album_title":  "She\u0027s Got A Way: Love Songs",
                        "album_id":  "OLAK5uy_l0_X9gqxi7y1o-M4MB0a3h1p9QN39Xkbo",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4485,7 +4485,7 @@
                    {
                        "album_title":  "Collected Additional Masters",
                        "album_id":  "OLAK5uy_kDJzwwYYwb_JD3keUQ3gbdOYIPmLWkTH0",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4611,7 +4611,7 @@
                    {
                        "album_title":  "The Hits",
                        "album_id":  "OLAK5uy_lyKGA7wtF3X7yAcrll2mCIz5s3eYOXcpI",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4751,7 +4751,7 @@
                    {
                        "album_title":  "My Lives",
                        "album_id":  "OLAK5uy_kOnq0OfyODDS5JrMD2KJHbPns9V_fYHfY",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5241,7 +5241,7 @@
                    {
                        "album_title":  "The Essential Billy Joel",
                        "album_id":  "OLAK5uy_k_DrCU8v9GAzOnAcQcQXIJqVJ_Xk9SP3w",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5500,7 +5500,7 @@
                    {
                        "album_title":  "Greatest Hits Vol. III",
                        "album_id":  "OLAK5uy_n8b6w23go4j3AumTpYVlR7iktl_tSitUE",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5626,7 +5626,7 @@
                    {
                        "album_title":  "Greatest Hits Volume I \u0026 Volume II",
                        "album_id":  "OLAK5uy_nI8uoFMVwY9ma1Tu75FBAfLPfVcpRQvL8",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5808,7 +5808,7 @@
                    {
                        "album_title":  "Holidays",
                        "album_id":  "OLAK5uy_ksO_bDfyxKzZPYNlGLJakWozFarUR1eQY",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5857,7 +5857,7 @@
                    {
                        "album_title":  "Billy Joel - Rebels",
                        "album_id":  "OLAK5uy_kgDqHmy_AM-avu_hZveC_jRqpXr128B3k",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5899,7 +5899,7 @@
                    {
                        "album_title":  "Billy Joel - Moods",
                        "album_id":  "OLAK5uy_leqEWPxRsQLMrMnZcQwGmygzBj-9vZK7k",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5941,7 +5941,7 @@
                    {
                        "album_title":  "Billy Joel - Memories",
                        "album_id":  "OLAK5uy_lb-X2W4YHfj3uyEFLrCXQLm35CrfYYRPQ",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5983,7 +5983,7 @@
                    {
                        "album_title":  "Billy Joel - Narratives",
                        "album_id":  "OLAK5uy_mpDPJoXFMXWB46v8cxBXmSXdVa7vPkswg",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6025,7 +6025,7 @@
                    {
                        "album_title":  "Places",
                        "album_id":  "OLAK5uy_kelPWyHsms9uHARQu8XW0TsvN1BZmrg08",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6067,7 +6067,7 @@
                    {
                        "album_title":  "Summer, Highland Falls (Alternate acoustic version)",
                        "album_id":  "OLAK5uy_lcuDo3JEYJzUs5aFt340EuqxAT-vOhwco",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6081,7 +6081,7 @@
                    {
                        "album_title":  "James (Band Demo, June 12, 1975)",
                        "album_id":  "OLAK5uy_mblKVV_xw-vmS162kQEBam1veb8xxmB2s",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6095,7 +6095,7 @@
                    {
                        "album_title":  "Turn the Lights Back On",
                        "album_id":  "OLAK5uy_nFWFwOj6sWMsMcujgBnJ5f7ujHJmi7vhs",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6109,7 +6109,7 @@
                    {
                        "album_title":  "Handball (Live at The Palmer Auditorium, New London, CT - December 5, 1976)",
                        "album_id":  "OLAK5uy_knQt0m4xB7k4mTo9i67yTsoRX3WpXxBnk",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6123,7 +6123,7 @@
                    {
                        "album_title":  "New York State of Mind / Everybody Loves You Now (Live at The Great American Music Hall)",
                        "album_id":  "OLAK5uy_knvQzdb8xi97R7BsyJW-Juduf06Z374vs",
-                       "artist":  null,
+                       "artist":  "Billy Joel",
                        "tracks":  [
                                       {
                                           "track_number":  null,

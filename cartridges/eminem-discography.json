@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Eminem discography",
+    "artist":  "Eminem",
     "albums":  [
                    {
                        "album_title":  "WELCOME",
                        "album_id":  "OLAK5uy_knrjQdHTxH5dObOs317xULOp5Dqva4c3c",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -19,7 +19,7 @@
                    {
                        "album_title":  "The Death of Slim Shady (Coup De Grâce): Expanded Mourner’s Edition",
                        "album_id":  "OLAK5uy_naZjMrNuzItjUap_5v__ly5VExdMUnRXY",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -187,7 +187,7 @@
                    {
                        "album_title":  "The Death of Slim Shady (Coup De Grâce)",
                        "album_id":  "OLAK5uy_lb5a0dxzpjo7O_glc1z4ci25w2jnye5Cg",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -327,7 +327,7 @@
                    {
                        "album_title":  "Curtain Call 2",
                        "album_id":  "OLAK5uy_mHmQtAojdO4PRMxhyG_9FR2cScq52Z_ww",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -579,7 +579,7 @@
                    {
                        "album_title":  "Music To Be Murdered By - Side B (Deluxe Edition)",
                        "album_id":  "OLAK5uy_nkff1O-MDh3A0zxDXCCG6c2-IQqpLdIgg",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -838,7 +838,7 @@
                    {
                        "album_title":  "Music To Be Murdered By",
                        "album_id":  "OLAK5uy_nyPpHefgBGBt_CgAaqT3PV6BLxh_tU59s",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -985,7 +985,7 @@
                    {
                        "album_title":  "Kamikaze",
                        "album_id":  "OLAK5uy_nId4aStP-eFWiSYeOJGwcoty17mIZjW8A",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1083,7 +1083,7 @@
                    {
                        "album_title":  "Revival",
                        "album_id":  "OLAK5uy_m8R1SwPPUCgq777T9Nt-zLRzaekFmhet0",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1223,7 +1223,7 @@
                    {
                        "album_title":  "The Marshall Mathers LP2 (Expanded Edition)",
                        "album_id":  "OLAK5uy_nt80JolWqWfzgrf6UnFIfhpq1bC5StdjQ",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1419,7 +1419,7 @@
                    {
                        "album_title":  "The Marshall Mathers LP2",
                        "album_id":  "OLAK5uy_l0FbbGAEddn8zg-TkJLWjWTRRyvzV-SkY",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1538,7 +1538,7 @@
                    {
                        "album_title":  "Recovery",
                        "album_id":  "OLAK5uy_m_oiFQ5FK6PCTzskpi60YNQwxKZqkVD1M",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1664,7 +1664,7 @@
                    {
                        "album_title":  "Relapse",
                        "album_id":  "OLAK5uy_ltQp3k4tTYR_YVKJh_NtnubW3ttr6-MN4",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1811,7 +1811,7 @@
                    {
                        "album_title":  "Encore",
                        "album_id":  "OLAK5uy_k_3v1q5GTr5Jngo01yJBPJEX9EirgbfFc",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1958,7 +1958,7 @@
                    {
                        "album_title":  "The Eminem Show (Expanded Edition)",
                        "album_id":  "OLAK5uy_l87ekHue3ur2i8gp_OjUPhwZRIIUeEkdg",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2231,7 +2231,7 @@
                    {
                        "album_title":  "The Marshall Mathers LP",
                        "album_id":  "OLAK5uy_nyRZBNr6_NOMq4osjNSBbB7xpS2L_AH8w",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2364,7 +2364,7 @@
                    {
                        "album_title":  "The Marshall Mathers LP (25th Anniversary)",
                        "album_id":  "OLAK5uy_kAMuY-I5jjTFZwuxJXPBLJ3Ac6PrhYTwg",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2511,7 +2511,7 @@
                    {
                        "album_title":  "The Slim Shady LP (Expanded Edition)",
                        "album_id":  "OLAK5uy_kqHXZBl9FyDtb2UckFaLtvT2L0HLVnqTs",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2728,7 +2728,7 @@
                    {
                        "album_title":  "Eminem Presents: The Re-Up",
                        "album_id":  "OLAK5uy_kBliuIVnmpU6XvefD_Gx87w8tW7pRFONU",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2889,7 +2889,7 @@
                    {
                        "album_title":  "Curtain Call: The Hits",
                        "album_id":  "OLAK5uy_kX9TfEUQY9Xm5za--N6kEzsFn-qrVo-r0",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3015,7 +3015,7 @@
                    {
                        "album_title":  "STANS (The Official Soundtrack)",
                        "album_id":  "OLAK5uy_kkO5eiq9NMmBOARhORcdrsUXG66Uub8-w",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3106,7 +3106,7 @@
                    {
                        "album_title":  "STANS (The Official Soundtrack)",
                        "album_id":  "OLAK5uy_mYFgLchbHHYelxFCN8zdDQz2LM0m5HeVE",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3197,7 +3197,7 @@
                    {
                        "album_title":  "Infinite EP",
                        "album_id":  "OLAK5uy_lMPlmyQSMIaBlLAKI8FJqnUPj7oH33VLc",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3246,7 +3246,7 @@
                    {
                        "album_title":  "Just Don\u0027t Give A F***",
                        "album_id":  "OLAK5uy_lO5Dk-Wx4TQjxrDsbxqQHaOYCRBRRy0Ik",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3288,7 +3288,7 @@
                    {
                        "album_title":  "MADARA",
                        "album_id":  "OLAK5uy_ljlETowoFLi3Lk8jAX2UYnofl8gHciiVo",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3302,7 +3302,7 @@
                    {
                        "album_title":  "Animals (Pt. I)",
                        "album_id":  "OLAK5uy_kIbqB8jJ-ZVDBMnYxLYSQH2NBGNb3IkMA",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3316,7 +3316,7 @@
                    {
                        "album_title":  "Somebody Save Me",
                        "album_id":  "OLAK5uy_kyu2aCCFt_-byUUEUthPpTPl_4yK4XFfI",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3330,7 +3330,7 @@
                    {
                        "album_title":  "Tobey",
                        "album_id":  "OLAK5uy_noKg33cD0AWKnEeTi13gpPyx1esa-X5wU",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3344,7 +3344,7 @@
                    {
                        "album_title":  "Houdini",
                        "album_id":  "OLAK5uy_m9xtlnMY1qPv1hmoB7kepK5AHoJABsAPo",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3358,7 +3358,7 @@
                    {
                        "album_title":  "Lace It",
                        "album_id":  "OLAK5uy_m51rKtpIX9kqedRcSLWGbQ06zPK9Ei-ys",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3372,7 +3372,7 @@
                    {
                        "album_title":  "Realest",
                        "album_id":  "OLAK5uy_kexJiLRDKDJ7OFDHw4BPyIAQATfkWL06Q",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3386,7 +3386,7 @@
                    {
                        "album_title":  "From The D 2 The LBC",
                        "album_id":  "OLAK5uy_mhDGK1EZmZfhABSAL61zhwDIkXbOOtRTs",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3400,7 +3400,7 @@
                    {
                        "album_title":  "Gospel",
                        "album_id":  "OLAK5uy_mgcl1JFYEI5BoTfwEVpLKY_AvsABWtpwM",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3414,7 +3414,7 @@
                    {
                        "album_title":  "The Adventures Of Moon Man \u0026 Slim Shady",
                        "album_id":  "OLAK5uy_nuvg6HKf-Tl-ozYhOqVDoABW3z7K9fDws",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3428,7 +3428,7 @@
                    {
                        "album_title":  "Venom (Music From The Motion Picture)",
                        "album_id":  "OLAK5uy_nAALHunIDztgFTQlGDM1Noi_0txGfrfVo",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3442,7 +3442,7 @@
                    {
                        "album_title":  "Killshot",
                        "album_id":  "OLAK5uy_n74RB5VUDeesVNU3jz8154npl-V7vyADY",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3456,7 +3456,7 @@
                    {
                        "album_title":  "Nowhere Fast (Extended Version)",
                        "album_id":  "OLAK5uy_ldthGj0YkBDo1PSdfriv12309j9Nc9r5g",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3470,7 +3470,7 @@
                    {
                        "album_title":  "Campaign Speech",
                        "album_id":  "OLAK5uy_mADYqjWwuPfFXN-NHkJDLZOTC_SANwbqw",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3484,7 +3484,7 @@
                    {
                        "album_title":  "Guts Over Fear",
                        "album_id":  "OLAK5uy_nbFtAYOUzg8F_RLspSFfvmSWsEK8C7TX4",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3498,7 +3498,7 @@
                    {
                        "album_title":  "The Monster",
                        "album_id":  "OLAK5uy_nhFOBruJ-qKZhYL78_C8AD5LaxyJgcUyg",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3512,7 +3512,7 @@
                    {
                        "album_title":  "Rap God",
                        "album_id":  "OLAK5uy_n6MVAd59gF80IGSdmcpPVm3C9iZbH2ziI",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3526,7 +3526,7 @@
                    {
                        "album_title":  "Not Afraid",
                        "album_id":  "OLAK5uy_mHC-oSH9XaZfj2_9W-4alzsE6JWM9ZGuU",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3540,7 +3540,7 @@
                    {
                        "album_title":  "Forever",
                        "album_id":  "OLAK5uy_mTeqQJIpRyHat5FZCPtuuarWADXkD9mnw",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3554,7 +3554,7 @@
                    {
                        "album_title":  "When I\u0027m Gone",
                        "album_id":  "OLAK5uy_n6P6GadLL-ndh7nFEZ4DqRq_jhi7bFswo",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3582,7 +3582,7 @@
                    {
                        "album_title":  "Mockingbird",
                        "album_id":  "OLAK5uy_ko_oM0Mro26NSQU9ASZ-K0ViqvyDNqn_I",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3610,7 +3610,7 @@
                    {
                        "album_title":  "Mosh",
                        "album_id":  "OLAK5uy_mu1Ytcy2ikY98clUm0375_uC38_jgpu44",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3624,7 +3624,7 @@
                    {
                        "album_title":  "Just Lose It",
                        "album_id":  "OLAK5uy_l1cf_5M1_n0tiIk2bW8ZK9I5NEKwPjv1A",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3638,7 +3638,7 @@
                    {
                        "album_title":  "911",
                        "album_id":  "OLAK5uy_nc9VuJQDfaQiyWEc6fMo-E3vBAjafCEZ0",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3652,7 +3652,7 @@
                    {
                        "album_title":  "Live at Ford Field",
                        "album_id":  "OLAK5uy_mGDixEOVddYiz8E7RS6lDmw5xVfuMjj80",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3680,7 +3680,7 @@
                    {
                        "album_title":  "Killer (Remix)",
                        "album_id":  "OLAK5uy_mbFLJl8ysl5GpdPoQtvtYVDLOKD0YaixE",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3694,7 +3694,7 @@
                    {
                        "album_title":  "Chloraseptic (Remix)",
                        "album_id":  "OLAK5uy_kvNcHlKW4VlHUKnWVwihaGLU6mQtca3Pw",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3708,7 +3708,7 @@
                    {
                        "album_title":  "3 a.m. (Travis Barker Remix)",
                        "album_id":  "OLAK5uy_nmkys0Itdj_72tnjfeFaO2m64lvAE4_do",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3722,7 +3722,7 @@
                    {
                        "album_title":  "Jimmy Crack Corn (Cashis Vocal Mix) [EX]",
                        "album_id":  "OLAK5uy_lKua5dLw1-nS9I_OYqu-YQForn8IFPIXE",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3736,7 +3736,7 @@
                    {
                        "album_title":  "The King and I (From the Original Motion Picture Soundtrack ELVIS)",
                        "album_id":  "OLAK5uy_kQLBpgP8zHIGQn8kUR5yS033jKrpBs6_I",
-                       "artist":  null,
+                       "artist":  "Eminem",
                        "tracks":  [
                                       {
                                           "track_number":  null,

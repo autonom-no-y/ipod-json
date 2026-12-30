@@ -1,0 +1,804 @@
+﻿{
+    "cartridge_title":  "NWA discography",
+    "artist":  "NWA",
+    "albums":  [
+                   {
+                       "album_title":  "Efil4zaggin",
+                       "album_id":  "OLAK5uy_mtAE1mhOjJAkNBEaM17-Lkk27fSVsdRTM",
+                       "artist":  "NWA",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Prelude",
+                                          "youtube_id":  "Tu7OfIEto10",
+                                          "url":  "https://www.youtube.com/watch?v=Tu7OfIEto10",
+                                          "duration_sec":  148
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Real Niggaz Don\u0027t Die",
+                                          "youtube_id":  "FhUS55CbyJA",
+                                          "url":  "https://www.youtube.com/watch?v=FhUS55CbyJA",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Niggaz 4 Life",
+                                          "youtube_id":  "Qvuomz5FQ6A",
+                                          "url":  "https://www.youtube.com/watch?v=Qvuomz5FQ6A",
+                                          "duration_sec":  299
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Protest (Interlude)",
+                                          "youtube_id":  "-NpXpLy9Exs",
+                                          "url":  "https://www.youtube.com/watch?v=-NpXpLy9Exs",
+                                          "duration_sec":  54
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Appetite For Destruction",
+                                          "youtube_id":  "R1dXVy3Mf7Y",
+                                          "url":  "https://www.youtube.com/watch?v=R1dXVy3Mf7Y",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Drink That Wine (Interlude)",
+                                          "youtube_id":  "F8spIwKmVK8",
+                                          "url":  "https://www.youtube.com/watch?v=F8spIwKmVK8",
+                                          "duration_sec":  68
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Alwayz Into Somethin\u0027",
+                                          "youtube_id":  "JqMzYSqkgLs",
+                                          "url":  "https://www.youtube.com/watch?v=JqMzYSqkgLs",
+                                          "duration_sec":  265
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Message To B.A. (Interlude)",
+                                          "youtube_id":  "FCY-_CdDBKQ",
+                                          "url":  "https://www.youtube.com/watch?v=FCY-_CdDBKQ",
+                                          "duration_sec":  49
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Real Niggaz",
+                                          "youtube_id":  "6-ihjmlTTeA",
+                                          "url":  "https://www.youtube.com/watch?v=6-ihjmlTTeA",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "To Kill A Hooker (Interlude)",
+                                          "youtube_id":  "vNN3J0VQ3qo",
+                                          "url":  "https://www.youtube.com/watch?v=vNN3J0VQ3qo",
+                                          "duration_sec":  51
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "One Less Bitch",
+                                          "youtube_id":  "NcwkzBcQIXI",
+                                          "url":  "https://www.youtube.com/watch?v=NcwkzBcQIXI",
+                                          "duration_sec":  288
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Findum, Fuckum And Flee",
+                                          "youtube_id":  "fdzt2ctyPIw",
+                                          "url":  "https://www.youtube.com/watch?v=fdzt2ctyPIw",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Automobile",
+                                          "youtube_id":  "ttgWzfyCldA",
+                                          "url":  "https://www.youtube.com/watch?v=ttgWzfyCldA",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "She Swallowed It",
+                                          "youtube_id":  "w--iwi7Y5sk",
+                                          "url":  "https://www.youtube.com/watch?v=w--iwi7Y5sk",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027d Rather Fuck You",
+                                          "youtube_id":  "gzVnm6yN23U",
+                                          "url":  "https://www.youtube.com/watch?v=gzVnm6yN23U",
+                                          "duration_sec":  238
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Approach To Danger",
+                                          "youtube_id":  "HtN-wkWDIXc",
+                                          "url":  "https://www.youtube.com/watch?v=HtN-wkWDIXc",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "1-900-2-COMPTON (Interlude)",
+                                          "youtube_id":  "o5GJVdVeixk",
+                                          "url":  "https://www.youtube.com/watch?v=o5GJVdVeixk",
+                                          "duration_sec":  88
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Dayz Of Wayback",
+                                          "youtube_id":  "wtEpF01DNAM",
+                                          "url":  "https://www.youtube.com/watch?v=wtEpF01DNAM",
+                                          "duration_sec":  260
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Straight Outta Compton",
+                       "album_id":  "OLAK5uy_kpnXtWauesEgVIWmv9So8swX3K1p54kkk",
+                       "artist":  "NWA",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "N.W.A. - Straight Outta Compton (Official Music Video)",
+                                          "youtube_id":  "TMZi25Pq3T8",
+                                          "url":  "https://www.youtube.com/watch?v=TMZi25Pq3T8",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "N.W.A. - Fuk Da Police",
+                                          "youtube_id":  "qZuxPKUVGiw",
+                                          "url":  "https://www.youtube.com/watch?v=qZuxPKUVGiw",
+                                          "duration_sec":  344
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gangsta Gangsta",
+                                          "youtube_id":  "aCAkHFavEdw",
+                                          "url":  "https://www.youtube.com/watch?v=aCAkHFavEdw",
+                                          "duration_sec":  337
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "If It Ain\u0027t Ruff",
+                                          "youtube_id":  "ut-0z-bI708",
+                                          "url":  "https://www.youtube.com/watch?v=ut-0z-bI708",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Parental Discretion Iz Advised",
+                                          "youtube_id":  "Zg230U-VTbg",
+                                          "url":  "https://www.youtube.com/watch?v=Zg230U-VTbg",
+                                          "duration_sec":  316
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "8 Ball (Remix)",
+                                          "youtube_id":  "T27WbksKyFA",
+                                          "url":  "https://www.youtube.com/watch?v=T27WbksKyFA",
+                                          "duration_sec":  293
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Something Like That",
+                                          "youtube_id":  "qWXivnBhrds",
+                                          "url":  "https://www.youtube.com/watch?v=qWXivnBhrds",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Express Yourself",
+                                          "youtube_id":  "md4ujXhHzLs",
+                                          "url":  "https://www.youtube.com/watch?v=md4ujXhHzLs",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Compton\u0027s N The House (Remix)",
+                                          "youtube_id":  "OTAOptLoG4c",
+                                          "url":  "https://www.youtube.com/watch?v=OTAOptLoG4c",
+                                          "duration_sec":  321
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Ain\u0027t Tha 1",
+                                          "youtube_id":  "-Cs6BIF6zGU",
+                                          "url":  "https://www.youtube.com/watch?v=-Cs6BIF6zGU",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dopeman (Remix)",
+                                          "youtube_id":  "BQsZFEPACl4",
+                                          "url":  "https://www.youtube.com/watch?v=BQsZFEPACl4",
+                                          "duration_sec":  321
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Quiet On Tha Set",
+                                          "youtube_id":  "g7iVjXDXAZE",
+                                          "url":  "https://www.youtube.com/watch?v=g7iVjXDXAZE",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Something 2 Dance 2",
+                                          "youtube_id":  "xDRKKMVjgaU",
+                                          "url":  "https://www.youtube.com/watch?v=xDRKKMVjgaU",
+                                          "duration_sec":  204
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Best Of N.W.A: The Strength Of Street Knowledge",
+                       "album_id":  "OLAK5uy_mzxrjTapvCZCMu09sd-7OJonoFQEenNEw",
+                       "artist":  "NWA",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "N.W.A. - Straight Outta Compton (Official Music Video)",
+                                          "youtube_id":  "TMZi25Pq3T8",
+                                          "url":  "https://www.youtube.com/watch?v=TMZi25Pq3T8",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Appetite For Destruction",
+                                          "youtube_id":  "fr6rRmjt9Yw",
+                                          "url":  "https://www.youtube.com/watch?v=fr6rRmjt9Yw",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "N.W.A. - Dope Man",
+                                          "youtube_id":  "2NhxEQIHMY4",
+                                          "url":  "https://www.youtube.com/watch?v=2NhxEQIHMY4",
+                                          "duration_sec":  381
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "N.W.A. - Fuk Da Police",
+                                          "youtube_id":  "qZuxPKUVGiw",
+                                          "url":  "https://www.youtube.com/watch?v=qZuxPKUVGiw",
+                                          "duration_sec":  344
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Real Niggaz",
+                                          "youtube_id":  "Ll7FB_C2UM8",
+                                          "url":  "https://www.youtube.com/watch?v=Ll7FB_C2UM8",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "8 Ball",
+                                          "youtube_id":  "Aiaufh9EWrY",
+                                          "url":  "https://www.youtube.com/watch?v=Aiaufh9EWrY",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Express Yourself",
+                                          "youtube_id":  "JYHyQTBa2k0",
+                                          "url":  "https://www.youtube.com/watch?v=JYHyQTBa2k0",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Alwayz Into Somethin\u0027",
+                                          "youtube_id":  "S9-ifO1gBNw",
+                                          "url":  "https://www.youtube.com/watch?v=S9-ifO1gBNw",
+                                          "duration_sec":  265
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "A Bitch Is A Bitch",
+                                          "youtube_id":  "9VekXNraKfY",
+                                          "url":  "https://www.youtube.com/watch?v=9VekXNraKfY",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gangsta Gangsta",
+                                          "youtube_id":  "WwiAs_XzrtA",
+                                          "url":  "https://www.youtube.com/watch?v=WwiAs_XzrtA",
+                                          "duration_sec":  327
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "100 Miles And Runnin\u0027",
+                                          "youtube_id":  "brenxUyfi2I",
+                                          "url":  "https://www.youtube.com/watch?v=brenxUyfi2I",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Boyz-N-The-Hood",
+                                          "youtube_id":  "ycqW93jA75A",
+                                          "url":  "https://www.youtube.com/watch?v=ycqW93jA75A",
+                                          "duration_sec":  337
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Real Niggaz Don\u0027t Die",
+                                          "youtube_id":  "cq-TulniBlg",
+                                          "url":  "https://www.youtube.com/watch?v=cq-TulniBlg",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Compton\u0027s N The House (Remix)",
+                                          "youtube_id":  "zVvVprsLh6g",
+                                          "url":  "https://www.youtube.com/watch?v=zVvVprsLh6g",
+                                          "duration_sec":  316
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Approach To Danger",
+                                          "youtube_id":  "DQFIYm818xw",
+                                          "url":  "https://www.youtube.com/watch?v=DQFIYm818xw",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "N.W.A. - Chin Check",
+                                          "youtube_id":  "EVCZPqwQvv4",
+                                          "url":  "https://www.youtube.com/watch?v=EVCZPqwQvv4",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "If It Ain\u0027t Ruff",
+                                          "youtube_id":  "hG2dqQXenas",
+                                          "url":  "https://www.youtube.com/watch?v=hG2dqQXenas",
+                                          "duration_sec":  214
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Best Of N.W.A: The Strength Of Street Knowledge (Edited)",
+                       "album_id":  "OLAK5uy_kjYbPwGBEhwtaui62TPK-HOBuDAeBffF8",
+                       "artist":  "NWA",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "N.W.A. - Straight Outta Compton (Edited)",
+                                          "youtube_id":  "0JjqTinl-VI",
+                                          "url":  "https://www.youtube.com/watch?v=0JjqTinl-VI",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "N.W.A. - Appetite For Destruction",
+                                          "youtube_id":  "zaaoFbNsyf4",
+                                          "url":  "https://www.youtube.com/watch?v=zaaoFbNsyf4",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "N.W.A. - Dope Man",
+                                          "youtube_id":  "2NhxEQIHMY4",
+                                          "url":  "https://www.youtube.com/watch?v=2NhxEQIHMY4",
+                                          "duration_sec":  381
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "N.W.A. - Fuk Da Police",
+                                          "youtube_id":  "qZuxPKUVGiw",
+                                          "url":  "https://www.youtube.com/watch?v=qZuxPKUVGiw",
+                                          "duration_sec":  344
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Real Niggaz (Edited)",
+                                          "youtube_id":  "DP3ww2wlhcc",
+                                          "url":  "https://www.youtube.com/watch?v=DP3ww2wlhcc",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "8 Ball (Edited)",
+                                          "youtube_id":  "ZIC9jGHJoiQ",
+                                          "url":  "https://www.youtube.com/watch?v=ZIC9jGHJoiQ",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Express Yourself",
+                                          "youtube_id":  "4AQq2zzR0R0",
+                                          "url":  "https://www.youtube.com/watch?v=4AQq2zzR0R0",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Alwayz Into Somethin\u0027 (Edited)",
+                                          "youtube_id":  "ZFShgUvhS8g",
+                                          "url":  "https://www.youtube.com/watch?v=ZFShgUvhS8g",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "A B***** Is A B***** (Edited)",
+                                          "youtube_id":  "ecOOTA694dg",
+                                          "url":  "https://www.youtube.com/watch?v=ecOOTA694dg",
+                                          "duration_sec":  167
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gangsta Gangsta (Long Version Edited)",
+                                          "youtube_id":  "7Tx29GmBSME",
+                                          "url":  "https://www.youtube.com/watch?v=7Tx29GmBSME",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "100 Miles and Runnin\u0027 (Edited)",
+                                          "youtube_id":  "4SRWAb6SMcc",
+                                          "url":  "https://www.youtube.com/watch?v=4SRWAb6SMcc",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Boyz-N-The-Hood",
+                                          "youtube_id":  "3N7wqSlquBk",
+                                          "url":  "https://www.youtube.com/watch?v=3N7wqSlquBk",
+                                          "duration_sec":  337
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Real Niggaz Don\u0027t Die (Edited)",
+                                          "youtube_id":  "5V39amluoEk",
+                                          "url":  "https://www.youtube.com/watch?v=5V39amluoEk",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Compton\u0027s N The House (Remix) (Edited)",
+                                          "youtube_id":  "7GZY42ysQrs",
+                                          "url":  "https://www.youtube.com/watch?v=7GZY42ysQrs",
+                                          "duration_sec":  314
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Approach To Danger (Edited)",
+                                          "youtube_id":  "z3aLfNe_VC8",
+                                          "url":  "https://www.youtube.com/watch?v=z3aLfNe_VC8",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "N.W.A. - Chin Check",
+                                          "youtube_id":  "EVCZPqwQvv4",
+                                          "url":  "https://www.youtube.com/watch?v=EVCZPqwQvv4",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "If It Ain\u0027t Ruff (Edited)",
+                                          "youtube_id":  "8sDSFypzjoY",
+                                          "url":  "https://www.youtube.com/watch?v=8sDSFypzjoY",
+                                          "duration_sec":  213
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Greatest Hits",
+                       "album_id":  "OLAK5uy_mPW15acv5JvARzXoKkFfEWYBD462pCG8E",
+                       "artist":  "NWA",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Live Intro (1989)",
+                                          "youtube_id":  "WUrJzu8Zh1U",
+                                          "url":  "https://www.youtube.com/watch?v=WUrJzu8Zh1U",
+                                          "duration_sec":  141
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Arrested (Insert)",
+                                          "youtube_id":  "go-6bQlJ6nc",
+                                          "url":  "https://www.youtube.com/watch?v=go-6bQlJ6nc",
+                                          "duration_sec":  58
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gangsta Gangsta",
+                                          "youtube_id":  "XBjgR8WwSPY",
+                                          "url":  "https://www.youtube.com/watch?v=XBjgR8WwSPY",
+                                          "duration_sec":  330
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fuck Tha Police (Insert)",
+                                          "youtube_id":  "jLSYYrzis9U",
+                                          "url":  "https://www.youtube.com/watch?v=jLSYYrzis9U",
+                                          "duration_sec":  33
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "N.W.A. - Fuk Da Police",
+                                          "youtube_id":  "qZuxPKUVGiw",
+                                          "url":  "https://www.youtube.com/watch?v=qZuxPKUVGiw",
+                                          "duration_sec":  344
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Compton\u0027s N The House / Ruthless Gangster (Live/1988)",
+                                          "youtube_id":  "5qnWZYAlT80",
+                                          "url":  "https://www.youtube.com/watch?v=5qnWZYAlT80",
+                                          "duration_sec":  129
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Break Out (Insert)",
+                                          "youtube_id":  "v9nQtQyI93Q",
+                                          "url":  "https://www.youtube.com/watch?v=v9nQtQyI93Q",
+                                          "duration_sec":  22
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "N.W.A. - Straight Outta Compton (Official Music Video)",
+                                          "youtube_id":  "TMZi25Pq3T8",
+                                          "url":  "https://www.youtube.com/watch?v=TMZi25Pq3T8",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "If It Ain\u0027t Ruff (Remastered 2002)",
+                                          "youtube_id":  "i-yi8XZJAzw",
+                                          "url":  "https://www.youtube.com/watch?v=i-yi8XZJAzw",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Real Niggaz",
+                                          "youtube_id":  "dOP5BgkTqak",
+                                          "url":  "https://www.youtube.com/watch?v=dOP5BgkTqak",
+                                          "duration_sec":  285
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Ain\u0027t Tha 1",
+                                          "youtube_id":  "YEkC40aM_o0",
+                                          "url":  "https://www.youtube.com/watch?v=YEkC40aM_o0",
+                                          "duration_sec":  304
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Alwayz Into Somethin\u0027",
+                                          "youtube_id":  "A0xHuA4jmgs",
+                                          "url":  "https://www.youtube.com/watch?v=A0xHuA4jmgs",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Drink That Wine (Edit)",
+                                          "youtube_id":  "R-M998gN2n8",
+                                          "url":  "https://www.youtube.com/watch?v=R-M998gN2n8",
+                                          "duration_sec":  27
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Just Don\u0027t Bite It",
+                                          "youtube_id":  "bOU5UIUlN3g",
+                                          "url":  "https://www.youtube.com/watch?v=bOU5UIUlN3g",
+                                          "duration_sec":  334
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cash Money (Insert)",
+                                          "youtube_id":  "Y2x2Fkk4QIg",
+                                          "url":  "https://www.youtube.com/watch?v=Y2x2Fkk4QIg",
+                                          "duration_sec":  21
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "N.W.A. - Express Yourself (Official Music Video)",
+                                          "youtube_id":  "u31FO_4d9TY",
+                                          "url":  "https://www.youtube.com/watch?v=u31FO_4d9TY",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "100 Miles And Runnin\u0027",
+                                          "youtube_id":  "zm8EHRNpc3k",
+                                          "url":  "https://www.youtube.com/watch?v=zm8EHRNpc3k",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "A Bitch Iz A Bitch (Remastered 2002)",
+                                          "youtube_id":  "Uoz1kJsqLcM",
+                                          "url":  "https://www.youtube.com/watch?v=Uoz1kJsqLcM",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Real Niggaz Don\u0027t Die",
+                                          "youtube_id":  "qv1f21XaKsc",
+                                          "url":  "https://www.youtube.com/watch?v=qv1f21XaKsc",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "N.W.A. - Chin Check",
+                                          "youtube_id":  "EVCZPqwQvv4",
+                                          "url":  "https://www.youtube.com/watch?v=EVCZPqwQvv4",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hello",
+                                          "youtube_id":  "Y2o3ERlfPpo",
+                                          "url":  "https://www.youtube.com/watch?v=Y2o3ERlfPpo",
+                                          "duration_sec":  233
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "N.W.A. And The Posse",
+                       "album_id":  "OLAK5uy_kBybjtcQE6Mdqs7WcjxqPn3mtK13WOe-A",
+                       "artist":  "NWA",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Boyz-N-The-Hood",
+                                          "youtube_id":  "64mx7TiCbuY",
+                                          "url":  "https://www.youtube.com/watch?v=64mx7TiCbuY",
+                                          "duration_sec":  340
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "8 Ball",
+                                          "youtube_id":  "z5DxD-voofc",
+                                          "url":  "https://www.youtube.com/watch?v=z5DxD-voofc",
+                                          "duration_sec":  267
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dunk The Funk",
+                                          "youtube_id":  "i3hJ_rXgQbk",
+                                          "url":  "https://www.youtube.com/watch?v=i3hJ_rXgQbk",
+                                          "duration_sec":  304
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "A Bitch Iz A Bitch",
+                                          "youtube_id":  "JRx7R7bcPZs",
+                                          "url":  "https://www.youtube.com/watch?v=JRx7R7bcPZs",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drink It Up",
+                                          "youtube_id":  "gTUCbsjuiyw",
+                                          "url":  "https://www.youtube.com/watch?v=gTUCbsjuiyw",
+                                          "duration_sec":  285
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Panic Zone",
+                                          "youtube_id":  "GnfnJT4Mz3c",
+                                          "url":  "https://www.youtube.com/watch?v=GnfnJT4Mz3c",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "L.A. Is The Place",
+                                          "youtube_id":  "I2FmbRskAZE",
+                                          "url":  "https://www.youtube.com/watch?v=I2FmbRskAZE",
+                                          "duration_sec":  274
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "N.W.A. - Dope Man",
+                                          "youtube_id":  "2NhxEQIHMY4",
+                                          "url":  "https://www.youtube.com/watch?v=2NhxEQIHMY4",
+                                          "duration_sec":  381
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tuffest Man Alive",
+                                          "youtube_id":  "JmDo3--C_0E",
+                                          "url":  "https://www.youtube.com/watch?v=JmDo3--C_0E",
+                                          "duration_sec":  136
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fat Girl",
+                                          "youtube_id":  "2D14RFCcJY4",
+                                          "url":  "https://www.youtube.com/watch?v=2D14RFCcJY4",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "3 The Hard Way",
+                                          "youtube_id":  "b8_adP_5oe0",
+                                          "url":  "https://www.youtube.com/watch?v=b8_adP_5oe0",
+                                          "duration_sec":  253
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "100 Miles And Runnin\u0027",
+                       "album_id":  "OLAK5uy_noAf4qNQCGoNPFp7x3_cuzAyLCWfsUacM",
+                       "artist":  "NWA",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "100 Miles And Runnin\u0027",
+                                          "youtube_id":  "AhT4RAV0Geg",
+                                          "url":  "https://www.youtube.com/watch?v=AhT4RAV0Geg",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Just Don\u0027t Bite It",
+                                          "youtube_id":  "ARfoM6wTQ2g",
+                                          "url":  "https://www.youtube.com/watch?v=ARfoM6wTQ2g",
+                                          "duration_sec":  328
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sa Prize (Part 2)",
+                                          "youtube_id":  "b9xJ1GQbKgw",
+                                          "url":  "https://www.youtube.com/watch?v=b9xJ1GQbKgw",
+                                          "duration_sec":  359
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Real Niggaz",
+                                          "youtube_id":  "jmH3cd4991w",
+                                          "url":  "https://www.youtube.com/watch?v=jmH3cd4991w",
+                                          "duration_sec":  326
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kamurshol",
+                                          "youtube_id":  "dS4iCLsMpYQ",
+                                          "url":  "https://www.youtube.com/watch?v=dS4iCLsMpYQ",
+                                          "duration_sec":  116
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Express Yourself",
+                       "album_id":  "OLAK5uy_lZ2QakRLYYSwAXZtdank0bTCAQkZ-cCK0",
+                       "artist":  "NWA",
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "N.W.A. - Express Yourself (Official Music Video)",
+                                          "youtube_id":  "u31FO_4d9TY",
+                                          "url":  "https://www.youtube.com/watch?v=u31FO_4d9TY",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bonus Beats",
+                                          "youtube_id":  "z2GoZsGQG1g",
+                                          "url":  "https://www.youtube.com/watch?v=z2GoZsGQG1g",
+                                          "duration_sec":  184
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "N.W.A. - Straight Outta Compton (Official Music Video)",
+                                          "youtube_id":  "TMZi25Pq3T8",
+                                          "url":  "https://www.youtube.com/watch?v=TMZi25Pq3T8",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "A Bitch Iz A Bitch",
+                                          "youtube_id":  "Ts4ePdVAQP4",
+                                          "url":  "https://www.youtube.com/watch?v=Ts4ePdVAQP4",
+                                          "duration_sec":  191
+                                      }
+                                  ]
+                   }
+               ]
+}

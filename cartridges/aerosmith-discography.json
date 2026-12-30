@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Aerosmith discography",
+    "artist":  "Aerosmith",
     "albums":  [
                    {
                        "album_title":  "Walkin’ The Dog",
                        "album_id":  "OLAK5uy_mVBtcPvm5bAaWWn8Hij9ukrJtz39hbhlA",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -19,7 +19,7 @@
                    {
                        "album_title":  "1971: The Road Starts Hear",
                        "album_id":  "OLAK5uy_kC8fjIOTtl0wLdFAfx-g8GTgLCN02YsqI",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -82,7 +82,7 @@
                    {
                        "album_title":  "Music From Another Dimension!",
                        "album_id":  "OLAK5uy_k3f_vk1mCYIciY62ojiohtBz6XXvDLO4o",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -194,7 +194,7 @@
                    {
                        "album_title":  "Honkin\u0027 On Bobo",
                        "album_id":  "OLAK5uy_nwQfimXCOBiJ9el1zhiYf4hLlMtqCrW1k",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -285,7 +285,7 @@
                    {
                        "album_title":  "Just Push Play",
                        "album_id":  "OLAK5uy_niNPmSNtFCekr3SQHcwklaVtgkiE3Js-w",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -376,7 +376,7 @@
                    {
                        "album_title":  "Nine Lives",
                        "album_id":  "OLAK5uy_lK-q_E_0KF9UKRJkARXge4YhXwkwmjg8M",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -474,7 +474,7 @@
                    {
                        "album_title":  "Get A Grip",
                        "album_id":  "OLAK5uy_n_5cIhQ-j10R8QBzI6u1Nh1K3VAniBW1c",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -579,7 +579,7 @@
                    {
                        "album_title":  "Pandora\u0027s Box",
                        "album_id":  "OLAK5uy_n7vB8_kXG8-vka33Pj2ncz__EOZLoEtJc",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -957,7 +957,7 @@
                    {
                        "album_title":  "Pump",
                        "album_id":  "OLAK5uy_nY9miz7N8WPgkPzOuVnZXZw9eka-8BAAI",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1034,7 +1034,7 @@
                    {
                        "album_title":  "Gems",
                        "album_id":  "OLAK5uy_kbvEwXYcYYEZBbJ4dAjHx-RKUnbsqCG5w",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1125,7 +1125,7 @@
                    {
                        "album_title":  "Permanent Vacation",
                        "album_id":  "OLAK5uy_lw-43RlVnqUhtBvZI94OXcXAq0PcNlTik",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1216,7 +1216,7 @@
                    {
                        "album_title":  "Classics Live II",
                        "album_id":  "OLAK5uy_kAT1kbVNn8jWtb6yMtT7L9zbGSj5WqT78",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1279,7 +1279,7 @@
                    {
                        "album_title":  "Classics Live",
                        "album_id":  "OLAK5uy_n_Iu8dom-p7dfgTuc8HeM0l2RATrZHc2A",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1342,7 +1342,7 @@
                    {
                        "album_title":  "Done With Mirrors",
                        "album_id":  "OLAK5uy_niUlFSefdOjjGJhJXtMGFoQcOYtW9GJKs",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1412,7 +1412,7 @@
                    {
                        "album_title":  "Rock In A Hard Place",
                        "album_id":  "OLAK5uy_nq_yC4uJWeu3WiYG29wmGMKE0dl3wX48A",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1489,7 +1489,7 @@
                    {
                        "album_title":  "Night In The Ruts",
                        "album_id":  "OLAK5uy_lYeBEISCH-ALHoxR4WBadgifl65u-cSgY",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1559,7 +1559,7 @@
                    {
                        "album_title":  "Live! Bootleg",
                        "album_id":  "OLAK5uy_k6jELklRq8GcvtaS_bYIvJ9ImjhHa8PYo",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1678,7 +1678,7 @@
                    {
                        "album_title":  "Draw The Line",
                        "album_id":  "OLAK5uy_nArDs2F-rgMDfsB7NBDiLPQoL77PX0gCc",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1748,7 +1748,7 @@
                    {
                        "album_title":  "Rocks",
                        "album_id":  "OLAK5uy_mjdNBMhb75_NTAudgzktH2WaMU4JTTIRU",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1818,7 +1818,7 @@
                    {
                        "album_title":  "Toys In The Attic",
                        "album_id":  "OLAK5uy_lsCF7NU8XBHfYDSIpVR1Qg4k3W4XvoSpM",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1888,7 +1888,7 @@
                    {
                        "album_title":  "Get Your Wings",
                        "album_id":  "OLAK5uy_muvpZ6URC9pkVFGNl3xZ5gUBhDCiOpDgM",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1951,7 +1951,7 @@
                    {
                        "album_title":  "Aerosmith",
                        "album_id":  "OLAK5uy_n2OIcMCr4SG6qtT3dQpugcbEpOUm-ZztU",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2014,7 +2014,7 @@
                    {
                        "album_title":  "Aerosmith (Legendary Expanded Edition)",
                        "album_id":  "OLAK5uy_k2JrqiAjuzTgDJ3pFY8mgEwiAyECeNQiQ",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2252,7 +2252,7 @@
                    {
                        "album_title":  "A Little South Of Sanity",
                        "album_id":  "OLAK5uy_mutzS-X35Q4ZySeNz1Iys78PM6O9PYnUg",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2420,7 +2420,7 @@
                    {
                        "album_title":  "Greatest Hits (Deluxe)",
                        "album_id":  "OLAK5uy_kqgt0cW4er_paLJxmRDrWELCtj6YMRbuE",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2735,7 +2735,7 @@
                    {
                        "album_title":  "Tough Love: Best Of The Ballads",
                        "album_id":  "OLAK5uy_nnmtHPCrG7Xr3iobK401gHBmseRnqgnyg",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2826,7 +2826,7 @@
                    {
                        "album_title":  "20th Century Masters: The Millennium Collection: The Best Of Aerosmith",
                        "album_id":  "OLAK5uy_mDy9SaN5U_eAoGwwyoWHXOTuXu5IuIU4A",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2917,7 +2917,7 @@
                    {
                        "album_title":  "The Very Best Of Aerosmith: Devil\u0027s Got A New Disguise",
                        "album_id":  "OLAK5uy_nIVQ-LVhu7G0QbJ1pQIAb3jOdn-hfKHKw",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3050,7 +3050,7 @@
                    {
                        "album_title":  "The Very Best Of Aerosmith",
                        "album_id":  "OLAK5uy_lRKj_sugi55-dh0Xe_FQuOskRlY6fj2Lk",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3183,7 +3183,7 @@
                    {
                        "album_title":  "Big Ones",
                        "album_id":  "OLAK5uy_kRNW9Tf9EW48B9tJAc9hWNuwhu_iDVv2E",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3295,7 +3295,7 @@
                    {
                        "album_title":  "The Interview Sessions",
                        "album_id":  "OLAK5uy_n7oivRjxV3lZr0QWLq8fFkysAlY05mrGs",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3386,7 +3386,7 @@
                    {
                        "album_title":  "One More Time",
                        "album_id":  "OLAK5uy_nm6ac12iYHegeIFT3Tevv_p6c8tVwJWdE",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3435,7 +3435,7 @@
                    {
                        "album_title":  "I Don\u0027t Want To Miss A Thing",
                        "album_id":  "OLAK5uy_ntQBLkBw1u5k-kOGq4YhLGgTopA-c92Ps",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3463,7 +3463,7 @@
                    {
                        "album_title":  "In Conversation",
                        "album_id":  "OLAK5uy_l_GaDSTxhEbJNQZ_oNlNeXHobI3OOGEBI",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3505,7 +3505,7 @@
                    {
                        "album_title":  "Mama Kin (2024 Mix)",
                        "album_id":  "OLAK5uy_lXSVvKQXvltWP6aeTWZlzffX2yM-B85Gs",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3519,7 +3519,7 @@
                    {
                        "album_title":  "Wild Woman (Lainey Wilson Version)",
                        "album_id":  "OLAK5uy_mJukF6Vus-di0LE-fdUt4iy7u_dbJRm9Q",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3533,7 +3533,7 @@
                    {
                        "album_title":  "My Only Angel (Desert Road Version)",
                        "album_id":  "OLAK5uy_lYECQooaBBo7dj3YMkyIf7qOpsQKEGf8Y",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3547,7 +3547,7 @@
                    {
                        "album_title":  "Legendary Child",
                        "album_id":  "OLAK5uy_mqVkSubmns2_6JZauU3NpJciABXxhUfoc",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3561,7 +3561,7 @@
                    {
                        "album_title":  "Legendary Child - Patriots Anthem",
                        "album_id":  "OLAK5uy_nZtmjonrASEu8E8HV6Ix2qR4J62iu3Fwg",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3575,7 +3575,7 @@
                    {
                        "album_title":  "What Could Have Been Love",
                        "album_id":  "OLAK5uy_nfayyLnZgxkgiZc1dLGhk7jIQak26NqNw",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3589,7 +3589,7 @@
                    {
                        "album_title":  "Lover Alot",
                        "album_id":  "OLAK5uy_mK-7YHjtKo94G_Z9-z-UyNst5w_sVYe44",
-                       "artist":  null,
+                       "artist":  "Aerosmith",
                        "tracks":  [
                                       {
                                           "track_number":  null,

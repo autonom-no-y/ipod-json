@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Taylor Swift discography",
+    "artist":  "Taylor Swift",
     "albums":  [
                    {
                        "album_title":  "Patient Zero",
                        "album_id":  "OLAK5uy_kn2J-P_H1KMgXRgPRDhAd0XoiRHgS3bK8",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -33,7 +33,7 @@
                    {
                        "album_title":  "The Life of a Showgirl: The Encore",
                        "album_id":  "OLAK5uy_liwLWEpWgvTxGrxVs9HDVvXcRgUX9ksTU",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -152,7 +152,7 @@
                    {
                        "album_title":  "The Life of a Showgirl + Acoustic Collection",
                        "album_id":  "OLAK5uy_mfcVEP1tDFVjC6_kEpvBMENFTZv1qqeX8",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -292,7 +292,7 @@
                    {
                        "album_title":  "The Life of a Showgirl (Track by Track Version)",
                        "album_id":  "OLAK5uy_lAaeDxakhVBVO4HAyZZGbi8XZyaMHfj1w",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -481,7 +481,7 @@
                    {
                        "album_title":  "The Life of a Showgirl",
                        "album_id":  "OLAK5uy_lLig7V9Ci6lls-9a4S4QKF8vtafXp7xpU",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -572,7 +572,7 @@
                    {
                        "album_title":  "THE TORTURED POETS DEPARTMENT | TS The Eras Tour Setlist",
                        "album_id":  "OLAK5uy_mVQxHu49nLKBL4t46DYAPdjrT-q7mVzsI",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -628,7 +628,7 @@
                    {
                        "album_title":  "THE TORTURED POETS DEPARTMENT",
                        "album_id":  "OLAK5uy_lFbfW_UOra8dYRTa69lxR3fxYjogNtiQw",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -747,7 +747,7 @@
                    {
                        "album_title":  "THE TORTURED POETS DEPARTMENT: THE ANTHOLOGY",
                        "album_id":  "OLAK5uy_nHp0eyey7jk72rkbes6rVYFLohYBEkFFQ",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -971,7 +971,7 @@
                    {
                        "album_title":  "1989 (Taylor\u0027s Version)",
                        "album_id":  "OLAK5uy_mvRgYPh8u-KBTbU6mkGyrg5CBduos_LEY",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1125,7 +1125,7 @@
                    {
                        "album_title":  "Speak Now (Taylor\u0027s Version)",
                        "album_id":  "OLAK5uy_n8xJHj0rL3zyol9oYHsVTBHm-L_eY-3gY",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1286,7 +1286,7 @@
                    {
                        "album_title":  "Midnights (The Til Dawn Edition)",
                        "album_id":  "OLAK5uy_kn1QevMa4cdaqnn7QI-FdoeGDaies3lAM",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1454,7 +1454,7 @@
                    {
                        "album_title":  "Midnights (3am Edition)",
                        "album_id":  "OLAK5uy_kWZeGSo-nLOvieBOcWdvUk01TemSEVCKY",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1601,7 +1601,7 @@
                    {
                        "album_title":  "Midnights",
                        "album_id":  "OLAK5uy_lw2-Cu3aRY2Tkfi28_79m05SkBF_tlufg",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1699,7 +1699,7 @@
                    {
                        "album_title":  "Red (Taylor’s Version): The Slow Motion Chapter",
                        "album_id":  "OLAK5uy_lhEyrFap1OvMSwsL3AoZdrvqlRdJvyx0M",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1748,7 +1748,7 @@
                    {
                        "album_title":  "Red (Taylor\u0027s Version)",
                        "album_id":  "OLAK5uy_kvYl6SDSIWUZ7loEGQlwzF7j04xzWvoZQ",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1965,7 +1965,7 @@
                    {
                        "album_title":  "Fearless (Taylor\u0027s Version)",
                        "album_id":  "OLAK5uy_lUwH9j_s3ZEeayUSm5o93gtQVz0If_kd8",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2154,7 +2154,7 @@
                    {
                        "album_title":  "evermore",
                        "album_id":  "OLAK5uy_m-vSVOiVeY_z2lPgThmS6Nn0TJExXZtOg",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2266,7 +2266,7 @@
                    {
                        "album_title":  "folklore: the long pond studio sessions (from the Disney+ special) [deluxe edition]",
                        "album_id":  "OLAK5uy_kBCcQO_p5kZzSJDsJ7wA5WSSQ_FUL4Xu0",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2511,7 +2511,7 @@
                    {
                        "album_title":  "folklore",
                        "album_id":  "OLAK5uy_nWgO-2lNMsx90439Yx0xTWCGIktUc74e8",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2630,7 +2630,7 @@
                    {
                        "album_title":  "Lover",
                        "album_id":  "OLAK5uy_nHHWc9S0Nw7oLyLYBptkJ4DpkQeoL1Igw",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2763,7 +2763,7 @@
                    {
                        "album_title":  "reputation",
                        "album_id":  "OLAK5uy_kyYsExXByLh2281MMfi0QvZJF5epEUxbk",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2875,7 +2875,7 @@
                    {
                        "album_title":  "1989",
                        "album_id":  "OLAK5uy_lglIKPOFCG5X9_Rf4Hxsmmh9GEeHL94Jo",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -2973,7 +2973,7 @@
                    {
                        "album_title":  "Red",
                        "album_id":  "OLAK5uy_kQSI-a7JP-rrMg32DTz9Mc9Zi0wmsb8wA",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3204,7 +3204,7 @@
                    {
                        "album_title":  "Red",
                        "album_id":  "OLAK5uy_no5mfD2qeVuk8N2T8J3KJ1ji1S9DmoQ4M",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3323,7 +3323,7 @@
                    {
                        "album_title":  "Red (Deluxe Edition)",
                        "album_id":  "OLAK5uy_mwwCV3ci_DoOhgq27DRqnrVG3QOR_S2hQ",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3484,7 +3484,7 @@
                    {
                        "album_title":  "Speak Now (Big Machine Radio Release Special)",
                        "album_id":  "OLAK5uy_nJZmewZkWWkU_WsByFo2A2Cjwk6rh8stQ",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3687,7 +3687,7 @@
                    {
                        "album_title":  "Speak Now",
                        "album_id":  "OLAK5uy_k_sq8Sp6KDtHZIxW6ovITiJhl6SIC-5gw",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3792,7 +3792,7 @@
                    {
                        "album_title":  "Speak Now (Deluxe Edition)",
                        "album_id":  "OLAK5uy_nS6egPmWi14UFDn10ttBuBXCs5_NP8coU",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -3939,7 +3939,7 @@
                    {
                        "album_title":  "Fearless (Big Machine Radio Release Special)",
                        "album_id":  "OLAK5uy_n4kTPU8sB-vkL_W3p4IzguOP5BWhJunxU",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4128,7 +4128,7 @@
                    {
                        "album_title":  "Fearless",
                        "album_id":  "OLAK5uy_kymlVnEd_mmMQfc4GJJPTNOW-ipnOhsrY",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4226,7 +4226,7 @@
                    {
                        "album_title":  "Taylor Swift",
                        "album_id":  "OLAK5uy_kA8UbyUP82N6fySts4MRqr6o_uEpkyWQ0",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4310,7 +4310,7 @@
                    {
                        "album_title":  "Speak Now World Tour Live",
                        "album_id":  "OLAK5uy_kWNYh2JP5uga3mbNeIxmgQOoW6cxPDzgw",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4429,7 +4429,7 @@
                    {
                        "album_title":  "Live From Clear Channel Stripped 2008",
                        "album_id":  "OLAK5uy_kUWWgnL8fD_0M-WvfamCn4FHYghXW-3i0",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4492,7 +4492,7 @@
                    {
                        "album_title":  "reputation (Big Machine Radio Release Special)",
                        "album_id":  "OLAK5uy_nG4bagk5zcMrBfX--cJ88RfRu1F2ows04",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -4716,7 +4716,7 @@
                    {
                        "album_title":  "reputation Stadium Tour Surprise Song Playlist",
                        "album_id":  "OLAK5uy_muWVhe6KUrL5vBuSEllWnBnEGETMOe0Wo",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5045,7 +5045,7 @@
                    {
                        "album_title":  "The More Fearless (Taylor’s Version) Chapter",
                        "album_id":  "OLAK5uy_koL4399cpG_CbBjfdlHky8rZs_adq_fos",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5087,7 +5087,7 @@
                    {
                        "album_title":  "The More Red (Taylor’s Version) Chapter",
                        "album_id":  "OLAK5uy_lG4x2rNa1rsw6Ldznpfzhow_65m_c9mOw",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5136,7 +5136,7 @@
                    {
                        "album_title":  "Red (Taylor’s Version): From The Vault Chapter",
                        "album_id":  "OLAK5uy_kbXO-b3R0VDYkihpanmAhi98diDzAz13s",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5185,7 +5185,7 @@
                    {
                        "album_title":  "Red (Taylor’s Version): She Wrote A Song About Me Chapter",
                        "album_id":  "OLAK5uy_mxEpT0mBFC5Y0Z0sygZE27tidhtNaJsUo",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5234,7 +5234,7 @@
                    {
                        "album_title":  "Red (Taylor’s Version): Could You Be The One Chapter",
                        "album_id":  "OLAK5uy_kgBgVLh6TOFlINuEUgvMvCAv3Y0WgJvRQ",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5283,7 +5283,7 @@
                    {
                        "album_title":  "Fearless (Taylor’s Version): The From The Vault Chapter",
                        "album_id":  "OLAK5uy_nLD06CaVJiiJyEGOGSJ78erPGjcIFi-kk",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5332,7 +5332,7 @@
                    {
                        "album_title":  "Fearless (Taylor’s Version): The I Remember What You Said Last Night Chapter",
                        "album_id":  "OLAK5uy_m2XduwC5Frdo9UQgyxxiOSya4N1CEVYzc",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5381,7 +5381,7 @@
                    {
                        "album_title":  "Fearless (Taylor\u0027s Version): The Kissing In The Rain Chapter",
                        "album_id":  "OLAK5uy_lh3u3UNwuK3Qqy1UA5d8DIZ7zAILdXd-4",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5430,7 +5430,7 @@
                    {
                        "album_title":  "Fearless (Taylor\u0027s Version): The Halfway Out The Door Chapter",
                        "album_id":  "OLAK5uy_mqGwWS3e0GWuRjIFVBlcZUYbBkDCewhr8",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5479,7 +5479,7 @@
                    {
                        "album_title":  "the \"ladies lunching\" chapter",
                        "album_id":  "OLAK5uy_mjy8Qu30kjOLkQuJm57RVWJ_BWYB8t_DY",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5528,7 +5528,7 @@
                    {
                        "album_title":  "the \"forever is the sweetest con\" chapter",
                        "album_id":  "OLAK5uy_ls0dM_61Epmg-wRCV0S-jS4L4NdsMIo50",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5577,7 +5577,7 @@
                    {
                        "album_title":  "the \"dropped your hand while dancing\" chapter",
                        "album_id":  "OLAK5uy_l8ULIuwB5Lxcpbv5stofphwCPJpsc42N8",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5626,7 +5626,7 @@
                    {
                        "album_title":  "folklore: the yeah I showed up at your party chapter",
                        "album_id":  "OLAK5uy_ke0axxM_HI8t7jOaZVbuOnVCnK1wX9QMo",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5675,7 +5675,7 @@
                    {
                        "album_title":  "folklore: the saltbox house chapter",
                        "album_id":  "OLAK5uy_nTZ-lq3gyWJJEg5yIV9Aq5s2TEI28NGPs",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5724,7 +5724,7 @@
                    {
                        "album_title":  "folklore: the sleepless nights chapter",
                        "album_id":  "OLAK5uy_nLQRrXBKpyA81K4OJjxLWh8qQ3GgZRL0c",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5773,7 +5773,7 @@
                    {
                        "album_title":  "folklore: the escapism chapter",
                        "album_id":  "OLAK5uy_mKy7UJ16y4S8k72aljmU9gcaaGk5kUwZc",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5822,7 +5822,7 @@
                    {
                        "album_title":  "The More Lover Chapter",
                        "album_id":  "OLAK5uy_k4soiSXSdFVUauBoqG0pFUvqFP9H2PsaU",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5864,7 +5864,7 @@
                    {
                        "album_title":  "willow (the witch collection)",
                        "album_id":  "OLAK5uy_nw5XKbAgOFu1_snbFLJeKE2DXR2MA7ADg",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5899,7 +5899,7 @@
                    {
                        "album_title":  "The Taylor Swift Holiday Collection",
                        "album_id":  "OLAK5uy_mpN5EKpDAO1nSDcSIebf4fbEDqbVJv7hE",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5948,7 +5948,7 @@
                    {
                        "album_title":  "I Knew It, I Knew You (From \"Toy Story 5\")",
                        "album_id":  "OLAK5uy_neu33hpfCgeNqNRhRzhilY_Q2t60Cbs8k",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5962,7 +5962,7 @@
                    {
                        "album_title":  "Elizabeth Taylor",
                        "album_id":  "OLAK5uy_koz3QP_MAJCOcMRhiXN0DrgrIIJjdK4Qw",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -5990,7 +5990,7 @@
                    {
                        "album_title":  "The Fate of Ophelia (Alone In My Tower Acoustic Version)",
                        "album_id":  "OLAK5uy_nTf6ehTeHinAVDbYoMKOHTi5_94_Tbv6I",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6011,7 +6011,7 @@
                    {
                        "album_title":  "I Can Do It With a Broken Heart",
                        "album_id":  "OLAK5uy_nOGKgUnZ0kMEQj_YSI4BM364r5U01__GM",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6032,7 +6032,7 @@
                    {
                        "album_title":  "Fortnight (Acoustic Version)",
                        "album_id":  "OLAK5uy_lpjlnqt4PphEa9Da0iTI8Pn2qSVqfmd6k",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6060,7 +6060,7 @@
                    {
                        "album_title":  "You\u0027re Losing Me (From The Vault)",
                        "album_id":  "OLAK5uy_lmJvBm5roLizrV8rebJGqv9Vn7ZgzGFAQ",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6074,7 +6074,7 @@
                    {
                        "album_title":  "The Cruelest Summer",
                        "album_id":  "OLAK5uy_lOPJXrREYGfEwzN2AvfLIhNV-3bcWdzUg",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6109,7 +6109,7 @@
                    {
                        "album_title":  "Lavender Haze (Acoustic Version)",
                        "album_id":  "OLAK5uy_ndt0mgLeZaVFTdWEB73GlQqPByvsJ6Fao",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6123,7 +6123,7 @@
                    {
                        "album_title":  "Eyes Open (Taylor\u0027s Version)",
                        "album_id":  "OLAK5uy_lOpf0PNC7OohAmf4GFtnd4r-9Xxakf3Xc",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6137,7 +6137,7 @@
                    {
                        "album_title":  "All Of The Girls You Loved Before",
                        "album_id":  "OLAK5uy_klcyDliJqPQ-otKGWA62lM7SpJvUUE_ck",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6151,7 +6151,7 @@
                    {
                        "album_title":  "Safe \u0026 Sound (Taylor\u0027s Version)",
                        "album_id":  "OLAK5uy_mnRT8mikn0HubnZM9xKQMgUtJToCRxb9g",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6165,7 +6165,7 @@
                    {
                        "album_title":  "If This Was A Movie (Taylor’s Version)",
                        "album_id":  "OLAK5uy_k-7FuP-WefpxR50irPUm2eSiKanS7MJOU",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6179,7 +6179,7 @@
                    {
                        "album_title":  "Anti-Hero (Acoustic Version)",
                        "album_id":  "OLAK5uy_mfRPeXvASgicu0jcwJYCRQ-oTwjCnSsQ8",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6193,7 +6193,7 @@
                    {
                        "album_title":  "Anti-Hero",
                        "album_id":  "OLAK5uy_k3XdEdoP93NdHO_3CqiTznAgCJ32-4VO0",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6214,7 +6214,7 @@
                    {
                        "album_title":  "All Too Well (10 Minute Version) (The Short Film)",
                        "album_id":  "OLAK5uy_mu3SrplgOC4qDOpvIrxd3Fn_tzo44MgOQ",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6228,7 +6228,7 @@
                    {
                        "album_title":  "This Love (Taylor’s Version)",
                        "album_id":  "OLAK5uy_nCMW-PZVeLYARSEOJrPqrkr4r37Q41Qow",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6249,7 +6249,7 @@
                    {
                        "album_title":  "Christmas Tree Farm (Old Timey Version)",
                        "album_id":  "OLAK5uy_me-ROJipV3z_M3HXx1P1W1lbbBgpObtR4",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6263,7 +6263,7 @@
                    {
                        "album_title":  "All Too Well (Sad Girl Autumn Version) [Recorded at Long Pond Studios]",
                        "album_id":  "OLAK5uy_m28k-qKpCeMWFiZuJJl6eBk-sJXXCP4eM",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6277,7 +6277,7 @@
                    {
                        "album_title":  "Wildest Dreams (Taylor\u0027s Version)",
                        "album_id":  "OLAK5uy_nEuf4D1vuA-TRQDYPt9IyqWhtZfZ3rgUo",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6291,7 +6291,7 @@
                    {
                        "album_title":  "the lakes (original version)",
                        "album_id":  "OLAK5uy_kFb5zrxoZZm-PsgbS1MRpoqtkAL8Jm2bA",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6305,7 +6305,7 @@
                    {
                        "album_title":  "You All Over Me (Taylor’s Version) [From The Vault]",
                        "album_id":  "OLAK5uy_lKZJVL9n58SGs2MurqeiPfHHOd5esuBcI",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6319,7 +6319,7 @@
                    {
                        "album_title":  "Love Story (Taylor’s Version)",
                        "album_id":  "OLAK5uy_mps9ktvxfmfEDE5PC0CUAD8qNv6n3_zdI",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6333,7 +6333,7 @@
                    {
                        "album_title":  "Christmas Tree Farm",
                        "album_id":  "OLAK5uy_n19nPMZM3g3hd7REoSP6nOjT1ObGZthpg",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6347,7 +6347,7 @@
                    {
                        "album_title":  "willow (moonlit witch version)",
                        "album_id":  "OLAK5uy_lCBPMylqUAy24V1NSbzuvBfnXv6-BD0kA",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6361,7 +6361,7 @@
                    {
                        "album_title":  "willow (lonely witch version)",
                        "album_id":  "OLAK5uy_mi2ISvVADFUfHh3egdg0NM4lBtb8y1YN0",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6375,7 +6375,7 @@
                    {
                        "album_title":  "cardigan (cabin in candlelight version)",
                        "album_id":  "OLAK5uy_mbWzvyZHTGmnXJFVUgjwhbs3Ai1tsPLvc",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6389,7 +6389,7 @@
                    {
                        "album_title":  "Only The Young (Featured in Miss Americana)",
                        "album_id":  "OLAK5uy_nv5ZytfmgPi4kT41m4A58IjbqEYrFd3is",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6403,7 +6403,7 @@
                    {
                        "album_title":  "Christmas Tree Farm",
                        "album_id":  "OLAK5uy_lx-oYDd2Uwe5l8fe4XwxjhAZg4LNcL6Co",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6417,7 +6417,7 @@
                    {
                        "album_title":  "ME!",
                        "album_id":  "OLAK5uy_lRinzBSCXclilgszZPHtsrZIcebqRW82A",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6431,7 +6431,7 @@
                    {
                        "album_title":  "Bad Blood",
                        "album_id":  "OLAK5uy_kGA6KSL_WLHpUoeDEQYy7ML1j4KuLA4e0",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6445,7 +6445,7 @@
                    {
                        "album_title":  "Ronan",
                        "album_id":  "OLAK5uy_l5Y-wu84UEM6VxX0iiN9Ud_Xm4HGrveP0",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6459,7 +6459,7 @@
                    {
                        "album_title":  "Today Was A Fairytale",
                        "album_id":  "OLAK5uy_lyOVU43XzDFEx8EztLkzWLg8UHozLjSdc",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6473,7 +6473,7 @@
                    {
                        "album_title":  "Love Story (Pop Mix)",
                        "album_id":  "OLAK5uy_l4p9ighwqgPfS8vhvm2ibWmfFE3s-U4Sk",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6487,7 +6487,7 @@
                    {
                        "album_title":  "The Cruelest Summer",
                        "album_id":  "OLAK5uy_mjOyzdF2R3dEnXSRZVNDG0TtF0vjSaeHI",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6515,7 +6515,7 @@
                    {
                        "album_title":  "betty (Live from the 2020 Academy of Country Music Awards)",
                        "album_id":  "OLAK5uy_k1nX8q5JTutxVTmVg9_ynQGjMmp0H8Ssc",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6529,7 +6529,7 @@
                    {
                        "album_title":  "You Need To Calm Down (Live From Paris)",
                        "album_id":  "OLAK5uy_nJIt-t6WDCAH2uNkrO7Wh3DHGrYhmuQsk",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6543,7 +6543,7 @@
                    {
                        "album_title":  "ME! (Live From Paris)",
                        "album_id":  "OLAK5uy_lxeRXGzn19foWSli_FpUQUVDeww45EpQY",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6557,7 +6557,7 @@
                    {
                        "album_title":  "Daylight (Live From Paris)",
                        "album_id":  "OLAK5uy_kFEipgFz7wI9RwjaFXp20hx26GdFCazUo",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6571,7 +6571,7 @@
                    {
                        "album_title":  "The Archer (Live From Paris)",
                        "album_id":  "OLAK5uy_mX4JZ5_rhfcDR0rUebyfvie25MtbyuqYU",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6585,7 +6585,7 @@
                    {
                        "album_title":  "Lover (Live From Paris)",
                        "album_id":  "OLAK5uy_kl4AqjUBMy4WQQykhZkLRjDNeaNobvulU",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6599,7 +6599,7 @@
                    {
                        "album_title":  "Death By A Thousand Cuts (Live From Paris)",
                        "album_id":  "OLAK5uy_lNjSams75QFqQPbTSzIrvNJSltQGlto94",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6613,7 +6613,7 @@
                    {
                        "album_title":  "Cornelia Street (Live From Paris)",
                        "album_id":  "OLAK5uy_mfuOILjg1GzLUs_CwXGGRCXA6hTxzvWvY",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6627,7 +6627,7 @@
                    {
                        "album_title":  "The Man (Live From Paris)",
                        "album_id":  "OLAK5uy_lAFD7PQqr-wsuxtRDNSx6GXF_t4oYVufo",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6641,7 +6641,7 @@
                    {
                        "album_title":  "You\u0027re Not Sorry (CSI Remix)",
                        "album_id":  "OLAK5uy_n4aQTcXH_QANH5ti9zB84bsx2sgx1tCtg",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6655,7 +6655,7 @@
                    {
                        "album_title":  "Opalite (Chris Lake Remix)",
                        "album_id":  "OLAK5uy_mN1a9x-zvMJcVMHi6Xy2-CX3jvVZr-oWI",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6669,7 +6669,7 @@
                    {
                        "album_title":  "Opalite (BUNT. Remix)",
                        "album_id":  "OLAK5uy_nriYi9b1HyVOWFmZPvP-CFj7V1CoxE-lk",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6683,7 +6683,7 @@
                    {
                        "album_title":  "Opalite (Ely Oaks Remix)",
                        "album_id":  "OLAK5uy_m7BvMPUY2VVaZZ8iMmoPJHxC5v3PP-x78",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6697,7 +6697,7 @@
                    {
                        "album_title":  "Opalite (Skream Remix)",
                        "album_id":  "OLAK5uy_mqEKlfi-Lll37fp5_wfKB0sjadvqPtQzI",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6711,7 +6711,7 @@
                    {
                        "album_title":  "The Fate of Ophelia (The Chainsmokers Remix)",
                        "album_id":  "OLAK5uy_l37P4M5rh3qAWVKN6e0S3C7fEBQ7TjnJ8",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6739,7 +6739,7 @@
                    {
                        "album_title":  "The Fate of Ophelia (Loud Luxury Remix)",
                        "album_id":  "OLAK5uy_mF5SsbGfQCs81Bpv4LjUHghUnTtwSMfg4",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6767,7 +6767,7 @@
                    {
                        "album_title":  "I Can Do It With a Broken Heart (Dombresky Remix)",
                        "album_id":  "OLAK5uy_liVz62u7dnzqYGaaPL05FzeVWm0K1e_8M",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6795,7 +6795,7 @@
                    {
                        "album_title":  "Fortnight (BLOND:ISH Remix)",
                        "album_id":  "OLAK5uy_kk4aoMC47SNbc-PsvR4XjnEg2Av6xzxM4",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6816,7 +6816,7 @@
                    {
                        "album_title":  "Lavender Haze (Remixes)",
                        "album_id":  "OLAK5uy_nR__-MH-zlNlaJHn7ApSTh80mGre09FHY",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6858,7 +6858,7 @@
                    {
                        "album_title":  "Lavender Haze (Remix)",
                        "album_id":  "OLAK5uy_kcsqZXJk9ueKKVz0tvIG5qNYbXL81rdR8",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6872,7 +6872,7 @@
                    {
                        "album_title":  "Anti-Hero (ILLENIUM Remix)",
                        "album_id":  "OLAK5uy_leqxYZoMc5JBZxJHM8H_HfDrHo9U-iXdg",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6886,7 +6886,7 @@
                    {
                        "album_title":  "Anti-Hero (Remixes)",
                        "album_id":  "OLAK5uy_leQnzaq9PBIgsSWTtqBw6HSVQahftqi3s",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6928,7 +6928,7 @@
                    {
                        "album_title":  "Message In A Bottle (Fat Max G Remix) [Taylor’s Version]",
                        "album_id":  "OLAK5uy_n--XSLkZ2oX24BzALwE5oCHaBlPvx_L-I",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6949,7 +6949,7 @@
                    {
                        "album_title":  "willow (90\u0027s trend remix)",
                        "album_id":  "OLAK5uy_lNt_FGL-HwwU3Rijhu4dHKw4dMdbvKpRo",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6963,7 +6963,7 @@
                    {
                        "album_title":  "Love Story (Taylor\u0027s Version) [Elvira Remix]",
                        "album_id":  "OLAK5uy_nY60-OpzAWEb8tmWuPyQRE-_4_ADhykvI",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6977,7 +6977,7 @@
                    {
                        "album_title":  "willow (dancing witch version) [Elvira remix]",
                        "album_id":  "OLAK5uy_mdG8WxEjcQ5n315lQnk5qj8Cx-uZFtfUE",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -6991,7 +6991,7 @@
                    {
                        "album_title":  "Lover (First Dance Remix)",
                        "album_id":  "OLAK5uy_mRUti-uWiudBMMshoqed62EZQGWEViWh8",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7005,7 +7005,7 @@
                    {
                        "album_title":  "Lover (Remix)",
                        "album_id":  "OLAK5uy_k7JnhfHhCS2gxiY_FBBVNNzCjJP2Cugjk",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7019,7 +7019,7 @@
                    {
                        "album_title":  "You Need To Calm Down (Clean Bandit Remix)",
                        "album_id":  "OLAK5uy_nwzpR6hOKE6gngA_A8rzUUzp7pC6Yfz_0",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7033,7 +7033,7 @@
                    {
                        "album_title":  "Delicate (Seeb Remix)",
                        "album_id":  "OLAK5uy_lh1AnLenDcKlqdCqCzFarTAqXI8CYDLAA",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7047,7 +7047,7 @@
                    {
                        "album_title":  "Delicate (Sawyr And Ryan Tedder Mix)",
                        "album_id":  "OLAK5uy_nRv4Ehg49_EPMzO5fAk7zJ71Ln1FGgteU",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7061,7 +7061,7 @@
                    {
                        "album_title":  "...Ready For It? (BloodPop® Remix)",
                        "album_id":  "OLAK5uy_lrZfmHgz9csNVqk4OnHxpiyVUWBXJdJCU",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7075,7 +7075,7 @@
                    {
                        "album_title":  "Wildest Dreams (R3hab Remix)",
                        "album_id":  "OLAK5uy_klJhz_UAyeF0Dfu2YX74cPcPFEkQRPoo0",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7089,7 +7089,7 @@
                    {
                        "album_title":  "Everything Has Changed (Remix)",
                        "album_id":  "OLAK5uy_mlYFh9AnGsDrv4NdJAlQ1LCWdkv02HY2A",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7103,7 +7103,7 @@
                    {
                        "album_title":  "Love Story (Digital Dog Remix)",
                        "album_id":  "OLAK5uy_lA8doEzHppWkJvx6-VD76oPRcAjI_RZTI",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7117,7 +7117,7 @@
                    {
                        "album_title":  "Carolina (From The Motion Picture “Where The Crawdads Sing”)",
                        "album_id":  "OLAK5uy_lDbcrQYzEJ1l1VXCue0s_shLG8N6k4r7I",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7138,7 +7138,7 @@
                    {
                        "album_title":  "Mr. Perfectly Fine (Taylor’s Version) [From The Vault]",
                        "album_id":  "OLAK5uy_kGt8Na8M-Nsacqw9sm4cf9VWZef_xGSnk",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -7152,7 +7152,7 @@
                    {
                        "album_title":  "Sweeter Than Fiction (Original Motion Picture Soundtrack)",
                        "album_id":  "OLAK5uy_kGGVCKrfTf08rfWjJ_aD_65e77Qpyu6qo",
-                       "artist":  null,
+                       "artist":  "Taylor Swift",
                        "tracks":  [
                                       {
                                           "track_number":  null,

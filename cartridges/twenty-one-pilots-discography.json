@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Twenty One Pilots discography",
+    "artist":  "Twenty One Pilots",
     "albums":  [
                    {
                        "album_title":  "Breach",
                        "album_id":  "OLAK5uy_lT-Xg-pCIPC5U131eSfYMh7lFykDdRZHE",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -103,7 +103,7 @@
                    {
                        "album_title":  "Clancy",
                        "album_id":  "OLAK5uy_nMPWr-f5Ud7HfpEkaOTEPd_OCxGowhdqo",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -201,7 +201,7 @@
                    {
                        "album_title":  "Scaled And Icy",
                        "album_id":  "OLAK5uy_mWi58qXdT_91U-UbVdeUetIeOR09_tDH4",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -285,7 +285,7 @@
                    {
                        "album_title":  "Trench",
                        "album_id":  "OLAK5uy_kfi5-NzKeymx9f2fwYcQNNCqifLbbC86o",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -390,7 +390,7 @@
                    {
                        "album_title":  "Blurryface",
                        "album_id":  "OLAK5uy_mWtWynXa5NeLQEJjvrmVZmmO48G4eBBWg",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -495,7 +495,7 @@
                    {
                        "album_title":  "Vessel",
                        "album_id":  "OLAK5uy_nj8mnopxSbKSdq29njgos6tdYIPaLySPo",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -586,7 +586,7 @@
                    {
                        "album_title":  "Twenty One Pilots",
                        "album_id":  "OLAK5uy_nsaqoD3y0Pfg6P5adWR9vEUJ9jMHStrD0",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -691,7 +691,7 @@
                    {
                        "album_title":  "Supercycle (Live)",
                        "album_id":  "OLAK5uy_nicKolRrMPjZhlboHHnoZbDJOM9HVIuEw",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -838,7 +838,7 @@
                    {
                        "album_title":  "More Than We Ever Imagined (Live in Mexico City)",
                        "album_id":  "OLAK5uy_mG4Qhc7s7Y40VXwRDKV4flOLjs2v_Cx8o",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -992,7 +992,7 @@
                    {
                        "album_title":  "MTV Unplugged (Live)",
                        "album_id":  "OLAK5uy_kWoaIRJ3w8zOWlNd27jw_7deqlib6yaRk",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1048,7 +1048,7 @@
                    {
                        "album_title":  "Scaled And Icy (Livestream Version)",
                        "album_id":  "OLAK5uy_nDeW9rhyT_mw7Yyi2pqjx1OCtiARMmtZo",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1202,7 +1202,7 @@
                    {
                        "album_title":  "TOPxMM",
                        "album_id":  "OLAK5uy_l1n08j9tWPaKG1G08J3uvGy9mvqSZL9X0",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1244,7 +1244,7 @@
                    {
                        "album_title":  "Drag Path",
                        "album_id":  "OLAK5uy_mV3_YeeQGBGAKASyCrKiZPgoLq9eqmI3I",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1258,7 +1258,7 @@
                    {
                        "album_title":  "Drum Show",
                        "album_id":  "OLAK5uy_mp_QHAbRcV2YocXCk1-HOlbUuJ9HLwfYg",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1279,7 +1279,7 @@
                    {
                        "album_title":  "The Contract",
                        "album_id":  "OLAK5uy_mDQODE8sjRnlJrGy_NhrAkdYYWBgG70AQ",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1293,7 +1293,7 @@
                    {
                        "album_title":  "Doubt (demo)",
                        "album_id":  "OLAK5uy_lRYzj-ln3bQQ2dVx_Z2WN-SaELS51rJrI",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1307,7 +1307,7 @@
                    {
                        "album_title":  "The Craving (single version)",
                        "album_id":  "OLAK5uy_muG7YfKMPJnVcudFDJ0su4iAr4eEBGejw",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1321,7 +1321,7 @@
                    {
                        "album_title":  "Overcompensate (edit)",
                        "album_id":  "OLAK5uy_kycLTM2jyAuOSB_V_dlSLHhO2FhHTms5M",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1335,7 +1335,7 @@
                    {
                        "album_title":  "Saturday",
                        "album_id":  "OLAK5uy_n9T7zf_onofCqYgmVBqDtSZuXo1xJRnKg",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1349,7 +1349,7 @@
                    {
                        "album_title":  "Choker",
                        "album_id":  "OLAK5uy_ndWIyMWWHYiQfmksRctb9JnGR_pp3sxK8",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1363,7 +1363,7 @@
                    {
                        "album_title":  "Shy Away",
                        "album_id":  "OLAK5uy_krDnPyme22MXuA2dCS4SUNcn2h9Je73t8",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1377,7 +1377,7 @@
                    {
                        "album_title":  "Christmas Saves The Year",
                        "album_id":  "OLAK5uy_lmcVVJGuQYj_nNKFFBcOrgh6EeIpDmNaI",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1391,7 +1391,7 @@
                    {
                        "album_title":  "Level of Concern",
                        "album_id":  "OLAK5uy_kwsxfy8KZVJhl6cdrtDI8H48j300xjkWA",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1405,7 +1405,7 @@
                    {
                        "album_title":  "The Hype (Berlin)",
                        "album_id":  "OLAK5uy_nXPzqCMbQrbKQFQk1noJcv7P9K5FUxP5E",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1419,7 +1419,7 @@
                    {
                        "album_title":  "The Hype (Alt Mix)",
                        "album_id":  "OLAK5uy_mVIn5hZ7TcSA5IQVYZm0s3C7aeuVImEso",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1433,7 +1433,7 @@
                    {
                        "album_title":  "Cut My Lip (Brooklyn)",
                        "album_id":  "OLAK5uy_miU97WowApWaEzpnL-_EAXetfogN9fawQ",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1447,7 +1447,7 @@
                    {
                        "album_title":  "Chlorine (Mexico City)",
                        "album_id":  "OLAK5uy_krkdkiu6sbli6Mff2YDBqXnBWt_IsfDPA",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1461,7 +1461,7 @@
                    {
                        "album_title":  "My Blood",
                        "album_id":  "OLAK5uy_nHzwurxxLrFq0V5ZKAJiqLX0XUD8ohwTU",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1475,7 +1475,7 @@
                    {
                        "album_title":  "Levitate",
                        "album_id":  "OLAK5uy_mQJyDuC3ozInQbZ6vKjeJztXWLYTMCIl4",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1489,7 +1489,7 @@
                    {
                        "album_title":  "Jumpsuit / Nico and the Niners",
                        "album_id":  "OLAK5uy_mtT-vtIJf5O-Bi25u7bLMccdneYW8Rv74",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1510,7 +1510,7 @@
                    {
                        "album_title":  "Cancer",
                        "album_id":  "OLAK5uy_my2QH6Ekma1Hloub1_jNG-46zLnqAg7pU",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1524,7 +1524,7 @@
                    {
                        "album_title":  "Ride",
                        "album_id":  "OLAK5uy_lFK6HZZPrt87397UoiKQCPcFlRP0tCTmw",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1538,7 +1538,7 @@
                    {
                        "album_title":  "Lane Boy",
                        "album_id":  "OLAK5uy_l9SglxDf7WZYyUL9AHsKAZBWiIwRC9oi0",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1552,7 +1552,7 @@
                    {
                        "album_title":  "Stressed Out",
                        "album_id":  "OLAK5uy_l7rWU14hIpKKeOdv-WdljGuB1STis9sB4",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1566,7 +1566,7 @@
                    {
                        "album_title":  "three songs",
                        "album_id":  "OLAK5uy_nGXOlK8XHSIaZnMDKcDaAX6tlx02YtS-Q",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1594,7 +1594,7 @@
                    {
                        "album_title":  "Heathens / Trees (Livestream Version)",
                        "album_id":  "OLAK5uy_k-c4yYXEqJi78Tos4o3PKeNtDNycmY1LQ",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1608,7 +1608,7 @@
                    {
                        "album_title":  "Shy Away (Livestream Version)",
                        "album_id":  "OLAK5uy_nQ5Xy62h7KGidSpq-N1eturydvgqXe42Q",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1622,7 +1622,7 @@
                    {
                        "album_title":  "Level of Concern (live from outside)",
                        "album_id":  "OLAK5uy_lx5zZj_NxvzR6RlXmeWH0Nexekm8mklJA",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1636,7 +1636,7 @@
                    {
                        "album_title":  "Chlorine (Alternative Mix)",
                        "album_id":  "OLAK5uy_kO5ih7aJbg_DB5Fg2wK2AqAd1ie4Kv0mo",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
@@ -1650,7 +1650,7 @@
                    {
                        "album_title":  "Heathens",
                        "album_id":  "OLAK5uy_k_t9deIl5KvyxBdfifZvbrYPUtgmNneA4",
-                       "artist":  null,
+                       "artist":  "Twenty One Pilots",
                        "tracks":  [
                                       {
                                           "track_number":  null,
