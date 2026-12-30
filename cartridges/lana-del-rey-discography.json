@@ -1,0 +1,1917 @@
+﻿{
+    "cartridge_title":  " discography",
+    "artist":  null,
+    "albums":  [
+                   {
+                       "album_title":  "Calico Christmas",
+                       "album_id":  "OLAK5uy_meFZZnPTrktmxM2SbgoURZKuPHd9fRS6M",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Calico Christmas (Lyric Video)",
+                                          "youtube_id":  "6b8GF_uapjY",
+                                          "url":  "https://www.youtube.com/watch?v=6b8GF_uapjY",
+                                          "duration_sec":  258
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Did you know that there\u0027s a tunnel under Ocean Blvd",
+                       "album_id":  "OLAK5uy_nHy9AQa4vZ3De0zzhjXqt0P-lCRnSiukA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - The Grants (Audio)",
+                                          "youtube_id":  "ZegtK54DC4c",
+                                          "url":  "https://www.youtube.com/watch?v=ZegtK54DC4c",
+                                          "duration_sec":  296
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Did you know that there\u0027s a tunnel under Ocean Blvd (Audio)",
+                                          "youtube_id":  "IuY54A3bOmg",
+                                          "url":  "https://www.youtube.com/watch?v=IuY54A3bOmg",
+                                          "duration_sec":  286
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Sweet (Audio)",
+                                          "youtube_id":  "-Fg-DcLJY4s",
+                                          "url":  "https://www.youtube.com/watch?v=-Fg-DcLJY4s",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - A\u0026W (Audio)",
+                                          "youtube_id":  "pYqky795R1s",
+                                          "url":  "https://www.youtube.com/watch?v=pYqky795R1s",
+                                          "duration_sec":  434
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Judah Smith Interlude (Audio)",
+                                          "youtube_id":  "8y-vMgLEXo4",
+                                          "url":  "https://www.youtube.com/watch?v=8y-vMgLEXo4",
+                                          "duration_sec":  277
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Candy Necklace (Official Video) ft. Jon Batiste",
+                                          "youtube_id":  "C2e0H6MUWyU",
+                                          "url":  "https://www.youtube.com/watch?v=C2e0H6MUWyU",
+                                          "duration_sec":  658
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Jon Batiste Interlude (Audio)",
+                                          "youtube_id":  "L1qqQRqRBs8",
+                                          "url":  "https://www.youtube.com/watch?v=L1qqQRqRBs8",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Kintsugi (Audio)",
+                                          "youtube_id":  "Yb2zNCG0s3I",
+                                          "url":  "https://www.youtube.com/watch?v=Yb2zNCG0s3I",
+                                          "duration_sec":  380
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Fingertips (Audio)",
+                                          "youtube_id":  "EHbfrvonTLE",
+                                          "url":  "https://www.youtube.com/watch?v=EHbfrvonTLE",
+                                          "duration_sec":  349
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Paris, Texas (Audio) ft. SYML",
+                                          "youtube_id":  "ZlZXHV0uTpI",
+                                          "url":  "https://www.youtube.com/watch?v=ZlZXHV0uTpI",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Grandfather please stand on the shoulders of my father while he\u0027s deep-sea fishing",
+                                          "youtube_id":  "92HmXTsTRQ8",
+                                          "url":  "https://www.youtube.com/watch?v=92HmXTsTRQ8",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Let The Light In (Audio) ft. Father John Misty",
+                                          "youtube_id":  "WJlQ4jt5Fz4",
+                                          "url":  "https://www.youtube.com/watch?v=WJlQ4jt5Fz4",
+                                          "duration_sec":  279
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Margaret (Audio) ft. Bleachers",
+                                          "youtube_id":  "2xtKhqbNBoY",
+                                          "url":  "https://www.youtube.com/watch?v=2xtKhqbNBoY",
+                                          "duration_sec":  340
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Fishtail (Audio)",
+                                          "youtube_id":  "cs8VlhUDna0",
+                                          "url":  "https://www.youtube.com/watch?v=cs8VlhUDna0",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Peppers (Audio) ft. Tommy Genesis",
+                                          "youtube_id":  "hNFoCOKk7LE",
+                                          "url":  "https://www.youtube.com/watch?v=hNFoCOKk7LE",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Taco Truck x VB (Audio)",
+                                          "youtube_id":  "Zu4SjO6E_ag",
+                                          "url":  "https://www.youtube.com/watch?v=Zu4SjO6E_ag",
+                                          "duration_sec":  354
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Blue Banisters",
+                       "album_id":  "OLAK5uy_n3SsqKbsxhinUNInrUk1atWYQdmI2v5nM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Text Book (Official Audio)",
+                                          "youtube_id":  "1QLtgxHQBec",
+                                          "url":  "https://www.youtube.com/watch?v=1QLtgxHQBec",
+                                          "duration_sec":  304
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Blue Banisters (Official Video)",
+                                          "youtube_id":  "fN0OmdJUl0I",
+                                          "url":  "https://www.youtube.com/watch?v=fN0OmdJUl0I",
+                                          "duration_sec":  292
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Arcadia (Official Video)",
+                                          "youtube_id":  "4mECX60FVJQ",
+                                          "url":  "https://www.youtube.com/watch?v=4mECX60FVJQ",
+                                          "duration_sec":  345
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Interlude - The Trio",
+                                          "youtube_id":  "L3ndWjWxGqQ",
+                                          "url":  "https://www.youtube.com/watch?v=L3ndWjWxGqQ",
+                                          "duration_sec":  76
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Black Bathing Suit (Official Audio)",
+                                          "youtube_id":  "vr8TN9Yhl4g",
+                                          "url":  "https://www.youtube.com/watch?v=vr8TN9Yhl4g",
+                                          "duration_sec":  319
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - If You Lie Down With Me (Official Audio)",
+                                          "youtube_id":  "xFv0wg_alGk",
+                                          "url":  "https://www.youtube.com/watch?v=xFv0wg_alGk",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Beautiful (Official Audio)",
+                                          "youtube_id":  "8WyPWYzmQro",
+                                          "url":  "https://www.youtube.com/watch?v=8WyPWYzmQro",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Violets for Roses (Official Audio)",
+                                          "youtube_id":  "wnm5I8DqOPs",
+                                          "url":  "https://www.youtube.com/watch?v=wnm5I8DqOPs",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Dealer (Official Audio)",
+                                          "youtube_id":  "Vn86aScbzKk",
+                                          "url":  "https://www.youtube.com/watch?v=Vn86aScbzKk",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Thunder (Official Audio)",
+                                          "youtube_id":  "atGkMugJaxw",
+                                          "url":  "https://www.youtube.com/watch?v=atGkMugJaxw",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Wildflower Wildfire (Official Audio)",
+                                          "youtube_id":  "MQAn157UeKY",
+                                          "url":  "https://www.youtube.com/watch?v=MQAn157UeKY",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Nectar Of The Gods (Official Audio)",
+                                          "youtube_id":  "4XlJhgPvNgw",
+                                          "url":  "https://www.youtube.com/watch?v=4XlJhgPvNgw",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Living Legend (Official Audio)",
+                                          "youtube_id":  "CZBaZoALkhU",
+                                          "url":  "https://www.youtube.com/watch?v=CZBaZoALkhU",
+                                          "duration_sec":  242
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Cherry Blossom (Official Audio)",
+                                          "youtube_id":  "sf7ln87Z0WI",
+                                          "url":  "https://www.youtube.com/watch?v=sf7ln87Z0WI",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Sweet Carolina (Official Audio)",
+                                          "youtube_id":  "gitWGi7UWno",
+                                          "url":  "https://www.youtube.com/watch?v=gitWGi7UWno",
+                                          "duration_sec":  202
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Chemtrails Over The Country Club",
+                       "album_id":  "OLAK5uy_kmSQB4so6iQEAbj__V6UgE_kOUkZlKIvc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - White Dress (Official Music Video)",
+                                          "youtube_id":  "yJuV8PDwvC8",
+                                          "url":  "https://www.youtube.com/watch?v=yJuV8PDwvC8",
+                                          "duration_sec":  348
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Chemtrails Over The Country Club (Official Music Video)",
+                                          "youtube_id":  "vBHild0PiTE",
+                                          "url":  "https://www.youtube.com/watch?v=vBHild0PiTE",
+                                          "duration_sec":  341
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Tulsa Jesus Freak (Official Audio)",
+                                          "youtube_id":  "pLiCh9PXbwg",
+                                          "url":  "https://www.youtube.com/watch?v=pLiCh9PXbwg",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Let Me Love You Like A Woman (Official Music Video)",
+                                          "youtube_id":  "Nj9QqP-ce4E",
+                                          "url":  "https://www.youtube.com/watch?v=Nj9QqP-ce4E",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Wild At Heart (Audio)",
+                                          "youtube_id":  "vMZdbpeyHAc",
+                                          "url":  "https://www.youtube.com/watch?v=vMZdbpeyHAc",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Dark But Just A Game (Official Audio)",
+                                          "youtube_id":  "_l0NeLJjL4I",
+                                          "url":  "https://www.youtube.com/watch?v=_l0NeLJjL4I",
+                                          "duration_sec":  237
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Not All Who Wander Are Lost (Official Audio)",
+                                          "youtube_id":  "aK_lWrowOwg",
+                                          "url":  "https://www.youtube.com/watch?v=aK_lWrowOwg",
+                                          "duration_sec":  247
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Yosemite (Official Audio)",
+                                          "youtube_id":  "AEt5owHwVD0",
+                                          "url":  "https://www.youtube.com/watch?v=AEt5owHwVD0",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Breaking Up Slowly (Official Audio)",
+                                          "youtube_id":  "Mn2ZroMnvK0",
+                                          "url":  "https://www.youtube.com/watch?v=Mn2ZroMnvK0",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Dance Till We Die (Audio)",
+                                          "youtube_id":  "DOKZxWSczNg",
+                                          "url":  "https://www.youtube.com/watch?v=DOKZxWSczNg",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - For Free (Audio)",
+                                          "youtube_id":  "EqSvJU0xaqg",
+                                          "url":  "https://www.youtube.com/watch?v=EqSvJU0xaqg",
+                                          "duration_sec":  255
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Norman Fucking Rockwell!",
+                       "album_id":  "OLAK5uy_kq_gJdWJ9LUwgYzXMWeocvSyee4OqsvOQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Norman fucking Rockwell",
+                                          "youtube_id":  "wPt0dGg4BKA",
+                                          "url":  "https://www.youtube.com/watch?v=wPt0dGg4BKA",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Mariners Apartment Complex",
+                                          "youtube_id":  "1uFv9Ts7Sdw",
+                                          "url":  "https://www.youtube.com/watch?v=1uFv9Ts7Sdw",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Venice Bitch (Official Music Video)",
+                                          "youtube_id":  "Qg3DxELVPj4",
+                                          "url":  "https://www.youtube.com/watch?v=Qg3DxELVPj4",
+                                          "duration_sec":  582
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Fuck it I love you / The greatest",
+                                          "youtube_id":  "LrSX_OcpeJg",
+                                          "url":  "https://www.youtube.com/watch?v=LrSX_OcpeJg",
+                                          "duration_sec":  560
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Doin\u0027 Time",
+                                          "youtube_id":  "qolmz4FlnZ0",
+                                          "url":  "https://www.youtube.com/watch?v=qolmz4FlnZ0",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love song",
+                                          "youtube_id":  "5xx9gTEQaiQ",
+                                          "url":  "https://www.youtube.com/watch?v=5xx9gTEQaiQ",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cinnamon Girl",
+                                          "youtube_id":  "DCYmJDO2_IE",
+                                          "url":  "https://www.youtube.com/watch?v=DCYmJDO2_IE",
+                                          "duration_sec":  301
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "How to disappear",
+                                          "youtube_id":  "WU_EGJOQ69o",
+                                          "url":  "https://www.youtube.com/watch?v=WU_EGJOQ69o",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "California",
+                                          "youtube_id":  "vK1YiArMDfg",
+                                          "url":  "https://www.youtube.com/watch?v=vK1YiArMDfg",
+                                          "duration_sec":  306
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Next Best American Record",
+                                          "youtube_id":  "zKYYVrrs2oY",
+                                          "url":  "https://www.youtube.com/watch?v=zKYYVrrs2oY",
+                                          "duration_sec":  350
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Fuck it I love you / The greatest",
+                                          "youtube_id":  "LrSX_OcpeJg",
+                                          "url":  "https://www.youtube.com/watch?v=LrSX_OcpeJg",
+                                          "duration_sec":  560
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bartender",
+                                          "youtube_id":  "ocKrWwWeHLQ",
+                                          "url":  "https://www.youtube.com/watch?v=ocKrWwWeHLQ",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Happiness is a butterfly",
+                                          "youtube_id":  "nbcXvlEa7Wk",
+                                          "url":  "https://www.youtube.com/watch?v=nbcXvlEa7Wk",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "hope is a dangerous thing for a woman like me to have - but i have it (Official Audio)",
+                                          "youtube_id":  "rY2LUmLw_DQ",
+                                          "url":  "https://www.youtube.com/watch?v=rY2LUmLw_DQ",
+                                          "duration_sec":  327
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Lust For Life",
+                       "album_id":  "OLAK5uy_m8igIPuZDSmOHDu5REA0LW5iES2wcokuY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Love",
+                                          "youtube_id":  "3-NTv0CdFCk",
+                                          "url":  "https://www.youtube.com/watch?v=3-NTv0CdFCk",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Lust For Life (Official Video) ft. The Weeknd",
+                                          "youtube_id":  "eP4eqhWc7sI",
+                                          "url":  "https://www.youtube.com/watch?v=eP4eqhWc7sI",
+                                          "duration_sec":  319
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "13 Beaches",
+                                          "youtube_id":  "Mcvz8DnuoGI",
+                                          "url":  "https://www.youtube.com/watch?v=Mcvz8DnuoGI",
+                                          "duration_sec":  296
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cherry",
+                                          "youtube_id":  "uNuMH2i6wdI",
+                                          "url":  "https://www.youtube.com/watch?v=uNuMH2i6wdI",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - White Mustang (Official Music Video)",
+                                          "youtube_id":  "F4ELqraXx-U",
+                                          "url":  "https://www.youtube.com/watch?v=F4ELqraXx-U",
+                                          "duration_sec":  282
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Summer Bummer (Official Audio) ft. A$AP Rocky, Playboi Carti",
+                                          "youtube_id":  "AcVQJJoD45w",
+                                          "url":  "https://www.youtube.com/watch?v=AcVQJJoD45w",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Groupie Love (Official Audio) ft. A$AP Rocky",
+                                          "youtube_id":  "tBwoRviPvVw",
+                                          "url":  "https://www.youtube.com/watch?v=tBwoRviPvVw",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "In My Feelings",
+                                          "youtube_id":  "jDj6orud0n8",
+                                          "url":  "https://www.youtube.com/watch?v=jDj6orud0n8",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Coachella - Woodstock In My Mind",
+                                          "youtube_id":  "cjDfD_RtYiA",
+                                          "url":  "https://www.youtube.com/watch?v=cjDfD_RtYiA",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "God Bless America - And All The Beautiful Women In It",
+                                          "youtube_id":  "teSMNuuDnrs",
+                                          "url":  "https://www.youtube.com/watch?v=teSMNuuDnrs",
+                                          "duration_sec":  277
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "When The World Was At War We Kept Dancing",
+                                          "youtube_id":  "tuaSfBDoiQk",
+                                          "url":  "https://www.youtube.com/watch?v=tuaSfBDoiQk",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Beautiful People Beautiful Problems",
+                                          "youtube_id":  "Vs_sURGuYys",
+                                          "url":  "https://www.youtube.com/watch?v=Vs_sURGuYys",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tomorrow Never Came",
+                                          "youtube_id":  "3fR2qL7wy68",
+                                          "url":  "https://www.youtube.com/watch?v=3fR2qL7wy68",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Heroin",
+                                          "youtube_id":  "3-nW3luYvzc",
+                                          "url":  "https://www.youtube.com/watch?v=3-nW3luYvzc",
+                                          "duration_sec":  356
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Change",
+                                          "youtube_id":  "p0FdAM9knDo",
+                                          "url":  "https://www.youtube.com/watch?v=p0FdAM9knDo",
+                                          "duration_sec":  322
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Get Free",
+                                          "youtube_id":  "axRMZqUNVEw",
+                                          "url":  "https://www.youtube.com/watch?v=axRMZqUNVEw",
+                                          "duration_sec":  335
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Honeymoon",
+                       "album_id":  "OLAK5uy_nIKMbuSAOxnLGiMM09jdug9vn_JAGsj_Y",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "LANA DEL REY - HONEYMOON",
+                                          "youtube_id":  "oPU8XJcA__k",
+                                          "url":  "https://www.youtube.com/watch?v=oPU8XJcA__k",
+                                          "duration_sec":  355
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Music To Watch Boys To",
+                                          "youtube_id":  "5kYsxoWfjCg",
+                                          "url":  "https://www.youtube.com/watch?v=5kYsxoWfjCg",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Terrence Loves You (Official Audio)",
+                                          "youtube_id":  "emDU4QvdwVk",
+                                          "url":  "https://www.youtube.com/watch?v=emDU4QvdwVk",
+                                          "duration_sec":  292
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "God Knows I Tried",
+                                          "youtube_id":  "BT2atmOqvPc",
+                                          "url":  "https://www.youtube.com/watch?v=BT2atmOqvPc",
+                                          "duration_sec":  281
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - High By The Beach",
+                                          "youtube_id":  "QnxpHIl5Ynw",
+                                          "url":  "https://www.youtube.com/watch?v=QnxpHIl5Ynw",
+                                          "duration_sec":  298
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Freak",
+                                          "youtube_id":  "jq30l5-vBbo",
+                                          "url":  "https://www.youtube.com/watch?v=jq30l5-vBbo",
+                                          "duration_sec":  653
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Art Deco",
+                                          "youtube_id":  "QbLGjeR9bvI",
+                                          "url":  "https://www.youtube.com/watch?v=QbLGjeR9bvI",
+                                          "duration_sec":  296
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Burnt Norton (Interlude)",
+                                          "youtube_id":  "QbajAoqIsQg",
+                                          "url":  "https://www.youtube.com/watch?v=QbajAoqIsQg",
+                                          "duration_sec":  82
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Religion",
+                                          "youtube_id":  "HUB63iL3icA",
+                                          "url":  "https://www.youtube.com/watch?v=HUB63iL3icA",
+                                          "duration_sec":  324
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Salvatore",
+                                          "youtube_id":  "GVQON-muEFc",
+                                          "url":  "https://www.youtube.com/watch?v=GVQON-muEFc",
+                                          "duration_sec":  282
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Blackest Day",
+                                          "youtube_id":  "BiKYRNoyzZ0",
+                                          "url":  "https://www.youtube.com/watch?v=BiKYRNoyzZ0",
+                                          "duration_sec":  366
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "24",
+                                          "youtube_id":  "pkIYYpAjsjo",
+                                          "url":  "https://www.youtube.com/watch?v=pkIYYpAjsjo",
+                                          "duration_sec":  296
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Swan Song",
+                                          "youtube_id":  "EnbCJDFvT7M",
+                                          "url":  "https://www.youtube.com/watch?v=EnbCJDFvT7M",
+                                          "duration_sec":  324
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Let Me Be Misunderstood",
+                                          "youtube_id":  "9bAl93PPj54",
+                                          "url":  "https://www.youtube.com/watch?v=9bAl93PPj54",
+                                          "duration_sec":  182
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Ultraviolence",
+                       "album_id":  "OLAK5uy_lZVgcQp3acwd7iL5xm6d_I-ACj5F_gf1c",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cruel World",
+                                          "youtube_id":  "epvlvDzKfv8",
+                                          "url":  "https://www.youtube.com/watch?v=epvlvDzKfv8",
+                                          "duration_sec":  400
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Ultraviolence",
+                                          "youtube_id":  "ZFWC4SiZBao",
+                                          "url":  "https://www.youtube.com/watch?v=ZFWC4SiZBao",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Shades Of Cool",
+                                          "youtube_id":  "rJABBmAMXnY",
+                                          "url":  "https://www.youtube.com/watch?v=rJABBmAMXnY",
+                                          "duration_sec":  344
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Brooklyn Baby (Official Audio)",
+                                          "youtube_id":  "T5xcnjAG8pE",
+                                          "url":  "https://www.youtube.com/watch?v=T5xcnjAG8pE",
+                                          "duration_sec":  354
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - West Coast",
+                                          "youtube_id":  "oKxuiw3iMBE",
+                                          "url":  "https://www.youtube.com/watch?v=oKxuiw3iMBE",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sad Girl",
+                                          "youtube_id":  "jvm6DpqqbLk",
+                                          "url":  "https://www.youtube.com/watch?v=jvm6DpqqbLk",
+                                          "duration_sec":  318
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pretty When You Cry",
+                                          "youtube_id":  "2CSWw2OVxio",
+                                          "url":  "https://www.youtube.com/watch?v=2CSWw2OVxio",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Money Power Glory",
+                                          "youtube_id":  "BnfumBZQKyQ",
+                                          "url":  "https://www.youtube.com/watch?v=BnfumBZQKyQ",
+                                          "duration_sec":  271
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fucked My Way Up To The Top",
+                                          "youtube_id":  "TeUP_yGYbuY",
+                                          "url":  "https://www.youtube.com/watch?v=TeUP_yGYbuY",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Old Money",
+                                          "youtube_id":  "DWuiC49Onfk",
+                                          "url":  "https://www.youtube.com/watch?v=DWuiC49Onfk",
+                                          "duration_sec":  272
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Other Woman",
+                                          "youtube_id":  "7KzPh_x5w14",
+                                          "url":  "https://www.youtube.com/watch?v=7KzPh_x5w14",
+                                          "duration_sec":  182
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Paradise",
+                       "album_id":  "OLAK5uy_lBcT-V_AqvUls_EvOHS5Hr6fg1k7M2S8g",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Ride",
+                                          "youtube_id":  "Py_-3di1yx0",
+                                          "url":  "https://www.youtube.com/watch?v=Py_-3di1yx0",
+                                          "duration_sec":  610
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "American",
+                                          "youtube_id":  "VCnlcpgk_hQ",
+                                          "url":  "https://www.youtube.com/watch?v=VCnlcpgk_hQ",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cola",
+                                          "youtube_id":  "HSX8y4T7DZM",
+                                          "url":  "https://www.youtube.com/watch?v=HSX8y4T7DZM",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Body Electric",
+                                          "youtube_id":  "5hFCZ1tzWR0",
+                                          "url":  "https://www.youtube.com/watch?v=5hFCZ1tzWR0",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blue Velvet",
+                                          "youtube_id":  "1ZCisbqnh5U",
+                                          "url":  "https://www.youtube.com/watch?v=1ZCisbqnh5U",
+                                          "duration_sec":  159
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gods \u0026 Monsters",
+                                          "youtube_id":  "Rzkt9t_e75o",
+                                          "url":  "https://www.youtube.com/watch?v=Rzkt9t_e75o",
+                                          "duration_sec":  238
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Yayo",
+                                          "youtube_id":  "j2YI4h9_9Uo",
+                                          "url":  "https://www.youtube.com/watch?v=j2YI4h9_9Uo",
+                                          "duration_sec":  322
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bel Air",
+                                          "youtube_id":  "-bXWWqeo-hE",
+                                          "url":  "https://www.youtube.com/watch?v=-bXWWqeo-hE",
+                                          "duration_sec":  238
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Born To Die",
+                       "album_id":  "OLAK5uy_lJb0Jpa2n98IyR-Tj07ufsiKI9MVgg-OU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Born To Die",
+                                          "youtube_id":  "Bag1gUxuU0g",
+                                          "url":  "https://www.youtube.com/watch?v=Bag1gUxuU0g",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Off To The Races",
+                                          "youtube_id":  "1CaS4pSpS3c",
+                                          "url":  "https://www.youtube.com/watch?v=1CaS4pSpS3c",
+                                          "duration_sec":  300
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Blue Jeans",
+                                          "youtube_id":  "JRWox-i6aAk",
+                                          "url":  "https://www.youtube.com/watch?v=JRWox-i6aAk",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Video Games",
+                                          "youtube_id":  "cE6wxDqdOV0",
+                                          "url":  "https://www.youtube.com/watch?v=cE6wxDqdOV0",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Diet Mountain Dew",
+                                          "youtube_id":  "qtBxUoUkG8s",
+                                          "url":  "https://www.youtube.com/watch?v=qtBxUoUkG8s",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - National Anthem",
+                                          "youtube_id":  "sxDdEPED0h8",
+                                          "url":  "https://www.youtube.com/watch?v=sxDdEPED0h8",
+                                          "duration_sec":  469
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dark Paradise",
+                                          "youtube_id":  "l4rhJx2YPo8",
+                                          "url":  "https://www.youtube.com/watch?v=l4rhJx2YPo8",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Radio",
+                                          "youtube_id":  "i6UtQTcG03A",
+                                          "url":  "https://www.youtube.com/watch?v=i6UtQTcG03A",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "LANA DEL REY - CARMEN",
+                                          "youtube_id":  "L6K8Uq88BEQ",
+                                          "url":  "https://www.youtube.com/watch?v=L6K8Uq88BEQ",
+                                          "duration_sec":  316
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Million Dollar Man",
+                                          "youtube_id":  "4jRJ8cym2eI",
+                                          "url":  "https://www.youtube.com/watch?v=4jRJ8cym2eI",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Summertime Sadness (Official Music Video)",
+                                          "youtube_id":  "TdrL3QxjyVw",
+                                          "url":  "https://www.youtube.com/watch?v=TdrL3QxjyVw",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "This Is What Makes Us Girls",
+                                          "youtube_id":  "ym_OdiSV_cg",
+                                          "url":  "https://www.youtube.com/watch?v=ym_OdiSV_cg",
+                                          "duration_sec":  241
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Born To Die",
+                       "album_id":  "OLAK5uy_nrEN2IeugRwvq0jEMAP41P6FJqif77AMk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Born To Die",
+                                          "youtube_id":  "Bag1gUxuU0g",
+                                          "url":  "https://www.youtube.com/watch?v=Bag1gUxuU0g",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Off To The Races",
+                                          "youtube_id":  "gMqDUO-P9fQ",
+                                          "url":  "https://www.youtube.com/watch?v=gMqDUO-P9fQ",
+                                          "duration_sec":  300
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Blue Jeans",
+                                          "youtube_id":  "JRWox-i6aAk",
+                                          "url":  "https://www.youtube.com/watch?v=JRWox-i6aAk",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Video Games",
+                                          "youtube_id":  "cE6wxDqdOV0",
+                                          "url":  "https://www.youtube.com/watch?v=cE6wxDqdOV0",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Diet Mountain Dew",
+                                          "youtube_id":  "4pT8uLrO6l0",
+                                          "url":  "https://www.youtube.com/watch?v=4pT8uLrO6l0",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - National Anthem",
+                                          "youtube_id":  "sxDdEPED0h8",
+                                          "url":  "https://www.youtube.com/watch?v=sxDdEPED0h8",
+                                          "duration_sec":  469
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dark Paradise",
+                                          "youtube_id":  "GIJQQYW-i9Q",
+                                          "url":  "https://www.youtube.com/watch?v=GIJQQYW-i9Q",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Radio",
+                                          "youtube_id":  "vWVPekoQq7Q",
+                                          "url":  "https://www.youtube.com/watch?v=vWVPekoQq7Q",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "LANA DEL REY - CARMEN",
+                                          "youtube_id":  "L6K8Uq88BEQ",
+                                          "url":  "https://www.youtube.com/watch?v=L6K8Uq88BEQ",
+                                          "duration_sec":  316
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Million Dollar Man",
+                                          "youtube_id":  "y0tNN2T4dzE",
+                                          "url":  "https://www.youtube.com/watch?v=y0tNN2T4dzE",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Summertime Sadness (Official Music Video)",
+                                          "youtube_id":  "TdrL3QxjyVw",
+                                          "url":  "https://www.youtube.com/watch?v=TdrL3QxjyVw",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "This Is What Makes Us Girls",
+                                          "youtube_id":  "rdgz9cMRkzI",
+                                          "url":  "https://www.youtube.com/watch?v=rdgz9cMRkzI",
+                                          "duration_sec":  241
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Blue Jeans (Omid 16B Remixes)",
+                       "album_id":  "OLAK5uy_kgxVIOTrSq76AYOH2KUjR8ZgeXFM9TccQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blue Jeans (Omid 16B Remix)",
+                                          "youtube_id":  "S72vIMnIacs",
+                                          "url":  "https://www.youtube.com/watch?v=S72vIMnIacs",
+                                          "duration_sec":  392
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blue Jeans (Omid 16B Dub)",
+                                          "youtube_id":  "NO1-IOVZRUg",
+                                          "url":  "https://www.youtube.com/watch?v=NO1-IOVZRUg",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blue Jeans (Omid 16B Club Mix)",
+                                          "youtube_id":  "qTQa8WMUONQ",
+                                          "url":  "https://www.youtube.com/watch?v=qTQa8WMUONQ",
+                                          "duration_sec":  477
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blue Jeans (Omid 16B Club Reprise)",
+                                          "youtube_id":  "5gLGVcI4h-c",
+                                          "url":  "https://www.youtube.com/watch?v=5gLGVcI4h-c",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Video Games (Omid 16B Remix)",
+                                          "youtube_id":  "emcISl2ogJs",
+                                          "url":  "https://www.youtube.com/watch?v=emcISl2ogJs",
+                                          "duration_sec":  248
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Video Games (Omid 16B Instrumental Mix)",
+                                          "youtube_id":  "mmG3Z6vp88A",
+                                          "url":  "https://www.youtube.com/watch?v=mmG3Z6vp88A",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Video Games (Omid 16B Instrumental Reprise)",
+                                          "youtube_id":  "z5_RL1RmPwA",
+                                          "url":  "https://www.youtube.com/watch?v=z5_RL1RmPwA",
+                                          "duration_sec":  156
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Lies (feat. Lana Del Rey)",
+                       "album_id":  "OLAK5uy_nZ9P6pOjgd8z47FXeesBed2xGx_1NMUgA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Zach Bryan - Lies (feat. Lana Del Rey) (Official Audio)",
+                                          "youtube_id":  "nhR-Ka-aKUs",
+                                          "url":  "https://www.youtube.com/watch?v=nhR-Ka-aKUs",
+                                          "duration_sec":  221
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "First Light",
+                       "album_id":  "OLAK5uy_nGm5T1-Pl4xxoRxeVyHi5fP_NCfkbzqpw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - First Light (Lyric Video)",
+                                          "youtube_id":  "fA82c4YkAZ4",
+                                          "url":  "https://www.youtube.com/watch?v=fA82c4YkAZ4",
+                                          "duration_sec":  210
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "White Feather Hawk Tail Deer Hunter",
+                       "album_id":  "OLAK5uy_k9EIUxi5Pa3uVeVEYA45WDMIB0f39tJtw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - White Feather Hawk Tail Deer Hunter",
+                                          "youtube_id":  "S1stZOAIcW4",
+                                          "url":  "https://www.youtube.com/watch?v=S1stZOAIcW4",
+                                          "duration_sec":  261
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Bluebird",
+                       "album_id":  "OLAK5uy_lESyvkkszMhbUvFabNKBAg2EzxQZX3Yf8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Bluebird (Audio)",
+                                          "youtube_id":  "SzXe0H0pr1s",
+                                          "url":  "https://www.youtube.com/watch?v=SzXe0H0pr1s",
+                                          "duration_sec":  243
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Henry, come on",
+                       "album_id":  "OLAK5uy_m8nllQvxrGMPIRO2fMFTizFefeIMPl-CY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Henry, come on (Audio)",
+                                          "youtube_id":  "nDYY3nJ7a0s",
+                                          "url":  "https://www.youtube.com/watch?v=nDYY3nJ7a0s",
+                                          "duration_sec":  312
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Tough",
+                       "album_id":  "OLAK5uy_mP9XToBkEFvn1KCWFZ-KNikwPK3leNhZc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Quavo, Lana Del Rey - Tough",
+                                          "youtube_id":  "ZkITTCz1mhk",
+                                          "url":  "https://www.youtube.com/watch?v=ZkITTCz1mhk",
+                                          "duration_sec":  212
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Take Me Home, Country Roads",
+                       "album_id":  "OLAK5uy_kkMkg7quxkqQzeZaAPJ63YS3AtftKaoSA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Take Me Home, Country Roads (Official Audio)",
+                                          "youtube_id":  "muWEOXE5zeQ",
+                                          "url":  "https://www.youtube.com/watch?v=muWEOXE5zeQ",
+                                          "duration_sec":  167
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Hollywood Bowl",
+                       "album_id":  "OLAK5uy_koJorvZMLSpo2spt8TF3bbuMYTtDpuMIQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rob Grant, Lana Del Rey - Hollywood Bowl (Visualiser)",
+                                          "youtube_id":  "XMA2cgbbBKE",
+                                          "url":  "https://www.youtube.com/watch?v=XMA2cgbbBKE",
+                                          "duration_sec":  251
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Lost At Sea",
+                       "album_id":  "OLAK5uy_nTuo55Fa_Rxbmwqnt8JEdlyfRUT39CwB8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rob Grant, Lana Del Rey - Lost at Sea",
+                                          "youtube_id":  "gYx9fnIT6M4",
+                                          "url":  "https://www.youtube.com/watch?v=gYx9fnIT6M4",
+                                          "duration_sec":  186
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Say Yes To Heaven",
+                       "album_id":  "OLAK5uy_lSoYzFjB1iFfJulWGvTAbopBJxGaoAKug",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Say Yes To Heaven (Official Audio)",
+                                          "youtube_id":  "MiAoetOXKcY",
+                                          "url":  "https://www.youtube.com/watch?v=MiAoetOXKcY",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Say Yes To Heaven (Sped Up)",
+                                          "youtube_id":  "OYIIIQTuGPk",
+                                          "url":  "https://www.youtube.com/watch?v=OYIIIQTuGPk",
+                                          "duration_sec":  157
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Summertime Sadness (Sped Up)",
+                       "album_id":  "OLAK5uy_mxnC_fg4E2uUA6Pl-ACmpWhIML0uaiMxQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Summertime Sadness (Sped Up)",
+                                          "youtube_id":  "BI2-ZEsJv1Y",
+                                          "url":  "https://www.youtube.com/watch?v=BI2-ZEsJv1Y",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Summertime Sadness (Official Music Video)",
+                                          "youtube_id":  "TdrL3QxjyVw",
+                                          "url":  "https://www.youtube.com/watch?v=TdrL3QxjyVw",
+                                          "duration_sec":  266
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Buddy\u0027s Rendezvous",
+                       "album_id":  "OLAK5uy_nlu888Iyn2itGXRQCylIGHoV84DVeGm9I",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey \u0026 Father John Misty - Buddy\u0027s Rendezvous [Official Audio]",
+                                          "youtube_id":  "tBGFAMT4mqo",
+                                          "url":  "https://www.youtube.com/watch?v=tBGFAMT4mqo",
+                                          "duration_sec":  302
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Dayglo Reflection (Orchestral Version)",
+                       "album_id":  "OLAK5uy_k1w3gi8n0GPOJLilFniJoK9lJ3F1uijWk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dayglo Reflection (Orchestral Version)",
+                                          "youtube_id":  "6inQhCcnG0U",
+                                          "url":  "https://www.youtube.com/watch?v=6inQhCcnG0U",
+                                          "duration_sec":  233
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Watercolor Eyes (From “Euphoria” An HBO Original Series)",
+                       "album_id":  "OLAK5uy_lXD5JxchDzs8uPmEoGeptHQU9D-7XPwsQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Watercolor Eyes, from “Euphoria” an HBO Original Series (Lyric Video)",
+                                          "youtube_id":  "GBxs3W_Y8MU",
+                                          "url":  "https://www.youtube.com/watch?v=GBxs3W_Y8MU",
+                                          "duration_sec":  221
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Arcadia",
+                       "album_id":  "OLAK5uy_lW2cqv24FroymrJKolXCSUPje53K7TctE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Arcadia (Official Video)",
+                                          "youtube_id":  "4mECX60FVJQ",
+                                          "url":  "https://www.youtube.com/watch?v=4mECX60FVJQ",
+                                          "duration_sec":  345
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Blue Banisters",
+                       "album_id":  "OLAK5uy_limyccsrbMSRdjhKHmpdqXAiKdx6bYLz8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Blue Banisters (Official Video)",
+                                          "youtube_id":  "fN0OmdJUl0I",
+                                          "url":  "https://www.youtube.com/watch?v=fN0OmdJUl0I",
+                                          "duration_sec":  292
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Wildflower Wildfire",
+                       "album_id":  "OLAK5uy_ky8qNtw4FrbOjFjHD1_4Knd-klCOqP57Y",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Wildflower Wildfire (Official Audio)",
+                                          "youtube_id":  "MQAn157UeKY",
+                                          "url":  "https://www.youtube.com/watch?v=MQAn157UeKY",
+                                          "duration_sec":  287
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Text Book",
+                       "album_id":  "OLAK5uy_kI3WZ55bC2aVBuP6XYNtG_PRB8RCnbDwk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Text Book (Official Audio)",
+                                          "youtube_id":  "1QLtgxHQBec",
+                                          "url":  "https://www.youtube.com/watch?v=1QLtgxHQBec",
+                                          "duration_sec":  304
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Summertime (The Gershwin Version)",
+                       "album_id":  "OLAK5uy_mC0Exg6gJBnpvleywRl23ucI1MpWlk0o0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Summertime (The Gershwin Version - Official Video)",
+                                          "youtube_id":  "5HMBniu9Evg",
+                                          "url":  "https://www.youtube.com/watch?v=5HMBniu9Evg",
+                                          "duration_sec":  218
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Looking For America",
+                       "album_id":  "OLAK5uy_mFuhPZChKLwyE-LaUNRofvZci3hQwYmAY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Looking For America (Audio)",
+                                          "youtube_id":  "em1pHFTvK1s",
+                                          "url":  "https://www.youtube.com/watch?v=em1pHFTvK1s",
+                                          "duration_sec":  165
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Doin\u0027 Time",
+                       "album_id":  "OLAK5uy_kdiku0vsKDdrZLSr98yAa04EwR9aOnTJU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Doin\u0027 Time",
+                                          "youtube_id":  "qolmz4FlnZ0",
+                                          "url":  "https://www.youtube.com/watch?v=qolmz4FlnZ0",
+                                          "duration_sec":  266
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Art Deco (Parov Stelar Artifact Version)",
+                       "album_id":  "OLAK5uy_n8JbFlt2g9MCz25HIWDL0Zgj1PryI7ypw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Art Deco (Parov Stelar Artifact Version)",
+                                          "youtube_id":  "QvyGeUp6rkM",
+                                          "url":  "https://www.youtube.com/watch?v=QvyGeUp6rkM",
+                                          "duration_sec":  200
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Ultraviolence",
+                       "album_id":  "OLAK5uy_n46UyGerdBVA6R4XpPPCg9ApNums6ssXs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Ultraviolence",
+                                          "youtube_id":  "ZFWC4SiZBao",
+                                          "url":  "https://www.youtube.com/watch?v=ZFWC4SiZBao",
+                                          "duration_sec":  264
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "West Coast",
+                       "album_id":  "OLAK5uy_ngqMjbzxbAV6RTMS0YsPG8CiL63_4b2Og",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - West Coast",
+                                          "youtube_id":  "oKxuiw3iMBE",
+                                          "url":  "https://www.youtube.com/watch?v=oKxuiw3iMBE",
+                                          "duration_sec":  266
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Shades Of Cool",
+                       "album_id":  "OLAK5uy_lU_6DviYzCwLlu7bwcmmCe00sGuPEPc9c",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Shades Of Cool",
+                                          "youtube_id":  "rJABBmAMXnY",
+                                          "url":  "https://www.youtube.com/watch?v=rJABBmAMXnY",
+                                          "duration_sec":  344
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Brooklyn Baby",
+                       "album_id":  "OLAK5uy_nLwQ5YHmAcwuTaa6TPeWh4qOtxteQNoUg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Brooklyn Baby (Official Audio)",
+                                          "youtube_id":  "T5xcnjAG8pE",
+                                          "url":  "https://www.youtube.com/watch?v=T5xcnjAG8pE",
+                                          "duration_sec":  354
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Young And Beautiful",
+                       "album_id":  "OLAK5uy_kiHdmKc4clqnvSxZoK_DiDAnswVhSBu5o",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Young and Beautiful (from \"The Great Gatsby\" Soundtrack)",
+                                          "youtube_id":  "Te11UaHOHMQ",
+                                          "url":  "https://www.youtube.com/watch?v=Te11UaHOHMQ",
+                                          "duration_sec":  236
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Burning Desire",
+                       "album_id":  "OLAK5uy_mMnTPK1hvaISHR5uDV-07gP7YV3pC0WMI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Burning Desire",
+                                          "youtube_id":  "zx_dTSPzXlk",
+                                          "url":  "https://www.youtube.com/watch?v=zx_dTSPzXlk",
+                                          "duration_sec":  227
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Ride",
+                       "album_id":  "OLAK5uy_nRDWHTTXpkXBEG5YktR8HKIr9AP6PIlXA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Ride",
+                                          "youtube_id":  "Py_-3di1yx0",
+                                          "url":  "https://www.youtube.com/watch?v=Py_-3di1yx0",
+                                          "duration_sec":  610
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Tough (Gravagerz Remix)",
+                       "album_id":  "OLAK5uy_k-ac5g1tuENGtsXvXZKxnc07ZNRZ2lyQY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tough (Gravagerz Remix)",
+                                          "youtube_id":  "nqG0gQ3tklQ",
+                                          "url":  "https://www.youtube.com/watch?v=nqG0gQ3tklQ",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tough (Channel Tres Remix)",
+                                          "youtube_id":  "r6gUPWkP8WY",
+                                          "url":  "https://www.youtube.com/watch?v=r6gUPWkP8WY",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Quavo, Lana Del Rey - Tough",
+                                          "youtube_id":  "ZkITTCz1mhk",
+                                          "url":  "https://www.youtube.com/watch?v=ZkITTCz1mhk",
+                                          "duration_sec":  212
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Tough (Channel Tres Remix)",
+                       "album_id":  "OLAK5uy_ku7IpF2G6KeE5Ml80L5DkfTsXoFVJ3vQM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tough (Channel Tres Remix)",
+                                          "youtube_id":  "DtHAJYiivhc",
+                                          "url":  "https://www.youtube.com/watch?v=DtHAJYiivhc",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Quavo, Lana Del Rey - Tough",
+                                          "youtube_id":  "ZkITTCz1mhk",
+                                          "url":  "https://www.youtube.com/watch?v=ZkITTCz1mhk",
+                                          "duration_sec":  212
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Lost At Sea (ANNA Remix)",
+                       "album_id":  "OLAK5uy_lsQ870IH0F4zw0HlXjYdOeXEWT9ps-ysU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lost at Sea (ANNA Remix)",
+                                          "youtube_id":  "14cPoQI-rl4",
+                                          "url":  "https://www.youtube.com/watch?v=14cPoQI-rl4",
+                                          "duration_sec":  295
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Say Yes To Heaven (Anyma Remix)",
+                       "album_id":  "OLAK5uy_loPW409MLjErqDQePYvp4R3_pUSC-GJ3Q",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Say Yes To Heaven (Anyma Remix) [Live from Afterlife Tomorrowland]",
+                                          "youtube_id":  "ld2X224Ybu0",
+                                          "url":  "https://www.youtube.com/watch?v=ld2X224Ybu0",
+                                          "duration_sec":  211
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Say Yes To Heaven (Dot Major Remix)",
+                       "album_id":  "OLAK5uy_kLgBRLpVi6KQZ5CX7TaZTq2KC1jErp8D0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Say Yes To Heaven (Dot Major Remix)",
+                                          "youtube_id":  "LogL3KkuTAg",
+                                          "url":  "https://www.youtube.com/watch?v=LogL3KkuTAg",
+                                          "duration_sec":  244
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Say Yes To Heaven (AMANDUS 99, DANZINGER 99 Remix)",
+                       "album_id":  "OLAK5uy_kZbhdUijZhiOyUDrFemKniFCkat02jFxU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Say Yes To Heaven (AMANDUS 99 +++ DANZINGER 99 Remix)",
+                                          "youtube_id":  "8yyHMjzTxTE",
+                                          "url":  "https://www.youtube.com/watch?v=8yyHMjzTxTE",
+                                          "duration_sec":  132
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Say Yes To Heaven (sim0ne \u0026 Melo Nada Remix)",
+                       "album_id":  "OLAK5uy_mSmZFFOz4aKMrIfafpaAp2kd18JLbgpjI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Say Yes To Heaven (sim0ne \u0026 Melo Nada Remix)",
+                                          "youtube_id":  "KSB1VJhDGkQ",
+                                          "url":  "https://www.youtube.com/watch?v=KSB1VJhDGkQ",
+                                          "duration_sec":  254
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Summertime Sadness (Imanbek Remix)",
+                       "album_id":  "OLAK5uy_nWcTn4LVSHi0tb-pA2o7aD_QOVLVMY1hY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Summertime (Imanbek Remix)",
+                                          "youtube_id":  "WsT3YB43vpk",
+                                          "url":  "https://www.youtube.com/watch?v=WsT3YB43vpk",
+                                          "duration_sec":  266
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Lust For Life (BloodPop® Remix)",
+                       "album_id":  "OLAK5uy_moEtAC3JZrfTtkAxmKoXAHk1eCssQrv-w",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey \u0026 BloodPop® - Lust for Life feat. the Weekend (BloodPop® Remix) [OFFICIAL AUDIO]",
+                                          "youtube_id":  "q_IGBMhe2CE",
+                                          "url":  "https://www.youtube.com/watch?v=q_IGBMhe2CE",
+                                          "duration_sec":  205
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Summer Bummer (Snakehips Remix)",
+                       "album_id":  "OLAK5uy_kFmx7MgPZQahQ0cNml9cLSSKWUtseYTOs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Summer Bummer (Snakehips Remix)",
+                                          "youtube_id":  "8cQzAp07dtA",
+                                          "url":  "https://www.youtube.com/watch?v=8cQzAp07dtA",
+                                          "duration_sec":  249
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Lust For Life (The Avener Rework)",
+                       "album_id":  "OLAK5uy_l2jvuzl4HSrq8D9oNRt6FihbXQGJwDSoc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lust For Life (The Avener Rework)",
+                                          "youtube_id":  "0NFY_PR-kyI",
+                                          "url":  "https://www.youtube.com/watch?v=0NFY_PR-kyI",
+                                          "duration_sec":  253
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Summer Bummer (Clams Casino Remix)",
+                       "album_id":  "OLAK5uy_m7VoT-uAzNDgl4QVFpNa_nIzpQf6Q8aOw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Summer Bummer (Clams Casino Remix)",
+                                          "youtube_id":  "phZIXCFtBvQ",
+                                          "url":  "https://www.youtube.com/watch?v=phZIXCFtBvQ",
+                                          "duration_sec":  271
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Ultraviolence (Hook N Sling Remix)",
+                       "album_id":  "OLAK5uy_l1KXzTPFH9aYok3SkNEuIQ_8awm2pakMg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ultraviolence (Hook N Sling Remix)",
+                                          "youtube_id":  "JdGbUiuniHA",
+                                          "url":  "https://www.youtube.com/watch?v=JdGbUiuniHA",
+                                          "duration_sec":  278
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Summertime Sadness [Lana Del Rey vs. Cedric Gervais] (Cedric Gervais Extended Remix)",
+                       "album_id":  "OLAK5uy_m7pyenug42yqPSLqUWjHR9NMZECO77tPc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Summertime Sadness [Lana Del Rey vs. Cedric Gervais]",
+                                          "youtube_id":  "4YAuhS8EEz4",
+                                          "url":  "https://www.youtube.com/watch?v=4YAuhS8EEz4",
+                                          "duration_sec":  413
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Once Upon a Dream (From \"Maleficent\"/Young Ruffian Remix)",
+                       "album_id":  "OLAK5uy_lAiX9D68Nj4bI7pMcFyXcKp7hPTaNrSNg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Once Upon a Dream (From “Maleficent”/Young Ruffian Remix)",
+                                          "youtube_id":  "_zfcRbrTxdY",
+                                          "url":  "https://www.youtube.com/watch?v=_zfcRbrTxdY",
+                                          "duration_sec":  225
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Young \u0026 Beautiful (Cedric Gervais Remix)",
+                       "album_id":  "OLAK5uy_lSbwA4ATTgQvtehcho0C3TM-_DCR4EFL4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Young \u0026 Beautiful (Cedric Gervais Remix)",
+                                          "youtube_id":  "t6rx-el5EzQ",
+                                          "url":  "https://www.youtube.com/watch?v=t6rx-el5EzQ",
+                                          "duration_sec":  422
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Young \u0026 Beautiful (Cedric Gervais Remix)",
+                       "album_id":  "OLAK5uy_k2srcBaFGTWkVUIk2YmYluA6VW01iRn3k",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Young \u0026 Beautiful (Cedric Gervais Remix)",
+                                          "youtube_id":  "1VVKV47TZ7w",
+                                          "url":  "https://www.youtube.com/watch?v=1VVKV47TZ7w",
+                                          "duration_sec":  422
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Summertime Sadness (Lana Del Rey Vs. Cedric Gervais) (Cedric Gervais Remix)",
+                       "album_id":  "OLAK5uy_m28H5NwoMQfnrVF9zeczW0_v8pDVJVFek",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey vs Cedric Gervais \u0027Summertime Sadness\u0027 Remix",
+                                          "youtube_id":  "akhmS1D2Ce4",
+                                          "url":  "https://www.youtube.com/watch?v=akhmS1D2Ce4",
+                                          "duration_sec":  226
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Summertime Sadness (Ryan Hemsworth Remix)",
+                       "album_id":  "OLAK5uy_mcBap3RMALoDs9ItiReTzCWMUIdavvipw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Summertime Sadness (Ryan Hemsworth Remix)",
+                                          "youtube_id":  "6s6xxWuHrk4",
+                                          "url":  "https://www.youtube.com/watch?v=6s6xxWuHrk4",
+                                          "duration_sec":  250
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Dark Paradise (Parov Stelar Remix)",
+                       "album_id":  "OLAK5uy_lkh6XjCEVTt-igR8FWMBOrgesIrG0YLn4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dark Paradise (Parov Stelar Remix)",
+                                          "youtube_id":  "mk61_EMzjwQ",
+                                          "url":  "https://www.youtube.com/watch?v=mk61_EMzjwQ",
+                                          "duration_sec":  262
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Blue Jeans Remixes",
+                       "album_id":  "OLAK5uy_lWgkRsKyS_WRN57EYXECSjtd_XLgzycdw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blue Jeans (Smims \u0026 Belle Remix)",
+                                          "youtube_id":  "M8-cHGeOR6w",
+                                          "url":  "https://www.youtube.com/watch?v=M8-cHGeOR6w",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blue Jeans (Gesaffelstein Remix)",
+                                          "youtube_id":  "ypmFD3Dw1P4",
+                                          "url":  "https://www.youtube.com/watch?v=ypmFD3Dw1P4",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blue Jeans (RAC Mix)",
+                                          "youtube_id":  "Y8Onf8V2p6I",
+                                          "url":  "https://www.youtube.com/watch?v=Y8Onf8V2p6I",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blue Jeans (Club Clique Nothing Is Real Remix)",
+                                          "youtube_id":  "8oOvwVgBD_I",
+                                          "url":  "https://www.youtube.com/watch?v=8oOvwVgBD_I",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blue Jeans (Kris Menace Remix)",
+                                          "youtube_id":  "NYHhcnJkxfQ",
+                                          "url":  "https://www.youtube.com/watch?v=NYHhcnJkxfQ",
+                                          "duration_sec":  402
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blue Jeans (Penguin Prison Remix)",
+                                          "youtube_id":  "sYgT4ZbtwoQ",
+                                          "url":  "https://www.youtube.com/watch?v=sYgT4ZbtwoQ",
+                                          "duration_sec":  337
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Video Games Remixes",
+                       "album_id":  "OLAK5uy_mc-mOLAKg96nizX1wkbPK6SdpjSkd1zCQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Video Games (Club Clique For The Bad Girls Remix)",
+                                          "youtube_id":  "rQCG2P8QWPg",
+                                          "url":  "https://www.youtube.com/watch?v=rQCG2P8QWPg",
+                                          "duration_sec":  298
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Video Games (Jakwob and Etherwood Remix)",
+                                          "youtube_id":  "-v8m7QnybgQ",
+                                          "url":  "https://www.youtube.com/watch?v=-v8m7QnybgQ",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Video Games (White Lies C-Mix)",
+                                          "youtube_id":  "zXwb1rEmm5A",
+                                          "url":  "https://www.youtube.com/watch?v=zXwb1rEmm5A",
+                                          "duration_sec":  453
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Video Games (Jamie Woon Remix)",
+                                          "youtube_id":  "-sH4Vx-epQ0",
+                                          "url":  "https://www.youtube.com/watch?v=-sH4Vx-epQ0",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Video Games (We Don’t Belong In Pacha Remix)",
+                                          "youtube_id":  "GrKjrwltxkY",
+                                          "url":  "https://www.youtube.com/watch?v=GrKjrwltxkY",
+                                          "duration_sec":  320
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Blue Skies (From \"The New Look\" Soundtrack)",
+                       "album_id":  "OLAK5uy_n7IwSwfEeqKe0Sm-RviQrAq26WzLTuXrM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blue Skies (From \"The New Look\" Soundtrack)",
+                                          "youtube_id":  "ryLQFxukzS8",
+                                          "url":  "https://www.youtube.com/watch?v=ryLQFxukzS8",
+                                          "duration_sec":  201
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Don’t Call Me Angel (From \"Charlie’s Angels\")",
+                       "album_id":  "OLAK5uy_kVRkiRczez2cuNT1c9O7FUrKLoTcfG2rk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ariana Grande, Miley Cyrus, Lana Del Rey - Don’t Call Me Angel (Charlie’s Angels)",
+                                          "youtube_id":  "leopt__ATR0",
+                                          "url":  "https://www.youtube.com/watch?v=leopt__ATR0",
+                                          "duration_sec":  233
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Season Of The Witch (From The Motion Picture \"Scary Stories To Tell In The Dark\")",
+                       "album_id":  "OLAK5uy_mZXSDEtII9mpKuMl7NOKbGcSp4ZmGpuj4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Season Of The Witch (From The Motion Picture \"Scary Stories To Tell In The Dark\" / Audio)",
+                                          "youtube_id":  "zA4OjrpVsiY",
+                                          "url":  "https://www.youtube.com/watch?v=zA4OjrpVsiY",
+                                          "duration_sec":  250
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Once Upon a Dream (from \"Maleficent\") (Original Motion Picture Soundtrack)",
+                       "album_id":  "OLAK5uy_kdb0by-na02bRJfujlOCAmXuwBhNsxawE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lana Del Rey - Once Upon A Dream (Official Audio)",
+                                          "youtube_id":  "8waJ7W3QcJc",
+                                          "url":  "https://www.youtube.com/watch?v=8waJ7W3QcJc",
+                                          "duration_sec":  210
+                                      }
+                                  ]
+                   }
+               ]
+}

@@ -1,0 +1,2344 @@
+﻿{
+    "cartridge_title":  " discography",
+    "artist":  null,
+    "albums":  [
+                   {
+                       "album_title":  "Take Off Your Pants And Jacket (25 Year Anniversary Edition)",
+                       "album_id":  "OLAK5uy_mD0Fq8Z8V5NBsCu9BESM8LIrnaB2bT25U",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Anthem Part Two",
+                                          "youtube_id":  "TVMgIV3jkVE",
+                                          "url":  "https://www.youtube.com/watch?v=TVMgIV3jkVE",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Online Songs",
+                                          "youtube_id":  "cwWXAeORu9A",
+                                          "url":  "https://www.youtube.com/watch?v=cwWXAeORu9A",
+                                          "duration_sec":  146
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - First Date (Official Video)",
+                                          "youtube_id":  "vVy9Lgpg1m8",
+                                          "url":  "https://www.youtube.com/watch?v=vVy9Lgpg1m8",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Happy Holidays, You Bastard",
+                                          "youtube_id":  "6bNPGgo3ulU",
+                                          "url":  "https://www.youtube.com/watch?v=6bNPGgo3ulU",
+                                          "duration_sec":  43
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Story Of A Lonely Guy",
+                                          "youtube_id":  "qv0K2CfbgdQ",
+                                          "url":  "https://www.youtube.com/watch?v=qv0K2CfbgdQ",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - The Rock Show",
+                                          "youtube_id":  "z7hhDINyBP0",
+                                          "url":  "https://www.youtube.com/watch?v=z7hhDINyBP0",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Stay Together For The Kids",
+                                          "youtube_id":  "k1BFHYtZlAU",
+                                          "url":  "https://www.youtube.com/watch?v=k1BFHYtZlAU",
+                                          "duration_sec":  238
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Roller Coaster",
+                                          "youtube_id":  "1ssaiGF-yag",
+                                          "url":  "https://www.youtube.com/watch?v=1ssaiGF-yag",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Reckless Abandon",
+                                          "youtube_id":  "sov0yFQWTeE",
+                                          "url":  "https://www.youtube.com/watch?v=sov0yFQWTeE",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Every Time I Look For You",
+                                          "youtube_id":  "7GXLN9-mLTM",
+                                          "url":  "https://www.youtube.com/watch?v=7GXLN9-mLTM",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Give Me One Good Reason",
+                                          "youtube_id":  "mxYMFR5-_64",
+                                          "url":  "https://www.youtube.com/watch?v=mxYMFR5-_64",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Shut Up",
+                                          "youtube_id":  "ft8rQy-U2-o",
+                                          "url":  "https://www.youtube.com/watch?v=ft8rQy-U2-o",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Please Take Me Home",
+                                          "youtube_id":  "ZI_2ZJlxr-g",
+                                          "url":  "https://www.youtube.com/watch?v=ZI_2ZJlxr-g",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Time To Break Up (Official Visualizer)",
+                                          "youtube_id":  "iRXOsO4agpU",
+                                          "url":  "https://www.youtube.com/watch?v=iRXOsO4agpU",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Mother\u0027s Day (Official Visualizer)",
+                                          "youtube_id":  "sx6FVSo14is",
+                                          "url":  "https://www.youtube.com/watch?v=sx6FVSo14is",
+                                          "duration_sec":  96
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "What Went Wrong?",
+                                          "youtube_id":  "eaEnOmN08d4",
+                                          "url":  "https://www.youtube.com/watch?v=eaEnOmN08d4",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Fuck A Dog (Official Visualizer)",
+                                          "youtube_id":  "vhKpWSphFpw",
+                                          "url":  "https://www.youtube.com/watch?v=vhKpWSphFpw",
+                                          "duration_sec":  87
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Don\u0027t Tell Me It\u0027s Over (Official Visualizer)",
+                                          "youtube_id":  "Fmb1_I3KWP8",
+                                          "url":  "https://www.youtube.com/watch?v=Fmb1_I3KWP8",
+                                          "duration_sec":  153
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - When You Fucked Grandpa (Official Visualizer)",
+                                          "youtube_id":  "q1RHno7WmkE",
+                                          "url":  "https://www.youtube.com/watch?v=q1RHno7WmkE",
+                                          "duration_sec":  98
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "ONE MORE TIME... PART-2",
+                       "album_id":  "OLAK5uy_kOQeM7ejogoyYzz0KIPYIqNHxrz_uxc0o",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - ANTHEM PART 3 (Live Performance Video)",
+                                          "youtube_id":  "FGouJkBD0ps",
+                                          "url":  "https://www.youtube.com/watch?v=FGouJkBD0ps",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - DANCE WITH ME (Official Video)",
+                                          "youtube_id":  "LUEYNuVeA9Y",
+                                          "url":  "https://www.youtube.com/watch?v=LUEYNuVeA9Y",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - FELL IN LOVE (Official Lyric Video)",
+                                          "youtube_id":  "IFoER-HAox4",
+                                          "url":  "https://www.youtube.com/watch?v=IFoER-HAox4",
+                                          "duration_sec":  139
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - TERRIFIED (Official Lyric Video)",
+                                          "youtube_id":  "qhPsc6lwF-4",
+                                          "url":  "https://www.youtube.com/watch?v=qhPsc6lwF-4",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - ONE MORE TIME (Official Video)",
+                                          "youtube_id":  "fSKQRDq3RkM",
+                                          "url":  "https://www.youtube.com/watch?v=fSKQRDq3RkM",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - MORE THAN YOU KNOW (Official Lyric Video)",
+                                          "youtube_id":  "ZawP8SNUyi4",
+                                          "url":  "https://www.youtube.com/watch?v=ZawP8SNUyi4",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - TURN THIS OFF! (Official Lyric Video)",
+                                          "youtube_id":  "xX2GKYGcdck",
+                                          "url":  "https://www.youtube.com/watch?v=xX2GKYGcdck",
+                                          "duration_sec":  25
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - WHEN WE WERE YOUNG (Official Lyric Video)",
+                                          "youtube_id":  "aqcTv0vzpGI",
+                                          "url":  "https://www.youtube.com/watch?v=aqcTv0vzpGI",
+                                          "duration_sec":  161
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - EDGING (Official Video)",
+                                          "youtube_id":  "7MI3buZedOw",
+                                          "url":  "https://www.youtube.com/watch?v=7MI3buZedOw",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - YOU DON\u0027T KNOW WHAT YOU\u0027VE GOT (Official Lyric Video)",
+                                          "youtube_id":  "re9liJeET8c",
+                                          "url":  "https://www.youtube.com/watch?v=re9liJeET8c",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - BLINK WAVE (Official Lyric Video)",
+                                          "youtube_id":  "s7zAeMGOa2M",
+                                          "url":  "https://www.youtube.com/watch?v=s7zAeMGOa2M",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - BAD NEWS (Official Lyric Video)",
+                                          "youtube_id":  "SkSAijW3E1g",
+                                          "url":  "https://www.youtube.com/watch?v=SkSAijW3E1g",
+                                          "duration_sec":  140
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - HURT (INTERLUDE) (Official Lyric Video)",
+                                          "youtube_id":  "rv-xEKIkpVE",
+                                          "url":  "https://www.youtube.com/watch?v=rv-xEKIkpVE",
+                                          "duration_sec":  83
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - TURPENTINE (Official Lyric Video)",
+                                          "youtube_id":  "aQ8JZz5v3dg",
+                                          "url":  "https://www.youtube.com/watch?v=aQ8JZz5v3dg",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - FUCK FACE (Official Lyric Video)",
+                                          "youtube_id":  "HocWhDnvyhA",
+                                          "url":  "https://www.youtube.com/watch?v=HocWhDnvyhA",
+                                          "duration_sec":  28
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - OTHER SIDE (Official Lyric Video)",
+                                          "youtube_id":  "7xtZbSHQ8PQ",
+                                          "url":  "https://www.youtube.com/watch?v=7xtZbSHQ8PQ",
+                                          "duration_sec":  132
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - CUT ME OFF (Official Audio)",
+                                          "youtube_id":  "ptH2DVO4rcc",
+                                          "url":  "https://www.youtube.com/watch?v=ptH2DVO4rcc",
+                                          "duration_sec":  129
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - SEE YOU (Official Audio)",
+                                          "youtube_id":  "Z9h9jdSqA1Q",
+                                          "url":  "https://www.youtube.com/watch?v=Z9h9jdSqA1Q",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - CHILDHOOD (Official Lyric Video)",
+                                          "youtube_id":  "pvy3hLZ2IYo",
+                                          "url":  "https://www.youtube.com/watch?v=pvy3hLZ2IYo",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - NO FUN (Official Lyric Video)",
+                                          "youtube_id":  "nU8JvMTLuMY",
+                                          "url":  "https://www.youtube.com/watch?v=nU8JvMTLuMY",
+                                          "duration_sec":  183
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - ALL IN MY HEAD (Official Lyric Video)",
+                                          "youtube_id":  "6UDQlXqPUWM",
+                                          "url":  "https://www.youtube.com/watch?v=6UDQlXqPUWM",
+                                          "duration_sec":  163
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - CAN\u0027T GO BACK (Official Lyric Video)",
+                                          "youtube_id":  "Bb-1pSGcPT8",
+                                          "url":  "https://www.youtube.com/watch?v=Bb-1pSGcPT8",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - EVERY OTHER WEEKEND (Official Lyric Video)",
+                                          "youtube_id":  "2byz-4-agmA",
+                                          "url":  "https://www.youtube.com/watch?v=2byz-4-agmA",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - EVERYONE EVERYWHERE (Official Lyric Video)",
+                                          "youtube_id":  "Xww4J2InVeo",
+                                          "url":  "https://www.youtube.com/watch?v=Xww4J2InVeo",
+                                          "duration_sec":  184
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - IF YOU NEVER LEFT (Official Lyric Video)",
+                                          "youtube_id":  "jYbyLND2i68",
+                                          "url":  "https://www.youtube.com/watch?v=jYbyLND2i68",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - ONE NIGHT STAND (Official Lyric Video)",
+                                          "youtube_id":  "sg-4CyT4dP0",
+                                          "url":  "https://www.youtube.com/watch?v=sg-4CyT4dP0",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - TAKE ME IN (Official Lyric Video)",
+                                          "youtube_id":  "lgfLCgnqwDI",
+                                          "url":  "https://www.youtube.com/watch?v=lgfLCgnqwDI",
+                                          "duration_sec":  220
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "ONE MORE TIME...",
+                       "album_id":  "OLAK5uy_lpL3pr6vrIl8e63VGBnaZacP7VBGGLsA8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - ANTHEM PART 3 (Live Performance Video)",
+                                          "youtube_id":  "FGouJkBD0ps",
+                                          "url":  "https://www.youtube.com/watch?v=FGouJkBD0ps",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - DANCE WITH ME (Official Video)",
+                                          "youtube_id":  "LUEYNuVeA9Y",
+                                          "url":  "https://www.youtube.com/watch?v=LUEYNuVeA9Y",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - FELL IN LOVE (Official Lyric Video)",
+                                          "youtube_id":  "IFoER-HAox4",
+                                          "url":  "https://www.youtube.com/watch?v=IFoER-HAox4",
+                                          "duration_sec":  139
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - TERRIFIED (Official Lyric Video)",
+                                          "youtube_id":  "qhPsc6lwF-4",
+                                          "url":  "https://www.youtube.com/watch?v=qhPsc6lwF-4",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - ONE MORE TIME (Official Video)",
+                                          "youtube_id":  "fSKQRDq3RkM",
+                                          "url":  "https://www.youtube.com/watch?v=fSKQRDq3RkM",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - MORE THAN YOU KNOW (Official Lyric Video)",
+                                          "youtube_id":  "ZawP8SNUyi4",
+                                          "url":  "https://www.youtube.com/watch?v=ZawP8SNUyi4",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - TURN THIS OFF! (Official Lyric Video)",
+                                          "youtube_id":  "xX2GKYGcdck",
+                                          "url":  "https://www.youtube.com/watch?v=xX2GKYGcdck",
+                                          "duration_sec":  25
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - WHEN WE WERE YOUNG (Official Lyric Video)",
+                                          "youtube_id":  "aqcTv0vzpGI",
+                                          "url":  "https://www.youtube.com/watch?v=aqcTv0vzpGI",
+                                          "duration_sec":  161
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - EDGING (Official Video)",
+                                          "youtube_id":  "7MI3buZedOw",
+                                          "url":  "https://www.youtube.com/watch?v=7MI3buZedOw",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - YOU DON\u0027T KNOW WHAT YOU\u0027VE GOT (Official Lyric Video)",
+                                          "youtube_id":  "re9liJeET8c",
+                                          "url":  "https://www.youtube.com/watch?v=re9liJeET8c",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - BLINK WAVE (Official Lyric Video)",
+                                          "youtube_id":  "s7zAeMGOa2M",
+                                          "url":  "https://www.youtube.com/watch?v=s7zAeMGOa2M",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - BAD NEWS (Official Lyric Video)",
+                                          "youtube_id":  "SkSAijW3E1g",
+                                          "url":  "https://www.youtube.com/watch?v=SkSAijW3E1g",
+                                          "duration_sec":  140
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - HURT (INTERLUDE) (Official Lyric Video)",
+                                          "youtube_id":  "rv-xEKIkpVE",
+                                          "url":  "https://www.youtube.com/watch?v=rv-xEKIkpVE",
+                                          "duration_sec":  83
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - TURPENTINE (Official Lyric Video)",
+                                          "youtube_id":  "aQ8JZz5v3dg",
+                                          "url":  "https://www.youtube.com/watch?v=aQ8JZz5v3dg",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - FUCK FACE (Official Lyric Video)",
+                                          "youtube_id":  "HocWhDnvyhA",
+                                          "url":  "https://www.youtube.com/watch?v=HocWhDnvyhA",
+                                          "duration_sec":  28
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - OTHER SIDE (Official Lyric Video)",
+                                          "youtube_id":  "7xtZbSHQ8PQ",
+                                          "url":  "https://www.youtube.com/watch?v=7xtZbSHQ8PQ",
+                                          "duration_sec":  132
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - CHILDHOOD (Official Lyric Video)",
+                                          "youtube_id":  "pvy3hLZ2IYo",
+                                          "url":  "https://www.youtube.com/watch?v=pvy3hLZ2IYo",
+                                          "duration_sec":  259
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "NINE",
+                       "album_id":  "OLAK5uy_kFuTlXi9J6jGFaypXnCHapx8chRUhCcOE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - The First Time (Lyric Video)",
+                                          "youtube_id":  "ayXPRkTU3ZM",
+                                          "url":  "https://www.youtube.com/watch?v=ayXPRkTU3ZM",
+                                          "duration_sec":  148
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Happy Days (Official Video) #stayhome",
+                                          "youtube_id":  "5C_3EattWe0",
+                                          "url":  "https://www.youtube.com/watch?v=5C_3EattWe0",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Heaven (Lyric Video)",
+                                          "youtube_id":  "NY0fKN0Q5H8",
+                                          "url":  "https://www.youtube.com/watch?v=NY0fKN0Q5H8",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Darkside (Official Video)",
+                                          "youtube_id":  "4cbSPNZryzo",
+                                          "url":  "https://www.youtube.com/watch?v=4cbSPNZryzo",
+                                          "duration_sec":  184
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Blame It On My Youth (Lyric Video)",
+                                          "youtube_id":  "SleFHBDZb8k",
+                                          "url":  "https://www.youtube.com/watch?v=SleFHBDZb8k",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Generational Divide [Official Video]",
+                                          "youtube_id":  "ZQ-NycSnGsc",
+                                          "url":  "https://www.youtube.com/watch?v=ZQ-NycSnGsc",
+                                          "duration_sec":  51
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Run Away (Lyric Video)",
+                                          "youtube_id":  "GE_Vq54z4hQ",
+                                          "url":  "https://www.youtube.com/watch?v=GE_Vq54z4hQ",
+                                          "duration_sec":  147
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Black Rain (Lyric Video)",
+                                          "youtube_id":  "AHQ_xMJ6SdQ",
+                                          "url":  "https://www.youtube.com/watch?v=AHQ_xMJ6SdQ",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - I Really Wish I Hated You (Lyric Video)",
+                                          "youtube_id":  "p9asRPqPbjo",
+                                          "url":  "https://www.youtube.com/watch?v=p9asRPqPbjo",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Pin the Grenade (Lyric Video)",
+                                          "youtube_id":  "F0JlOOtB5ug",
+                                          "url":  "https://www.youtube.com/watch?v=F0JlOOtB5ug",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - No Heart To Speak Of (Lyric Video)",
+                                          "youtube_id":  "kDIR9gkAv88",
+                                          "url":  "https://www.youtube.com/watch?v=kDIR9gkAv88",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Ransom (Lyric Video)",
+                                          "youtube_id":  "I4nnBj0w54U",
+                                          "url":  "https://www.youtube.com/watch?v=I4nnBj0w54U",
+                                          "duration_sec":  88
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - On Some Emo Shit (Lyric Video)",
+                                          "youtube_id":  "xvHThUz3lY4",
+                                          "url":  "https://www.youtube.com/watch?v=xvHThUz3lY4",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Hungover You (Lyric Video)",
+                                          "youtube_id":  "KDIV2sYhmOo",
+                                          "url":  "https://www.youtube.com/watch?v=KDIV2sYhmOo",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Remember To Forget Me (Lyric Video)",
+                                          "youtube_id":  "04cN6WZYxwQ",
+                                          "url":  "https://www.youtube.com/watch?v=04cN6WZYxwQ",
+                                          "duration_sec":  207
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "California",
+                       "album_id":  "OLAK5uy_lVg9Zi94ESg7RzrhnfoScvmypsgMzsfc4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cynical - blink-182",
+                                          "youtube_id":  "tC97caHUgKk",
+                                          "url":  "https://www.youtube.com/watch?v=tC97caHUgKk",
+                                          "duration_sec":  116
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Bored To Death (Official Video)",
+                                          "youtube_id":  "lic0oCDMfwk",
+                                          "url":  "https://www.youtube.com/watch?v=lic0oCDMfwk",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - She\u0027s Out Of Her Mind [MUSIC VIDEO]",
+                                          "youtube_id":  "krpm0v_486k",
+                                          "url":  "https://www.youtube.com/watch?v=krpm0v_486k",
+                                          "duration_sec":  162
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Los Angeles - blink-182",
+                                          "youtube_id":  "4mdkNGMy4n8",
+                                          "url":  "https://www.youtube.com/watch?v=4mdkNGMy4n8",
+                                          "duration_sec":  184
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sober - blink-182",
+                                          "youtube_id":  "Fof6vYITQ3w",
+                                          "url":  "https://www.youtube.com/watch?v=Fof6vYITQ3w",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Built This Pool",
+                                          "youtube_id":  "2bic_4Rkhnw",
+                                          "url":  "https://www.youtube.com/watch?v=2bic_4Rkhnw",
+                                          "duration_sec":  17
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - No Future [LYRIC VIDEO]",
+                                          "youtube_id":  "dcFdX9MBcpY",
+                                          "url":  "https://www.youtube.com/watch?v=dcFdX9MBcpY",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Home Is Such A Lonely Place [MUSIC VIDEO]",
+                                          "youtube_id":  "czAKwUT-s_Q",
+                                          "url":  "https://www.youtube.com/watch?v=czAKwUT-s_Q",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kings of the Weekend - blink-182",
+                                          "youtube_id":  "W3I6De-F6Nc",
+                                          "url":  "https://www.youtube.com/watch?v=W3I6De-F6Nc",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Teenage Satellites - blink-182",
+                                          "youtube_id":  "srfg_GIfyR0",
+                                          "url":  "https://www.youtube.com/watch?v=srfg_GIfyR0",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Left Alone - blink-182",
+                                          "youtube_id":  "kr2Wel5S5tg",
+                                          "url":  "https://www.youtube.com/watch?v=kr2Wel5S5tg",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rabbit Hole - blink-182 [LYRIC VIDEO]",
+                                          "youtube_id":  "0OGJNnMRw8Y",
+                                          "url":  "https://www.youtube.com/watch?v=0OGJNnMRw8Y",
+                                          "duration_sec":  156
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "San Diego - blink-182",
+                                          "youtube_id":  "YnNPRgjnUOM",
+                                          "url":  "https://www.youtube.com/watch?v=YnNPRgjnUOM",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Only Thing That Matters - blink-182",
+                                          "youtube_id":  "5ZhRThsUQsg",
+                                          "url":  "https://www.youtube.com/watch?v=5ZhRThsUQsg",
+                                          "duration_sec":  119
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "California - blink-182",
+                                          "youtube_id":  "t_UvRj2SFpU",
+                                          "url":  "https://www.youtube.com/watch?v=t_UvRj2SFpU",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Brohemian Rhapsody",
+                                          "youtube_id":  "dKVSFYMmDIg",
+                                          "url":  "https://www.youtube.com/watch?v=dKVSFYMmDIg",
+                                          "duration_sec":  31
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Neighborhoods (Deluxe)",
+                       "album_id":  "OLAK5uy_mJ7saA4W1l_cl5D-YVDfyRCvVBR4WDtmE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ghost On The Dance Floor",
+                                          "youtube_id":  "SnrUO_TDy5A",
+                                          "url":  "https://www.youtube.com/watch?v=SnrUO_TDy5A",
+                                          "duration_sec":  258
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Natives",
+                                          "youtube_id":  "LPK8RauBs1U",
+                                          "url":  "https://www.youtube.com/watch?v=LPK8RauBs1U",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Up All Night",
+                                          "youtube_id":  "YpYhGdrknlA",
+                                          "url":  "https://www.youtube.com/watch?v=YpYhGdrknlA",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - After Midnight",
+                                          "youtube_id":  "H86730HjLVA",
+                                          "url":  "https://www.youtube.com/watch?v=H86730HjLVA",
+                                          "duration_sec":  242
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Snake Charmer",
+                                          "youtube_id":  "ehW1iSJeo18",
+                                          "url":  "https://www.youtube.com/watch?v=ehW1iSJeo18",
+                                          "duration_sec":  267
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Heart\u0027s All Gone Interlude",
+                                          "youtube_id":  "xjHsGAQ0DQk",
+                                          "url":  "https://www.youtube.com/watch?v=xjHsGAQ0DQk",
+                                          "duration_sec":  123
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Heart\u0027s All Gone",
+                                          "youtube_id":  "CuNSn1z6ric",
+                                          "url":  "https://www.youtube.com/watch?v=CuNSn1z6ric",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wishing Well",
+                                          "youtube_id":  "ScnW_FBBPFI",
+                                          "url":  "https://www.youtube.com/watch?v=ScnW_FBBPFI",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kaleidoscope",
+                                          "youtube_id":  "W3SizgzcM6w",
+                                          "url":  "https://www.youtube.com/watch?v=W3SizgzcM6w",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "This Is Home",
+                                          "youtube_id":  "UHQcnDW9xjA",
+                                          "url":  "https://www.youtube.com/watch?v=UHQcnDW9xjA",
+                                          "duration_sec":  167
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MH 4.18.2011",
+                                          "youtube_id":  "uR2MOA71sYE",
+                                          "url":  "https://www.youtube.com/watch?v=uR2MOA71sYE",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love Is Dangerous",
+                                          "youtube_id":  "5qeKmu9mQuM",
+                                          "url":  "https://www.youtube.com/watch?v=5qeKmu9mQuM",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fighting The Gravity",
+                                          "youtube_id":  "73PoAPWyeVg",
+                                          "url":  "https://www.youtube.com/watch?v=73PoAPWyeVg",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Even If She Falls",
+                                          "youtube_id":  "1p42l8lwYsI",
+                                          "url":  "https://www.youtube.com/watch?v=1p42l8lwYsI",
+                                          "duration_sec":  180
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "blink-182",
+                       "album_id":  "OLAK5uy_m9aSGGTzbIQUyl9to6su-V7XOeFvNVsoE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Feeling This (Official Video)",
+                                          "youtube_id":  "4kMZ23T9VHE",
+                                          "url":  "https://www.youtube.com/watch?v=4kMZ23T9VHE",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Obvious",
+                                          "youtube_id":  "w84fvOgUgtU",
+                                          "url":  "https://www.youtube.com/watch?v=w84fvOgUgtU",
+                                          "duration_sec":  164
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - I Miss You (Official Video)",
+                                          "youtube_id":  "s1tAYmMjLdY",
+                                          "url":  "https://www.youtube.com/watch?v=s1tAYmMjLdY",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Violence",
+                                          "youtube_id":  "Zm7e2XMowZc",
+                                          "url":  "https://www.youtube.com/watch?v=Zm7e2XMowZc",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stockholm Syndrome Interlude",
+                                          "youtube_id":  "iAhtSzini5o",
+                                          "url":  "https://www.youtube.com/watch?v=iAhtSzini5o",
+                                          "duration_sec":  101
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stockholm Syndrome",
+                                          "youtube_id":  "NC_cnPRSHQA",
+                                          "url":  "https://www.youtube.com/watch?v=NC_cnPRSHQA",
+                                          "duration_sec":  162
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Down",
+                                          "youtube_id":  "XrTZT49u0kM",
+                                          "url":  "https://www.youtube.com/watch?v=XrTZT49u0kM",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Fallen Interlude",
+                                          "youtube_id":  "x5UIgr3p2ms",
+                                          "url":  "https://www.youtube.com/watch?v=x5UIgr3p2ms",
+                                          "duration_sec":  133
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Go",
+                                          "youtube_id":  "dWrq-ICni5U",
+                                          "url":  "https://www.youtube.com/watch?v=dWrq-ICni5U",
+                                          "duration_sec":  114
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Asthenia",
+                                          "youtube_id":  "pat2-f0BXCg",
+                                          "url":  "https://www.youtube.com/watch?v=pat2-f0BXCg",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Always (Official Video)",
+                                          "youtube_id":  "CvtJVku_mJw",
+                                          "url":  "https://www.youtube.com/watch?v=CvtJVku_mJw",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Easy Target",
+                                          "youtube_id":  "t0BAWPu5My0",
+                                          "url":  "https://www.youtube.com/watch?v=t0BAWPu5My0",
+                                          "duration_sec":  141
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All Of This",
+                                          "youtube_id":  "b74-GXalgv4",
+                                          "url":  "https://www.youtube.com/watch?v=b74-GXalgv4",
+                                          "duration_sec":  281
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Here\u0027s Your Letter",
+                                          "youtube_id":  "3GfKgTIj2Lo",
+                                          "url":  "https://www.youtube.com/watch?v=3GfKgTIj2Lo",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027m Lost Without You",
+                                          "youtube_id":  "QBZVl2Ubbk4",
+                                          "url":  "https://www.youtube.com/watch?v=QBZVl2Ubbk4",
+                                          "duration_sec":  381
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Anthem Part Two (Live In Chicago)",
+                                          "youtube_id":  "j7rHJTHWNew",
+                                          "url":  "https://www.youtube.com/watch?v=j7rHJTHWNew",
+                                          "duration_sec":  226
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Take Off Your Pants And Jacket",
+                       "album_id":  "OLAK5uy_nJ0Ei8vGJNbOm_YA26V5dOT6z3sJdX7Dc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Anthem Part Two",
+                                          "youtube_id":  "s_hzK4DkNSI",
+                                          "url":  "https://www.youtube.com/watch?v=s_hzK4DkNSI",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Online Songs",
+                                          "youtube_id":  "jihxOMdaHng",
+                                          "url":  "https://www.youtube.com/watch?v=jihxOMdaHng",
+                                          "duration_sec":  146
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - First Date (Official Video)",
+                                          "youtube_id":  "vVy9Lgpg1m8",
+                                          "url":  "https://www.youtube.com/watch?v=vVy9Lgpg1m8",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Happy Holidays, You Bastard",
+                                          "youtube_id":  "-KYOAw47O-I",
+                                          "url":  "https://www.youtube.com/watch?v=-KYOAw47O-I",
+                                          "duration_sec":  43
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Story Of A Lonely Guy (Album Version)",
+                                          "youtube_id":  "wWhLfkTsINI",
+                                          "url":  "https://www.youtube.com/watch?v=wWhLfkTsINI",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - The Rock Show",
+                                          "youtube_id":  "z7hhDINyBP0",
+                                          "url":  "https://www.youtube.com/watch?v=z7hhDINyBP0",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Stay Together For The Kids",
+                                          "youtube_id":  "k1BFHYtZlAU",
+                                          "url":  "https://www.youtube.com/watch?v=k1BFHYtZlAU",
+                                          "duration_sec":  238
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Roller Coaster",
+                                          "youtube_id":  "xBb2lHxTRf8",
+                                          "url":  "https://www.youtube.com/watch?v=xBb2lHxTRf8",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Reckless Abandon",
+                                          "youtube_id":  "csO9ZNuqiMY",
+                                          "url":  "https://www.youtube.com/watch?v=csO9ZNuqiMY",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Every Time I Look For You",
+                                          "youtube_id":  "AIT9Yq-pnKo",
+                                          "url":  "https://www.youtube.com/watch?v=AIT9Yq-pnKo",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Give Me One Good Reason (Album Version)",
+                                          "youtube_id":  "0cY04U8MXT8",
+                                          "url":  "https://www.youtube.com/watch?v=0cY04U8MXT8",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Shut Up (Album Version)",
+                                          "youtube_id":  "WSrOTNgNvOo",
+                                          "url":  "https://www.youtube.com/watch?v=WSrOTNgNvOo",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Please Take Me Home (Album Version)",
+                                          "youtube_id":  "_5Zik3jak3A",
+                                          "url":  "https://www.youtube.com/watch?v=_5Zik3jak3A",
+                                          "duration_sec":  187
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Enema Of The State",
+                       "album_id":  "OLAK5uy_ku1eCIHSQXftkjdy1pDCmCHYLyHza-agY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dumpweed",
+                                          "youtube_id":  "PDwB1nHh9Ow",
+                                          "url":  "https://www.youtube.com/watch?v=PDwB1nHh9Ow",
+                                          "duration_sec":  144
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Leave Me",
+                                          "youtube_id":  "KwWeUih7L8g",
+                                          "url":  "https://www.youtube.com/watch?v=KwWeUih7L8g",
+                                          "duration_sec":  144
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Aliens Exist",
+                                          "youtube_id":  "alUoE6tJP1w",
+                                          "url":  "https://www.youtube.com/watch?v=alUoE6tJP1w",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Going Away To College",
+                                          "youtube_id":  "UDp9bn1fvJc",
+                                          "url":  "https://www.youtube.com/watch?v=UDp9bn1fvJc",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - What\u0027s My Age Again? (Official Music Video)",
+                                          "youtube_id":  "K7l5ZeVVoCA",
+                                          "url":  "https://www.youtube.com/watch?v=K7l5ZeVVoCA",
+                                          "duration_sec":  147
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dysentery Gary",
+                                          "youtube_id":  "BQ45bHZd8Tw",
+                                          "url":  "https://www.youtube.com/watch?v=BQ45bHZd8Tw",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Adam\u0027s Song",
+                                          "youtube_id":  "2MRdtXWcgIw",
+                                          "url":  "https://www.youtube.com/watch?v=2MRdtXWcgIw",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - All The Small Things (Official Music Video)",
+                                          "youtube_id":  "9Ht5RZpzPqw",
+                                          "url":  "https://www.youtube.com/watch?v=9Ht5RZpzPqw",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Party Song",
+                                          "youtube_id":  "Av4GrdaEzdE",
+                                          "url":  "https://www.youtube.com/watch?v=Av4GrdaEzdE",
+                                          "duration_sec":  139
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mutt",
+                                          "youtube_id":  "ndvWjNqZplY",
+                                          "url":  "https://www.youtube.com/watch?v=ndvWjNqZplY",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wendy Clear",
+                                          "youtube_id":  "azAUSicrrJA",
+                                          "url":  "https://www.youtube.com/watch?v=azAUSicrrJA",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Anthem",
+                                          "youtube_id":  "x9oO1jw9LKw",
+                                          "url":  "https://www.youtube.com/watch?v=x9oO1jw9LKw",
+                                          "duration_sec":  218
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Buddha",
+                       "album_id":  "OLAK5uy_lCIFSnyO2sRmcCVoP0dhzjUtsBPYunu7w",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Carousel",
+                                          "youtube_id":  "_bwNsKqIK8w",
+                                          "url":  "https://www.youtube.com/watch?v=_bwNsKqIK8w",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "T.V.",
+                                          "youtube_id":  "8Uo-J1IMen8",
+                                          "url":  "https://www.youtube.com/watch?v=8Uo-J1IMen8",
+                                          "duration_sec":  98
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Strings",
+                                          "youtube_id":  "n2HwwCTn02k",
+                                          "url":  "https://www.youtube.com/watch?v=n2HwwCTn02k",
+                                          "duration_sec":  149
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fentoozler",
+                                          "youtube_id":  "cXVLkZyaMAo",
+                                          "url":  "https://www.youtube.com/watch?v=cXVLkZyaMAo",
+                                          "duration_sec":  124
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Time",
+                                          "youtube_id":  "AjNLZYjmRrE",
+                                          "url":  "https://www.youtube.com/watch?v=AjNLZYjmRrE",
+                                          "duration_sec":  167
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Romeo \u0026 Rebecca",
+                                          "youtube_id":  "gMo7eOyCvqY",
+                                          "url":  "https://www.youtube.com/watch?v=gMo7eOyCvqY",
+                                          "duration_sec":  152
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Days",
+                                          "youtube_id":  "RQOMoEm7xGY",
+                                          "url":  "https://www.youtube.com/watch?v=RQOMoEm7xGY",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sometimes",
+                                          "youtube_id":  "xRNo3P_KSVo",
+                                          "url":  "https://www.youtube.com/watch?v=xRNo3P_KSVo",
+                                          "duration_sec":  65
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Point of View",
+                                          "youtube_id":  "Qhx_tUzjaPI",
+                                          "url":  "https://www.youtube.com/watch?v=Qhx_tUzjaPI",
+                                          "duration_sec":  72
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Pet Sally",
+                                          "youtube_id":  "2hKyUU3mDLs",
+                                          "url":  "https://www.youtube.com/watch?v=2hKyUU3mDLs",
+                                          "duration_sec":  97
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Reebok Commercial",
+                                          "youtube_id":  "qbJWm40DRcc",
+                                          "url":  "https://www.youtube.com/watch?v=qbJWm40DRcc",
+                                          "duration_sec":  156
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Toast \u0026 Bananas",
+                                          "youtube_id":  "dXOmG2G_2qI",
+                                          "url":  "https://www.youtube.com/watch?v=dXOmG2G_2qI",
+                                          "duration_sec":  147
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Girl Next Door",
+                                          "youtube_id":  "L3RCuFTC9Ew",
+                                          "url":  "https://www.youtube.com/watch?v=L3RCuFTC9Ew",
+                                          "duration_sec":  152
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t",
+                                          "youtube_id":  "1Oe_H54u5bU",
+                                          "url":  "https://www.youtube.com/watch?v=1Oe_H54u5bU",
+                                          "duration_sec":  147
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Dude Ranch",
+                       "album_id":  "OLAK5uy_nnIlbdcZ5m_PS03nzr5Fx-Zl56_zkdNTQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pathetic",
+                                          "youtube_id":  "O-brR6id8B0",
+                                          "url":  "https://www.youtube.com/watch?v=O-brR6id8B0",
+                                          "duration_sec":  149
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Voyeur",
+                                          "youtube_id":  "gnLFqoimIa0",
+                                          "url":  "https://www.youtube.com/watch?v=gnLFqoimIa0",
+                                          "duration_sec":  164
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dammit",
+                                          "youtube_id":  "hQuxfbmb2DA",
+                                          "url":  "https://www.youtube.com/watch?v=hQuxfbmb2DA",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Boring",
+                                          "youtube_id":  "qyP2CqT2rXA",
+                                          "url":  "https://www.youtube.com/watch?v=qyP2CqT2rXA",
+                                          "duration_sec":  102
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dick Lips",
+                                          "youtube_id":  "4S1W1qNWgZ8",
+                                          "url":  "https://www.youtube.com/watch?v=4S1W1qNWgZ8",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Waggy",
+                                          "youtube_id":  "r9SrRAFQxYs",
+                                          "url":  "https://www.youtube.com/watch?v=r9SrRAFQxYs",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Enthused",
+                                          "youtube_id":  "c0hE7VJzC_I",
+                                          "url":  "https://www.youtube.com/watch?v=c0hE7VJzC_I",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Untitled",
+                                          "youtube_id":  "VHYAXNh69c8",
+                                          "url":  "https://www.youtube.com/watch?v=VHYAXNh69c8",
+                                          "duration_sec":  167
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Apple Shampoo",
+                                          "youtube_id":  "F8E6N4ru5QI",
+                                          "url":  "https://www.youtube.com/watch?v=F8E6N4ru5QI",
+                                          "duration_sec":  173
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Emo",
+                                          "youtube_id":  "xRZaFvANdXQ",
+                                          "url":  "https://www.youtube.com/watch?v=xRZaFvANdXQ",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Josie",
+                                          "youtube_id":  "9ndV9CaBYvM",
+                                          "url":  "https://www.youtube.com/watch?v=9ndV9CaBYvM",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "A New Hope",
+                                          "youtube_id":  "JxuFXbbj_yQ",
+                                          "url":  "https://www.youtube.com/watch?v=JxuFXbbj_yQ",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Degenerate",
+                                          "youtube_id":  "Ul-jwSdulF0",
+                                          "url":  "https://www.youtube.com/watch?v=Ul-jwSdulF0",
+                                          "duration_sec":  149
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lemmings",
+                                          "youtube_id":  "vti-zA1N0no",
+                                          "url":  "https://www.youtube.com/watch?v=vti-zA1N0no",
+                                          "duration_sec":  159
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027m Sorry (Album Version)",
+                                          "youtube_id":  "b09ejaAOfG8",
+                                          "url":  "https://www.youtube.com/watch?v=b09ejaAOfG8",
+                                          "duration_sec":  269
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Cheshire Cat",
+                       "album_id":  "OLAK5uy_mGaJCGv6CnM9SEOyGmRU-q8I7TWoeocyY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Carousel",
+                                          "youtube_id":  "jRFAXBvBZdQ",
+                                          "url":  "https://www.youtube.com/watch?v=jRFAXBvBZdQ",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - M+M\u0027s",
+                                          "youtube_id":  "kZs88WWGDoo",
+                                          "url":  "https://www.youtube.com/watch?v=kZs88WWGDoo",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fentoozler",
+                                          "youtube_id":  "Cef88Qgp4Bk",
+                                          "url":  "https://www.youtube.com/watch?v=Cef88Qgp4Bk",
+                                          "duration_sec":  125
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Touchdown Boy",
+                                          "youtube_id":  "dhCpVC3px4k",
+                                          "url":  "https://www.youtube.com/watch?v=dhCpVC3px4k",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Strings",
+                                          "youtube_id":  "86cYt4gkk8I",
+                                          "url":  "https://www.youtube.com/watch?v=86cYt4gkk8I",
+                                          "duration_sec":  146
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Peggy Sue",
+                                          "youtube_id":  "IPBAkLXfpjE",
+                                          "url":  "https://www.youtube.com/watch?v=IPBAkLXfpjE",
+                                          "duration_sec":  159
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sometimes",
+                                          "youtube_id":  "ncnqLXpA2gg",
+                                          "url":  "https://www.youtube.com/watch?v=ncnqLXpA2gg",
+                                          "duration_sec":  69
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Does My Breath Smell?",
+                                          "youtube_id":  "gyL5mUZUseQ",
+                                          "url":  "https://www.youtube.com/watch?v=gyL5mUZUseQ",
+                                          "duration_sec":  159
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cacophony",
+                                          "youtube_id":  "qW8_cy4GJTM",
+                                          "url":  "https://www.youtube.com/watch?v=qW8_cy4GJTM",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TV",
+                                          "youtube_id":  "AQmP_b-UY7o",
+                                          "url":  "https://www.youtube.com/watch?v=AQmP_b-UY7o",
+                                          "duration_sec":  102
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Toast And Bananas",
+                                          "youtube_id":  "K4_5OYQ7hu0",
+                                          "url":  "https://www.youtube.com/watch?v=K4_5OYQ7hu0",
+                                          "duration_sec":  163
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wasting Time",
+                                          "youtube_id":  "PN0C6h16dnw",
+                                          "url":  "https://www.youtube.com/watch?v=PN0C6h16dnw",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Romeo And Rebecca",
+                                          "youtube_id":  "x0Onny_CEK0",
+                                          "url":  "https://www.youtube.com/watch?v=x0Onny_CEK0",
+                                          "duration_sec":  155
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ben Wah Balls",
+                                          "youtube_id":  "g9Fwpteb7ZA",
+                                          "url":  "https://www.youtube.com/watch?v=g9Fwpteb7ZA",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Just About Done",
+                                          "youtube_id":  "7Db_deZ7C0I",
+                                          "url":  "https://www.youtube.com/watch?v=7Db_deZ7C0I",
+                                          "duration_sec":  137
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Depends",
+                                          "youtube_id":  "5euvSAb34W8",
+                                          "url":  "https://www.youtube.com/watch?v=5euvSAb34W8",
+                                          "duration_sec":  169
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Mark, Tom And Travis Show (The Enema Strikes Back!) (Live)",
+                       "album_id":  "OLAK5uy_mEqvmnsmxbHgCr1W3B8GCu6ieQLviZVPo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dumpweed (Live/1999)",
+                                          "youtube_id":  "QTo-fWvzifw",
+                                          "url":  "https://www.youtube.com/watch?v=QTo-fWvzifw",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Leave Me (Live/1999)",
+                                          "youtube_id":  "qhtoA-uPvWo",
+                                          "url":  "https://www.youtube.com/watch?v=qhtoA-uPvWo",
+                                          "duration_sec":  158
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Aliens Exist (Live/1999)",
+                                          "youtube_id":  "nExbQl8lEv4",
+                                          "url":  "https://www.youtube.com/watch?v=nExbQl8lEv4",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Family Reunion (Live/1999)",
+                                          "youtube_id":  "HgK4qJR-dvE",
+                                          "url":  "https://www.youtube.com/watch?v=HgK4qJR-dvE",
+                                          "duration_sec":  52
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Going Away To College (Live/1999)",
+                                          "youtube_id":  "dDO5To-uNgE",
+                                          "url":  "https://www.youtube.com/watch?v=dDO5To-uNgE",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "What\u0027s My Age Again? (Live/1999)",
+                                          "youtube_id":  "_CVGm80xqLE",
+                                          "url":  "https://www.youtube.com/watch?v=_CVGm80xqLE",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dick Lips (Live/1999)",
+                                          "youtube_id":  "pcaMH_334Ik",
+                                          "url":  "https://www.youtube.com/watch?v=pcaMH_334Ik",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blow Job (Live/1999)",
+                                          "youtube_id":  "ZAHZehLmX7M",
+                                          "url":  "https://www.youtube.com/watch?v=ZAHZehLmX7M",
+                                          "duration_sec":  41
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Untitled (Live/1999)",
+                                          "youtube_id":  "PaV2d5g6CEI",
+                                          "url":  "https://www.youtube.com/watch?v=PaV2d5g6CEI",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Voyeur (Live/1999)",
+                                          "youtube_id":  "vs1sgf7Nc_k",
+                                          "url":  "https://www.youtube.com/watch?v=vs1sgf7Nc_k",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pathetic (Live/1999)",
+                                          "youtube_id":  "1ZRMNMlJTY0",
+                                          "url":  "https://www.youtube.com/watch?v=1ZRMNMlJTY0",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Adam\u0027s Song (Live/1999)",
+                                          "youtube_id":  "DXAI3cGrkrA",
+                                          "url":  "https://www.youtube.com/watch?v=DXAI3cGrkrA",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Peggy Sue (Live/1999)",
+                                          "youtube_id":  "H0l7HIN2SPw",
+                                          "url":  "https://www.youtube.com/watch?v=H0l7HIN2SPw",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wendy Clear (Live/1999)",
+                                          "youtube_id":  "BxjRxlqSeO0",
+                                          "url":  "https://www.youtube.com/watch?v=BxjRxlqSeO0",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Carousel (Live/1999)",
+                                          "youtube_id":  "SymxF0LEtKY",
+                                          "url":  "https://www.youtube.com/watch?v=SymxF0LEtKY",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All The Small Things (Live/1999)",
+                                          "youtube_id":  "tcBduR7sSPw",
+                                          "url":  "https://www.youtube.com/watch?v=tcBduR7sSPw",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mutt (Live/1999)",
+                                          "youtube_id":  "kkjdcbCXXQk",
+                                          "url":  "https://www.youtube.com/watch?v=kkjdcbCXXQk",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Country Song (Live/1999)",
+                                          "youtube_id":  "0q8eyXpvwbE",
+                                          "url":  "https://www.youtube.com/watch?v=0q8eyXpvwbE",
+                                          "duration_sec":  61
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dammit (Live/1999)",
+                                          "youtube_id":  "NQaOLvk0xkI",
+                                          "url":  "https://www.youtube.com/watch?v=NQaOLvk0xkI",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Man Overboard",
+                                          "youtube_id":  "u38TqU5rAyk",
+                                          "url":  "https://www.youtube.com/watch?v=u38TqU5rAyk",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Shut Up And Play A Song (Live)",
+                                          "youtube_id":  "mCjTKqtG22E",
+                                          "url":  "https://www.youtube.com/watch?v=mCjTKqtG22E",
+                                          "duration_sec":  641
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Enema Of The State / Take Off Your Pants And Jacket / Blink-182",
+                       "album_id":  "OLAK5uy_lX1Tw5dpHqov9lznPunkPzDvwQAPkVjmU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dumpweed",
+                                          "youtube_id":  "5rKWlEQuGrg",
+                                          "url":  "https://www.youtube.com/watch?v=5rKWlEQuGrg",
+                                          "duration_sec":  144
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Leave Me",
+                                          "youtube_id":  "5S1P0IYlwjs",
+                                          "url":  "https://www.youtube.com/watch?v=5S1P0IYlwjs",
+                                          "duration_sec":  144
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Aliens Exist",
+                                          "youtube_id":  "BaoYvA5_qJw",
+                                          "url":  "https://www.youtube.com/watch?v=BaoYvA5_qJw",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Going Away To College",
+                                          "youtube_id":  "skOhuW3Dxys",
+                                          "url":  "https://www.youtube.com/watch?v=skOhuW3Dxys",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - What\u0027s My Age Again? (Official Music Video)",
+                                          "youtube_id":  "K7l5ZeVVoCA",
+                                          "url":  "https://www.youtube.com/watch?v=K7l5ZeVVoCA",
+                                          "duration_sec":  147
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dysentery Gary",
+                                          "youtube_id":  "VNV0MwtvAw4",
+                                          "url":  "https://www.youtube.com/watch?v=VNV0MwtvAw4",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Adam\u0027s Song",
+                                          "youtube_id":  "2MRdtXWcgIw",
+                                          "url":  "https://www.youtube.com/watch?v=2MRdtXWcgIw",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - All The Small Things (Official Music Video)",
+                                          "youtube_id":  "9Ht5RZpzPqw",
+                                          "url":  "https://www.youtube.com/watch?v=9Ht5RZpzPqw",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Party Song",
+                                          "youtube_id":  "rW786UutM6o",
+                                          "url":  "https://www.youtube.com/watch?v=rW786UutM6o",
+                                          "duration_sec":  140
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mutt",
+                                          "youtube_id":  "_qmg6E1PPQ0",
+                                          "url":  "https://www.youtube.com/watch?v=_qmg6E1PPQ0",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wendy Clear",
+                                          "youtube_id":  "eueUE52XZJg",
+                                          "url":  "https://www.youtube.com/watch?v=eueUE52XZJg",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Anthem",
+                                          "youtube_id":  "X6k3tf3d5rw",
+                                          "url":  "https://www.youtube.com/watch?v=X6k3tf3d5rw",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Anthem Part Two",
+                                          "youtube_id":  "5evRCYeONQY",
+                                          "url":  "https://www.youtube.com/watch?v=5evRCYeONQY",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Online Songs",
+                                          "youtube_id":  "uCYXZuXRx60",
+                                          "url":  "https://www.youtube.com/watch?v=uCYXZuXRx60",
+                                          "duration_sec":  146
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - First Date (Official Video)",
+                                          "youtube_id":  "vVy9Lgpg1m8",
+                                          "url":  "https://www.youtube.com/watch?v=vVy9Lgpg1m8",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Happy Holidays, You Bastard",
+                                          "youtube_id":  "y9kG-iAG8B0",
+                                          "url":  "https://www.youtube.com/watch?v=y9kG-iAG8B0",
+                                          "duration_sec":  43
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Story Of A Lonely Guy (Album Version)",
+                                          "youtube_id":  "FHGFUdOGV6A",
+                                          "url":  "https://www.youtube.com/watch?v=FHGFUdOGV6A",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - The Rock Show",
+                                          "youtube_id":  "z7hhDINyBP0",
+                                          "url":  "https://www.youtube.com/watch?v=z7hhDINyBP0",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Stay Together For The Kids",
+                                          "youtube_id":  "k1BFHYtZlAU",
+                                          "url":  "https://www.youtube.com/watch?v=k1BFHYtZlAU",
+                                          "duration_sec":  238
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Roller Coaster",
+                                          "youtube_id":  "pzSaJU2X52g",
+                                          "url":  "https://www.youtube.com/watch?v=pzSaJU2X52g",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Reckless Abandon",
+                                          "youtube_id":  "e6H_G5YFp1w",
+                                          "url":  "https://www.youtube.com/watch?v=e6H_G5YFp1w",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Every Time I Look For You",
+                                          "youtube_id":  "9oyVqQckFeQ",
+                                          "url":  "https://www.youtube.com/watch?v=9oyVqQckFeQ",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Give Me One Good Reason (Album Version)",
+                                          "youtube_id":  "A8iCSSUYvV8",
+                                          "url":  "https://www.youtube.com/watch?v=A8iCSSUYvV8",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Shut Up (Album Version)",
+                                          "youtube_id":  "EssGC2cuZ_M",
+                                          "url":  "https://www.youtube.com/watch?v=EssGC2cuZ_M",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Please Take Me Home (Album Version)",
+                                          "youtube_id":  "iNuVUK3r9Qk",
+                                          "url":  "https://www.youtube.com/watch?v=iNuVUK3r9Qk",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Feeling This (Official Video)",
+                                          "youtube_id":  "4kMZ23T9VHE",
+                                          "url":  "https://www.youtube.com/watch?v=4kMZ23T9VHE",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Obvious",
+                                          "youtube_id":  "UilpBrfFJ7Q",
+                                          "url":  "https://www.youtube.com/watch?v=UilpBrfFJ7Q",
+                                          "duration_sec":  164
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - I Miss You (Official Video)",
+                                          "youtube_id":  "s1tAYmMjLdY",
+                                          "url":  "https://www.youtube.com/watch?v=s1tAYmMjLdY",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Violence",
+                                          "youtube_id":  "8zzXe_OLPLo",
+                                          "url":  "https://www.youtube.com/watch?v=8zzXe_OLPLo",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stockholm Syndrome Interlude",
+                                          "youtube_id":  "BUbpB-mNf3Q",
+                                          "url":  "https://www.youtube.com/watch?v=BUbpB-mNf3Q",
+                                          "duration_sec":  101
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stockholm Syndrome (Album Version)",
+                                          "youtube_id":  "fruBg79Rd00",
+                                          "url":  "https://www.youtube.com/watch?v=fruBg79Rd00",
+                                          "duration_sec":  162
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Down",
+                                          "youtube_id":  "XrTZT49u0kM",
+                                          "url":  "https://www.youtube.com/watch?v=XrTZT49u0kM",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Fallen Interlude",
+                                          "youtube_id":  "k5d288092IQ",
+                                          "url":  "https://www.youtube.com/watch?v=k5d288092IQ",
+                                          "duration_sec":  133
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Go",
+                                          "youtube_id":  "PKf0VSDDJYE",
+                                          "url":  "https://www.youtube.com/watch?v=PKf0VSDDJYE",
+                                          "duration_sec":  114
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Asthenia",
+                                          "youtube_id":  "JlzT-KbKoVY",
+                                          "url":  "https://www.youtube.com/watch?v=JlzT-KbKoVY",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Always (Official Video)",
+                                          "youtube_id":  "CvtJVku_mJw",
+                                          "url":  "https://www.youtube.com/watch?v=CvtJVku_mJw",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Easy Target",
+                                          "youtube_id":  "E9AnJpKaOAc",
+                                          "url":  "https://www.youtube.com/watch?v=E9AnJpKaOAc",
+                                          "duration_sec":  141
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All Of This",
+                                          "youtube_id":  "BC8KiiIFkUs",
+                                          "url":  "https://www.youtube.com/watch?v=BC8KiiIFkUs",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Here\u0027s Your Letter",
+                                          "youtube_id":  "Zn1sfETpTnY",
+                                          "url":  "https://www.youtube.com/watch?v=Zn1sfETpTnY",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027m Lost Without You",
+                                          "youtube_id":  "HJ0hPcfL9Jk",
+                                          "url":  "https://www.youtube.com/watch?v=HJ0hPcfL9Jk",
+                                          "duration_sec":  381
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Greatest Hits",
+                       "album_id":  "OLAK5uy_mTHK1MSR0NZzZcblWO3HeLogj09fgcAGw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Carousel",
+                                          "youtube_id":  "I-POWpeiKKg",
+                                          "url":  "https://www.youtube.com/watch?v=I-POWpeiKKg",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - M+M\u0027s",
+                                          "youtube_id":  "kZs88WWGDoo",
+                                          "url":  "https://www.youtube.com/watch?v=kZs88WWGDoo",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Dammit",
+                                          "youtube_id":  "sT0g16_LQaQ",
+                                          "url":  "https://www.youtube.com/watch?v=sT0g16_LQaQ",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Josie",
+                                          "youtube_id":  "I6kfin-UeAQ",
+                                          "url":  "https://www.youtube.com/watch?v=I6kfin-UeAQ",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - What\u0027s My Age Again? (Official Music Video)",
+                                          "youtube_id":  "K7l5ZeVVoCA",
+                                          "url":  "https://www.youtube.com/watch?v=K7l5ZeVVoCA",
+                                          "duration_sec":  147
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - All The Small Things (Official Music Video)",
+                                          "youtube_id":  "9Ht5RZpzPqw",
+                                          "url":  "https://www.youtube.com/watch?v=9Ht5RZpzPqw",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Adam\u0027s Song",
+                                          "youtube_id":  "2MRdtXWcgIw",
+                                          "url":  "https://www.youtube.com/watch?v=2MRdtXWcgIw",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Man Overboard",
+                                          "youtube_id":  "u38TqU5rAyk",
+                                          "url":  "https://www.youtube.com/watch?v=u38TqU5rAyk",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - The Rock Show",
+                                          "youtube_id":  "z7hhDINyBP0",
+                                          "url":  "https://www.youtube.com/watch?v=z7hhDINyBP0",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - First Date (Official Video)",
+                                          "youtube_id":  "vVy9Lgpg1m8",
+                                          "url":  "https://www.youtube.com/watch?v=vVy9Lgpg1m8",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Stay Together For The Kids",
+                                          "youtube_id":  "k1BFHYtZlAU",
+                                          "url":  "https://www.youtube.com/watch?v=k1BFHYtZlAU",
+                                          "duration_sec":  238
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Feeling This (Official Video)",
+                                          "youtube_id":  "4kMZ23T9VHE",
+                                          "url":  "https://www.youtube.com/watch?v=4kMZ23T9VHE",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - I Miss You (Official Video)",
+                                          "youtube_id":  "s1tAYmMjLdY",
+                                          "url":  "https://www.youtube.com/watch?v=s1tAYmMjLdY",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Down",
+                                          "youtube_id":  "XrTZT49u0kM",
+                                          "url":  "https://www.youtube.com/watch?v=XrTZT49u0kM",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Always (Official Video)",
+                                          "youtube_id":  "CvtJVku_mJw",
+                                          "url":  "https://www.youtube.com/watch?v=CvtJVku_mJw",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Not Now",
+                                          "youtube_id":  "HvcOuExmeJg",
+                                          "url":  "https://www.youtube.com/watch?v=HvcOuExmeJg",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Another Girl Another Planet",
+                                          "youtube_id":  "3ZN1rAB5uZs",
+                                          "url":  "https://www.youtube.com/watch?v=3ZN1rAB5uZs",
+                                          "duration_sec":  162
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Dogs Eating Dogs",
+                       "album_id":  "OLAK5uy_k_vC6ajgqJq-VOx9kEgWRlTH--X-jMgUc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blink-182 - When I Was Young",
+                                          "youtube_id":  "zvdlfIDwaZI",
+                                          "url":  "https://www.youtube.com/watch?v=zvdlfIDwaZI",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blink-182 - Dogs Eating Dogs",
+                                          "youtube_id":  "WXfQzPj0yXI",
+                                          "url":  "https://www.youtube.com/watch?v=WXfQzPj0yXI",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Disaster",
+                                          "youtube_id":  "0rJk9tkkA-4",
+                                          "url":  "https://www.youtube.com/watch?v=0rJk9tkkA-4",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blink-182 - Boxing Day",
+                                          "youtube_id":  "qDqz5F7Dat0",
+                                          "url":  "https://www.youtube.com/watch?v=qDqz5F7Dat0",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blink-182 - Pretty Little Girl",
+                                          "youtube_id":  "5T9i0SDihao",
+                                          "url":  "https://www.youtube.com/watch?v=5T9i0SDihao",
+                                          "duration_sec":  261
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "ALL IN MY HEAD / NO FUN",
+                       "album_id":  "OLAK5uy_mPaEtYXH-p2GD3LQ6Q-SNV-3Ka_ztuyEQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - ALL IN MY HEAD (Official Lyric Video)",
+                                          "youtube_id":  "6UDQlXqPUWM",
+                                          "url":  "https://www.youtube.com/watch?v=6UDQlXqPUWM",
+                                          "duration_sec":  163
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - NO FUN (Official Lyric Video)",
+                                          "youtube_id":  "nU8JvMTLuMY",
+                                          "url":  "https://www.youtube.com/watch?v=nU8JvMTLuMY",
+                                          "duration_sec":  183
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "YOU DON\u0027T KNOW WHAT YOU\u0027VE GOT",
+                       "album_id":  "OLAK5uy_lDRvMKZpFf434SaajSi1hLgh_r9FRXD50",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - YOU DON\u0027T KNOW WHAT YOU\u0027VE GOT (Official Lyric Video)",
+                                          "youtube_id":  "re9liJeET8c",
+                                          "url":  "https://www.youtube.com/watch?v=re9liJeET8c",
+                                          "duration_sec":  200
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "FELL IN LOVE",
+                       "album_id":  "OLAK5uy_kCAhH0xBZyI99P8d0_XILw1SNixSJNQFo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - FELL IN LOVE (Official Lyric Video)",
+                                          "youtube_id":  "IFoER-HAox4",
+                                          "url":  "https://www.youtube.com/watch?v=IFoER-HAox4",
+                                          "duration_sec":  139
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "DANCE WITH ME",
+                       "album_id":  "OLAK5uy_m9t8IIDW7UG70G2X9cpRvj8_3W5EEBR4M",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - DANCE WITH ME (Official Video)",
+                                          "youtube_id":  "LUEYNuVeA9Y",
+                                          "url":  "https://www.youtube.com/watch?v=LUEYNuVeA9Y",
+                                          "duration_sec":  250
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "ONE MORE TIME / MORE THAN YOU KNOW",
+                       "album_id":  "OLAK5uy_nmOS3mpbDkkMKO6KgzO4ZiXmmX1AtNaFU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - ONE MORE TIME (Official Video)",
+                                          "youtube_id":  "fSKQRDq3RkM",
+                                          "url":  "https://www.youtube.com/watch?v=fSKQRDq3RkM",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - MORE THAN YOU KNOW (Official Lyric Video)",
+                                          "youtube_id":  "ZawP8SNUyi4",
+                                          "url":  "https://www.youtube.com/watch?v=ZawP8SNUyi4",
+                                          "duration_sec":  218
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "EDGING",
+                       "album_id":  "OLAK5uy_kcydEhkgotZVdCmc_I50hBFwXWnzoSat0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - EDGING (Official Video)",
+                                          "youtube_id":  "7MI3buZedOw",
+                                          "url":  "https://www.youtube.com/watch?v=7MI3buZedOw",
+                                          "duration_sec":  166
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Quarantine",
+                       "album_id":  "OLAK5uy_knI06-wTenqZU8JGrOoSREzEkrNqR82j0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Quarantine (Official Audio)",
+                                          "youtube_id":  "GSuhU0xcOE4",
+                                          "url":  "https://www.youtube.com/watch?v=GSuhU0xcOE4",
+                                          "duration_sec":  124
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Not Another Christmas Song",
+                       "album_id":  "OLAK5uy_lfgOry20ll09eGiSL98D4XCvYRhpqhRP0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Not Another Christmas Song (Official Video)",
+                                          "youtube_id":  "e41G840liu8",
+                                          "url":  "https://www.youtube.com/watch?v=e41G840liu8",
+                                          "duration_sec":  165
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "I Really Wish I Hated You",
+                       "album_id":  "OLAK5uy_nL-B-qYnvK9noVHSBrHPL3Caa2_h9bI4c",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - I Really Wish I Hated You (Lyric Video)",
+                                          "youtube_id":  "p9asRPqPbjo",
+                                          "url":  "https://www.youtube.com/watch?v=p9asRPqPbjo",
+                                          "duration_sec":  197
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "What\u0027s My Age Again? / A Milli",
+                       "album_id":  "OLAK5uy_mlOYY6_wEJtDRLnlrUhfipO5SN1RWfEys",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182, Lil Wayne - What\u0027s My Age Again? / A Milli (Official Audio)",
+                                          "youtube_id":  "lFjaEn8q78Q",
+                                          "url":  "https://www.youtube.com/watch?v=lFjaEn8q78Q",
+                                          "duration_sec":  147
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Darkside",
+                       "album_id":  "OLAK5uy_m7M3-d0546OxnLtGg4lQwpvRp89t_M-VQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Darkside (Official Video)",
+                                          "youtube_id":  "4cbSPNZryzo",
+                                          "url":  "https://www.youtube.com/watch?v=4cbSPNZryzo",
+                                          "duration_sec":  184
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Happy Days",
+                       "album_id":  "OLAK5uy_nZLCRKODjvnbW7hupNPxX7AeOIMEc_ZlY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Happy Days (Official Audio)",
+                                          "youtube_id":  "ahgkSf8qCd4",
+                                          "url":  "https://www.youtube.com/watch?v=ahgkSf8qCd4",
+                                          "duration_sec":  179
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Generational Divide",
+                       "album_id":  "OLAK5uy_m3b153irYj8zqQ6Ps-asNEufPrdYNjzVI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Generational Divide [Official Video]",
+                                          "youtube_id":  "ZQ-NycSnGsc",
+                                          "url":  "https://www.youtube.com/watch?v=ZQ-NycSnGsc",
+                                          "duration_sec":  51
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Blame It On My Youth",
+                       "album_id":  "OLAK5uy_leORbkoBXLRCM7xIoG6FULx2TMX-UOq2I",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - Blame It On My Youth (Lyric Video)",
+                                          "youtube_id":  "SleFHBDZb8k",
+                                          "url":  "https://www.youtube.com/watch?v=SleFHBDZb8k",
+                                          "duration_sec":  190
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "I Won\u0027t Be Home For Christmas",
+                       "album_id":  "OLAK5uy_n5pLDK8WIbjsD2XSVYKwTvZN26UY3aZyI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Won\u0027t Be Home For Christmas",
+                                          "youtube_id":  "UVPdkfVYvk0",
+                                          "url":  "https://www.youtube.com/watch?v=UVPdkfVYvk0",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - All The Small Things (Official Music Video)",
+                                          "youtube_id":  "9Ht5RZpzPqw",
+                                          "url":  "https://www.youtube.com/watch?v=9Ht5RZpzPqw",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Josie",
+                                          "youtube_id":  "n6Pp5gE3cqQ",
+                                          "url":  "https://www.youtube.com/watch?v=n6Pp5gE3cqQ",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Please Take Me Home",
+                                          "youtube_id":  "m6podnHjsrQ",
+                                          "url":  "https://www.youtube.com/watch?v=m6podnHjsrQ",
+                                          "duration_sec":  187
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "What\u0027s My Age Again?",
+                       "album_id":  "OLAK5uy_nbh2041qoKx8mpbcX37nLGKXskT09wOR8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "blink-182 - What\u0027s My Age Again? (Official Music Video)",
+                                          "youtube_id":  "K7l5ZeVVoCA",
+                                          "url":  "https://www.youtube.com/watch?v=K7l5ZeVVoCA",
+                                          "duration_sec":  147
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Josie (Live In L.A.)",
+                                          "youtube_id":  "-Mc4gv3gzcE",
+                                          "url":  "https://www.youtube.com/watch?v=-Mc4gv3gzcE",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Aliens Exist (Live In L.A.)",
+                                          "youtube_id":  "6Dw1jiMxoH8",
+                                          "url":  "https://www.youtube.com/watch?v=6Dw1jiMxoH8",
+                                          "duration_sec":  196
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Bored To Death (Steve Aoki Remix)",
+                       "album_id":  "OLAK5uy_lSfEVE5EM2uA7yPz9zk9Bo-BPzrOBX6Ik",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bored To Death (Steve Aoki Remix)",
+                                          "youtube_id":  "Xw2VsED_Tv4",
+                                          "url":  "https://www.youtube.com/watch?v=Xw2VsED_Tv4",
+                                          "duration_sec":  239
+                                      }
+                                  ]
+                   }
+               ]
+}

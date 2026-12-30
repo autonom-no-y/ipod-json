@@ -1,0 +1,2925 @@
+﻿{
+    "cartridge_title":  " discography",
+    "artist":  null,
+    "albums":  [
+                   {
+                       "album_title":  "Amber",
+                       "album_id":  "OLAK5uy_lhegicxA-4dMRmuTGdxGg_MxmORFM1Vyc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Amber",
+                                          "youtube_id":  "MnBeuZedrnc",
+                                          "url":  "https://www.youtube.com/watch?v=MnBeuZedrnc",
+                                          "duration_sec":  179
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Full Bloom",
+                       "album_id":  "OLAK5uy_meue-sdCQ-FoGZGmJyim01HVdQ6AC6BEc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - You\u0027re Gonna Get It (Official Music Video)",
+                                          "youtube_id":  "QO2oY26jd_c",
+                                          "url":  "https://www.youtube.com/watch?v=QO2oY26jd_c",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Need Somebody (Official Lyric Video)",
+                                          "youtube_id":  "ldStwVowX5U",
+                                          "url":  "https://www.youtube.com/watch?v=ldStwVowX5U",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Full Bloom (Official Music Video)",
+                                          "youtube_id":  "QM6klyVNx6g",
+                                          "url":  "https://www.youtube.com/watch?v=QM6klyVNx6g",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Friend (Official Music Video)",
+                                          "youtube_id":  "83PYXAdSJBk",
+                                          "url":  "https://www.youtube.com/watch?v=83PYXAdSJBk",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Mountain Top (Lyric Video)",
+                                          "youtube_id":  "tIc2XGqpdGI",
+                                          "url":  "https://www.youtube.com/watch?v=tIc2XGqpdGI",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - New Heights (Lyric Video)",
+                                          "youtube_id":  "wNVP4ZTWGyQ",
+                                          "url":  "https://www.youtube.com/watch?v=wNVP4ZTWGyQ",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Days Go By (Lyric Video)",
+                                          "youtube_id":  "xPd5d18iYdQ",
+                                          "url":  "https://www.youtube.com/watch?v=xPd5d18iYdQ",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Persimmon (Lyric Video)",
+                                          "youtube_id":  "GggpjqlETeA",
+                                          "url":  "https://www.youtube.com/watch?v=GggpjqlETeA",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - All You\u0027ve Seen (Lyric Video)",
+                                          "youtube_id":  "yMS2EFZ-Bpg",
+                                          "url":  "https://www.youtube.com/watch?v=yMS2EFZ-Bpg",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Braver (Lyric Video)",
+                                          "youtube_id":  "XIZfE85Zb7k",
+                                          "url":  "https://www.youtube.com/watch?v=XIZfE85Zb7k",
+                                          "duration_sec":  169
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Voyager",
+                       "album_id":  "OLAK5uy_mlwxc54-EBLRF869ggoi_RgzKlNQnz8rk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Crossfire [Official Lyric Video]",
+                                          "youtube_id":  "AW4a3sSr9Co",
+                                          "url":  "https://www.youtube.com/watch?v=AW4a3sSr9Co",
+                                          "duration_sec":  159
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Don\u0027t You Worry [Official Lyric Video]",
+                                          "youtube_id":  "lBHEe7XNytw",
+                                          "url":  "https://www.youtube.com/watch?v=lBHEe7XNytw",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Stainless (Official Lyric Video)",
+                                          "youtube_id":  "HFxfmLiQRHo",
+                                          "url":  "https://www.youtube.com/watch?v=HFxfmLiQRHo",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Space and Time [Official Lyric Video]",
+                                          "youtube_id":  "vMAgR_T07uw",
+                                          "url":  "https://www.youtube.com/watch?v=vMAgR_T07uw",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Dream State [Official Audio]",
+                                          "youtube_id":  "ya8OZkQ7sBI",
+                                          "url":  "https://www.youtube.com/watch?v=ya8OZkQ7sBI",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Good Feeling [Official Lyric Video]",
+                                          "youtube_id":  "ggMH9vpC60c",
+                                          "url":  "https://www.youtube.com/watch?v=ggMH9vpC60c",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - What The?! [Official Lyric Video]",
+                                          "youtube_id":  "gUGxyD-NOGo",
+                                          "url":  "https://www.youtube.com/watch?v=gUGxyD-NOGo",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Better Space (Official Lyric Video)",
+                                          "youtube_id":  "bc4kNxISijc",
+                                          "url":  "https://www.youtube.com/watch?v=bc4kNxISijc",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Dodging Raindrops (Official Lyric Video)",
+                                          "youtube_id":  "apnMQyzGQDE",
+                                          "url":  "https://www.youtube.com/watch?v=apnMQyzGQDE",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Rolling Through [Official Audio]",
+                                          "youtube_id":  "QJtbeUiNFh8",
+                                          "url":  "https://www.youtube.com/watch?v=QJtbeUiNFh8",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Born To Live [Lyric Video]",
+                                          "youtube_id":  "fv4_zIvJ1KA",
+                                          "url":  "https://www.youtube.com/watch?v=fv4_zIvJ1KA",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Charge It Up [Official Audio]",
+                                          "youtube_id":  "MrhXEmywHJI",
+                                          "url":  "https://www.youtube.com/watch?v=MrhXEmywHJI",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Lucid Dreams [Official Audio]",
+                                          "youtube_id":  "VSRaFImGymM",
+                                          "url":  "https://www.youtube.com/watch?v=VSRaFImGymM",
+                                          "duration_sec":  230
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Voyager (Instrumentals)",
+                       "album_id":  "OLAK5uy_keQI8NTY4ui3Kzaa9-VcL4CwShiLRj_9A",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Crossfire (Instrumental)",
+                                          "youtube_id":  "s9R3BPfsvEY",
+                                          "url":  "https://www.youtube.com/watch?v=s9R3BPfsvEY",
+                                          "duration_sec":  159
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t You Worry (Instrumental)",
+                                          "youtube_id":  "BZRHWEQff2o",
+                                          "url":  "https://www.youtube.com/watch?v=BZRHWEQff2o",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stainless (Instrumental)",
+                                          "youtube_id":  "UC0zzQOoJcA",
+                                          "url":  "https://www.youtube.com/watch?v=UC0zzQOoJcA",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Space and Time (Instrumental)",
+                                          "youtube_id":  "LQa8N7VFF1c",
+                                          "url":  "https://www.youtube.com/watch?v=LQa8N7VFF1c",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dream State (Instrumental)",
+                                          "youtube_id":  "Vi0SdH-6b4M",
+                                          "url":  "https://www.youtube.com/watch?v=Vi0SdH-6b4M",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Good Feeling (Instrumental)",
+                                          "youtube_id":  "P3XbozPGC3s",
+                                          "url":  "https://www.youtube.com/watch?v=P3XbozPGC3s",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "What The?! (Instrumental)",
+                                          "youtube_id":  "CyqpMcbH-EI",
+                                          "url":  "https://www.youtube.com/watch?v=CyqpMcbH-EI",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Better Space (Instrumental)",
+                                          "youtube_id":  "ZeXvO4yfchw",
+                                          "url":  "https://www.youtube.com/watch?v=ZeXvO4yfchw",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dodging Raindrops (Instrumental)",
+                                          "youtube_id":  "WVicHKN2H-c",
+                                          "url":  "https://www.youtube.com/watch?v=WVicHKN2H-c",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rolling Through (Instrumental)",
+                                          "youtube_id":  "RhhU-rZeRHs",
+                                          "url":  "https://www.youtube.com/watch?v=RhhU-rZeRHs",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Born To Live (Instrumental)",
+                                          "youtube_id":  "AhV-FDLKryE",
+                                          "url":  "https://www.youtube.com/watch?v=AhV-FDLKryE",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Charge It Up (Instrumental)",
+                                          "youtube_id":  "_Vt2LMmtymo",
+                                          "url":  "https://www.youtube.com/watch?v=_Vt2LMmtymo",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lucid Dreams (Instrumental)",
+                                          "youtube_id":  "RQXJAvV8HJs",
+                                          "url":  "https://www.youtube.com/watch?v=RQXJAvV8HJs",
+                                          "duration_sec":  230
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Mosaic",
+                       "album_id":  "OLAK5uy_l3AQrL35yZdo0_reJY8KjasOPX6J4FcHY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Too Much To Think [Official Video]",
+                                          "youtube_id":  "t-8hSpJOAyo",
+                                          "url":  "https://www.youtube.com/watch?v=t-8hSpJOAyo",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 -  Wildfire [Audio]",
+                                          "youtube_id":  "VTH17ytkEYI",
+                                          "url":  "https://www.youtube.com/watch?v=VTH17ytkEYI",
+                                          "duration_sec":  329
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - The Night Is Young [Audio]",
+                                          "youtube_id":  "7NBfDkHq-c0",
+                                          "url":  "https://www.youtube.com/watch?v=7NBfDkHq-c0",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Island Sun [Audio]",
+                                          "youtube_id":  "I0QjXfFutG4",
+                                          "url":  "https://www.youtube.com/watch?v=I0QjXfFutG4",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Perfect Mistake [Audio]",
+                                          "youtube_id":  "mUNsSO_GQvY",
+                                          "url":  "https://www.youtube.com/watch?v=mUNsSO_GQvY",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Extension [Audio]",
+                                          "youtube_id":  "4ynlrPqxzZE",
+                                          "url":  "https://www.youtube.com/watch?v=4ynlrPqxzZE",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Inside Our Home [Audio]",
+                                          "youtube_id":  "JozU96IBupM",
+                                          "url":  "https://www.youtube.com/watch?v=JozU96IBupM",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - \u0027Til the City\u0027s On Fire [Official Video]",
+                                          "youtube_id":  "HY6nlIBVsDI",
+                                          "url":  "https://www.youtube.com/watch?v=HY6nlIBVsDI",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Too Late",
+                                          "youtube_id":  "Zvp2g9YHCuY",
+                                          "url":  "https://www.youtube.com/watch?v=Zvp2g9YHCuY",
+                                          "duration_sec":  324
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311- Hey Yo [Audio]",
+                                          "youtube_id":  "Gsq-opBiw-o",
+                                          "url":  "https://www.youtube.com/watch?v=Gsq-opBiw-o",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311- Places That the Mind Goes [Audio]",
+                                          "youtube_id":  "CzE-jpyfblg",
+                                          "url":  "https://www.youtube.com/watch?v=CzE-jpyfblg",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311- Face in the Wind [Audio]",
+                                          "youtube_id":  "_L-n5sTSRPY",
+                                          "url":  "https://www.youtube.com/watch?v=_L-n5sTSRPY",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Forever Now",
+                                          "youtube_id":  "u6sKlqWnjLs",
+                                          "url":  "https://www.youtube.com/watch?v=u6sKlqWnjLs",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Days of \u002788 [Audio]",
+                                          "youtube_id":  "NwLPif_kFDs",
+                                          "url":  "https://www.youtube.com/watch?v=NwLPif_kFDs",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - One and the Same [Audio]",
+                                          "youtube_id":  "5qcMfNDiTSg",
+                                          "url":  "https://www.youtube.com/watch?v=5qcMfNDiTSg",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Syntax Error",
+                                          "youtube_id":  "HG8O6SFrbMg",
+                                          "url":  "https://www.youtube.com/watch?v=HG8O6SFrbMg",
+                                          "duration_sec":  134
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311- On a Roll [Audio]",
+                                          "youtube_id":  "NgmESTgGu50",
+                                          "url":  "https://www.youtube.com/watch?v=NgmESTgGu50",
+                                          "duration_sec":  190
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Stereolithic",
+                       "album_id":  "OLAK5uy_kyGSXwu-7S5moQoYxc8ah_HE_g6QmA8lI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Ebb and Flow",
+                                          "youtube_id":  "mxWOfjScepg",
+                                          "url":  "https://www.youtube.com/watch?v=mxWOfjScepg",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Five of Everything (Official Music Video)",
+                                          "youtube_id":  "VXXnt1FBDGI",
+                                          "url":  "https://www.youtube.com/watch?v=VXXnt1FBDGI",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Showdown",
+                                          "youtube_id":  "EKDcW6t8gQc",
+                                          "url":  "https://www.youtube.com/watch?v=EKDcW6t8gQc",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Revelation of the Year",
+                                          "youtube_id":  "p6LP_fazj4w",
+                                          "url":  "https://www.youtube.com/watch?v=p6LP_fazj4w",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Sand Dollars",
+                                          "youtube_id":  "7SDkE6x_xD4",
+                                          "url":  "https://www.youtube.com/watch?v=7SDkE6x_xD4",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Boom Shanka",
+                                          "youtube_id":  "zsMTyA8qMCI",
+                                          "url":  "https://www.youtube.com/watch?v=zsMTyA8qMCI",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Make It Rough",
+                                          "youtube_id":  "OEewXJB5nnw",
+                                          "url":  "https://www.youtube.com/watch?v=OEewXJB5nnw",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - The Great Divide",
+                                          "youtube_id":  "oboOYZ1RmTI",
+                                          "url":  "https://www.youtube.com/watch?v=oboOYZ1RmTI",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Friday Afternoon",
+                                          "youtube_id":  "jbkJsEP1Bm0",
+                                          "url":  "https://www.youtube.com/watch?v=jbkJsEP1Bm0",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Simple True",
+                                          "youtube_id":  "TkgdSxF6maQ",
+                                          "url":  "https://www.youtube.com/watch?v=TkgdSxF6maQ",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - First Dimension",
+                                          "youtube_id":  "fXa6k7UxZ6I",
+                                          "url":  "https://www.youtube.com/watch?v=fXa6k7UxZ6I",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Made in the Shade",
+                                          "youtube_id":  "pUnTiKZIgFo",
+                                          "url":  "https://www.youtube.com/watch?v=pUnTiKZIgFo",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Existential Hero",
+                                          "youtube_id":  "rNeIC4bo_Bc",
+                                          "url":  "https://www.youtube.com/watch?v=rNeIC4bo_Bc",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - The Call",
+                                          "youtube_id":  "h5dlwaQHxtA",
+                                          "url":  "https://www.youtube.com/watch?v=h5dlwaQHxtA",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Tranquility",
+                                          "youtube_id":  "TvXW1WHm2s0",
+                                          "url":  "https://www.youtube.com/watch?v=TvXW1WHm2s0",
+                                          "duration_sec":  231
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Universal Pulse",
+                       "album_id":  "OLAK5uy_kvZo3B7QtFt08huemSWn4kNNWyqDGghCM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Time Bomb (Official w/ Slideshow)",
+                                          "youtube_id":  "nfBPrpsb6d0",
+                                          "url":  "https://www.youtube.com/watch?v=nfBPrpsb6d0",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Wild Nights (Official w/ Slideshow)",
+                                          "youtube_id":  "Vol9FFONxkg",
+                                          "url":  "https://www.youtube.com/watch?v=Vol9FFONxkg",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Sunset In July (Official)",
+                                          "youtube_id":  "1P2YSktr7xU",
+                                          "url":  "https://www.youtube.com/watch?v=1P2YSktr7xU",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Trouble (Official Animated Video)",
+                                          "youtube_id":  "tAgoT_HShSE",
+                                          "url":  "https://www.youtube.com/watch?v=tAgoT_HShSE",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Count Me In",
+                                          "youtube_id":  "UNrzVSxJaHg",
+                                          "url":  "https://www.youtube.com/watch?v=UNrzVSxJaHg",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rock On",
+                                          "youtube_id":  "i2OsHS4lHfk",
+                                          "url":  "https://www.youtube.com/watch?v=i2OsHS4lHfk",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Weightless",
+                                          "youtube_id":  "QAfQ-qscEKA",
+                                          "url":  "https://www.youtube.com/watch?v=QAfQ-qscEKA",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - \"And A Ways To Go\"",
+                                          "youtube_id":  "Z1ZFimicIkk",
+                                          "url":  "https://www.youtube.com/watch?v=Z1ZFimicIkk",
+                                          "duration_sec":  262
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Uplifter",
+                       "album_id":  "OLAK5uy_mNyh6WFviS_hon1qzKHByczz1xJv_gSDI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Hey You (Official Video)",
+                                          "youtube_id":  "CPu1iunLZZo",
+                                          "url":  "https://www.youtube.com/watch?v=CPu1iunLZZo",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - It\u0027s Alright",
+                                          "youtube_id":  "lzWBuHcHVK4",
+                                          "url":  "https://www.youtube.com/watch?v=lzWBuHcHVK4",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mix It Up",
+                                          "youtube_id":  "ay3dGkT8rNQ",
+                                          "url":  "https://www.youtube.com/watch?v=ay3dGkT8rNQ",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Golden Sunlight",
+                                          "youtube_id":  "Bjtybql9Vy4",
+                                          "url":  "https://www.youtube.com/watch?v=Bjtybql9Vy4",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "India Ink",
+                                          "youtube_id":  "Z8eScQVTXGU",
+                                          "url":  "https://www.youtube.com/watch?v=Z8eScQVTXGU",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daisy Cutter",
+                                          "youtube_id":  "WqQ4KpCRHJU",
+                                          "url":  "https://www.youtube.com/watch?v=WqQ4KpCRHJU",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Too Much Too Fast",
+                                          "youtube_id":  "g801bACK6b8",
+                                          "url":  "https://www.youtube.com/watch?v=g801bACK6b8",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Never Ending Summer",
+                                          "youtube_id":  "qmUstW8rNrE",
+                                          "url":  "https://www.youtube.com/watch?v=qmUstW8rNrE",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Two Drops In The Ocean",
+                                          "youtube_id":  "M-ssHBbK42M",
+                                          "url":  "https://www.youtube.com/watch?v=M-ssHBbK42M",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Something Out Of Nothing",
+                                          "youtube_id":  "iR26XMyEt60",
+                                          "url":  "https://www.youtube.com/watch?v=iR26XMyEt60",
+                                          "duration_sec":  265
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Jackpot",
+                                          "youtube_id":  "MCTV_TD1dL0",
+                                          "url":  "https://www.youtube.com/watch?v=MCTV_TD1dL0",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Heart Sings",
+                                          "youtube_id":  "Oe85uKGs8qY",
+                                          "url":  "https://www.youtube.com/watch?v=Oe85uKGs8qY",
+                                          "duration_sec":  262
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Don\u0027t Tread On Me",
+                       "album_id":  "OLAK5uy_mWJi4p-uTxbF7fuQLhB6wKOJELVzJrqbc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Don\u0027t Tread On Me (Official Video)",
+                                          "youtube_id":  "5KbR0jg48YI",
+                                          "url":  "https://www.youtube.com/watch?v=5KbR0jg48YI",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Thank Your Lucky Stars",
+                                          "youtube_id":  "wtIGj2Squ88",
+                                          "url":  "https://www.youtube.com/watch?v=wtIGj2Squ88",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Frolic Room",
+                                          "youtube_id":  "jz7QOgrXqiw",
+                                          "url":  "https://www.youtube.com/watch?v=jz7QOgrXqiw",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Speak Easy",
+                                          "youtube_id":  "EIetU_jQh20",
+                                          "url":  "https://www.youtube.com/watch?v=EIetU_jQh20",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Solar Flare",
+                                          "youtube_id":  "94TjyBdX0zg",
+                                          "url":  "https://www.youtube.com/watch?v=94TjyBdX0zg",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Waiting",
+                                          "youtube_id":  "ZzodK83BGr8",
+                                          "url":  "https://www.youtube.com/watch?v=ZzodK83BGr8",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Long For The Flowers",
+                                          "youtube_id":  "7uh46DAOY74",
+                                          "url":  "https://www.youtube.com/watch?v=7uh46DAOY74",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Getting Through To Her",
+                                          "youtube_id":  "xHGXgqVSMmk",
+                                          "url":  "https://www.youtube.com/watch?v=xHGXgqVSMmk",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Whiskey And Wine",
+                                          "youtube_id":  "lNJ8omJeCSc",
+                                          "url":  "https://www.youtube.com/watch?v=lNJ8omJeCSc",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Getting OK Now",
+                                          "youtube_id":  "CPc9jL7G9zs",
+                                          "url":  "https://www.youtube.com/watch?v=CPc9jL7G9zs",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "There\u0027s Always An Excuse",
+                                          "youtube_id":  "sN7f9IlZCf4",
+                                          "url":  "https://www.youtube.com/watch?v=sN7f9IlZCf4",
+                                          "duration_sec":  308
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Evolver",
+                       "album_id":  "OLAK5uy_nT0_HSfAQ30XF6342rc5T1KukQWVv574E",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Creatures (For A While) (Official Video)",
+                                          "youtube_id":  "wHXCyc279Cc",
+                                          "url":  "https://www.youtube.com/watch?v=wHXCyc279Cc",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Reconsider Everything",
+                                          "youtube_id":  "VJFLuNedFAg",
+                                          "url":  "https://www.youtube.com/watch?v=VJFLuNedFAg",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Crack the Code",
+                                          "youtube_id":  "Fqf9rlB0qUs",
+                                          "url":  "https://www.youtube.com/watch?v=Fqf9rlB0qUs",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Same Mistake Twice",
+                                          "youtube_id":  "pZ3Wn9h9dwE",
+                                          "url":  "https://www.youtube.com/watch?v=pZ3Wn9h9dwE",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Beyond the Gray Sky",
+                                          "youtube_id":  "5uyGjfNI21c",
+                                          "url":  "https://www.youtube.com/watch?v=5uyGjfNI21c",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Seems Uncertain",
+                                          "youtube_id":  "9upoieicVTI",
+                                          "url":  "https://www.youtube.com/watch?v=9upoieicVTI",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Still Dreaming",
+                                          "youtube_id":  "Bg1jxObjvxo",
+                                          "url":  "https://www.youtube.com/watch?v=Bg1jxObjvxo",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Give Me a Call",
+                                          "youtube_id":  "9LG_9J6D_vM",
+                                          "url":  "https://www.youtube.com/watch?v=9LG_9J6D_vM",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Dwell",
+                                          "youtube_id":  "QmTIejK833E",
+                                          "url":  "https://www.youtube.com/watch?v=QmTIejK833E",
+                                          "duration_sec":  158
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Other Side of Things",
+                                          "youtube_id":  "wCSvDYc8JEM",
+                                          "url":  "https://www.youtube.com/watch?v=wCSvDYc8JEM",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sometimes Jacks Rule the Realm",
+                                          "youtube_id":  "VGWsxuu7b_w",
+                                          "url":  "https://www.youtube.com/watch?v=VGWsxuu7b_w",
+                                          "duration_sec":  301
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Coda",
+                                          "youtube_id":  "B3YG0gwkl7o",
+                                          "url":  "https://www.youtube.com/watch?v=B3YG0gwkl7o",
+                                          "duration_sec":  74
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "From Chaos",
+                       "album_id":  "OLAK5uy_kN7SjEvWKwOOaYETzLGYQxB2FHoapKdz4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Get Worked",
+                                          "youtube_id":  "j18JjaBoFE4",
+                                          "url":  "https://www.youtube.com/watch?v=j18JjaBoFE4",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sick Tight",
+                                          "youtube_id":  "AXaVIbBx48E",
+                                          "url":  "https://www.youtube.com/watch?v=AXaVIbBx48E",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - You Wouldn\u0027t Believe (Official Video)",
+                                          "youtube_id":  "PC7Y7gJeBko",
+                                          "url":  "https://www.youtube.com/watch?v=PC7Y7gJeBko",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Full Ride",
+                                          "youtube_id":  "rdYoIjmxCHs",
+                                          "url":  "https://www.youtube.com/watch?v=rdYoIjmxCHs",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "From Chaos",
+                                          "youtube_id":  "G7XkaEh36gQ",
+                                          "url":  "https://www.youtube.com/watch?v=G7XkaEh36gQ",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Told Myself",
+                                          "youtube_id":  "W1RPg9z92NE",
+                                          "url":  "https://www.youtube.com/watch?v=W1RPg9z92NE",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Champagne",
+                                          "youtube_id":  "hALPmK93VDc",
+                                          "url":  "https://www.youtube.com/watch?v=hALPmK93VDc",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hostile Apostle",
+                                          "youtube_id":  "mtSgcs5oGmQ",
+                                          "url":  "https://www.youtube.com/watch?v=mtSgcs5oGmQ",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wake Your Mind Up",
+                                          "youtube_id":  "88UPIKobD-M",
+                                          "url":  "https://www.youtube.com/watch?v=88UPIKobD-M",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Amber (Official Music Video)",
+                                          "youtube_id":  "SUFSB2plwzM",
+                                          "url":  "https://www.youtube.com/watch?v=SUFSB2plwzM",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Uncalm",
+                                          "youtube_id":  "1wG_M-HWJDQ",
+                                          "url":  "https://www.youtube.com/watch?v=1wG_M-HWJDQ",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - I\u0027ll Be Here Awhile (Bonus Music Video)",
+                                          "youtube_id":  "CnYnO-eWwC4",
+                                          "url":  "https://www.youtube.com/watch?v=CnYnO-eWwC4",
+                                          "duration_sec":  208
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Soundsystem",
+                       "album_id":  "OLAK5uy_mssNtmBR3qXR-xJVGmhc7NmZzDElAPKXA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Freeze Time",
+                                          "youtube_id":  "OKiAeDMFd-A",
+                                          "url":  "https://www.youtube.com/watch?v=OKiAeDMFd-A",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Come Original (Official Video)",
+                                          "youtube_id":  "KWo-02Hsab4",
+                                          "url":  "https://www.youtube.com/watch?v=KWo-02Hsab4",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Large In The Margin",
+                                          "youtube_id":  "DXyN-hWy4ug",
+                                          "url":  "https://www.youtube.com/watch?v=DXyN-hWy4ug",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Flowing (Official Video)",
+                                          "youtube_id":  "kawylNdxPAg",
+                                          "url":  "https://www.youtube.com/watch?v=kawylNdxPAg",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Can\u0027t Fade Me",
+                                          "youtube_id":  "2m_lhGI-DXc",
+                                          "url":  "https://www.youtube.com/watch?v=2m_lhGI-DXc",
+                                          "duration_sec":  130
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Life\u0027s Not A Race",
+                                          "youtube_id":  "y6TfLuFhNzE",
+                                          "url":  "https://www.youtube.com/watch?v=y6TfLuFhNzE",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Strong All Along",
+                                          "youtube_id":  "floy2_Hl8l8",
+                                          "url":  "https://www.youtube.com/watch?v=floy2_Hl8l8",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sever",
+                                          "youtube_id":  "ft6Y1a9Re3Y",
+                                          "url":  "https://www.youtube.com/watch?v=ft6Y1a9Re3Y",
+                                          "duration_sec":  284
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Eons",
+                                          "youtube_id":  "x7oFWcuH2nk",
+                                          "url":  "https://www.youtube.com/watch?v=x7oFWcuH2nk",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Evolution",
+                                          "youtube_id":  "oYcC4xD0fPY",
+                                          "url":  "https://www.youtube.com/watch?v=oYcC4xD0fPY",
+                                          "duration_sec":  258
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Leaving Babylon",
+                                          "youtube_id":  "cj9o-Bcpmf8",
+                                          "url":  "https://www.youtube.com/watch?v=cj9o-Bcpmf8",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mindspin",
+                                          "youtube_id":  "GoLlE-RXvNY",
+                                          "url":  "https://www.youtube.com/watch?v=GoLlE-RXvNY",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Livin\u0027 \u0026 Rockin\u0027",
+                                          "youtube_id":  "F60mRF0LaV4",
+                                          "url":  "https://www.youtube.com/watch?v=F60mRF0LaV4",
+                                          "duration_sec":  164
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Transistor",
+                       "album_id":  "OLAK5uy_nxXMR4TpxeX0PQxP2kjea9MgbmcGpBbus",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Transistor (Official Video)",
+                                          "youtube_id":  "Ytx7CJzv2b4",
+                                          "url":  "https://www.youtube.com/watch?v=Ytx7CJzv2b4",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Prisoner (Official Video)",
+                                          "youtube_id":  "ymM3nP9I7c0",
+                                          "url":  "https://www.youtube.com/watch?v=ymM3nP9I7c0",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Galaxy",
+                                          "youtube_id":  "c26WyNHJEtc",
+                                          "url":  "https://www.youtube.com/watch?v=c26WyNHJEtc",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Beautiful Disaster (Bonus Music Video)",
+                                          "youtube_id":  "mjfT2joaJxs",
+                                          "url":  "https://www.youtube.com/watch?v=mjfT2joaJxs",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Inner Light Spectrum",
+                                          "youtube_id":  "EgPRbKFElSs",
+                                          "url":  "https://www.youtube.com/watch?v=EgPRbKFElSs",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Electricity",
+                                          "youtube_id":  "qoXEqV16fDM",
+                                          "url":  "https://www.youtube.com/watch?v=qoXEqV16fDM",
+                                          "duration_sec":  153
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "What Was I Thinking",
+                                          "youtube_id":  "hAkUDcCVCDk",
+                                          "url":  "https://www.youtube.com/watch?v=hAkUDcCVCDk",
+                                          "duration_sec":  158
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Jupiter",
+                                          "youtube_id":  "-3sYYuWpjlc",
+                                          "url":  "https://www.youtube.com/watch?v=-3sYYuWpjlc",
+                                          "duration_sec":  164
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Use Of Time",
+                                          "youtube_id":  "A5d69kQsKzo",
+                                          "url":  "https://www.youtube.com/watch?v=A5d69kQsKzo",
+                                          "duration_sec":  265
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Continuous Life",
+                                          "youtube_id":  "yhM5yU34eO0",
+                                          "url":  "https://www.youtube.com/watch?v=yhM5yU34eO0",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "No Control",
+                                          "youtube_id":  "roscHsOmOJ0",
+                                          "url":  "https://www.youtube.com/watch?v=roscHsOmOJ0",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Running",
+                                          "youtube_id":  "2-ZdrDOEKEA",
+                                          "url":  "https://www.youtube.com/watch?v=2-ZdrDOEKEA",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Color",
+                                          "youtube_id":  "-5Nk-ILVSsE",
+                                          "url":  "https://www.youtube.com/watch?v=-5Nk-ILVSsE",
+                                          "duration_sec":  115
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Light Years",
+                                          "youtube_id":  "ldqFNuViNcg",
+                                          "url":  "https://www.youtube.com/watch?v=ldqFNuViNcg",
+                                          "duration_sec":  147
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Creature Feature",
+                                          "youtube_id":  "KBCPuXyk5aI",
+                                          "url":  "https://www.youtube.com/watch?v=KBCPuXyk5aI",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tune In",
+                                          "youtube_id":  "xk3UmzSXd7w",
+                                          "url":  "https://www.youtube.com/watch?v=xk3UmzSXd7w",
+                                          "duration_sec":  137
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rub a Dub",
+                                          "youtube_id":  "tvydR4D_qlQ",
+                                          "url":  "https://www.youtube.com/watch?v=tvydR4D_qlQ",
+                                          "duration_sec":  161
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Starshines",
+                                          "youtube_id":  "22Yz_AyFVGQ",
+                                          "url":  "https://www.youtube.com/watch?v=22Yz_AyFVGQ",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Strangers",
+                                          "youtube_id":  "RvW5C5lZJyY",
+                                          "url":  "https://www.youtube.com/watch?v=RvW5C5lZJyY",
+                                          "duration_sec":  161
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Borders",
+                                          "youtube_id":  "AgguUWd-BJo",
+                                          "url":  "https://www.youtube.com/watch?v=AgguUWd-BJo",
+                                          "duration_sec":  163
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stealing Happy Hours",
+                                          "youtube_id":  "P22-e4Ol49s",
+                                          "url":  "https://www.youtube.com/watch?v=P22-e4Ol49s",
+                                          "duration_sec":  351
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "311",
+                       "album_id":  "OLAK5uy_lzO_dZcw5Jn-JZQgmvNbssFV49SnW5YuA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Down (Official 4K Video)",
+                                          "youtube_id":  "lYBIRHi5-o8",
+                                          "url":  "https://www.youtube.com/watch?v=lYBIRHi5-o8",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Random (Official Audio)",
+                                          "youtube_id":  "CAKkCv6pSwg",
+                                          "url":  "https://www.youtube.com/watch?v=CAKkCv6pSwg",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Jackolantern\u0027s Weather (Official Audio)",
+                                          "youtube_id":  "IyICzUc9ixE",
+                                          "url":  "https://www.youtube.com/watch?v=IyICzUc9ixE",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - All Mixed Up (Official 4K Video)",
+                                          "youtube_id":  "JjTjtJDZomw",
+                                          "url":  "https://www.youtube.com/watch?v=JjTjtJDZomw",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Hive (Official Audio)",
+                                          "youtube_id":  "wA5mHla5mPU",
+                                          "url":  "https://www.youtube.com/watch?v=wA5mHla5mPU",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Guns (Are for Pussies) (Official Audio)",
+                                          "youtube_id":  "322vz6T_qjE",
+                                          "url":  "https://www.youtube.com/watch?v=322vz6T_qjE",
+                                          "duration_sec":  138
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Misdirected Hostility (Official Audio)",
+                                          "youtube_id":  "kOk0ktaYbLs",
+                                          "url":  "https://www.youtube.com/watch?v=kOk0ktaYbLs",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Purpose (Official Audio)",
+                                          "youtube_id":  "SRilt1KfQ0A",
+                                          "url":  "https://www.youtube.com/watch?v=SRilt1KfQ0A",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Loco (Official Audio)",
+                                          "youtube_id":  "qX65huFqdP8",
+                                          "url":  "https://www.youtube.com/watch?v=qX65huFqdP8",
+                                          "duration_sec":  114
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Brodels (Official Audio)",
+                                          "youtube_id":  "ACyGGH7KMyo",
+                                          "url":  "https://www.youtube.com/watch?v=ACyGGH7KMyo",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Don\u0027t Stay Home (Official 4K Video)",
+                                          "youtube_id":  "NoDsJAiseGg",
+                                          "url":  "https://www.youtube.com/watch?v=NoDsJAiseGg",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - DLMD (Official Audio)",
+                                          "youtube_id":  "dNAIkzl39AY",
+                                          "url":  "https://www.youtube.com/watch?v=dNAIkzl39AY",
+                                          "duration_sec":  134
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Sweet (Official Audio)",
+                                          "youtube_id":  "ixjb3IVvowo",
+                                          "url":  "https://www.youtube.com/watch?v=ixjb3IVvowo",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - T \u0026 P Combo (Official Audio)",
+                                          "youtube_id":  "9j39Rbaa-4I",
+                                          "url":  "https://www.youtube.com/watch?v=9j39Rbaa-4I",
+                                          "duration_sec":  174
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Grassroots",
+                       "album_id":  "OLAK5uy_kFqdhHYZw88FkgzHVCiBDKNZGXpLP9jJc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Homebrew (Bonus Music Video)",
+                                          "youtube_id":  "rgdbmoLNRTM",
+                                          "url":  "https://www.youtube.com/watch?v=rgdbmoLNRTM",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lucky",
+                                          "youtube_id":  "IM7-GD8Fq8A",
+                                          "url":  "https://www.youtube.com/watch?v=IM7-GD8Fq8A",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Nutsymtom",
+                                          "youtube_id":  "NJLJXbOM1zw",
+                                          "url":  "https://www.youtube.com/watch?v=NJLJXbOM1zw",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "8:16 A.M.",
+                                          "youtube_id":  "QmmVKaLlEhg",
+                                          "url":  "https://www.youtube.com/watch?v=QmmVKaLlEhg",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Omaha Stylee",
+                                          "youtube_id":  "rokq0CIfXXk",
+                                          "url":  "https://www.youtube.com/watch?v=rokq0CIfXXk",
+                                          "duration_sec":  255
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Applied Science",
+                                          "youtube_id":  "zhWWotSRUGY",
+                                          "url":  "https://www.youtube.com/watch?v=zhWWotSRUGY",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Taiyed",
+                                          "youtube_id":  "CG7t6gMXIJs",
+                                          "url":  "https://www.youtube.com/watch?v=CG7t6gMXIJs",
+                                          "duration_sec":  110
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Silver",
+                                          "youtube_id":  "-8oTCn43MYE",
+                                          "url":  "https://www.youtube.com/watch?v=-8oTCn43MYE",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Grassroots",
+                                          "youtube_id":  "xTAZ6z34uQM",
+                                          "url":  "https://www.youtube.com/watch?v=xTAZ6z34uQM",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Salsa",
+                                          "youtube_id":  "X2x0w5kM2DY",
+                                          "url":  "https://www.youtube.com/watch?v=X2x0w5kM2DY",
+                                          "duration_sec":  148
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lose",
+                                          "youtube_id":  "NC5QvCPW9YA",
+                                          "url":  "https://www.youtube.com/watch?v=NC5QvCPW9YA",
+                                          "duration_sec":  258
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Six",
+                                          "youtube_id":  "8gZ7kiFzqBg",
+                                          "url":  "https://www.youtube.com/watch?v=8gZ7kiFzqBg",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Offbeat Bare Ass",
+                                          "youtube_id":  "c9je8CcJTVc",
+                                          "url":  "https://www.youtube.com/watch?v=c9je8CcJTVc",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "1, 2, 3",
+                                          "youtube_id":  "jNnB_WNZsFU",
+                                          "url":  "https://www.youtube.com/watch?v=jNnB_WNZsFU",
+                                          "duration_sec":  180
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Music",
+                       "album_id":  "OLAK5uy_n9fHQjJhLGdUc6MxPYODuI3yg6j1G5jDk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Welcome",
+                                          "youtube_id":  "93Uxa9eV_L0",
+                                          "url":  "https://www.youtube.com/watch?v=93Uxa9eV_L0",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Freak Out",
+                                          "youtube_id":  "ltUD6POLd1w",
+                                          "url":  "https://www.youtube.com/watch?v=ltUD6POLd1w",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Visit",
+                                          "youtube_id":  "8BlAu143jzg",
+                                          "url":  "https://www.youtube.com/watch?v=8BlAu143jzg",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Paradise",
+                                          "youtube_id":  "HYZorZRcd3U",
+                                          "url":  "https://www.youtube.com/watch?v=HYZorZRcd3U",
+                                          "duration_sec":  303
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Unity",
+                                          "youtube_id":  "G9IEOacJo4A",
+                                          "url":  "https://www.youtube.com/watch?v=G9IEOacJo4A",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hydroponic",
+                                          "youtube_id":  "hsnprJ-tTyw",
+                                          "url":  "https://www.youtube.com/watch?v=hsnprJ-tTyw",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Stoney Baby",
+                                          "youtube_id":  "uKFmDxt5tvE",
+                                          "url":  "https://www.youtube.com/watch?v=uKFmDxt5tvE",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Nix Hex",
+                                          "youtube_id":  "AR_WWXatF7k",
+                                          "url":  "https://www.youtube.com/watch?v=AR_WWXatF7k",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Plain",
+                                          "youtube_id":  "0ymI3yZ9rpI",
+                                          "url":  "https://www.youtube.com/watch?v=0ymI3yZ9rpI",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Feels So Good",
+                                          "youtube_id":  "ebLhpeLLg0I",
+                                          "url":  "https://www.youtube.com/watch?v=ebLhpeLLg0I",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Do You Right (Official Video)",
+                                          "youtube_id":  "2ceTvHMuzzM",
+                                          "url":  "https://www.youtube.com/watch?v=2ceTvHMuzzM",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fat Chance",
+                                          "youtube_id":  "Z-JevIdPDJc",
+                                          "url":  "https://www.youtube.com/watch?v=Z-JevIdPDJc",
+                                          "duration_sec":  305
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "With the Unity Orchestra - Live from New Orleans - 311 Day 2014",
+                       "album_id":  "OLAK5uy_nx9RUhJZlyrH77pce8ProSxpfSOCen-4o",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Intro / Overture (Live) (feat. the Unity Orchestra)",
+                                          "youtube_id":  "jvnZX7iWBzI",
+                                          "url":  "https://www.youtube.com/watch?v=jvnZX7iWBzI",
+                                          "duration_sec":  158
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sometimes Jacks Rule the Realm (Live) (feat. the Unity Orchestra)",
+                                          "youtube_id":  "zBOpvMhzyq4",
+                                          "url":  "https://www.youtube.com/watch?v=zBOpvMhzyq4",
+                                          "duration_sec":  314
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Coda (Live) (feat. the Unity Orchestra)",
+                                          "youtube_id":  "Cy-NVwxkqrk",
+                                          "url":  "https://www.youtube.com/watch?v=Cy-NVwxkqrk",
+                                          "duration_sec":  78
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Use of Time (Live) (feat. the Unity Orchestra)",
+                                          "youtube_id":  "jNxNrg33n0o",
+                                          "url":  "https://www.youtube.com/watch?v=jNxNrg33n0o",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Time Is Precious (Live) (feat. the Unity Orchestra)",
+                                          "youtube_id":  "A1ftKEtRWkA",
+                                          "url":  "https://www.youtube.com/watch?v=A1ftKEtRWkA",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dreamland (Live) (feat. the Unity Orchestra)",
+                                          "youtube_id":  "tvTJOmSNNXo",
+                                          "url":  "https://www.youtube.com/watch?v=tvTJOmSNNXo",
+                                          "duration_sec":  85
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Beyond the Gray Sky (Live) (feat. the Unity Orchestra)",
+                                          "youtube_id":  "l47S9rUpeZI",
+                                          "url":  "https://www.youtube.com/watch?v=l47S9rUpeZI",
+                                          "duration_sec":  267
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Will the World (Live) (feat. the Unity Orchestra)",
+                                          "youtube_id":  "Af8Qrrjcnc0",
+                                          "url":  "https://www.youtube.com/watch?v=Af8Qrrjcnc0",
+                                          "duration_sec":  66
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Eons (Live) (feat. the Unity Orchestra)",
+                                          "youtube_id":  "kkGYiJR5mfA",
+                                          "url":  "https://www.youtube.com/watch?v=kkGYiJR5mfA",
+                                          "duration_sec":  213
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Mardi Gras 2020 (Live)",
+                       "album_id":  "OLAK5uy_kId0r7KPsOw9NbS7KcqOtxBWLZyuV0DWM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Beautiful Disaster (Live)",
+                                          "youtube_id":  "KX57ZgQKVSo",
+                                          "url":  "https://www.youtube.com/watch?v=KX57ZgQKVSo",
+                                          "duration_sec":  248
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All Mixed Up (Live)",
+                                          "youtube_id":  "HjfvTzxNqJE",
+                                          "url":  "https://www.youtube.com/watch?v=HjfvTzxNqJE",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Silver (Live)",
+                                          "youtube_id":  "Ap796uQX2jw",
+                                          "url":  "https://www.youtube.com/watch?v=Ap796uQX2jw",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Come Original (Live)",
+                                          "youtube_id":  "YKoMo6IRFSM",
+                                          "url":  "https://www.youtube.com/watch?v=YKoMo6IRFSM",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gap (Live)",
+                                          "youtube_id":  "wBy9QbAkUVE",
+                                          "url":  "https://www.youtube.com/watch?v=wBy9QbAkUVE",
+                                          "duration_sec":  139
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "What the?! (Live)",
+                                          "youtube_id":  "IQCfFSQnTsk",
+                                          "url":  "https://www.youtube.com/watch?v=IQCfFSQnTsk",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Stay Home (Live)",
+                                          "youtube_id":  "NwWqcud34aQ",
+                                          "url":  "https://www.youtube.com/watch?v=NwWqcud34aQ",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stainless (Live)",
+                                          "youtube_id":  "fubg5krF4lE",
+                                          "url":  "https://www.youtube.com/watch?v=fubg5krF4lE",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Do You Right (Live)",
+                                          "youtube_id":  "9E688yKpagg",
+                                          "url":  "https://www.youtube.com/watch?v=9E688yKpagg",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Purpose (Live)",
+                                          "youtube_id":  "cDHRayQyp7g",
+                                          "url":  "https://www.youtube.com/watch?v=cDHRayQyp7g",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Good Feeling (Live)",
+                                          "youtube_id":  "IXMS91ptl-k",
+                                          "url":  "https://www.youtube.com/watch?v=IXMS91ptl-k",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Beyond the Gray Sky (Live)",
+                                          "youtube_id":  "YlAUUJZgjhk",
+                                          "url":  "https://www.youtube.com/watch?v=YlAUUJZgjhk",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Better Space (Live)",
+                                          "youtube_id":  "C_TbZvVb_qk",
+                                          "url":  "https://www.youtube.com/watch?v=C_TbZvVb_qk",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Applied Science (Live)",
+                                          "youtube_id":  "M5SleV02MIk",
+                                          "url":  "https://www.youtube.com/watch?v=M5SleV02MIk",
+                                          "duration_sec":  516
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t You Worry (Live)",
+                                          "youtube_id":  "5frSsiLAOh4",
+                                          "url":  "https://www.youtube.com/watch?v=5frSsiLAOh4",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Wouldn\u0027t Believe (Live)",
+                                          "youtube_id":  "T46kTdJiAGo",
+                                          "url":  "https://www.youtube.com/watch?v=T46kTdJiAGo",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hydroponic (Live)",
+                                          "youtube_id":  "CGpFvCQIGZ0",
+                                          "url":  "https://www.youtube.com/watch?v=CGpFvCQIGZ0",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Amber (Live)",
+                                          "youtube_id":  "N01TJdL15dY",
+                                          "url":  "https://www.youtube.com/watch?v=N01TJdL15dY",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sick Tight (Live)",
+                                          "youtube_id":  "KJq3XQz83w8",
+                                          "url":  "https://www.youtube.com/watch?v=KJq3XQz83w8",
+                                          "duration_sec":  167
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Creatures (Live)",
+                                          "youtube_id":  "M6e3GDL48EA",
+                                          "url":  "https://www.youtube.com/watch?v=M6e3GDL48EA",
+                                          "duration_sec":  286
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Down (Live)",
+                                          "youtube_id":  "1qAngJwcrT8",
+                                          "url":  "https://www.youtube.com/watch?v=1qAngJwcrT8",
+                                          "duration_sec":  207
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "311 Live",
+                       "album_id":  "OLAK5uy_mM7_HsTfbkKu_3F4oDJKft0mX9To_F52U",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Down (Live at the UNO Lakefront Arena, New Orleans, LA - September 1997)",
+                                          "youtube_id":  "eiH0qAwaQc0",
+                                          "url":  "https://www.youtube.com/watch?v=eiH0qAwaQc0",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Homebrew (Live at the UNO Lakefront Arena, New Orleans, LA - September 1997)",
+                                          "youtube_id":  "FXYn_2hlUA0",
+                                          "url":  "https://www.youtube.com/watch?v=FXYn_2hlUA0",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Beautiful Disaster (Live at the UNO Lakefront Arena, New Orleans, LA - September 1997)",
+                                          "youtube_id":  "eN1To_IwFaw",
+                                          "url":  "https://www.youtube.com/watch?v=eN1To_IwFaw",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Misdirected Hostility (Live at the UNO Lakefront Arena, New Orleans, LA - September 1997)",
+                                          "youtube_id":  "5-Mxb5wEhjo",
+                                          "url":  "https://www.youtube.com/watch?v=5-Mxb5wEhjo",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Freak Out (Live at the UNO Lakefront Arena, New Orleans, LA - September 1997)",
+                                          "youtube_id":  "OurcmFAeOx8",
+                                          "url":  "https://www.youtube.com/watch?v=OurcmFAeOx8",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Nix Hex (Live at the UNO Lakefront Arena, New Orleans, LA - September 1997)",
+                                          "youtube_id":  "APDutFLAE2I",
+                                          "url":  "https://www.youtube.com/watch?v=APDutFLAE2I",
+                                          "duration_sec":  304
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Applied Science (Live at the UNO Lakefront Arena, New Orleans, LA - September 1997)",
+                                          "youtube_id":  "5tArbZ5GKUg",
+                                          "url":  "https://www.youtube.com/watch?v=5tArbZ5GKUg",
+                                          "duration_sec":  322
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Omaha Stylee (Live at the UNO Lakefront Arena, New Orleans, LA - September 1997)",
+                                          "youtube_id":  "Mg9hrg1Rt0I",
+                                          "url":  "https://www.youtube.com/watch?v=Mg9hrg1Rt0I",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tribute (Live at the UNO Lakefront Arena, New Orleans, LA - September 1997)",
+                                          "youtube_id":  "t2Wnd14rxtY",
+                                          "url":  "https://www.youtube.com/watch?v=t2Wnd14rxtY",
+                                          "duration_sec":  274
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Galaxy (Live at the UNO Lakefront Arena, New Orleans, LA - September 1997)",
+                                          "youtube_id":  "K0IDFebqkeI",
+                                          "url":  "https://www.youtube.com/watch?v=K0IDFebqkeI",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Light Years (Live at the UNO Lakefront Arena, New Orleans, LA - September 1997)",
+                                          "youtube_id":  "cmdykzSyH8o",
+                                          "url":  "https://www.youtube.com/watch?v=cmdykzSyH8o",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hydroponic (Live at the UNO Lakefront Arena, New Orleans, LA - September 1997)",
+                                          "youtube_id":  "FA1RwNZwbUM",
+                                          "url":  "https://www.youtube.com/watch?v=FA1RwNZwbUM",
+                                          "duration_sec":  318
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Who\u0027s Got The Herb? (Live at the UNO Lakefront Arena, New Orleans, LA - September 1997)",
+                                          "youtube_id":  "2weP6F3T7No",
+                                          "url":  "https://www.youtube.com/watch?v=2weP6F3T7No",
+                                          "duration_sec":  237
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Feels So Good (Live at the UNO Lakefront Arena, New Orleans, LA - September 1997)",
+                                          "youtube_id":  "ydXGJesMAK8",
+                                          "url":  "https://www.youtube.com/watch?v=ydXGJesMAK8",
+                                          "duration_sec":  263
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Essential 311",
+                       "album_id":  "OLAK5uy_mEibWypqhq4Vv5SqmWHty5VUJdVeYcm4M",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Freak Out",
+                                          "youtube_id":  "U0efbR-lqRA",
+                                          "url":  "https://www.youtube.com/watch?v=U0efbR-lqRA",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Do You Right (Official Video)",
+                                          "youtube_id":  "2ceTvHMuzzM",
+                                          "url":  "https://www.youtube.com/watch?v=2ceTvHMuzzM",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Homebrew (Bonus Music Video)",
+                                          "youtube_id":  "rgdbmoLNRTM",
+                                          "url":  "https://www.youtube.com/watch?v=rgdbmoLNRTM",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Omaha Stylee",
+                                          "youtube_id":  "W5yZiE91_wQ",
+                                          "url":  "https://www.youtube.com/watch?v=W5yZiE91_wQ",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "1, 2, 3",
+                                          "youtube_id":  "qmpf18V3ImI",
+                                          "url":  "https://www.youtube.com/watch?v=qmpf18V3ImI",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Down (Official 4K Video)",
+                                          "youtube_id":  "lYBIRHi5-o8",
+                                          "url":  "https://www.youtube.com/watch?v=lYBIRHi5-o8",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - All Mixed Up (Official 4K Video)",
+                                          "youtube_id":  "JjTjtJDZomw",
+                                          "url":  "https://www.youtube.com/watch?v=JjTjtJDZomw",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Hive (Official Audio)",
+                                          "youtube_id":  "wA5mHla5mPU",
+                                          "url":  "https://www.youtube.com/watch?v=wA5mHla5mPU",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Purpose (Official Audio)",
+                                          "youtube_id":  "SRilt1KfQ0A",
+                                          "url":  "https://www.youtube.com/watch?v=SRilt1KfQ0A",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Don\u0027t Stay Home (Official 4K Video)",
+                                          "youtube_id":  "NoDsJAiseGg",
+                                          "url":  "https://www.youtube.com/watch?v=NoDsJAiseGg",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Transistor (Official Video)",
+                                          "youtube_id":  "Ytx7CJzv2b4",
+                                          "url":  "https://www.youtube.com/watch?v=Ytx7CJzv2b4",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Prisoner (Official Video)",
+                                          "youtube_id":  "ymM3nP9I7c0",
+                                          "url":  "https://www.youtube.com/watch?v=ymM3nP9I7c0",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Beautiful Disaster (Bonus Music Video)",
+                                          "youtube_id":  "mjfT2joaJxs",
+                                          "url":  "https://www.youtube.com/watch?v=mjfT2joaJxs",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Use of Time",
+                                          "youtube_id":  "HsFk9U1TwjM",
+                                          "url":  "https://www.youtube.com/watch?v=HsFk9U1TwjM",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rub a Dub",
+                                          "youtube_id":  "6IAMkNuuqFE",
+                                          "url":  "https://www.youtube.com/watch?v=6IAMkNuuqFE",
+                                          "duration_sec":  161
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stealing Happy Hours",
+                                          "youtube_id":  "9bOw6tOsnWM",
+                                          "url":  "https://www.youtube.com/watch?v=9bOw6tOsnWM",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Come Original (Official Video)",
+                                          "youtube_id":  "KWo-02Hsab4",
+                                          "url":  "https://www.youtube.com/watch?v=KWo-02Hsab4",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Flowing (Official Video)",
+                                          "youtube_id":  "kawylNdxPAg",
+                                          "url":  "https://www.youtube.com/watch?v=kawylNdxPAg",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sick Tight",
+                                          "youtube_id":  "JtvLjLCoRoA",
+                                          "url":  "https://www.youtube.com/watch?v=JtvLjLCoRoA",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - You Wouldn\u0027t Believe (Official Video)",
+                                          "youtube_id":  "PC7Y7gJeBko",
+                                          "url":  "https://www.youtube.com/watch?v=PC7Y7gJeBko",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Champagne",
+                                          "youtube_id":  "LJceRBpzT6A",
+                                          "url":  "https://www.youtube.com/watch?v=LJceRBpzT6A",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Amber (Official Music Video)",
+                                          "youtube_id":  "SUFSB2plwzM",
+                                          "url":  "https://www.youtube.com/watch?v=SUFSB2plwzM",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - I\u0027ll Be Here Awhile (Bonus Music Video)",
+                                          "youtube_id":  "CnYnO-eWwC4",
+                                          "url":  "https://www.youtube.com/watch?v=CnYnO-eWwC4",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Creatures (For A While) (Official Video)",
+                                          "youtube_id":  "wHXCyc279Cc",
+                                          "url":  "https://www.youtube.com/watch?v=wHXCyc279Cc",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Beyond the Gray Sky",
+                                          "youtube_id":  "UNwTgrXr7Xc",
+                                          "url":  "https://www.youtube.com/watch?v=UNwTgrXr7Xc",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Love Song (Official Video)",
+                                          "youtube_id":  "egX9ZDaIrkU",
+                                          "url":  "https://www.youtube.com/watch?v=egX9ZDaIrkU",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Don\u0027t Tread On Me (Official Video)",
+                                          "youtube_id":  "5KbR0jg48YI",
+                                          "url":  "https://www.youtube.com/watch?v=5KbR0jg48YI",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Speak Easy",
+                                          "youtube_id":  "7JTm29JGcgY",
+                                          "url":  "https://www.youtube.com/watch?v=7JTm29JGcgY",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Hey You (Official Video)",
+                                          "youtube_id":  "CPu1iunLZZo",
+                                          "url":  "https://www.youtube.com/watch?v=CPu1iunLZZo",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Golden Sunlight",
+                                          "youtube_id":  "VBBlt_XflmQ",
+                                          "url":  "https://www.youtube.com/watch?v=VBBlt_XflmQ",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Time Bomb",
+                                          "youtube_id":  "VJDWyDFt8ws",
+                                          "url":  "https://www.youtube.com/watch?v=VJDWyDFt8ws",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sunset in July",
+                                          "youtube_id":  "mtYAzexUWGk",
+                                          "url":  "https://www.youtube.com/watch?v=mtYAzexUWGk",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Five of Everything",
+                                          "youtube_id":  "sOUBPUUywfo",
+                                          "url":  "https://www.youtube.com/watch?v=sOUBPUUywfo",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sand Dollars",
+                                          "youtube_id":  "4ZyB2Q831fI",
+                                          "url":  "https://www.youtube.com/watch?v=4ZyB2Q831fI",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tranquility",
+                                          "youtube_id":  "lILkiPehyNQ",
+                                          "url":  "https://www.youtube.com/watch?v=lILkiPehyNQ",
+                                          "duration_sec":  225
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "ARCHIVE",
+                       "album_id":  "OLAK5uy_lW9Ww9ObMngzaiS-gzU39bTzPoNmUa1uo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Transistor Intro (\u0027Transistor\u0027 Hidden Track - 1997)",
+                                          "youtube_id":  "lyx4kiW8S4k",
+                                          "url":  "https://www.youtube.com/watch?v=lyx4kiW8S4k",
+                                          "duration_sec":  102
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Let the Cards Fall (\u0027311\u0027 Outtake - 1995 - Official Audio)",
+                                          "youtube_id":  "XF9dVpqv4-c",
+                                          "url":  "https://www.youtube.com/watch?v=XF9dVpqv4-c",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Outside (from \u0027Senior Trip\u0027 OST - 1996 - Official Audio)",
+                                          "youtube_id":  "BYQfy-5RxOk",
+                                          "url":  "https://www.youtube.com/watch?v=BYQfy-5RxOk",
+                                          "duration_sec":  119
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Gap (\u0027311\u0027 Outtake - 1995 - Official Audio)",
+                                          "youtube_id":  "cbmxKsW0jZg",
+                                          "url":  "https://www.youtube.com/watch?v=cbmxKsW0jZg",
+                                          "duration_sec":  132
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Tribute (\u0027311\u0027 Outtake - 1995 - Official Audio)",
+                                          "youtube_id":  "d-sMoyg77Bc",
+                                          "url":  "https://www.youtube.com/watch?v=d-sMoyg77Bc",
+                                          "duration_sec":  258
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Firewater (Slo-Mo) (\u0027311\u0027 Outtake - 1995 - Official Audio)",
+                                          "youtube_id":  "XlyPeeoxrAs",
+                                          "url":  "https://www.youtube.com/watch?v=XlyPeeoxrAs",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blizza (\u0027Soundsystem\u0027 Japan Bonus Track - 1999)",
+                                          "youtube_id":  "_RaQTL8vLIU",
+                                          "url":  "https://www.youtube.com/watch?v=_RaQTL8vLIU",
+                                          "duration_sec":  84
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dancehall",
+                                          "youtube_id":  "hfVUcVjWcTc",
+                                          "url":  "https://www.youtube.com/watch?v=hfVUcVjWcTc",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bomb the Town",
+                                          "youtube_id":  "RKp3h-xHxfg",
+                                          "url":  "https://www.youtube.com/watch?v=RKp3h-xHxfg",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Will the World",
+                                          "youtube_id":  "1nnF8odd1qI",
+                                          "url":  "https://www.youtube.com/watch?v=1nnF8odd1qI",
+                                          "duration_sec":  65
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "We Do It Like This",
+                                          "youtube_id":  "-OUiQurMwyY",
+                                          "url":  "https://www.youtube.com/watch?v=-OUiQurMwyY",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dreamland",
+                                          "youtube_id":  "0iGM6uZuZBo",
+                                          "url":  "https://www.youtube.com/watch?v=0iGM6uZuZBo",
+                                          "duration_sec":  72
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "What Do You Do (\u0027Evolver\u0027 Japan Bonus Track - 2003)",
+                                          "youtube_id":  "azb_kaprFvY",
+                                          "url":  "https://www.youtube.com/watch?v=azb_kaprFvY",
+                                          "duration_sec":  159
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Little Brother (\u0027Don\u0027t Tread On Me\u0027 Japan Bonus Track - 2005)",
+                                          "youtube_id":  "2MUlaJ3emO4",
+                                          "url":  "https://www.youtube.com/watch?v=2MUlaJ3emO4",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Like the Way (\u0027Uplifter\u0027 Bonus Track - 2009)",
+                                          "youtube_id":  "84w3Qo-3ay4",
+                                          "url":  "https://www.youtube.com/watch?v=84w3Qo-3ay4",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Get Down (\u0027Uplifter\u0027 Bonus Track - 2009)",
+                                          "youtube_id":  "opKa1jBr8Nc",
+                                          "url":  "https://www.youtube.com/watch?v=opKa1jBr8Nc",
+                                          "duration_sec":  306
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "How Long Has It Been (\u0027Uplifter\u0027 Bonus Track - 2009)",
+                                          "youtube_id":  "HVy9hyFGxPM",
+                                          "url":  "https://www.youtube.com/watch?v=HVy9hyFGxPM",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sun Come Through (\u0027Uplifter\u0027 Bonus Track - 2009)",
+                                          "youtube_id":  "cb9dSqc_Rk0",
+                                          "url":  "https://www.youtube.com/watch?v=cb9dSqc_Rk0",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Vape\u0027n Away (\u0027Stereolithic\u0027 311 Day Edition - 2014)",
+                                          "youtube_id":  "dSMXiVZZYLs",
+                                          "url":  "https://www.youtube.com/watch?v=dSMXiVZZYLs",
+                                          "duration_sec":  293
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Summer of Love (Original Version - 1994)",
+                                          "youtube_id":  "pwVu4q-YDxc",
+                                          "url":  "https://www.youtube.com/watch?v=pwVu4q-YDxc",
+                                          "duration_sec":  327
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Juan Bond (\u0027311\u0027 Sessions - Official Audio)",
+                                          "youtube_id":  "lE0xUCDy-wg",
+                                          "url":  "https://www.youtube.com/watch?v=lE0xUCDy-wg",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Firewater (311 Sessions (Normal Speed))",
+                                          "youtube_id":  "CHQTL73sUuo",
+                                          "url":  "https://www.youtube.com/watch?v=CHQTL73sUuo",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Next (\u0027311\u0027 Sessions - Official Audio)",
+                                          "youtube_id":  "gDR-MSE_q04",
+                                          "url":  "https://www.youtube.com/watch?v=gDR-MSE_q04",
+                                          "duration_sec":  104
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Grifter (Transistor Sessions) (Audio)",
+                                          "youtube_id":  "W7NtP3osK1U",
+                                          "url":  "https://www.youtube.com/watch?v=W7NtP3osK1U",
+                                          "duration_sec":  173
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Writer\u0027s Block Party (Transistor Sessions) (Audio)",
+                                          "youtube_id":  "w68MaWJqtqg",
+                                          "url":  "https://www.youtube.com/watch?v=w68MaWJqtqg",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Earth People (Transistor Sessions) (Audio)",
+                                          "youtube_id":  "qpPNkWpI0cI",
+                                          "url":  "https://www.youtube.com/watch?v=qpPNkWpI0cI",
+                                          "duration_sec":  141
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Quickening (Transistor Sessions)",
+                                          "youtube_id":  "7rfXRRGLokc",
+                                          "url":  "https://www.youtube.com/watch?v=7rfXRRGLokc",
+                                          "duration_sec":  142
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Everything (Transistor Sessions)",
+                                          "youtube_id":  "mrUPcWmdQHw",
+                                          "url":  "https://www.youtube.com/watch?v=mrUPcWmdQHw",
+                                          "duration_sec":  105
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Old Funk (Transistor Sessions)",
+                                          "youtube_id":  "TGWFZrDbqnE",
+                                          "url":  "https://www.youtube.com/watch?v=TGWFZrDbqnE",
+                                          "duration_sec":  158
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Space Funk (Transistor Sessions)",
+                                          "youtube_id":  "U5hQXsmzli4",
+                                          "url":  "https://www.youtube.com/watch?v=U5hQXsmzli4",
+                                          "duration_sec":  151
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lemming (Transistor Sessions)",
+                                          "youtube_id":  "5aIEbLNvM8c",
+                                          "url":  "https://www.youtube.com/watch?v=5aIEbLNvM8c",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Cali Soca (Soundsystem Sessions) [Audio]",
+                                          "youtube_id":  "MQzmgzkpO6I",
+                                          "url":  "https://www.youtube.com/watch?v=MQzmgzkpO6I",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Seal the Deal (Soundsystem Sessions)",
+                                          "youtube_id":  "bC4_H2_lJrU",
+                                          "url":  "https://www.youtube.com/watch?v=bC4_H2_lJrU",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Who\u0027s Got the Herb (2001) (Alternate Version)",
+                                          "youtube_id":  "2IScILENqT0",
+                                          "url":  "https://www.youtube.com/watch?v=2IScILENqT0",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Time is Precious (Evolver Sessions) (Audio)",
+                                          "youtube_id":  "61g9oNxXRkw",
+                                          "url":  "https://www.youtube.com/watch?v=61g9oNxXRkw",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Into the Flame (Don\u0027t Tread on Me Sessions)",
+                                          "youtube_id":  "a5eBeNfQOT0",
+                                          "url":  "https://www.youtube.com/watch?v=a5eBeNfQOT0",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stealing My Girl (Don\u0027t Tread on Me Sessions)",
+                                          "youtube_id":  "IJQ3jqi-Fvw",
+                                          "url":  "https://www.youtube.com/watch?v=IJQ3jqi-Fvw",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Week of Saturdays (Uplifter Sessions)",
+                                          "youtube_id":  "pp7wcy-1nF8",
+                                          "url":  "https://www.youtube.com/watch?v=pp7wcy-1nF8",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Simplify (Uplifter Sessions)",
+                                          "youtube_id":  "7PDK8MIRTYI",
+                                          "url":  "https://www.youtube.com/watch?v=7PDK8MIRTYI",
+                                          "duration_sec":  317
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Welcome (Pre-production Version) (Audio)",
+                                          "youtube_id":  "B80G0-MgUrw",
+                                          "url":  "https://www.youtube.com/watch?v=B80G0-MgUrw",
+                                          "duration_sec":  183
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Visit (Pre-production version \u002792 - Official Audio)",
+                                          "youtube_id":  "YhJGJLdN4o4",
+                                          "url":  "https://www.youtube.com/watch?v=YhJGJLdN4o4",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Feels so Good (Pre-production version \u002792 - Official Audio)",
+                                          "youtube_id":  "8AUtnE65zN4",
+                                          "url":  "https://www.youtube.com/watch?v=8AUtnE65zN4",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Paradise (Pre-production version \u002792 - Official Audio)",
+                                          "youtube_id":  "Ud0Bc6gwAw8",
+                                          "url":  "https://www.youtube.com/watch?v=Ud0Bc6gwAw8",
+                                          "duration_sec":  316
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Homebrew (Pre-production Version)",
+                                          "youtube_id":  "Ugd1x7nVKIo",
+                                          "url":  "https://www.youtube.com/watch?v=Ugd1x7nVKIo",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Offbeat Bare-Ass (Pre-production Version)",
+                                          "youtube_id":  "74yeKeZT42Y",
+                                          "url":  "https://www.youtube.com/watch?v=74yeKeZT42Y",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Six (Pre-production Version)",
+                                          "youtube_id":  "yEKQwNakFSM",
+                                          "url":  "https://www.youtube.com/watch?v=yEKQwNakFSM",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lose (Pre-production Version)",
+                                          "youtube_id":  "DrXnFebOH14",
+                                          "url":  "https://www.youtube.com/watch?v=DrXnFebOH14",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Come Original (Pre-production Version) (Audio)",
+                                          "youtube_id":  "LSfD-nK4bWE",
+                                          "url":  "https://www.youtube.com/watch?v=LSfD-nK4bWE",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Freeze Time (Pre-production Version)",
+                                          "youtube_id":  "AOTS_fmryOY",
+                                          "url":  "https://www.youtube.com/watch?v=AOTS_fmryOY",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Flowing (Pre-production Version)",
+                                          "youtube_id":  "h_8Y3lbId_Y",
+                                          "url":  "https://www.youtube.com/watch?v=h_8Y3lbId_Y",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Livin n\u0027 Rockin (Pre-production Version)",
+                                          "youtube_id":  "X5Mfw6OGK50",
+                                          "url":  "https://www.youtube.com/watch?v=X5Mfw6OGK50",
+                                          "duration_sec":  153
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Full Ride (Pre-production Version)",
+                                          "youtube_id":  "2UEby3jEPqU",
+                                          "url":  "https://www.youtube.com/watch?v=2UEby3jEPqU",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Champagne (Pre-production Version)",
+                                          "youtube_id":  "peLDw4UP3-M",
+                                          "url":  "https://www.youtube.com/watch?v=peLDw4UP3-M",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sick Tight (Pre-production Version)",
+                                          "youtube_id":  "lhdakYIN_z8",
+                                          "url":  "https://www.youtube.com/watch?v=lhdakYIN_z8",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "How Do You Feel? (Pre-production Version)",
+                                          "youtube_id":  "q7BnzlnY5jE",
+                                          "url":  "https://www.youtube.com/watch?v=q7BnzlnY5jE",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Down (Demo) (Audio)",
+                                          "youtube_id":  "RgMpJUpp4uE",
+                                          "url":  "https://www.youtube.com/watch?v=RgMpJUpp4uE",
+                                          "duration_sec":  132
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Let the Cards Fall (Demo)",
+                                          "youtube_id":  "Mm19P8olJVc",
+                                          "url":  "https://www.youtube.com/watch?v=Mm19P8olJVc",
+                                          "duration_sec":  115
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Random (Demo)",
+                                          "youtube_id":  "Q69hLrR2aBc",
+                                          "url":  "https://www.youtube.com/watch?v=Q69hLrR2aBc",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Continuous Life (Demo)",
+                                          "youtube_id":  "MQ9jIVPz5CE",
+                                          "url":  "https://www.youtube.com/watch?v=MQ9jIVPz5CE",
+                                          "duration_sec":  247
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Color (Demo)",
+                                          "youtube_id":  "uJdkIE7RZQA",
+                                          "url":  "https://www.youtube.com/watch?v=uJdkIE7RZQA",
+                                          "duration_sec":  113
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Starshines (Demo)",
+                                          "youtube_id":  "arX78LrCk40",
+                                          "url":  "https://www.youtube.com/watch?v=arX78LrCk40",
+                                          "duration_sec":  147
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Inner Light Spectrum (Demo)",
+                                          "youtube_id":  "uEZXYc-53Ss",
+                                          "url":  "https://www.youtube.com/watch?v=uEZXYc-53Ss",
+                                          "duration_sec":  283
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stealing Happy Hours (Demo)",
+                                          "youtube_id":  "SgkTPT8e-9A",
+                                          "url":  "https://www.youtube.com/watch?v=SgkTPT8e-9A",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Strong All Along (Demo w/ vox)",
+                                          "youtube_id":  "rXdhKxDURek",
+                                          "url":  "https://www.youtube.com/watch?v=rXdhKxDURek",
+                                          "duration_sec":  93
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Large in the Margin (Demo w/ vox)",
+                                          "youtube_id":  "rYV1NcKjRYA",
+                                          "url":  "https://www.youtube.com/watch?v=rYV1NcKjRYA",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mindspin (Demo)",
+                                          "youtube_id":  "DJwxNKsKOkg",
+                                          "url":  "https://www.youtube.com/watch?v=DJwxNKsKOkg",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Eons (Demo)",
+                                          "youtube_id":  "MVl0gtp_bfU",
+                                          "url":  "https://www.youtube.com/watch?v=MVl0gtp_bfU",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Can\u0027t Fade Me (Demo w/ vox)",
+                                          "youtube_id":  "z4wKaITuNSQ",
+                                          "url":  "https://www.youtube.com/watch?v=z4wKaITuNSQ",
+                                          "duration_sec":  108
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sick Tight (Demo)",
+                                          "youtube_id":  "1iwL5Z_KAGI",
+                                          "url":  "https://www.youtube.com/watch?v=1iwL5Z_KAGI",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "From Chaos (Demo)",
+                                          "youtube_id":  "R8sfSDvV6JE",
+                                          "url":  "https://www.youtube.com/watch?v=R8sfSDvV6JE",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Told Myself (Demo)",
+                                          "youtube_id":  "FeiiLkvDanU",
+                                          "url":  "https://www.youtube.com/watch?v=FeiiLkvDanU",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Wouldn\u0027t Believe (Demo)",
+                                          "youtube_id":  "jrSpV-aR3to",
+                                          "url":  "https://www.youtube.com/watch?v=jrSpV-aR3to",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027ll Be Here Awhile (Demo w/ vox)",
+                                          "youtube_id":  "yDNfgrhwOxA",
+                                          "url":  "https://www.youtube.com/watch?v=yDNfgrhwOxA",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Seems Uncertain (Demo w/ vox)",
+                                          "youtube_id":  "-QaEN3nsmh8",
+                                          "url":  "https://www.youtube.com/watch?v=-QaEN3nsmh8",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Give Me a Call (Demo w/ vox)",
+                                          "youtube_id":  "tPdgxOrOgHY",
+                                          "url":  "https://www.youtube.com/watch?v=tPdgxOrOgHY",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Speak Easy (Demo)",
+                                          "youtube_id":  "yINdYdDULdk",
+                                          "url":  "https://www.youtube.com/watch?v=yINdYdDULdk",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sun Come Through (Demo)",
+                                          "youtube_id":  "bjI9NEwUMFc",
+                                          "url":  "https://www.youtube.com/watch?v=bjI9NEwUMFc",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Jackpot (Demo)",
+                                          "youtube_id":  "EHJFPER3m8c",
+                                          "url":  "https://www.youtube.com/watch?v=EHJFPER3m8c",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rock On (Demo)",
+                                          "youtube_id":  "wEARax9QcwM",
+                                          "url":  "https://www.youtube.com/watch?v=wEARax9QcwM",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ebb \u0026 Flow (Demo)",
+                                          "youtube_id":  "4KOiWW59Tyo",
+                                          "url":  "https://www.youtube.com/watch?v=4KOiWW59Tyo",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Paradise (Acoustic Version)",
+                                          "youtube_id":  "YD42XlHYaI8",
+                                          "url":  "https://www.youtube.com/watch?v=YD42XlHYaI8",
+                                          "duration_sec":  291
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Greatest Hits \u002793 - \u002703",
+                       "album_id":  "OLAK5uy_k7brqtLUTkNfMdWn0c-HkLe6qXmlBxBZc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Down (Official 4K Video)",
+                                          "youtube_id":  "lYBIRHi5-o8",
+                                          "url":  "https://www.youtube.com/watch?v=lYBIRHi5-o8",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Flowing (Official Video)",
+                                          "youtube_id":  "kawylNdxPAg",
+                                          "url":  "https://www.youtube.com/watch?v=kawylNdxPAg",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - All Mixed Up (Official 4K Video)",
+                                          "youtube_id":  "JjTjtJDZomw",
+                                          "url":  "https://www.youtube.com/watch?v=JjTjtJDZomw",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Amber (Official Music Video)",
+                                          "youtube_id":  "SUFSB2plwzM",
+                                          "url":  "https://www.youtube.com/watch?v=SUFSB2plwzM",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Come Original (Official Video)",
+                                          "youtube_id":  "KWo-02Hsab4",
+                                          "url":  "https://www.youtube.com/watch?v=KWo-02Hsab4",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Beautiful Disaster (Bonus Music Video)",
+                                          "youtube_id":  "mjfT2joaJxs",
+                                          "url":  "https://www.youtube.com/watch?v=mjfT2joaJxs",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Creatures (For A While) (Official Video)",
+                                          "youtube_id":  "wHXCyc279Cc",
+                                          "url":  "https://www.youtube.com/watch?v=wHXCyc279Cc",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Do You Right (Official Video)",
+                                          "youtube_id":  "2ceTvHMuzzM",
+                                          "url":  "https://www.youtube.com/watch?v=2ceTvHMuzzM",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - I\u0027ll Be Here Awhile (Bonus Music Video)",
+                                          "youtube_id":  "CnYnO-eWwC4",
+                                          "url":  "https://www.youtube.com/watch?v=CnYnO-eWwC4",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - You Wouldn\u0027t Believe (Official Video)",
+                                          "youtube_id":  "PC7Y7gJeBko",
+                                          "url":  "https://www.youtube.com/watch?v=PC7Y7gJeBko",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Transistor (Official Video)",
+                                          "youtube_id":  "Ytx7CJzv2b4",
+                                          "url":  "https://www.youtube.com/watch?v=Ytx7CJzv2b4",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Don\u0027t Stay Home (Official 4K Video)",
+                                          "youtube_id":  "NoDsJAiseGg",
+                                          "url":  "https://www.youtube.com/watch?v=NoDsJAiseGg",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Homebrew (Bonus Music Video)",
+                                          "youtube_id":  "rgdbmoLNRTM",
+                                          "url":  "https://www.youtube.com/watch?v=rgdbmoLNRTM",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Beyond the Gray Sky",
+                                          "youtube_id":  "Ok2yku_PQbU",
+                                          "url":  "https://www.youtube.com/watch?v=Ok2yku_PQbU",
+                                          "duration_sec":  258
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Love Song (Official Video)",
+                                          "youtube_id":  "egX9ZDaIrkU",
+                                          "url":  "https://www.youtube.com/watch?v=egX9ZDaIrkU",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "How Do You Feel?",
+                                          "youtube_id":  "q728KBBOXWs",
+                                          "url":  "https://www.youtube.com/watch?v=q728KBBOXWs",
+                                          "duration_sec":  184
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - First Straw (Official Video)",
+                                          "youtube_id":  "tVuXT0RGNLU",
+                                          "url":  "https://www.youtube.com/watch?v=tVuXT0RGNLU",
+                                          "duration_sec":  182
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "90s Throwback EP: Vol 2",
+                       "album_id":  "OLAK5uy_klorrzGMfYqI2Y_MuuYHaZmzjK1OPJ1b4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Down (Official 4K Video)",
+                                          "youtube_id":  "lYBIRHi5-o8",
+                                          "url":  "https://www.youtube.com/watch?v=lYBIRHi5-o8",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All Mixed Up (Live in \u002797)",
+                                          "youtube_id":  "Ll7kMV3ci6g",
+                                          "url":  "https://www.youtube.com/watch?v=Ll7kMV3ci6g",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "T \u0026 P Combo (Live in \u002796)",
+                                          "youtube_id":  "B4IKMmVdFgc",
+                                          "url":  "https://www.youtube.com/watch?v=B4IKMmVdFgc",
+                                          "duration_sec":  178
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "90s Throwback EP: Vol 1",
+                       "album_id":  "OLAK5uy_mQ8NhotlmMpaCOkzCCLduTy4qYFXSyspA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Purpose (Official Audio)",
+                                          "youtube_id":  "SRilt1KfQ0A",
+                                          "url":  "https://www.youtube.com/watch?v=SRilt1KfQ0A",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Down (Live in \u002797)",
+                                          "youtube_id":  "5n06CCvx0CY",
+                                          "url":  "https://www.youtube.com/watch?v=5n06CCvx0CY",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Feels So Good (Live in \u002796)",
+                                          "youtube_id":  "St65Aq06zok",
+                                          "url":  "https://www.youtube.com/watch?v=St65Aq06zok",
+                                          "duration_sec":  249
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Need Somebody",
+                       "album_id":  "OLAK5uy_kkilT1iivxpFLAB7bAXslZiegCCRA1ESs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Need Somebody (Official Lyric Video)",
+                                          "youtube_id":  "ldStwVowX5U",
+                                          "url":  "https://www.youtube.com/watch?v=ldStwVowX5U",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - You\u0027re Gonna Get It (Official Music Video)",
+                                          "youtube_id":  "QO2oY26jd_c",
+                                          "url":  "https://www.youtube.com/watch?v=QO2oY26jd_c",
+                                          "duration_sec":  185
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "You\u0027re Gonna Get It",
+                       "album_id":  "OLAK5uy_mV0Huy-EDrjOIjEyz8kxRiCCPda_QnJrQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - You\u0027re Gonna Get It (Official Music Video)",
+                                          "youtube_id":  "QO2oY26jd_c",
+                                          "url":  "https://www.youtube.com/watch?v=QO2oY26jd_c",
+                                          "duration_sec":  185
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Amber (sped up)",
+                       "album_id":  "OLAK5uy_lJb2DrMIBcRwNQZvWeHtn8XdIxAnt4Fm0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Amber (sped up)",
+                                          "youtube_id":  "Qh8OywSRotU",
+                                          "url":  "https://www.youtube.com/watch?v=Qh8OywSRotU",
+                                          "duration_sec":  182
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Self Esteem",
+                       "album_id":  "OLAK5uy_l1L8imVZEWIoWj_U4VkCtDKeI6LYfh-TA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Self Esteem [The Offspring Cover]",
+                                          "youtube_id":  "x3XdOSwsfEc",
+                                          "url":  "https://www.youtube.com/watch?v=x3XdOSwsfEc",
+                                          "duration_sec":  147
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Good Feeling - Remixes",
+                       "album_id":  "OLAK5uy_mCty4a2vg8CvbESjg7fobAidIlJEQJ5Do",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Good Feeling (Supa Dups Remix )",
+                                          "youtube_id":  "Xz69Ryoc5jo",
+                                          "url":  "https://www.youtube.com/watch?v=Xz69Ryoc5jo",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "311 - Good Feeling (Stu Brooks / J Randy Remix)",
+                                          "youtube_id":  "7Gq0D3zKYfk",
+                                          "url":  "https://www.youtube.com/watch?v=7Gq0D3zKYfk",
+                                          "duration_sec":  187
+                                      }
+                                  ]
+                   }
+               ]
+}

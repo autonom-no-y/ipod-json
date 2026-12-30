@@ -1,0 +1,1882 @@
+﻿{
+    "cartridge_title":  " discography",
+    "artist":  null,
+    "albums":  [
+                   {
+                       "album_title":  "Hell Nah",
+                       "album_id":  "OLAK5uy_n6Qlgmz-TNT_unlZiT1pWzAzRW-zqn-rM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mez - \"Hell Nah\" feat. J. Cole \u0026 Anderson .Paak (Official Visualizer)",
+                                          "youtube_id":  "rlv4R4oU1Tg",
+                                          "url":  "https://www.youtube.com/watch?v=rlv4R4oU1Tg",
+                                          "duration_sec":  273
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Fall-Off",
+                       "album_id":  "OLAK5uy_nb2_Clyw7KSZiaa-IQS0AljIzvXXiy-m0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "29 Intro",
+                                          "youtube_id":  "JDVRv15xqRI",
+                                          "url":  "https://www.youtube.com/watch?v=JDVRv15xqRI",
+                                          "duration_sec":  58
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Two Six (Official Music Video)",
+                                          "youtube_id":  "pvf_Qv4rmLM",
+                                          "url":  "https://www.youtube.com/watch?v=pvf_Qv4rmLM",
+                                          "duration_sec":  255
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Safety (Official Audio)",
+                                          "youtube_id":  "EBzQ5U3mIXs",
+                                          "url":  "https://www.youtube.com/watch?v=EBzQ5U3mIXs",
+                                          "duration_sec":  319
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Run A Train (Official Audio)",
+                                          "youtube_id":  "54IiixonHhw",
+                                          "url":  "https://www.youtube.com/watch?v=54IiixonHhw",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Poor Thang (Official Audio)",
+                                          "youtube_id":  "3aIjM1YGOO8",
+                                          "url":  "https://www.youtube.com/watch?v=3aIjM1YGOO8",
+                                          "duration_sec":  291
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Legacy",
+                                          "youtube_id":  "Oa6J3GeaoIk",
+                                          "url":  "https://www.youtube.com/watch?v=Oa6J3GeaoIk",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Bunce Road Blues (Official Audio)",
+                                          "youtube_id":  "BQdmfuMKqvs",
+                                          "url":  "https://www.youtube.com/watch?v=BQdmfuMKqvs",
+                                          "duration_sec":  311
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - WHO TF IZ U (Official Audio)",
+                                          "youtube_id":  "j4NPNp8SEk0",
+                                          "url":  "https://www.youtube.com/watch?v=j4NPNp8SEk0",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Drum n Bass (Official Audio)",
+                                          "youtube_id":  "duyy9em0uFc",
+                                          "url":  "https://www.youtube.com/watch?v=duyy9em0uFc",
+                                          "duration_sec":  255
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - The Let Out (Official Audio)",
+                                          "youtube_id":  "IJgCvnvO3Bc",
+                                          "url":  "https://www.youtube.com/watch?v=IJgCvnvO3Bc",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Bombs in the Ville/Hit the Gas (Official Audio)",
+                                          "youtube_id":  "KHpA7_c3u1Y",
+                                          "url":  "https://www.youtube.com/watch?v=KHpA7_c3u1Y",
+                                          "duration_sec":  247
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Lonely At The Top (Bonus) (Official Audio)",
+                                          "youtube_id":  "2z6KfDIULcM",
+                                          "url":  "https://www.youtube.com/watch?v=2z6KfDIULcM",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - 39 Intro (Official Audio)",
+                                          "youtube_id":  "d7csQEozIMg",
+                                          "url":  "https://www.youtube.com/watch?v=d7csQEozIMg",
+                                          "duration_sec":  367
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - The Fall-Off is Inevitable (Official Music Video)",
+                                          "youtube_id":  "SXX-YotJDVU",
+                                          "url":  "https://www.youtube.com/watch?v=SXX-YotJDVU",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - The Villest (Official Audio)",
+                                          "youtube_id":  "0a_a439giHw",
+                                          "url":  "https://www.youtube.com/watch?v=0a_a439giHw",
+                                          "duration_sec":  271
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Old Dog (Official Audio)",
+                                          "youtube_id":  "v-Vy_EiovYE",
+                                          "url":  "https://www.youtube.com/watch?v=v-Vy_EiovYE",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Life Sentence (Official Audio)",
+                                          "youtube_id":  "4urQzMh5gZw",
+                                          "url":  "https://www.youtube.com/watch?v=4urQzMh5gZw",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Only You (Official Audio)",
+                                          "youtube_id":  "wjAckFWVkSo",
+                                          "url":  "https://www.youtube.com/watch?v=wjAckFWVkSo",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Man Up Above (Official Audio)",
+                                          "youtube_id":  "EcKCkBRd22k",
+                                          "url":  "https://www.youtube.com/watch?v=EcKCkBRd22k",
+                                          "duration_sec":  299
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - I Love Her Again (Official Audio)",
+                                          "youtube_id":  "V1jCcq80Fhs",
+                                          "url":  "https://www.youtube.com/watch?v=V1jCcq80Fhs",
+                                          "duration_sec":  333
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - What If (Official Audio)",
+                                          "youtube_id":  "rdNhDoXFpXU",
+                                          "url":  "https://www.youtube.com/watch?v=rdNhDoXFpXU",
+                                          "duration_sec":  320
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Quik Stop (Official Audio)",
+                                          "youtube_id":  "pAoqxKYyjWQ",
+                                          "url":  "https://www.youtube.com/watch?v=pAoqxKYyjWQ",
+                                          "duration_sec":  265
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - and the whole world is the Ville (Official Audio)",
+                                          "youtube_id":  "Lq8OlAKVCvA",
+                                          "url":  "https://www.youtube.com/watch?v=Lq8OlAKVCvA",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Ocean Way (Official Audio)",
+                                          "youtube_id":  "CEgNTJKxk7o",
+                                          "url":  "https://www.youtube.com/watch?v=CEgNTJKxk7o",
+                                          "duration_sec":  155
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Might Delete Later",
+                       "album_id":  "OLAK5uy_lf4stOdDj2dmxBh_Bu9gAruJ7A611rtyI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Pricey feat. Ari Lennox, Young Dro \u0026 Gucci Mane (Official Audio)",
+                                          "youtube_id":  "rk7AHso6imo",
+                                          "url":  "https://www.youtube.com/watch?v=rk7AHso6imo",
+                                          "duration_sec":  296
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Crocodile Tearz (Official Audio)",
+                                          "youtube_id":  "C3QfwT7CqoI",
+                                          "url":  "https://www.youtube.com/watch?v=C3QfwT7CqoI",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Ready \u002724 feat. Cam’ron (Official Audio)",
+                                          "youtube_id":  "cGIs-fvf_fw",
+                                          "url":  "https://www.youtube.com/watch?v=cGIs-fvf_fw",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Huntin\u0027 Wabbitz (Official Audio)",
+                                          "youtube_id":  "DlvOfnSloZE",
+                                          "url":  "https://www.youtube.com/watch?v=DlvOfnSloZE",
+                                          "duration_sec":  162
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - H.Y.B. feat. Bas \u0026 Central Cee (Official Audio)",
+                                          "youtube_id":  "NW3ruk8roJU",
+                                          "url":  "https://www.youtube.com/watch?v=NW3ruk8roJU",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Fever (Official Audio)",
+                                          "youtube_id":  "J8wKPZpyVRo",
+                                          "url":  "https://www.youtube.com/watch?v=J8wKPZpyVRo",
+                                          "duration_sec":  143
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Stickz N Stonez (Official Audio)",
+                                          "youtube_id":  "e_jU7rK4qMo",
+                                          "url":  "https://www.youtube.com/watch?v=e_jU7rK4qMo",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Pi feat. Daylyt \u0026 Ab-Soul (Official Audio)",
+                                          "youtube_id":  "CJ1oFWf7rVw",
+                                          "url":  "https://www.youtube.com/watch?v=CJ1oFWf7rVw",
+                                          "duration_sec":  355
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Stealth Mode feat. Bas (Official Audio)",
+                                          "youtube_id":  "JzeZLeMS8Ro",
+                                          "url":  "https://www.youtube.com/watch?v=JzeZLeMS8Ro",
+                                          "duration_sec":  136
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - 3001 (Official Audio)",
+                                          "youtube_id":  "2KPNfSdcRn0",
+                                          "url":  "https://www.youtube.com/watch?v=2KPNfSdcRn0",
+                                          "duration_sec":  158
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Trae The Truth In Ibiza (Official Audio)",
+                                          "youtube_id":  "R5L2w_NdYMo",
+                                          "url":  "https://www.youtube.com/watch?v=R5L2w_NdYMo",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "7 Minute Drill",
+                                          "youtube_id":  "qI-ZX-6AGfc",
+                                          "url":  "https://www.youtube.com/watch?v=qI-ZX-6AGfc",
+                                          "duration_sec":  213
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Off-Season",
+                       "album_id":  "OLAK5uy_k7FXnakKCdIYC5xA1ICcdAzko-x_dFyuU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - 9 5 . s o u t h (Official Audio)",
+                                          "youtube_id":  "g3mVwt0B6G4",
+                                          "url":  "https://www.youtube.com/watch?v=g3mVwt0B6G4",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - a m a r i (Official Music Video)",
+                                          "youtube_id":  "w3333Fo6ufY",
+                                          "url":  "https://www.youtube.com/watch?v=w3333Fo6ufY",
+                                          "duration_sec":  155
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - m y . l i f e  feat. 21 Savage, Morray (Official Audio)",
+                                          "youtube_id":  "wLQ8u3xRZd8",
+                                          "url":  "https://www.youtube.com/watch?v=wLQ8u3xRZd8",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - a p p l y i n g . p r e s s u r e (Official Music Video)",
+                                          "youtube_id":  "BnK9oeBI9G4",
+                                          "url":  "https://www.youtube.com/watch?v=BnK9oeBI9G4",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - p u n c h i n \u0027 . t h e . c l o c k (Official Music Video)",
+                                          "youtube_id":  "79-eKiehLIw",
+                                          "url":  "https://www.youtube.com/watch?v=79-eKiehLIw",
+                                          "duration_sec":  116
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - 1 0 0 . m i l ‘  feat. Bas (Official Audio)",
+                                          "youtube_id":  "I3ek1tkaOZE",
+                                          "url":  "https://www.youtube.com/watch?v=I3ek1tkaOZE",
+                                          "duration_sec":  164
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - p r i d e . i s . t h e . d e v i l  feat. Lil\u0027 Baby (Official Audio)",
+                                          "youtube_id":  "ZLX-GY0dJgc",
+                                          "url":  "https://www.youtube.com/watch?v=ZLX-GY0dJgc",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - l e t . g o . m y . h a n d  feat. Bas, 6LACK (Official Audio)",
+                                          "youtube_id":  "-8Q4i2XwGY8",
+                                          "url":  "https://www.youtube.com/watch?v=-8Q4i2XwGY8",
+                                          "duration_sec":  267
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - i n t e r l u d e (Official Audio)",
+                                          "youtube_id":  "XK60CAyxqfE",
+                                          "url":  "https://www.youtube.com/watch?v=XK60CAyxqfE",
+                                          "duration_sec":  132
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - The Climb Back (Official Audio)",
+                                          "youtube_id":  "oVaBgcJwkI4",
+                                          "url":  "https://www.youtube.com/watch?v=oVaBgcJwkI4",
+                                          "duration_sec":  305
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - c l o s e (Official Audio)",
+                                          "youtube_id":  "j_ouj5asrE4",
+                                          "url":  "https://www.youtube.com/watch?v=j_ouj5asrE4",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - h u n g e r . o n . h i l l s i d e  feat. Bas (Official Audio)",
+                                          "youtube_id":  "xAnKFdI0uyk",
+                                          "url":  "https://www.youtube.com/watch?v=xAnKFdI0uyk",
+                                          "duration_sec":  240
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "KOD",
+                       "album_id":  "OLAK5uy_m1RhHmLj1QiFJvSiPT38zRuZTrSaiVh1Y",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Intro",
+                                          "youtube_id":  "H4SlaBv-84Q",
+                                          "url":  "https://www.youtube.com/watch?v=H4SlaBv-84Q",
+                                          "duration_sec":  108
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "KOD",
+                                          "youtube_id":  "ciya_AQu25o",
+                                          "url":  "https://www.youtube.com/watch?v=ciya_AQu25o",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Photograph",
+                                          "youtube_id":  "tIRi44nVNCA",
+                                          "url":  "https://www.youtube.com/watch?v=tIRi44nVNCA",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Cut Off",
+                                          "youtube_id":  "jdvry0uIHPA",
+                                          "url":  "https://www.youtube.com/watch?v=jdvry0uIHPA",
+                                          "duration_sec":  238
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - ATM",
+                                          "youtube_id":  "vUTI4bPdlgE",
+                                          "url":  "https://www.youtube.com/watch?v=vUTI4bPdlgE",
+                                          "duration_sec":  282
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Motiv8",
+                                          "youtube_id":  "2hMy0rnHQv0",
+                                          "url":  "https://www.youtube.com/watch?v=2hMy0rnHQv0",
+                                          "duration_sec":  134
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Kevin\u0027s Heart",
+                                          "youtube_id":  "ufynqs_COF4",
+                                          "url":  "https://www.youtube.com/watch?v=ufynqs_COF4",
+                                          "duration_sec":  326
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "BRACKETS",
+                                          "youtube_id":  "Fbx-C6IqFJ8",
+                                          "url":  "https://www.youtube.com/watch?v=Fbx-C6IqFJ8",
+                                          "duration_sec":  316
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Once an Addict (Interlude)",
+                                          "youtube_id":  "uirzHXHpgqM",
+                                          "url":  "https://www.youtube.com/watch?v=uirzHXHpgqM",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "FRIENDS",
+                                          "youtube_id":  "4JmZ2PgzTos",
+                                          "url":  "https://www.youtube.com/watch?v=4JmZ2PgzTos",
+                                          "duration_sec":  258
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Window Pain (Outro)",
+                                          "youtube_id":  "xmRde-gc0n8",
+                                          "url":  "https://www.youtube.com/watch?v=xmRde-gc0n8",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "1985 (Intro to “The Fall Off”)",
+                                          "youtube_id":  "ii6u1wSAu90",
+                                          "url":  "https://www.youtube.com/watch?v=ii6u1wSAu90",
+                                          "duration_sec":  191
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "4 Your Eyez Only (10th Anniversary Edition)",
+                       "album_id":  "OLAK5uy_kW_FZbZbuaT6BqiwxFI34Hd1cWazRqWJw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "For Whom The Bell Tolls",
+                                          "youtube_id":  "HCjebWgNUgc",
+                                          "url":  "https://www.youtube.com/watch?v=HCjebWgNUgc",
+                                          "duration_sec":  128
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Immortal",
+                                          "youtube_id":  "PRguc3jMw60",
+                                          "url":  "https://www.youtube.com/watch?v=PRguc3jMw60",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Deja Vu",
+                                          "youtube_id":  "blDM9VPweVc",
+                                          "url":  "https://www.youtube.com/watch?v=blDM9VPweVc",
+                                          "duration_sec":  265
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ville Mentality",
+                                          "youtube_id":  "HDmRwSQ-qAo",
+                                          "url":  "https://www.youtube.com/watch?v=HDmRwSQ-qAo",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "She\u0027s Mine Pt. 1",
+                                          "youtube_id":  "43edXxCyNJ0",
+                                          "url":  "https://www.youtube.com/watch?v=43edXxCyNJ0",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Change",
+                                          "youtube_id":  "viuDxlzWvIM",
+                                          "url":  "https://www.youtube.com/watch?v=viuDxlzWvIM",
+                                          "duration_sec":  332
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Neighbors",
+                                          "youtube_id":  "9nfVWiXY3WY",
+                                          "url":  "https://www.youtube.com/watch?v=9nfVWiXY3WY",
+                                          "duration_sec":  80
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Foldin Clothes",
+                                          "youtube_id":  "E6qVUJDVmZI",
+                                          "url":  "https://www.youtube.com/watch?v=E6qVUJDVmZI",
+                                          "duration_sec":  317
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "She\u0027s Mine Pt. 2",
+                                          "youtube_id":  "YjDsz4mmj9k",
+                                          "url":  "https://www.youtube.com/watch?v=YjDsz4mmj9k",
+                                          "duration_sec":  279
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "4 Your Eyez Only",
+                                          "youtube_id":  "xR3K4koYv_8",
+                                          "url":  "https://www.youtube.com/watch?v=xR3K4koYv_8",
+                                          "duration_sec":  531
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Everybody Dies",
+                                          "youtube_id":  "-5slZHLSnow",
+                                          "url":  "https://www.youtube.com/watch?v=-5slZHLSnow",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - False Prophets",
+                                          "youtube_id":  "wvFDXV0VBg4",
+                                          "url":  "https://www.youtube.com/watch?v=wvFDXV0VBg4",
+                                          "duration_sec":  248
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Live Long",
+                                          "youtube_id":  "J091sAs_eA0",
+                                          "url":  "https://www.youtube.com/watch?v=J091sAs_eA0",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Javari",
+                                          "youtube_id":  "r943KMfZj8Q",
+                                          "url":  "https://www.youtube.com/watch?v=r943KMfZj8Q",
+                                          "duration_sec":  359
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Who Do You Love",
+                                          "youtube_id":  "zYd3o-e_hBg",
+                                          "url":  "https://www.youtube.com/watch?v=zYd3o-e_hBg",
+                                          "duration_sec":  332
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "2014 Forest Hills Drive",
+                       "album_id":  "OLAK5uy_lc5U_HIVzlKmaHv9NuX0grvsKK0SadSp8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Intro",
+                                          "youtube_id":  "NtjrFw4i2Qo",
+                                          "url":  "https://www.youtube.com/watch?v=NtjrFw4i2Qo",
+                                          "duration_sec":  131
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "January 28th",
+                                          "youtube_id":  "d15cxI5yx5c",
+                                          "url":  "https://www.youtube.com/watch?v=d15cxI5yx5c",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Wet Dreamz",
+                                          "youtube_id":  "eCGV26aj-mM",
+                                          "url":  "https://www.youtube.com/watch?v=eCGV26aj-mM",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "03’ Adolescence",
+                                          "youtube_id":  "uWqnCCGe4lU",
+                                          "url":  "https://www.youtube.com/watch?v=uWqnCCGe4lU",
+                                          "duration_sec":  265
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "A Tale Of 2 Citiez",
+                                          "youtube_id":  "bFewu1ATBFs",
+                                          "url":  "https://www.youtube.com/watch?v=bFewu1ATBFs",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole – Fire Squad (Official Music Video)",
+                                          "youtube_id":  "HCURqfqL8sI",
+                                          "url":  "https://www.youtube.com/watch?v=HCURqfqL8sI",
+                                          "duration_sec":  307
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "St. Tropez",
+                                          "youtube_id":  "6AYt_FkJ8Aw",
+                                          "url":  "https://www.youtube.com/watch?v=6AYt_FkJ8Aw",
+                                          "duration_sec":  258
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - G.O.M.D",
+                                          "youtube_id":  "vHU6ZRQJ50Q",
+                                          "url":  "https://www.youtube.com/watch?v=vHU6ZRQJ50Q",
+                                          "duration_sec":  304
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "No Role Modelz",
+                                          "youtube_id":  "8HBcV0MtAQg",
+                                          "url":  "https://www.youtube.com/watch?v=8HBcV0MtAQg",
+                                          "duration_sec":  293
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hello",
+                                          "youtube_id":  "s0YHej69OKo",
+                                          "url":  "https://www.youtube.com/watch?v=s0YHej69OKo",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Apparently",
+                                          "youtube_id":  "eRaFMlZ1YHA",
+                                          "url":  "https://www.youtube.com/watch?v=eRaFMlZ1YHA",
+                                          "duration_sec":  300
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love Yourz",
+                                          "youtube_id":  "6tjlU4w4fSo",
+                                          "url":  "https://www.youtube.com/watch?v=6tjlU4w4fSo",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Note To Self",
+                                          "youtube_id":  "Jz5BE5fMQ1Q",
+                                          "url":  "https://www.youtube.com/watch?v=Jz5BE5fMQ1Q",
+                                          "duration_sec":  876
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Born Sinner",
+                       "album_id":  "OLAK5uy_n5ZmN5rj-EmZn3D4kZq_yTLSGgl3r5UmM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Villuminati",
+                                          "youtube_id":  "xodsTTEbHis",
+                                          "url":  "https://www.youtube.com/watch?v=xodsTTEbHis",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kerney Sermon (Skit)",
+                                          "youtube_id":  "KG1lUDTav-k",
+                                          "url":  "https://www.youtube.com/watch?v=KG1lUDTav-k",
+                                          "duration_sec":  47
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Land Of The Snakes",
+                                          "youtube_id":  "Jhbj4jaJSu8",
+                                          "url":  "https://www.youtube.com/watch?v=Jhbj4jaJSu8",
+                                          "duration_sec":  255
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Power Trip (Lyric) ft. Miguel",
+                                          "youtube_id":  "VMeirNg87AY",
+                                          "url":  "https://www.youtube.com/watch?v=VMeirNg87AY",
+                                          "duration_sec":  247
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mo Money (Interlude)",
+                                          "youtube_id":  "CJ4FktpvxPo",
+                                          "url":  "https://www.youtube.com/watch?v=CJ4FktpvxPo",
+                                          "duration_sec":  78
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Trouble",
+                                          "youtube_id":  "Q7w124lpz3k",
+                                          "url":  "https://www.youtube.com/watch?v=Q7w124lpz3k",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Runaway",
+                                          "youtube_id":  "n8v1eF3IWYk",
+                                          "url":  "https://www.youtube.com/watch?v=n8v1eF3IWYk",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - She Knows (Explicit Video) ft. Amber Coffman, Cults",
+                                          "youtube_id":  "jYdaQJzcAcw",
+                                          "url":  "https://www.youtube.com/watch?v=jYdaQJzcAcw",
+                                          "duration_sec":  347
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rich Niggaz",
+                                          "youtube_id":  "oq9g9PvqcDQ",
+                                          "url":  "https://www.youtube.com/watch?v=oq9g9PvqcDQ",
+                                          "duration_sec":  277
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Where\u0027s Jermaine? (Skit)",
+                                          "youtube_id":  "xcv1bLac28w",
+                                          "url":  "https://www.youtube.com/watch?v=xcv1bLac28w",
+                                          "duration_sec":  37
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Forbidden Fruit",
+                                          "youtube_id":  "4QcNZ0Kmw0E",
+                                          "url":  "https://www.youtube.com/watch?v=4QcNZ0Kmw0E",
+                                          "duration_sec":  269
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Chaining Day",
+                                          "youtube_id":  "BP7sO4eHBY4",
+                                          "url":  "https://www.youtube.com/watch?v=BP7sO4eHBY4",
+                                          "duration_sec":  285
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ain\u0027t That Some Shit (Interlude)",
+                                          "youtube_id":  "7i5pXbHAZgg",
+                                          "url":  "https://www.youtube.com/watch?v=7i5pXbHAZgg",
+                                          "duration_sec":  148
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Crooked Smile ft. TLC  (Official Audio)",
+                                          "youtube_id":  "2KK_Mxbc91I",
+                                          "url":  "https://www.youtube.com/watch?v=2KK_Mxbc91I",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Let Nas Down",
+                                          "youtube_id":  "nk8HEXMFCyw",
+                                          "url":  "https://www.youtube.com/watch?v=nk8HEXMFCyw",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Born Sinner",
+                                          "youtube_id":  "RfFEP7vQXjo",
+                                          "url":  "https://www.youtube.com/watch?v=RfFEP7vQXjo",
+                                          "duration_sec":  210
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Cole World: The Sideline Story",
+                       "album_id":  "OLAK5uy_lKMejrdR_T6kXLrXfdljkHaQu1RGxDArE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Intro",
+                                          "youtube_id":  "igy5r0J73Jc",
+                                          "url":  "https://www.youtube.com/watch?v=igy5r0J73Jc",
+                                          "duration_sec":  83
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dollar And A Dream III",
+                                          "youtube_id":  "TPIhHF367MQ",
+                                          "url":  "https://www.youtube.com/watch?v=TPIhHF367MQ",
+                                          "duration_sec":  284
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Can\u0027t Get Enough ft. Trey Songz",
+                                          "youtube_id":  "zI1eLwVuSeI",
+                                          "url":  "https://www.youtube.com/watch?v=zI1eLwVuSeI",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole – Lights Please (Official Music Video)",
+                                          "youtube_id":  "L3Vo-KLTF4Y",
+                                          "url":  "https://www.youtube.com/watch?v=L3Vo-KLTF4Y",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Interlude",
+                                          "youtube_id":  "gxoWpPGnjiU",
+                                          "url":  "https://www.youtube.com/watch?v=gxoWpPGnjiU",
+                                          "duration_sec":  100
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole – Sideline Story (Official Music Video)",
+                                          "youtube_id":  "_h82Y-9GMJ8",
+                                          "url":  "https://www.youtube.com/watch?v=_h82Y-9GMJ8",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mr. Nice Watch",
+                                          "youtube_id":  "Gs5G9u4kaOM",
+                                          "url":  "https://www.youtube.com/watch?v=Gs5G9u4kaOM",
+                                          "duration_sec":  238
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cole  World",
+                                          "youtube_id":  "7DD0oxGVRV8",
+                                          "url":  "https://www.youtube.com/watch?v=7DD0oxGVRV8",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - In The Morning (Official Audio)",
+                                          "youtube_id":  "siWmGLVrGiY",
+                                          "url":  "https://www.youtube.com/watch?v=siWmGLVrGiY",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole – Lost Ones (Official Music Video)",
+                                          "youtube_id":  "it-DvwBAkxw",
+                                          "url":  "https://www.youtube.com/watch?v=it-DvwBAkxw",
+                                          "duration_sec":  258
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole – Nobody’s Perfect ft. Missy Elliott (Official Music Video)",
+                                          "youtube_id":  "RTubr1uofLU",
+                                          "url":  "https://www.youtube.com/watch?v=RTubr1uofLU",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Never Told",
+                                          "youtube_id":  "uVcTnvDBPDw",
+                                          "url":  "https://www.youtube.com/watch?v=uVcTnvDBPDw",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rise and Shine",
+                                          "youtube_id":  "nxwCBrNSbOQ",
+                                          "url":  "https://www.youtube.com/watch?v=nxwCBrNSbOQ",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "God\u0027s Gift",
+                                          "youtube_id":  "aw8RbeRCBVU",
+                                          "url":  "https://www.youtube.com/watch?v=aw8RbeRCBVU",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Breakdown",
+                                          "youtube_id":  "INJZ1VsLs-w",
+                                          "url":  "https://www.youtube.com/watch?v=INJZ1VsLs-w",
+                                          "duration_sec":  286
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole – Work Out (Official Music Video)",
+                                          "youtube_id":  "W5hSdGt2M8w",
+                                          "url":  "https://www.youtube.com/watch?v=W5hSdGt2M8w",
+                                          "duration_sec":  245
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Friday Night Lights",
+                       "album_id":  "OLAK5uy_n3HXqL3_jajw1hD8GTmkLWvQTptLu018U",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Friday Night Lights Intro (Official Audio)",
+                                          "youtube_id":  "y266BPmVkVw",
+                                          "url":  "https://www.youtube.com/watch?v=y266BPmVkVw",
+                                          "duration_sec":  106
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Too Deep For The Intro (Official Audio)",
+                                          "youtube_id":  "isViE_8vDQk",
+                                          "url":  "https://www.youtube.com/watch?v=isViE_8vDQk",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Before Im Gone (Official Audio)",
+                                          "youtube_id":  "BhgGQuIH72s",
+                                          "url":  "https://www.youtube.com/watch?v=BhgGQuIH72s",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Back To The Topic Freestyle (Official Audio)",
+                                          "youtube_id":  "1M_9MxKF1ew",
+                                          "url":  "https://www.youtube.com/watch?v=1M_9MxKF1ew",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Got It",
+                                          "youtube_id":  "uqgcSdUrYjA",
+                                          "url":  "https://www.youtube.com/watch?v=uqgcSdUrYjA",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Villematic (Official Audio)",
+                                          "youtube_id":  "xdWmgAeYEAQ",
+                                          "url":  "https://www.youtube.com/watch?v=xdWmgAeYEAQ",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Enchanted (Official Audio)",
+                                          "youtube_id":  "habu2LThvY0",
+                                          "url":  "https://www.youtube.com/watch?v=habu2LThvY0",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Blow Up (Cover Image Version)",
+                                          "youtube_id":  "lY38AwsAOX0",
+                                          "url":  "https://www.youtube.com/watch?v=lY38AwsAOX0",
+                                          "duration_sec":  309
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Higher (Official Audio)",
+                                          "youtube_id":  "Of0LbUJnQRc",
+                                          "url":  "https://www.youtube.com/watch?v=Of0LbUJnQRc",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - In The Morning (Official Audio)",
+                                          "youtube_id":  "siWmGLVrGiY",
+                                          "url":  "https://www.youtube.com/watch?v=siWmGLVrGiY",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - 2Face (Official Audio)",
+                                          "youtube_id":  "BxwJ5NXIxo0",
+                                          "url":  "https://www.youtube.com/watch?v=BxwJ5NXIxo0",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - The Autograph (Official Audio)",
+                                          "youtube_id":  "oveiAN8Utjg",
+                                          "url":  "https://www.youtube.com/watch?v=oveiAN8Utjg",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Best Friend (Official Audio)",
+                                          "youtube_id":  "rfyG33Xe5sU",
+                                          "url":  "https://www.youtube.com/watch?v=rfyG33Xe5sU",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Cost Me Alot (Official Audio)",
+                                          "youtube_id":  "a2PQcxVkP60",
+                                          "url":  "https://www.youtube.com/watch?v=a2PQcxVkP60",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Premeditated Murder (Official Audio)",
+                                          "youtube_id":  "FF_xZstKh1E",
+                                          "url":  "https://www.youtube.com/watch?v=FF_xZstKh1E",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Home For The Holidays (Official Audio)",
+                                          "youtube_id":  "rbybEQl2240",
+                                          "url":  "https://www.youtube.com/watch?v=rbybEQl2240",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Love Me Not (Official Audio)",
+                                          "youtube_id":  "nQXg9tWDrD0",
+                                          "url":  "https://www.youtube.com/watch?v=nQXg9tWDrD0",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - See World (Official Audio)",
+                                          "youtube_id":  "SIw0ehvfUYE",
+                                          "url":  "https://www.youtube.com/watch?v=SIw0ehvfUYE",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Farewell (Official Audio)",
+                                          "youtube_id":  "hk1g4Bhv2ok",
+                                          "url":  "https://www.youtube.com/watch?v=hk1g4Bhv2ok",
+                                          "duration_sec":  212
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Warm Up",
+                       "album_id":  "OLAK5uy_kc8LjsX6WZ9S9GXk0gpqgypNC7RG4AAZQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Intro (Official Audio)",
+                                          "youtube_id":  "TvhdsMuDgKo",
+                                          "url":  "https://www.youtube.com/watch?v=TvhdsMuDgKo",
+                                          "duration_sec":  108
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Welcome (Official Audio)",
+                                          "youtube_id":  "z80pFnNZmx8",
+                                          "url":  "https://www.youtube.com/watch?v=z80pFnNZmx8",
+                                          "duration_sec":  141
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Can I Live (Official Audio)",
+                                          "youtube_id":  "QLWsyBQroX8",
+                                          "url":  "https://www.youtube.com/watch?v=QLWsyBQroX8",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Grown Simba (Official Audio)",
+                                          "youtube_id":  "249MnKkCHYs",
+                                          "url":  "https://www.youtube.com/watch?v=249MnKkCHYs",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Just To Get By (Official Audio)",
+                                          "youtube_id":  "8ZmcdW6-f20",
+                                          "url":  "https://www.youtube.com/watch?v=8ZmcdW6-f20",
+                                          "duration_sec":  97
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole – Lights Please (Official Music Video)",
+                                          "youtube_id":  "L3Vo-KLTF4Y",
+                                          "url":  "https://www.youtube.com/watch?v=L3Vo-KLTF4Y",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Dead Presidents II (Official Audio)",
+                                          "youtube_id":  "E_Gti3AWpko",
+                                          "url":  "https://www.youtube.com/watch?v=E_Gti3AWpko",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - I Get Up (Official Audio)",
+                                          "youtube_id":  "-vnoEW81r3k",
+                                          "url":  "https://www.youtube.com/watch?v=-vnoEW81r3k",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - World Is Empty (Official Audio)",
+                                          "youtube_id":  "PYTcD1VNyO4",
+                                          "url":  "https://www.youtube.com/watch?v=PYTcD1VNyO4",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Dreams (Official Audio)",
+                                          "youtube_id":  "4u04XlctJpw",
+                                          "url":  "https://www.youtube.com/watch?v=4u04XlctJpw",
+                                          "duration_sec":  265
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole -  Royal Flush (Official Audio)",
+                                          "youtube_id":  "xYu8wFF1qac",
+                                          "url":  "https://www.youtube.com/watch?v=xYu8wFF1qac",
+                                          "duration_sec":  88
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Dollar And A Dream II (Official Audio)",
+                                          "youtube_id":  "EbJKoviDOQM",
+                                          "url":  "https://www.youtube.com/watch?v=EbJKoviDOQM",
+                                          "duration_sec":  262
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Water Break Interlude (Official Audio)",
+                                          "youtube_id":  "Y5urJG0iZ64",
+                                          "url":  "https://www.youtube.com/watch?v=Y5urJG0iZ64",
+                                          "duration_sec":  140
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Heartache (Official Audio)",
+                                          "youtube_id":  "CYQK0r5_x5c",
+                                          "url":  "https://www.youtube.com/watch?v=CYQK0r5_x5c",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Get Away (Official Audio)",
+                                          "youtube_id":  "0yFqzEfHgAg",
+                                          "url":  "https://www.youtube.com/watch?v=0yFqzEfHgAg",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Knock Knock (Official Audio)",
+                                          "youtube_id":  "b2a0vDo9ySU",
+                                          "url":  "https://www.youtube.com/watch?v=b2a0vDo9ySU",
+                                          "duration_sec":  115
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Ladies (Official Audio)",
+                                          "youtube_id":  "BhDPKXxftnA",
+                                          "url":  "https://www.youtube.com/watch?v=BhDPKXxftnA",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Til\u0027 Infinity (Official Audio)",
+                                          "youtube_id":  "XvuKQ8YOFBU",
+                                          "url":  "https://www.youtube.com/watch?v=XvuKQ8YOFBU",
+                                          "duration_sec":  131
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - The Badness (Official Audio)",
+                                          "youtube_id":  "s2kpH6B9sE8",
+                                          "url":  "https://www.youtube.com/watch?v=s2kpH6B9sE8",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Hold It Down (Official Audio)",
+                                          "youtube_id":  "Y8HlgHuED14",
+                                          "url":  "https://www.youtube.com/watch?v=Y8HlgHuED14",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Last Call (Official Audio)",
+                                          "youtube_id":  "rxUugH-6Cqg",
+                                          "url":  "https://www.youtube.com/watch?v=rxUugH-6Cqg",
+                                          "duration_sec":  453
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Losing My Balance (Official Audio)",
+                                          "youtube_id":  "SjGbrTxA_xA",
+                                          "url":  "https://www.youtube.com/watch?v=SjGbrTxA_xA",
+                                          "duration_sec":  257
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Forest Hills Drive: Live from Fayetteville, NC",
+                       "album_id":  "OLAK5uy_kHF92iB1_Nkai2O0fad6NbJjrngyG_dI8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Intro (Live)",
+                                          "youtube_id":  "ueg1VZG-LPs",
+                                          "url":  "https://www.youtube.com/watch?v=ueg1VZG-LPs",
+                                          "duration_sec":  127
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "January 28th (Live)",
+                                          "youtube_id":  "EdpuA7c5qYM",
+                                          "url":  "https://www.youtube.com/watch?v=EdpuA7c5qYM",
+                                          "duration_sec":  416
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wet Dreamz (Live)",
+                                          "youtube_id":  "elLUcQPpwZA",
+                                          "url":  "https://www.youtube.com/watch?v=elLUcQPpwZA",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "03’ Adolescence (Live)",
+                                          "youtube_id":  "Ovv6lRPSXbw",
+                                          "url":  "https://www.youtube.com/watch?v=Ovv6lRPSXbw",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "A Tale Of 2 Citiez (Live)",
+                                          "youtube_id":  "96QMrvcfCec",
+                                          "url":  "https://www.youtube.com/watch?v=96QMrvcfCec",
+                                          "duration_sec":  285
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fire Squad (Live)",
+                                          "youtube_id":  "ktr_qFxfyNs",
+                                          "url":  "https://www.youtube.com/watch?v=ktr_qFxfyNs",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "St. Tropez (Live)",
+                                          "youtube_id":  "u1B01Q4B3YA",
+                                          "url":  "https://www.youtube.com/watch?v=u1B01Q4B3YA",
+                                          "duration_sec":  468
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Intermission / Lights Please / In The Morning / Nobody\u0027s Perfect (Live)",
+                                          "youtube_id":  "EWlWicQtdPQ",
+                                          "url":  "https://www.youtube.com/watch?v=EWlWicQtdPQ",
+                                          "duration_sec":  411
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "G.O.M.D (Live)",
+                                          "youtube_id":  "jqqLi-4rPkw",
+                                          "url":  "https://www.youtube.com/watch?v=jqqLi-4rPkw",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "No Role Modelz (Live)",
+                                          "youtube_id":  "Fc4o8dhWM0k",
+                                          "url":  "https://www.youtube.com/watch?v=Fc4o8dhWM0k",
+                                          "duration_sec":  357
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hello (Live)",
+                                          "youtube_id":  "ZcJvUqHNRi4",
+                                          "url":  "https://www.youtube.com/watch?v=ZcJvUqHNRi4",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Apparently (Live)",
+                                          "youtube_id":  "Wl50tZO7m1M",
+                                          "url":  "https://www.youtube.com/watch?v=Wl50tZO7m1M",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love Yourz (Live)",
+                                          "youtube_id":  "oitcPhI9nQg",
+                                          "url":  "https://www.youtube.com/watch?v=oitcPhI9nQg",
+                                          "duration_sec":  465
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Come Up Mixtape Vol. 1",
+                       "album_id":  "OLAK5uy_nNsEKFmcFQM7VlxwdL1_Q9Tl6r9CBUFBg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Intro (Official Audio)",
+                                          "youtube_id":  "srGExYeSQok",
+                                          "url":  "https://www.youtube.com/watch?v=srGExYeSQok",
+                                          "duration_sec":  55
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Simba (Official Audio)",
+                                          "youtube_id":  "iUt6gExrIqw",
+                                          "url":  "https://www.youtube.com/watch?v=iUt6gExrIqw",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - I\u0027m The Man (Official Audio)",
+                                          "youtube_id":  "Yq6WOtFLmYQ",
+                                          "url":  "https://www.youtube.com/watch?v=Yq6WOtFLmYQ",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - School Daze (Official Audio)",
+                                          "youtube_id":  "rC85JYdJ-hc",
+                                          "url":  "https://www.youtube.com/watch?v=rC85JYdJ-hc",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Dollar And A Dream (Official Audio)",
+                                          "youtube_id":  "NZEgS4JqTzQ",
+                                          "url":  "https://www.youtube.com/watch?v=NZEgS4JqTzQ",
+                                          "duration_sec":  277
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Quote Me (Official Audio)",
+                                          "youtube_id":  "TsehMv83kJg",
+                                          "url":  "https://www.youtube.com/watch?v=TsehMv83kJg",
+                                          "duration_sec":  145
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - College Boy (Official Audio)",
+                                          "youtube_id":  "mx20Gn_n3zY",
+                                          "url":  "https://www.youtube.com/watch?v=mx20Gn_n3zY",
+                                          "duration_sec":  305
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Split You Up (Official Audio)",
+                                          "youtube_id":  "hYvBlxe-Hzw",
+                                          "url":  "https://www.youtube.com/watch?v=hYvBlxe-Hzw",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Plain (Official Audio)",
+                                          "youtube_id":  "Sl5nvGw5TYo",
+                                          "url":  "https://www.youtube.com/watch?v=Sl5nvGw5TYo",
+                                          "duration_sec":  91
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - The Come Up (Official Audio)",
+                                          "youtube_id":  "YCZh6JB7Jsg",
+                                          "url":  "https://www.youtube.com/watch?v=YCZh6JB7Jsg",
+                                          "duration_sec":  132
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Dead Presidents (Official Audio)",
+                                          "youtube_id":  "WC6YvWezU0k",
+                                          "url":  "https://www.youtube.com/watch?v=WC6YvWezU0k",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Lil\u0027 Ghetto Nigga (Official Audio)",
+                                          "youtube_id":  "JlRYIDigOns",
+                                          "url":  "https://www.youtube.com/watch?v=JlRYIDigOns",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Homecoming (Official Audio)",
+                                          "youtube_id":  "Rg4Mg_49goU",
+                                          "url":  "https://www.youtube.com/watch?v=Rg4Mg_49goU",
+                                          "duration_sec":  117
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Carolina On My Mind feat. Deacon (Official Audio)",
+                                          "youtube_id":  "fVrxOTn6eE8",
+                                          "url":  "https://www.youtube.com/watch?v=fVrxOTn6eE8",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Cant Cry (Official Audio)",
+                                          "youtube_id":  "Kw3WhPsx3h4",
+                                          "url":  "https://www.youtube.com/watch?v=Kw3WhPsx3h4",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Goin Off (Official Audio)",
+                                          "youtube_id":  "IK6DgzTRiNM",
+                                          "url":  "https://www.youtube.com/watch?v=IK6DgzTRiNM",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Rags To Riches (At The Beep) (Official Audio)",
+                                          "youtube_id":  "awHHMS876H4",
+                                          "url":  "https://www.youtube.com/watch?v=awHHMS876H4",
+                                          "duration_sec":  289
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Come Up Mixtape Vol. 1",
+                       "album_id":  "OLAK5uy_mpM3IQB5EGnDXMZ8V068VaL_1Kpy0IbGc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Intro (Official Audio)",
+                                          "youtube_id":  "srGExYeSQok",
+                                          "url":  "https://www.youtube.com/watch?v=srGExYeSQok",
+                                          "duration_sec":  55
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Simba (Official Audio)",
+                                          "youtube_id":  "iUt6gExrIqw",
+                                          "url":  "https://www.youtube.com/watch?v=iUt6gExrIqw",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - I\u0027m The Man (Official Audio)",
+                                          "youtube_id":  "Yq6WOtFLmYQ",
+                                          "url":  "https://www.youtube.com/watch?v=Yq6WOtFLmYQ",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - School Daze (Official Audio)",
+                                          "youtube_id":  "rC85JYdJ-hc",
+                                          "url":  "https://www.youtube.com/watch?v=rC85JYdJ-hc",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Dollar And A Dream (Official Audio)",
+                                          "youtube_id":  "NZEgS4JqTzQ",
+                                          "url":  "https://www.youtube.com/watch?v=NZEgS4JqTzQ",
+                                          "duration_sec":  277
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Throw It Up",
+                                          "youtube_id":  "XK_wLsM3bL8",
+                                          "url":  "https://www.youtube.com/watch?v=XK_wLsM3bL8",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Quote Me (Official Audio)",
+                                          "youtube_id":  "TsehMv83kJg",
+                                          "url":  "https://www.youtube.com/watch?v=TsehMv83kJg",
+                                          "duration_sec":  145
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - College Boy (Official Audio)",
+                                          "youtube_id":  "mx20Gn_n3zY",
+                                          "url":  "https://www.youtube.com/watch?v=mx20Gn_n3zY",
+                                          "duration_sec":  305
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Split You Up (Official Audio)",
+                                          "youtube_id":  "hYvBlxe-Hzw",
+                                          "url":  "https://www.youtube.com/watch?v=hYvBlxe-Hzw",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Plain (Official Audio)",
+                                          "youtube_id":  "Sl5nvGw5TYo",
+                                          "url":  "https://www.youtube.com/watch?v=Sl5nvGw5TYo",
+                                          "duration_sec":  91
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - The Come Up (Official Audio)",
+                                          "youtube_id":  "YCZh6JB7Jsg",
+                                          "url":  "https://www.youtube.com/watch?v=YCZh6JB7Jsg",
+                                          "duration_sec":  132
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Dead Presidents (Official Audio)",
+                                          "youtube_id":  "WC6YvWezU0k",
+                                          "url":  "https://www.youtube.com/watch?v=WC6YvWezU0k",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Lil\u0027 Ghetto Nigga (Official Audio)",
+                                          "youtube_id":  "JlRYIDigOns",
+                                          "url":  "https://www.youtube.com/watch?v=JlRYIDigOns",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Homecoming (Official Audio)",
+                                          "youtube_id":  "Rg4Mg_49goU",
+                                          "url":  "https://www.youtube.com/watch?v=Rg4Mg_49goU",
+                                          "duration_sec":  117
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Carolina On My Mind feat. Deacon (Official Audio)",
+                                          "youtube_id":  "fVrxOTn6eE8",
+                                          "url":  "https://www.youtube.com/watch?v=fVrxOTn6eE8",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Cant Cry (Official Audio)",
+                                          "youtube_id":  "Kw3WhPsx3h4",
+                                          "url":  "https://www.youtube.com/watch?v=Kw3WhPsx3h4",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Goin Off (Official Audio)",
+                                          "youtube_id":  "IK6DgzTRiNM",
+                                          "url":  "https://www.youtube.com/watch?v=IK6DgzTRiNM",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Rags To Riches (At The Beep) (Official Audio)",
+                                          "youtube_id":  "awHHMS876H4",
+                                          "url":  "https://www.youtube.com/watch?v=awHHMS876H4",
+                                          "duration_sec":  289
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Birthday Blizzard ‘26",
+                       "album_id":  "OLAK5uy_ljyFh87rN0RvI20JmacesEmrSK_5xVNoY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bronx Zoo Freestyle",
+                                          "youtube_id":  "z4llTbUWcCQ",
+                                          "url":  "https://www.youtube.com/watch?v=z4llTbUWcCQ",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Golden Goose Freestyle",
+                                          "youtube_id":  "3-G2nt5YMXM",
+                                          "url":  "https://www.youtube.com/watch?v=3-G2nt5YMXM",
+                                          "duration_sec":  140
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Winter Storm Freestyle",
+                                          "youtube_id":  "SBDMKu3rHdY",
+                                          "url":  "https://www.youtube.com/watch?v=SBDMKu3rHdY",
+                                          "duration_sec":  139
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "99 Build Freestyle",
+                                          "youtube_id":  "Hcs5DQA4ILE",
+                                          "url":  "https://www.youtube.com/watch?v=Hcs5DQA4ILE",
+                                          "duration_sec":  234
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "cLOUDs",
+                       "album_id":  "OLAK5uy_lESygNbgMXMoArJFXoaI71XSIPDrrKlrg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "cLOUDs",
+                                          "youtube_id":  "eUsQzDa7qyU",
+                                          "url":  "https://www.youtube.com/watch?v=eUsQzDa7qyU",
+                                          "duration_sec":  243
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Port Antonio",
+                       "album_id":  "OLAK5uy_mAoDxspXlACsCSIuMS2jzsDY6GoRXQGYM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Port Antonio",
+                                          "youtube_id":  "BWtBckf8RIw",
+                                          "url":  "https://www.youtube.com/watch?v=BWtBckf8RIw",
+                                          "duration_sec":  317
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Grippy",
+                       "album_id":  "OLAK5uy_lmpNdWJvTO5amcd91P510jzqTwK_znmB4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cash Cobain - Dunk Contest [Official Video]",
+                                          "youtube_id":  "-pSRoJYErwA",
+                                          "url":  "https://www.youtube.com/watch?v=-pSRoJYErwA",
+                                          "duration_sec":  211
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Secret Recipe",
+                       "album_id":  "OLAK5uy_m2vebXzQhKyACVIm0P3KHvChyhT1Pc0ew",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "THE SECRET RECIPE. (w/ J.Cole)",
+                                          "youtube_id":  "uvNGJsBzvfo",
+                                          "url":  "https://www.youtube.com/watch?v=uvNGJsBzvfo",
+                                          "duration_sec":  249
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Passport Bros",
+                       "album_id":  "OLAK5uy_nmgwF2sQ4rd2N1gyZ28sDPNzZgBS6ZqSM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bas - Passport Bros (with J. Cole) (Official Music Video) ft. J. Cole",
+                                          "youtube_id":  "Be-iYXCVwf4",
+                                          "url":  "https://www.youtube.com/watch?v=Be-iYXCVwf4",
+                                          "duration_sec":  171
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "on the street (with J. Cole)",
+                       "album_id":  "OLAK5uy_kDFa6JsmHCkH6OyXH4z3kV1N4CjINmw2E",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "j-hope \u0027on the street (with J. Cole)\u0027 Official MV",
+                                          "youtube_id":  "r6WbbU_lLCA",
+                                          "url":  "https://www.youtube.com/watch?v=r6WbbU_lLCA",
+                                          "duration_sec":  269
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "90 Proof",
+                       "album_id":  "OLAK5uy_mkqZKGxE89DHnps8Ct-cg0A5izSANgM64",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Smino, J. Cole - 90 Proof",
+                                          "youtube_id":  "g8gf3E9VtEU",
+                                          "url":  "https://www.youtube.com/watch?v=g8gf3E9VtEU",
+                                          "duration_sec":  390
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Johnny P\u0027s Caddy",
+                       "album_id":  "OLAK5uy_mvDXdcJQPrhLtJfXXXRZ96o-qS_f1s_uw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Benny The Butcher \u0026 J. Cole - Johnny P\u0027s Caddy (Official Video)",
+                                          "youtube_id":  "klZNvJArVSE",
+                                          "url":  "https://www.youtube.com/watch?v=klZNvJArVSE",
+                                          "duration_sec":  233
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Your Heart",
+                       "album_id":  "OLAK5uy_mR9y09QqhfkIaN1JNvoevsX7b24ByMYKc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Joyner Lucas \u0026 J. Cole - Your Heart (Official Video)",
+                                          "youtube_id":  "nD-Zu6aayS0",
+                                          "url":  "https://www.youtube.com/watch?v=nD-Zu6aayS0",
+                                          "duration_sec":  199
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Lewis Street",
+                       "album_id":  "OLAK5uy_k8T9pkPoJnMuYWCg7I6Y-2AHjvbwRaoMA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - The Climb Back (Official Audio)",
+                                          "youtube_id":  "oVaBgcJwkI4",
+                                          "url":  "https://www.youtube.com/watch?v=oVaBgcJwkI4",
+                                          "duration_sec":  305
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Lion King On Ice (Official Audio)",
+                                          "youtube_id":  "MxiSSSa5K2s",
+                                          "url":  "https://www.youtube.com/watch?v=MxiSSSa5K2s",
+                                          "duration_sec":  212
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Snow On Tha Bluff",
+                       "album_id":  "OLAK5uy_nrzyJGVe8TaN7_v2iMhlA_U_-ZGgiJ4gA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Snow On Tha Bluff (Official Audio)",
+                                          "youtube_id":  "OZa3HyVLimQ",
+                                          "url":  "https://www.youtube.com/watch?v=OZa3HyVLimQ",
+                                          "duration_sec":  236
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "MIDDLE CHILD",
+                       "album_id":  "OLAK5uy_n4qCXzcyqnQQjZIBbfHQikQc5nn4IkiIY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - MIDDLE CHILD",
+                                          "youtube_id":  "WILNIXZr2oc",
+                                          "url":  "https://www.youtube.com/watch?v=WILNIXZr2oc",
+                                          "duration_sec":  219
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Album of the Year (Freestyle)",
+                       "album_id":  "OLAK5uy_kaIgrXzQKEiV67F8AwFdydWxb1kPZFQs4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Album of the Year (Freestyle)",
+                                          "youtube_id":  "ghcWitpa024",
+                                          "url":  "https://www.youtube.com/watch?v=ghcWitpa024",
+                                          "duration_sec":  139
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "High For Hours",
+                       "album_id":  "OLAK5uy_kc5xk1kcsSNQloYITQ1cYsr6LNhuRLokE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "High For Hours",
+                                          "youtube_id":  "icfedTCQ93w",
+                                          "url":  "https://www.youtube.com/watch?v=icfedTCQ93w",
+                                          "duration_sec":  252
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "False Prophets",
+                       "album_id":  "OLAK5uy_miG8Kh_JsMHdQrY79HtBVNbYhftw06js4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - False Prophets",
+                                          "youtube_id":  "wvFDXV0VBg4",
+                                          "url":  "https://www.youtube.com/watch?v=wvFDXV0VBg4",
+                                          "duration_sec":  248
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "everybody dies",
+                       "album_id":  "OLAK5uy_kSTrRa2XrsDySwQ6euVaO1ft336xpITvA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "J. Cole - Everybody Dies",
+                                          "youtube_id":  "-5slZHLSnow",
+                                          "url":  "https://www.youtube.com/watch?v=-5slZHLSnow",
+                                          "duration_sec":  165
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Be Free",
+                       "album_id":  "OLAK5uy_nbvfetYZySKWuoL1pM6u0uBfLKuEgQg6k",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Be Free",
+                                          "youtube_id":  "_g02ECRXCtE",
+                                          "url":  "https://www.youtube.com/watch?v=_g02ECRXCtE",
+                                          "duration_sec":  241
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Raggamuffin (feat. J. Cole)",
+                       "album_id":  "OLAK5uy_njLkgSY4lIpsQCNapxs3CqPMVq8rGen28",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Selah Sue - Raggamuffin (Official Video)",
+                                          "youtube_id":  "-IunmW3wI5Q",
+                                          "url":  "https://www.youtube.com/watch?v=-IunmW3wI5Q",
+                                          "duration_sec":  158
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "All My Life (Burna Boy Remix) [Burna Explicit Stereo]",
+                       "album_id":  "OLAK5uy_nHLlyXAw0eHXnKMI9W7ru9e2BEBsY-Rvo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All My Life (Burna Boy Remix) (Burna Explicit Stereo)",
+                                          "youtube_id":  "nezC84dXmn4",
+                                          "url":  "https://www.youtube.com/watch?v=nezC84dXmn4",
+                                          "duration_sec":  41
+                                      }
+                                  ]
+                   }
+               ]
+}

@@ -1,0 +1,895 @@
+﻿{
+    "cartridge_title":  " discography",
+    "artist":  null,
+    "albums":  [
+                   {
+                       "album_title":  "Running",
+                       "album_id":  "OLAK5uy_lSRGiepQCiOMWUENfXgpE6Jd3HdG2F72Y",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dahi - Running ft. Childish Gambino (Official Visualizer)",
+                                          "youtube_id":  "WVIR2P7LssM",
+                                          "url":  "https://www.youtube.com/watch?v=WVIR2P7LssM",
+                                          "duration_sec":  257
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Bando Stone and The New World",
+                       "album_id":  "OLAK5uy_kqaKfqN-NfD-CEMD1ljZptd_r1z0dFfCY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - H3@RT$ W3RE M3@NT T0 F7¥ (Audio)",
+                                          "youtube_id":  "nJkkG5mFmhY",
+                                          "url":  "https://www.youtube.com/watch?v=nJkkG5mFmhY",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Lithonia (Official Music Video)",
+                                          "youtube_id":  "yD9Xo0V-hPw",
+                                          "url":  "https://www.youtube.com/watch?v=yD9Xo0V-hPw",
+                                          "duration_sec":  121
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Survive",
+                                          "youtube_id":  "wI1icV6OTc0",
+                                          "url":  "https://www.youtube.com/watch?v=wI1icV6OTc0",
+                                          "duration_sec":  248
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Steps Beach (Audio)",
+                                          "youtube_id":  "QHgOpJ8mX48",
+                                          "url":  "https://www.youtube.com/watch?v=QHgOpJ8mX48",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Talk My Shit",
+                                          "youtube_id":  "aN6c7_g3jfY",
+                                          "url":  "https://www.youtube.com/watch?v=aN6c7_g3jfY",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Got To Be (Audio)",
+                                          "youtube_id":  "LL8MzJZfj1U",
+                                          "url":  "https://www.youtube.com/watch?v=LL8MzJZfj1U",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Real Love (Audio)",
+                                          "youtube_id":  "PrSr9DhLkMA",
+                                          "url":  "https://www.youtube.com/watch?v=PrSr9DhLkMA",
+                                          "duration_sec":  138
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - In the Night ft. Jorja Smith \u0026 Amaarae (Audio)",
+                                          "youtube_id":  "OS6ggNu-cFA",
+                                          "url":  "https://www.youtube.com/watch?v=OS6ggNu-cFA",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Yoshinoya (Audio)",
+                                          "youtube_id":  "U6yAxRRSNQw",
+                                          "url":  "https://www.youtube.com/watch?v=U6yAxRRSNQw",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Can You Feel Me (Audio) ft. Legend",
+                                          "youtube_id":  "AFqpOjU67Dg",
+                                          "url":  "https://www.youtube.com/watch?v=AFqpOjU67Dg",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - No Excuses (Audio) ft. Ludwig Göransson, Kamasi Washington",
+                                          "youtube_id":  "LLi3upUJDYQ",
+                                          "url":  "https://www.youtube.com/watch?v=LLi3upUJDYQ",
+                                          "duration_sec":  444
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Cruisin\u0027 (Audio) ft. Yeat",
+                                          "youtube_id":  "UYHdYSvl81o",
+                                          "url":  "https://www.youtube.com/watch?v=UYHdYSvl81o",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - We Are God (Audio)",
+                                          "youtube_id":  "kiKvls3F1qI",
+                                          "url":  "https://www.youtube.com/watch?v=kiKvls3F1qI",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Running Around (Audio) ft. Fousheé",
+                                          "youtube_id":  "7g9jOmWhN30",
+                                          "url":  "https://www.youtube.com/watch?v=7g9jOmWhN30",
+                                          "duration_sec":  155
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Dadvocate (Audio)",
+                                          "youtube_id":  "kqtOcEmTsrs",
+                                          "url":  "https://www.youtube.com/watch?v=kqtOcEmTsrs",
+                                          "duration_sec":  162
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Happy Survival (Audio) ft. Khruangbin",
+                                          "youtube_id":  "QKbJTJZojxc",
+                                          "url":  "https://www.youtube.com/watch?v=QKbJTJZojxc",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - A Place Where Love Goes (Audio)",
+                                          "youtube_id":  "AFCPkrS2ZV4",
+                                          "url":  "https://www.youtube.com/watch?v=AFCPkrS2ZV4",
+                                          "duration_sec":  165
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Atavista",
+                       "album_id":  "OLAK5uy_kmjLwbYquhR00TsxLOg83WlzZ7bkTOu2E",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Atavista (Audio)",
+                                          "youtube_id":  "ZqU7TCmlG7E",
+                                          "url":  "https://www.youtube.com/watch?v=ZqU7TCmlG7E",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Algorhythm (Audio)",
+                                          "youtube_id":  "szW4xRgM9YM",
+                                          "url":  "https://www.youtube.com/watch?v=szW4xRgM9YM",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Time (Audio) ft. Ariana Grande",
+                                          "youtube_id":  "nyTlPowQJxE",
+                                          "url":  "https://www.youtube.com/watch?v=nyTlPowQJxE",
+                                          "duration_sec":  337
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Psilocybae (Millennial Love) (Audio) ft. 21 Savage, Ink, Kadhja Bonet",
+                                          "youtube_id":  "FvUA7y8SUW4",
+                                          "url":  "https://www.youtube.com/watch?v=FvUA7y8SUW4",
+                                          "duration_sec":  395
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - To Be Hunted (Audio)",
+                                          "youtube_id":  "cTugYhdMDEY",
+                                          "url":  "https://www.youtube.com/watch?v=cTugYhdMDEY",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Sweet Thang (Audio) ft. Summer Walker",
+                                          "youtube_id":  "zCxT3CbFypw",
+                                          "url":  "https://www.youtube.com/watch?v=zCxT3CbFypw",
+                                          "duration_sec":  428
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Little Foot Big Foot (Official Video) ft. Young Nudy",
+                                          "youtube_id":  "HLX1HxJm5wM",
+                                          "url":  "https://www.youtube.com/watch?v=HLX1HxJm5wM",
+                                          "duration_sec":  374
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Why Go To The Party (Audio)",
+                                          "youtube_id":  "9pxD7EZU_Ao",
+                                          "url":  "https://www.youtube.com/watch?v=9pxD7EZU_Ao",
+                                          "duration_sec":  44
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Human Sacrifice (Audio)",
+                                          "youtube_id":  "qFtDbLUaNPQ",
+                                          "url":  "https://www.youtube.com/watch?v=qFtDbLUaNPQ",
+                                          "duration_sec":  355
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - The Violence (Audio)",
+                                          "youtube_id":  "GrG9OG_q5os",
+                                          "url":  "https://www.youtube.com/watch?v=GrG9OG_q5os",
+                                          "duration_sec":  365
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Final Church (Audio)",
+                                          "youtube_id":  "9-fNLkP0B2E",
+                                          "url":  "https://www.youtube.com/watch?v=9-fNLkP0B2E",
+                                          "duration_sec":  228
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "3.15.20",
+                       "album_id":  "OLAK5uy_kK5xpqf_2LzbI9oEzKlqcWUmbH4gv5n-Y",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "3.15.20",
+                                          "youtube_id":  "pTGXfF05M0s",
+                                          "url":  "https://www.youtube.com/watch?v=pTGXfF05M0s",
+                                          "duration_sec":  3465
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "\"Awaken, My Love!\"",
+                       "album_id":  "OLAK5uy_kyOU4P3qjfOHihCi33zrZF9TpvEKrViP8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Me and Your Mama",
+                                          "youtube_id":  "ZiIjLL9wq4Q",
+                                          "url":  "https://www.youtube.com/watch?v=ZiIjLL9wq4Q",
+                                          "duration_sec":  380
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Have Some Love (Official Audio)",
+                                          "youtube_id":  "mMF6hsQNrBw",
+                                          "url":  "https://www.youtube.com/watch?v=mMF6hsQNrBw",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Boogieman (Official Audio)",
+                                          "youtube_id":  "PDQ7MUWg92M",
+                                          "url":  "https://www.youtube.com/watch?v=PDQ7MUWg92M",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Zombies (Official Audio)",
+                                          "youtube_id":  "R3diEBFsjo8",
+                                          "url":  "https://www.youtube.com/watch?v=R3diEBFsjo8",
+                                          "duration_sec":  282
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Riot (Official Audio)",
+                                          "youtube_id":  "3c7vtes2ViQ",
+                                          "url":  "https://www.youtube.com/watch?v=3c7vtes2ViQ",
+                                          "duration_sec":  126
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Redbone",
+                                          "youtube_id":  "k49I5m1J6Is",
+                                          "url":  "https://www.youtube.com/watch?v=k49I5m1J6Is",
+                                          "duration_sec":  327
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - California (Official Audio)",
+                                          "youtube_id":  "zGTnrUJZVbU",
+                                          "url":  "https://www.youtube.com/watch?v=zGTnrUJZVbU",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Terrified (Official Audio)",
+                                          "youtube_id":  "ZIEgfEIdEag",
+                                          "url":  "https://www.youtube.com/watch?v=ZIEgfEIdEag",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Baby Boy (Official Audio)",
+                                          "youtube_id":  "dothnBCZB34",
+                                          "url":  "https://www.youtube.com/watch?v=dothnBCZB34",
+                                          "duration_sec":  383
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - The Night Me and Your Mama Met ft. Gary Clark Jr. (Official Audio)",
+                                          "youtube_id":  "HT4MgAtBbJA",
+                                          "url":  "https://www.youtube.com/watch?v=HT4MgAtBbJA",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Stand Tall (Official Audio)",
+                                          "youtube_id":  "WbsZnsr0lI4",
+                                          "url":  "https://www.youtube.com/watch?v=WbsZnsr0lI4",
+                                          "duration_sec":  371
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Kauai",
+                       "album_id":  "OLAK5uy_mdAZu-fj7G95qtjr_8zZBrJn79cZJumxI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Sober",
+                                          "youtube_id":  "jx96Twg-Aew",
+                                          "url":  "https://www.youtube.com/watch?v=jx96Twg-Aew",
+                                          "duration_sec":  279
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pop Thieves (Make It Feel Good)",
+                                          "youtube_id":  "RmT-wauoyPI",
+                                          "url":  "https://www.youtube.com/watch?v=RmT-wauoyPI",
+                                          "duration_sec":  310
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Retro (Rough)",
+                                          "youtube_id":  "rBEvLL8ghsw",
+                                          "url":  "https://www.youtube.com/watch?v=rBEvLL8ghsw",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Palisades",
+                                          "youtube_id":  "LJ2rz07BsDo",
+                                          "url":  "https://www.youtube.com/watch?v=LJ2rz07BsDo",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Poke",
+                                          "youtube_id":  "Y_3lR3-ZQf4",
+                                          "url":  "https://www.youtube.com/watch?v=Y_3lR3-ZQf4",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Late Night In Kauai",
+                                          "youtube_id":  "TrHqpf4biGs",
+                                          "url":  "https://www.youtube.com/watch?v=TrHqpf4biGs",
+                                          "duration_sec":  290
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "V. 3005 (Beach Picnic Version)",
+                                          "youtube_id":  "Ewn5xeLXYUU",
+                                          "url":  "https://www.youtube.com/watch?v=Ewn5xeLXYUU",
+                                          "duration_sec":  226
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Because the Internet",
+                       "album_id":  "OLAK5uy_lLrz5BiHNqpZ21D-BMagBa0BumovIu12o",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Library (Intro)",
+                                          "youtube_id":  "44TVrnB-14M",
+                                          "url":  "https://www.youtube.com/watch?v=44TVrnB-14M",
+                                          "duration_sec":  5
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I.Crawl",
+                                          "youtube_id":  "foHURvhLmhI",
+                                          "url":  "https://www.youtube.com/watch?v=foHURvhLmhI",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "II. Worldstar",
+                                          "youtube_id":  "Ts_KvURCZB4",
+                                          "url":  "https://www.youtube.com/watch?v=Ts_KvURCZB4",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dial Up",
+                                          "youtube_id":  "Y5e6Ujrtp7g",
+                                          "url":  "https://www.youtube.com/watch?v=Y5e6Ujrtp7g",
+                                          "duration_sec":  45
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Worst Guys (Feat. Chance The Rapper) - Childish Gambino",
+                                          "youtube_id":  "dwUug-ucBLc",
+                                          "url":  "https://www.youtube.com/watch?v=dwUug-ucBLc",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "II. Shadows",
+                                          "youtube_id":  "wgPUgSRxV1s",
+                                          "url":  "https://www.youtube.com/watch?v=wgPUgSRxV1s",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "III. Telegraph Ave. (\"Oakland\" by Lloyd)",
+                                          "youtube_id":  "JBcgIMST8No",
+                                          "url":  "https://www.youtube.com/watch?v=JBcgIMST8No",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "IV. Sweatpants",
+                                          "youtube_id":  "j_d2o-V5SgM",
+                                          "url":  "https://www.youtube.com/watch?v=j_d2o-V5SgM",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - 3005",
+                                          "youtube_id":  "tG35R8F2j8k",
+                                          "url":  "https://www.youtube.com/watch?v=tG35R8F2j8k",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Playing Around Before the Party Starts",
+                                          "youtube_id":  "HQTouJyqaMc",
+                                          "url":  "https://www.youtube.com/watch?v=HQTouJyqaMc",
+                                          "duration_sec":  55
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I. The Party",
+                                          "youtube_id":  "UivRMh10O88",
+                                          "url":  "https://www.youtube.com/watch?v=UivRMh10O88",
+                                          "duration_sec":  92
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "II. No Exit",
+                                          "youtube_id":  "gGLAyD3NTM0",
+                                          "url":  "https://www.youtube.com/watch?v=gGLAyD3NTM0",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Death By Numbers",
+                                          "youtube_id":  "0GgK0aXzr0I",
+                                          "url":  "https://www.youtube.com/watch?v=0GgK0aXzr0I",
+                                          "duration_sec":  44
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I. Flight of the Navigator",
+                                          "youtube_id":  "YhtbLWUHrI4",
+                                          "url":  "https://www.youtube.com/watch?v=YhtbLWUHrI4",
+                                          "duration_sec":  345
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "II. Zealots of Stockholm [Free Information]",
+                                          "youtube_id":  "N75AtB_CP1o",
+                                          "url":  "https://www.youtube.com/watch?v=N75AtB_CP1o",
+                                          "duration_sec":  291
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "III. Urn",
+                                          "youtube_id":  "U0KZNl0nJis",
+                                          "url":  "https://www.youtube.com/watch?v=U0KZNl0nJis",
+                                          "duration_sec":  74
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I. Pink Toes",
+                                          "youtube_id":  "1Suw0vQTJ1A",
+                                          "url":  "https://www.youtube.com/watch?v=1Suw0vQTJ1A",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "II. Earth: The Oldest Computer (The Last Night)",
+                                          "youtube_id":  "6IMmuOyFjQ8",
+                                          "url":  "https://www.youtube.com/watch?v=6IMmuOyFjQ8",
+                                          "duration_sec":  283
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "III. Life: The Biggest Troll [Andrew Auernheimer]",
+                                          "youtube_id":  "IDhWnQ0OK1k",
+                                          "url":  "https://www.youtube.com/watch?v=IDhWnQ0OK1k",
+                                          "duration_sec":  343
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Camp",
+                       "album_id":  "OLAK5uy_nawDKpfR6AD5YdDieFCUdX6oLnYsHyL3M",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Outside",
+                                          "youtube_id":  "becbhYVul9Y",
+                                          "url":  "https://www.youtube.com/watch?v=becbhYVul9Y",
+                                          "duration_sec":  271
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Fire Fly",
+                                          "youtube_id":  "pHHWPTs1zxg",
+                                          "url":  "https://www.youtube.com/watch?v=pHHWPTs1zxg",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Bonfire (Explicit)",
+                                          "youtube_id":  "qZFVb8PGxv0",
+                                          "url":  "https://www.youtube.com/watch?v=qZFVb8PGxv0",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All The Shine",
+                                          "youtube_id":  "sEZ1l61seBs",
+                                          "url":  "https://www.youtube.com/watch?v=sEZ1l61seBs",
+                                          "duration_sec":  347
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Letter Home",
+                                          "youtube_id":  "whNGNi8lAdQ",
+                                          "url":  "https://www.youtube.com/watch?v=whNGNi8lAdQ",
+                                          "duration_sec":  105
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Heartbeat",
+                                          "youtube_id":  "dFVxGRekRSg",
+                                          "url":  "https://www.youtube.com/watch?v=dFVxGRekRSg",
+                                          "duration_sec":  267
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Backpackers",
+                                          "youtube_id":  "kWcbQ2tW-rE",
+                                          "url":  "https://www.youtube.com/watch?v=kWcbQ2tW-rE",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Les",
+                                          "youtube_id":  "L8gGHqPBuZM",
+                                          "url":  "https://www.youtube.com/watch?v=L8gGHqPBuZM",
+                                          "duration_sec":  318
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hold You Down",
+                                          "youtube_id":  "FHqS559nbKY",
+                                          "url":  "https://www.youtube.com/watch?v=FHqS559nbKY",
+                                          "duration_sec":  293
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kids",
+                                          "youtube_id":  "R4NtIQ5APD4",
+                                          "url":  "https://www.youtube.com/watch?v=R4NtIQ5APD4",
+                                          "duration_sec":  298
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You See Me",
+                                          "youtube_id":  "k4cjipzZz1g",
+                                          "url":  "https://www.youtube.com/watch?v=k4cjipzZz1g",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sunrise",
+                                          "youtube_id":  "PTwODYHbDbM",
+                                          "url":  "https://www.youtube.com/watch?v=PTwODYHbDbM",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "That Power",
+                                          "youtube_id":  "BNm108V3Ohg",
+                                          "url":  "https://www.youtube.com/watch?v=BNm108V3Ohg",
+                                          "duration_sec":  463
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Heartbeat (Remix Bundle)",
+                       "album_id":  "OLAK5uy_lHcsnIBK4zU4IAo1YbA-W1yoHUYWBzMRM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Heartbeat (OLIVER Remix)",
+                                          "youtube_id":  "VgkEQQXMfr8",
+                                          "url":  "https://www.youtube.com/watch?v=VgkEQQXMfr8",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Heartbeat (Treasure Fingers Remix)",
+                                          "youtube_id":  "Mg34uX11JHk",
+                                          "url":  "https://www.youtube.com/watch?v=Mg34uX11JHk",
+                                          "duration_sec":  330
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Heartbeat (Michael Brun Remix)",
+                                          "youtube_id":  "ki1yP7Q4B7U",
+                                          "url":  "https://www.youtube.com/watch?v=ki1yP7Q4B7U",
+                                          "duration_sec":  286
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Heartbeat (Tommie Sunshine Remix)",
+                                          "youtube_id":  "MFFAN0eEbWc",
+                                          "url":  "https://www.youtube.com/watch?v=MFFAN0eEbWc",
+                                          "duration_sec":  338
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Heartbeat (Peter Wade/MNDR Remix)",
+                                          "youtube_id":  "CRNNJvjmB6o",
+                                          "url":  "https://www.youtube.com/watch?v=CRNNJvjmB6o",
+                                          "duration_sec":  283
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Heartbeat (Ashworth IV Remix)",
+                                          "youtube_id":  "gwjCoyWNKVs",
+                                          "url":  "https://www.youtube.com/watch?v=gwjCoyWNKVs",
+                                          "duration_sec":  312
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Heartbeat (Religion Remix)",
+                                          "youtube_id":  "rwpHWD7Pn3w",
+                                          "url":  "https://www.youtube.com/watch?v=rwpHWD7Pn3w",
+                                          "duration_sec":  335
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All the Shine (Little Dragon Remix)",
+                                          "youtube_id":  "FbQEtKYk5RY",
+                                          "url":  "https://www.youtube.com/watch?v=FbQEtKYk5RY",
+                                          "duration_sec":  218
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Swarm",
+                       "album_id":  "OLAK5uy_maq6eGswnlXqrX0XWUI7upW-rnWjNQ9Uo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Something Like That",
+                                          "youtube_id":  "fhP7f5klhXw",
+                                          "url":  "https://www.youtube.com/watch?v=fhP7f5klhXw",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ni\u0027jah - Agatha (Visualizer)",
+                                          "youtube_id":  "_6wCuEqu97k",
+                                          "url":  "https://www.youtube.com/watch?v=_6wCuEqu97k",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ni’jah - Big World feat. KIRBY (Visualizer)",
+                                          "youtube_id":  "QK-QqjyjO0I",
+                                          "url":  "https://www.youtube.com/watch?v=QK-QqjyjO0I",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ni\u0027jah - Adventure feat. KIRBY (Visualizer)",
+                                          "youtube_id":  "EVZN62aO-7E",
+                                          "url":  "https://www.youtube.com/watch?v=EVZN62aO-7E",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ni\u0027jah - Hahaha feat. KIRBY (Visualizer)",
+                                          "youtube_id":  "rHsMg3Rkt3w",
+                                          "url":  "https://www.youtube.com/watch?v=rHsMg3Rkt3w",
+                                          "duration_sec":  114
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ni\u0027jah - Sticky (Visualizer) ft. Childish Gambino, KIRBY",
+                                          "youtube_id":  "KxU0-oskofM",
+                                          "url":  "https://www.youtube.com/watch?v=KxU0-oskofM",
+                                          "duration_sec":  171
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "EP (2011 Re-Release)",
+                       "album_id":  "OLAK5uy_mKU3XkqW1766c-_FnzLC3DxwvIeYgAOVA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Be Alone",
+                                          "youtube_id":  "ScdKL-FzCYg",
+                                          "url":  "https://www.youtube.com/watch?v=ScdKL-FzCYg",
+                                          "duration_sec":  281
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Freaks And Geeks",
+                                          "youtube_id":  "MLrMynIVgTQ",
+                                          "url":  "https://www.youtube.com/watch?v=MLrMynIVgTQ",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Shine",
+                                          "youtube_id":  "rxWtht8VREg",
+                                          "url":  "https://www.youtube.com/watch?v=rxWtht8VREg",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lights Turned On",
+                                          "youtube_id":  "LhsnIen2cOg",
+                                          "url":  "https://www.youtube.com/watch?v=LhsnIen2cOg",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Not Going Back",
+                                          "youtube_id":  "rtUC2jLpVuI",
+                                          "url":  "https://www.youtube.com/watch?v=rtUC2jLpVuI",
+                                          "duration_sec":  281
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "In The Night",
+                       "album_id":  "OLAK5uy_nlcj17pm3VcQzvcMTPTsiNYKo2GENODwU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - In the Night ft. Jorja Smith \u0026 Amaarae (Audio)",
+                                          "youtube_id":  "OS6ggNu-cFA",
+                                          "url":  "https://www.youtube.com/watch?v=OS6ggNu-cFA",
+                                          "duration_sec":  231
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Lithonia",
+                       "album_id":  "OLAK5uy_nM9PZbTY7dzfSpJr5k3VOiOOik2prKuj8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Lithonia (Official Music Video)",
+                                          "youtube_id":  "yD9Xo0V-hPw",
+                                          "url":  "https://www.youtube.com/watch?v=yD9Xo0V-hPw",
+                                          "duration_sec":  121
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Summer Pack",
+                       "album_id":  "OLAK5uy_kw2Whlflxv2wxiQ8iy26Wb-ZxpgdjPCyU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Summertime Magic (Audio)",
+                                          "youtube_id":  "diLp6hUqvVk",
+                                          "url":  "https://www.youtube.com/watch?v=diLp6hUqvVk",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Feels Like Summer (Official Video)",
+                                          "youtube_id":  "F1B9Fk_SgI0",
+                                          "url":  "https://www.youtube.com/watch?v=F1B9Fk_SgI0",
+                                          "duration_sec":  286
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "This Is America",
+                       "album_id":  "OLAK5uy_kVSIjeMftiWNBYTsEJvOMHnDGsZrqJIew",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - This Is America (Official Video)",
+                                          "youtube_id":  "VYOjWnS4cMY",
+                                          "url":  "https://www.youtube.com/watch?v=VYOjWnS4cMY",
+                                          "duration_sec":  245
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Together (feat. Childish Gambino)",
+                       "album_id":  "OLAK5uy_mTs6frOHe9ogrnQDJXFh_RbadUtPNFpxY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Selah Sue - Together (feat. Childish Gambino) [Lyric Video]",
+                                          "youtube_id":  "Dsgzv_QHihs",
+                                          "url":  "https://www.youtube.com/watch?v=Dsgzv_QHihs",
+                                          "duration_sec":  202
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "What Kind of Love",
+                       "album_id":  "OLAK5uy_nnGR-IodfSFM4u-O8kIyjIFnNJsJYT0vI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "What Kind of Love",
+                                          "youtube_id":  "pfM6q0TLoUo",
+                                          "url":  "https://www.youtube.com/watch?v=pfM6q0TLoUo",
+                                          "duration_sec":  243
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Bonfire",
+                       "album_id":  "OLAK5uy_l459VR4xssOdeQHBNlKIQvvEoXh7XGS5Y",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Childish Gambino - Bonfire (Explicit)",
+                                          "youtube_id":  "qZFVb8PGxv0",
+                                          "url":  "https://www.youtube.com/watch?v=qZFVb8PGxv0",
+                                          "duration_sec":  199
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "3005 (Friction Remix)",
+                       "album_id":  "OLAK5uy_lhevyzXgO6b-33rK32l6X4D4cPgsOZwnU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "3005 (Friction Remix)",
+                                          "youtube_id":  "jFATCBNajxg",
+                                          "url":  "https://www.youtube.com/watch?v=jFATCBNajxg",
+                                          "duration_sec":  269
+                                      }
+                                  ]
+                   }
+               ]
+}

@@ -1,0 +1,1931 @@
+﻿{
+    "cartridge_title":  " discography",
+    "artist":  null,
+    "albums":  [
+                   {
+                       "album_title":  "Christmas In Hollis (Sped + Slowed)",
+                       "album_id":  "OLAK5uy_lt_VTRC7WubxRh7XDkDT3YWWVfSR0r15o",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Christmas In Hollis (Slowed \u0026 Reverb)",
+                                          "youtube_id":  "ykpeJAvcvH0",
+                                          "url":  "https://www.youtube.com/watch?v=ykpeJAvcvH0",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Christmas In Hollis (Sped Up)",
+                                          "youtube_id":  "efHHS63ADFc",
+                                          "url":  "https://www.youtube.com/watch?v=efHHS63ADFc",
+                                          "duration_sec":  147
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Instrumentals Vol. 2",
+                       "album_id":  "OLAK5uy_n8ZBAdaUD4YmjizqrUK9BqBlLrp34Mp-0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mary, Mary (Instrumental)",
+                                          "youtube_id":  "-m3cR6NQq9Q",
+                                          "url":  "https://www.youtube.com/watch?v=-m3cR6NQq9Q",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Papa Crazy (Instrumental)",
+                                          "youtube_id":  "JptbhLYYbPQ",
+                                          "url":  "https://www.youtube.com/watch?v=JptbhLYYbPQ",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tougher Than Leather (Instrumental)",
+                                          "youtube_id":  "D924mCASw6k",
+                                          "url":  "https://www.youtube.com/watch?v=D924mCASw6k",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ghostbusters (Dub Buster)",
+                                          "youtube_id":  "vc_jMyuecRk",
+                                          "url":  "https://www.youtube.com/watch?v=vc_jMyuecRk",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pause (Dub Version)",
+                                          "youtube_id":  "KY9q4yWQvts",
+                                          "url":  "https://www.youtube.com/watch?v=KY9q4yWQvts",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "What\u0027s It All About (Instrumental)",
+                                          "youtube_id":  "lUYAltENs_Q",
+                                          "url":  "https://www.youtube.com/watch?v=lUYAltENs_Q",
+                                          "duration_sec":  347
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Ave (Instrumental)",
+                                          "youtube_id":  "es3xw6EFnRc",
+                                          "url":  "https://www.youtube.com/watch?v=es3xw6EFnRc",
+                                          "duration_sec":  285
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Faces (Instrumental)",
+                                          "youtube_id":  "kBxC6cvPHlI",
+                                          "url":  "https://www.youtube.com/watch?v=kBxC6cvPHlI",
+                                          "duration_sec":  303
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Back from Hell (Remix Instrumental)",
+                                          "youtube_id":  "syyFQQOfVpw",
+                                          "url":  "https://www.youtube.com/watch?v=syyFQQOfVpw",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Down with the King (Instrumental)",
+                                          "youtube_id":  "qFxtk47Qy5s",
+                                          "url":  "https://www.youtube.com/watch?v=qFxtk47Qy5s",
+                                          "duration_sec":  314
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ooh, Watcha Gonna Do (Instrumental)",
+                                          "youtube_id":  "py6qteF5qJQ",
+                                          "url":  "https://www.youtube.com/watch?v=py6qteF5qJQ",
+                                          "duration_sec":  283
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Simmons Incorporated (Instrumental)",
+                                          "youtube_id":  "wfgBOUvEC0c",
+                                          "url":  "https://www.youtube.com/watch?v=wfgBOUvEC0c",
+                                          "duration_sec":  267
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Can I Get It, Yo (Instrumental)",
+                                          "youtube_id":  "mw2iGx0f4tg",
+                                          "url":  "https://www.youtube.com/watch?v=mw2iGx0f4tg",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Beginning (No Further Delay) (Instrumental)",
+                                          "youtube_id":  "NYdVAhF_h_s",
+                                          "url":  "https://www.youtube.com/watch?v=NYdVAhF_h_s",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rock Show (Instrumental)",
+                                          "youtube_id":  "nb9Exh2dgFg",
+                                          "url":  "https://www.youtube.com/watch?v=nb9Exh2dgFg",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Let\u0027s Stay Together (Together Forever) (Instrumental)",
+                                          "youtube_id":  "wynCTrFKsMs",
+                                          "url":  "https://www.youtube.com/watch?v=wynCTrFKsMs",
+                                          "duration_sec":  199
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Crown Royal",
+                       "album_id":  "OLAK5uy_lBzAOUAwFR5ki9lgVx3LvgK9rZCi5mats",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Over",
+                                          "youtube_id":  "6K0Vld9-vaw",
+                                          "url":  "https://www.youtube.com/watch?v=6K0Vld9-vaw",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Queens Day",
+                                          "youtube_id":  "rP_nE4LUqac",
+                                          "url":  "https://www.youtube.com/watch?v=rP_nE4LUqac",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Crown Royal",
+                                          "youtube_id":  "XoZ1eO5QO0k",
+                                          "url":  "https://www.youtube.com/watch?v=XoZ1eO5QO0k",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Them Girls",
+                                          "youtube_id":  "1kw7DaVQl_0",
+                                          "url":  "https://www.youtube.com/watch?v=1kw7DaVQl_0",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The School Of Old",
+                                          "youtube_id":  "Pp3-xRodn7I",
+                                          "url":  "https://www.youtube.com/watch?v=Pp3-xRodn7I",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Take The Money And Run",
+                                          "youtube_id":  "edeyflPOp08",
+                                          "url":  "https://www.youtube.com/watch?v=edeyflPOp08",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Rock Show (Official Video) ft. Stephan Jenkins",
+                                          "youtube_id":  "kwcsckjjIRs",
+                                          "url":  "https://www.youtube.com/watch?v=kwcsckjjIRs",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Here We Go 2001",
+                                          "youtube_id":  "lb8WnSTMLUo",
+                                          "url":  "https://www.youtube.com/watch?v=lb8WnSTMLUo",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ahhh",
+                                          "youtube_id":  "Uj2Se4-FJ5I",
+                                          "url":  "https://www.youtube.com/watch?v=Uj2Se4-FJ5I",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Let\u0027s Stay Together (Together Forever) (Official Video) ft. Jagged Edge",
+                                          "youtube_id":  "k5Dn4baDCPc",
+                                          "url":  "https://www.youtube.com/watch?v=k5Dn4baDCPc",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ay Papi",
+                                          "youtube_id":  "eZ0mZ1tqUt0",
+                                          "url":  "https://www.youtube.com/watch?v=eZ0mZ1tqUt0",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Simmons Incorporated",
+                                          "youtube_id":  "MwItUq4FAz0",
+                                          "url":  "https://www.youtube.com/watch?v=MwItUq4FAz0",
+                                          "duration_sec":  267
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Down With The King",
+                       "album_id":  "OLAK5uy_lh2rQON8hQHy3nKIXUVA42s-sMZJWNtVU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Down With The King (Official Video)",
+                                          "youtube_id":  "RUXpNMMqW1A",
+                                          "url":  "https://www.youtube.com/watch?v=RUXpNMMqW1A",
+                                          "duration_sec":  255
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Come On Everybody",
+                                          "youtube_id":  "zgW7clllu44",
+                                          "url":  "https://www.youtube.com/watch?v=zgW7clllu44",
+                                          "duration_sec":  271
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Can I Get It, Yo",
+                                          "youtube_id":  "GzlySrSEX3Q",
+                                          "url":  "https://www.youtube.com/watch?v=GzlySrSEX3Q",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hit\u0027 Em Hard",
+                                          "youtube_id":  "v84O7qxsqdU",
+                                          "url":  "https://www.youtube.com/watch?v=v84O7qxsqdU",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "To The Maker",
+                                          "youtube_id":  "e3-woIpjng0",
+                                          "url":  "https://www.youtube.com/watch?v=e3-woIpjng0",
+                                          "duration_sec":  25
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "3 In The Head",
+                                          "youtube_id":  "enAcpYTbgwk",
+                                          "url":  "https://www.youtube.com/watch?v=enAcpYTbgwk",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ooh, Watcha Gonna Do",
+                                          "youtube_id":  "AYGdalYItUs",
+                                          "url":  "https://www.youtube.com/watch?v=AYGdalYItUs",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Big Willie",
+                                          "youtube_id":  "9EY5rjcQ0fU",
+                                          "url":  "https://www.youtube.com/watch?v=9EY5rjcQ0fU",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Three Little Indians",
+                                          "youtube_id":  "teZU9kho4po",
+                                          "url":  "https://www.youtube.com/watch?v=teZU9kho4po",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "In The House",
+                                          "youtube_id":  "13BLl93kVhc",
+                                          "url":  "https://www.youtube.com/watch?v=13BLl93kVhc",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Can I Get A Witness",
+                                          "youtube_id":  "5NljukZgB5U",
+                                          "url":  "https://www.youtube.com/watch?v=5NljukZgB5U",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Get Open",
+                                          "youtube_id":  "SdwhbpslqcI",
+                                          "url":  "https://www.youtube.com/watch?v=SdwhbpslqcI",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "What\u0027s Next",
+                                          "youtube_id":  "J-DK4Vdwz18",
+                                          "url":  "https://www.youtube.com/watch?v=J-DK4Vdwz18",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wreck Shop",
+                                          "youtube_id":  "-j7d_C-g590",
+                                          "url":  "https://www.youtube.com/watch?v=-j7d_C-g590",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "For 10 Years",
+                                          "youtube_id":  "84wjvT0eHdE",
+                                          "url":  "https://www.youtube.com/watch?v=84wjvT0eHdE",
+                                          "duration_sec":  41
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Back From Hell",
+                       "album_id":  "OLAK5uy_noU1AHr41aR_Incz-mMEO79dw-8b2gjDs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sucker D.J.\u0027S",
+                                          "youtube_id":  "T3Ijs5z58UI",
+                                          "url":  "https://www.youtube.com/watch?v=T3Ijs5z58UI",
+                                          "duration_sec":  51
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - The Ave. (Official Video)",
+                                          "youtube_id":  "W2WsJ74_CZc",
+                                          "url":  "https://www.youtube.com/watch?v=W2WsJ74_CZc",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "What\u0027s It All About",
+                                          "youtube_id":  "ls5fjKoZWZg",
+                                          "url":  "https://www.youtube.com/watch?v=ls5fjKoZWZg",
+                                          "duration_sec":  289
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bob Your Head",
+                                          "youtube_id":  "_3jVfYqsxk0",
+                                          "url":  "https://www.youtube.com/watch?v=_3jVfYqsxk0",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Faces (Official Video)",
+                                          "youtube_id":  "EPJsNVBWb8c",
+                                          "url":  "https://www.youtube.com/watch?v=EPJsNVBWb8c",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kick The Frama Lama Lama",
+                                          "youtube_id":  "b1FKkTo9FDQ",
+                                          "url":  "https://www.youtube.com/watch?v=b1FKkTo9FDQ",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Pause (Official Video - Version 2)",
+                                          "youtube_id":  "12lf8JcK3FE",
+                                          "url":  "https://www.youtube.com/watch?v=12lf8JcK3FE",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Word Is Born",
+                                          "youtube_id":  "_umHNBmPg8U",
+                                          "url":  "https://www.youtube.com/watch?v=_umHNBmPg8U",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Back From Hell",
+                                          "youtube_id":  "SKU-KjYtFhQ",
+                                          "url":  "https://www.youtube.com/watch?v=SKU-KjYtFhQ",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Stop",
+                                          "youtube_id":  "-3C6PRr3Rks",
+                                          "url":  "https://www.youtube.com/watch?v=-3C6PRr3Rks",
+                                          "duration_sec":  277
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Groove To The Sound",
+                                          "youtube_id":  "fGxMCtASAmo",
+                                          "url":  "https://www.youtube.com/watch?v=fGxMCtASAmo",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "P Upon A Tree",
+                                          "youtube_id":  "51PTxb6nT6E",
+                                          "url":  "https://www.youtube.com/watch?v=51PTxb6nT6E",
+                                          "duration_sec":  45
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Naughty",
+                                          "youtube_id":  "gUYiSMkzJ8Y",
+                                          "url":  "https://www.youtube.com/watch?v=gUYiSMkzJ8Y",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Livin\u0027 In The City",
+                                          "youtube_id":  "5VH693dr5WU",
+                                          "url":  "https://www.youtube.com/watch?v=5VH693dr5WU",
+                                          "duration_sec":  64
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Not Just Another Groove",
+                                          "youtube_id":  "up2-vO7Muns",
+                                          "url":  "https://www.youtube.com/watch?v=up2-vO7Muns",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Party Time",
+                                          "youtube_id":  "RtL5GhyI-vM",
+                                          "url":  "https://www.youtube.com/watch?v=RtL5GhyI-vM",
+                                          "duration_sec":  275
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Tougher Than Leather",
+                       "album_id":  "OLAK5uy_nELH7HiVggV-zv8S0iucbpJe27enju-2c",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Run\u0027s House (Official HD Video)",
+                                          "youtube_id":  "0xMJZHrG_94",
+                                          "url":  "https://www.youtube.com/watch?v=0xMJZHrG_94",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mary, Mary",
+                                          "youtube_id":  "O-FLFDh1-ww",
+                                          "url":  "https://www.youtube.com/watch?v=O-FLFDh1-ww",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "They Call Us Run-D.M.C.",
+                                          "youtube_id":  "IKwi8vi8tH0",
+                                          "url":  "https://www.youtube.com/watch?v=IKwi8vi8tH0",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Beats To The Rhyme (Official Video)",
+                                          "youtube_id":  "8oNOAXJDJio",
+                                          "url":  "https://www.youtube.com/watch?v=8oNOAXJDJio",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Radio Station",
+                                          "youtube_id":  "JHSwcWu1-gA",
+                                          "url":  "https://www.youtube.com/watch?v=JHSwcWu1-gA",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Papa Crazy",
+                                          "youtube_id":  "lLOLLEWbdUI",
+                                          "url":  "https://www.youtube.com/watch?v=lLOLLEWbdUI",
+                                          "duration_sec":  258
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tougher Than Leather",
+                                          "youtube_id":  "AzJQP8zNLcg",
+                                          "url":  "https://www.youtube.com/watch?v=AzJQP8zNLcg",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027m Not Going Out Like That",
+                                          "youtube_id":  "l17vrqdR7rY",
+                                          "url":  "https://www.youtube.com/watch?v=l17vrqdR7rY",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "How\u0027d Ya Do It Dee",
+                                          "youtube_id":  "duuneN6jRxw",
+                                          "url":  "https://www.youtube.com/watch?v=duuneN6jRxw",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Miss Elaine",
+                                          "youtube_id":  "DypanbFxoWo",
+                                          "url":  "https://www.youtube.com/watch?v=DypanbFxoWo",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Soul To Rock And Roll",
+                                          "youtube_id":  "6nXN89Vh9Bk",
+                                          "url":  "https://www.youtube.com/watch?v=6nXN89Vh9Bk",
+                                          "duration_sec":  139
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ragtime",
+                                          "youtube_id":  "wAxB57_6rv0",
+                                          "url":  "https://www.youtube.com/watch?v=wAxB57_6rv0",
+                                          "duration_sec":  163
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Raising Hell",
+                       "album_id":  "OLAK5uy_m8WI0FzKzDc2VuTLZpeGjGcVrlBSJSO8M",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Peter Piper (Official Audio)",
+                                          "youtube_id":  "Sd5gFx001qg",
+                                          "url":  "https://www.youtube.com/watch?v=Sd5gFx001qg",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - It\u0027s Tricky (Official HD Video)",
+                                          "youtube_id":  "l-O5IHVhWj0",
+                                          "url":  "https://www.youtube.com/watch?v=l-O5IHVhWj0",
+                                          "duration_sec":  279
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - My Adidas (Official Audio)",
+                                          "youtube_id":  "Qx0huz6TiLo",
+                                          "url":  "https://www.youtube.com/watch?v=Qx0huz6TiLo",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Walk This Way (Official HD Video) ft. Aerosmith",
+                                          "youtube_id":  "4B_UYYPb-Gk",
+                                          "url":  "https://www.youtube.com/watch?v=4B_UYYPb-Gk",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Is It Live",
+                                          "youtube_id":  "6SPJv4Ha4pw",
+                                          "url":  "https://www.youtube.com/watch?v=6SPJv4Ha4pw",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Perfection",
+                                          "youtube_id":  "8BzoSdWggao",
+                                          "url":  "https://www.youtube.com/watch?v=8BzoSdWggao",
+                                          "duration_sec":  173
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hit It Run",
+                                          "youtube_id":  "rCBwP3d83ok",
+                                          "url":  "https://www.youtube.com/watch?v=rCBwP3d83ok",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Raising Hell",
+                                          "youtube_id":  "bsWpZw2GPOg",
+                                          "url":  "https://www.youtube.com/watch?v=bsWpZw2GPOg",
+                                          "duration_sec":  333
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - You Be Illin\u0027 (Official Audio)",
+                                          "youtube_id":  "19tjJ0G-8V4",
+                                          "url":  "https://www.youtube.com/watch?v=19tjJ0G-8V4",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dumb Girl",
+                                          "youtube_id":  "aUVeY7Mj-K0",
+                                          "url":  "https://www.youtube.com/watch?v=aUVeY7Mj-K0",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Son Of Byford",
+                                          "youtube_id":  "lNlm-GsHq4E",
+                                          "url":  "https://www.youtube.com/watch?v=lNlm-GsHq4E",
+                                          "duration_sec":  28
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Proud to Be Black (Official Audio)",
+                                          "youtube_id":  "e-T_SF27CBs",
+                                          "url":  "https://www.youtube.com/watch?v=e-T_SF27CBs",
+                                          "duration_sec":  197
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "King Of Rock",
+                       "album_id":  "OLAK5uy_k2CjYHviw5oADfpsqGShzMm-9p5GHgh3Y",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rock the House",
+                                          "youtube_id":  "c9HGeH3pVGE",
+                                          "url":  "https://www.youtube.com/watch?v=c9HGeH3pVGE",
+                                          "duration_sec":  164
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - King Of Rock (Official Video)",
+                                          "youtube_id":  "qXzWlPL_TKw",
+                                          "url":  "https://www.youtube.com/watch?v=qXzWlPL_TKw",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - You Talk Too Much (Official Video)",
+                                          "youtube_id":  "EheLN-MDzrA",
+                                          "url":  "https://www.youtube.com/watch?v=EheLN-MDzrA",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Jam-Master Jammin\u0027",
+                                          "youtube_id":  "l_-Zv9S3Aqs",
+                                          "url":  "https://www.youtube.com/watch?v=l_-Zv9S3Aqs",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Roots, Rap, Reggae",
+                                          "youtube_id":  "b9KLpSNQNqk",
+                                          "url":  "https://www.youtube.com/watch?v=b9KLpSNQNqk",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Can You Rock It Like This",
+                                          "youtube_id":  "hbqkxT19ans",
+                                          "url":  "https://www.youtube.com/watch?v=hbqkxT19ans",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You\u0027re Blind",
+                                          "youtube_id":  "KaX6WUMLyqI",
+                                          "url":  "https://www.youtube.com/watch?v=KaX6WUMLyqI",
+                                          "duration_sec":  331
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Not Funny",
+                                          "youtube_id":  "CpihqjaneeI",
+                                          "url":  "https://www.youtube.com/watch?v=CpihqjaneeI",
+                                          "duration_sec":  334
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Darryl and Joe (Krush-Groove 3)",
+                                          "youtube_id":  "lF30qCjfzwQ",
+                                          "url":  "https://www.youtube.com/watch?v=lF30qCjfzwQ",
+                                          "duration_sec":  393
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "RUN-DMC (Expanded Edition)",
+                       "album_id":  "OLAK5uy_kFgRCnmubP8RZssMuHAyTHZSEl-MuCjeM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Hard Times (Official Audio)",
+                                          "youtube_id":  "bNPsMe7u74o",
+                                          "url":  "https://www.youtube.com/watch?v=bNPsMe7u74o",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Rock Box (Official Video)",
+                                          "youtube_id":  "GND7sPNwWko",
+                                          "url":  "https://www.youtube.com/watch?v=GND7sPNwWko",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Jam-Master Jay",
+                                          "youtube_id":  "fAYuH3vGU94",
+                                          "url":  "https://www.youtube.com/watch?v=fAYuH3vGU94",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hollis Crew (Krush-Groove 2)",
+                                          "youtube_id":  "gbaK2349Amk",
+                                          "url":  "https://www.youtube.com/watch?v=gbaK2349Amk",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Sucker MC\u0027s (Official Video)",
+                                          "youtube_id":  "iOKMWSR2Aio",
+                                          "url":  "https://www.youtube.com/watch?v=iOKMWSR2Aio",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Like That",
+                                          "youtube_id":  "o4pBipNNhdw",
+                                          "url":  "https://www.youtube.com/watch?v=o4pBipNNhdw",
+                                          "duration_sec":  291
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wake Up",
+                                          "youtube_id":  "FqqXO-jTsFY",
+                                          "url":  "https://www.youtube.com/watch?v=FqqXO-jTsFY",
+                                          "duration_sec":  332
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "30 Days",
+                                          "youtube_id":  "XxpokVwNabE",
+                                          "url":  "https://www.youtube.com/watch?v=XxpokVwNabE",
+                                          "duration_sec":  348
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Jay\u0027s Game",
+                                          "youtube_id":  "z16MQjGDzp0",
+                                          "url":  "https://www.youtube.com/watch?v=z16MQjGDzp0",
+                                          "duration_sec":  262
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rock Box (B-Boy Mix)",
+                                          "youtube_id":  "HbmdKG-xzc0",
+                                          "url":  "https://www.youtube.com/watch?v=HbmdKG-xzc0",
+                                          "duration_sec":  352
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Here We Go (Live at the Funhouse, NYC - 1984)",
+                                          "youtube_id":  "i3SdERdqwCA",
+                                          "url":  "https://www.youtube.com/watch?v=i3SdERdqwCA",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sucker M.C.\u0027s (Live at Graffiti Rock, NYC - June 1984)",
+                                          "youtube_id":  "OgDbVmRo-_E",
+                                          "url":  "https://www.youtube.com/watch?v=OgDbVmRo-_E",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Russell \u0026 Larry Running At The Mouth",
+                                          "youtube_id":  "TKSZTL_dd18",
+                                          "url":  "https://www.youtube.com/watch?v=TKSZTL_dd18",
+                                          "duration_sec":  278
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Live At Montreux 2001",
+                       "album_id":  "OLAK5uy_mEETNE5kP0TXMywvXG6jV0vbQbOA0UoeU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Intro (Live)",
+                                          "youtube_id":  "_1KBRvhaxyA",
+                                          "url":  "https://www.youtube.com/watch?v=_1KBRvhaxyA",
+                                          "duration_sec":  277
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Like That (Live)",
+                                          "youtube_id":  "J2Q3umHsvFE",
+                                          "url":  "https://www.youtube.com/watch?v=J2Q3umHsvFE",
+                                          "duration_sec":  127
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Tricky (Live)",
+                                          "youtube_id":  "F8pKrv-IsHs",
+                                          "url":  "https://www.youtube.com/watch?v=F8pKrv-IsHs",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Medley: Rock Box / Sucker MC\u0027s / Freestyle / Here We Go / Beats To The Rhyme (Live)",
+                                          "youtube_id":  "NauqS6l-pcY",
+                                          "url":  "https://www.youtube.com/watch?v=NauqS6l-pcY",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Of Rock (Live)",
+                                          "youtube_id":  "keaMjf5-yys",
+                                          "url":  "https://www.youtube.com/watch?v=keaMjf5-yys",
+                                          "duration_sec":  173
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Interlude (Live)",
+                                          "youtube_id":  "xzQnPtv-zjs",
+                                          "url":  "https://www.youtube.com/watch?v=xzQnPtv-zjs",
+                                          "duration_sec":  86
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mary Mary (Live)",
+                                          "youtube_id":  "0758P3WaR7I",
+                                          "url":  "https://www.youtube.com/watch?v=0758P3WaR7I",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Walk This Way (Live)",
+                                          "youtube_id":  "7eo73WA7o9g",
+                                          "url":  "https://www.youtube.com/watch?v=7eo73WA7o9g",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "School Of Old (Live)",
+                                          "youtube_id":  "7Jrcrq_MYXw",
+                                          "url":  "https://www.youtube.com/watch?v=7Jrcrq_MYXw",
+                                          "duration_sec":  66
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Over (Live)",
+                                          "youtube_id":  "EGxEpOFsavA",
+                                          "url":  "https://www.youtube.com/watch?v=EGxEpOFsavA",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Run\u0027s Freestyle (Live)",
+                                          "youtube_id":  "Xb4PbsBTDr4",
+                                          "url":  "https://www.youtube.com/watch?v=Xb4PbsBTDr4",
+                                          "duration_sec":  101
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Peter Piper (Live)",
+                                          "youtube_id":  "5oc5GaCQVZE",
+                                          "url":  "https://www.youtube.com/watch?v=5oc5GaCQVZE",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Down With The King (Live)",
+                                          "youtube_id":  "fP0iJxeBETg",
+                                          "url":  "https://www.youtube.com/watch?v=fP0iJxeBETg",
+                                          "duration_sec":  213
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Instrumentals Vol. 1",
+                       "album_id":  "OLAK5uy_knUNTAO6dQ-QvrH4J0V0bJ43e8Cf5J-BI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Like That (Instrumental)",
+                                          "youtube_id":  "NTcjG30FDMc",
+                                          "url":  "https://www.youtube.com/watch?v=NTcjG30FDMc",
+                                          "duration_sec":  433
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sucker M.C.\u0027s (Krush-Groove 1) (Instrumental)",
+                                          "youtube_id":  "DYYYvHrOFOE",
+                                          "url":  "https://www.youtube.com/watch?v=DYYYvHrOFOE",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hard Times (Instrumental)",
+                                          "youtube_id":  "75mlunnlg6U",
+                                          "url":  "https://www.youtube.com/watch?v=75mlunnlg6U",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Jam-Master Jay (Instrumental)",
+                                          "youtube_id":  "SgspfoVFCa4",
+                                          "url":  "https://www.youtube.com/watch?v=SgspfoVFCa4",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hollis Crew (Instrumental)",
+                                          "youtube_id":  "8a98Rw0kZy4",
+                                          "url":  "https://www.youtube.com/watch?v=8a98Rw0kZy4",
+                                          "duration_sec":  311
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rock Box (Dub Version)",
+                                          "youtube_id":  "CSYONzt2oUs",
+                                          "url":  "https://www.youtube.com/watch?v=CSYONzt2oUs",
+                                          "duration_sec":  447
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "30 Days (Instrumental)",
+                                          "youtube_id":  "CsL0sd85cbk",
+                                          "url":  "https://www.youtube.com/watch?v=CsL0sd85cbk",
+                                          "duration_sec":  440
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King of Rock (Instrumental)",
+                                          "youtube_id":  "lC2Zq3pUj6U",
+                                          "url":  "https://www.youtube.com/watch?v=lC2Zq3pUj6U",
+                                          "duration_sec":  397
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Talk Too Much (Instrumental)",
+                                          "youtube_id":  "KKpooxf1_mE",
+                                          "url":  "https://www.youtube.com/watch?v=KKpooxf1_mE",
+                                          "duration_sec":  416
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Darryl \u0026 Joe (Krush-Groove 3) (Instrumental)",
+                                          "youtube_id":  "WUGuT1pdYuI",
+                                          "url":  "https://www.youtube.com/watch?v=WUGuT1pdYuI",
+                                          "duration_sec":  398
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Jam-Master Jammin\u0027 (Remix Instrumental)",
+                                          "youtube_id":  "-JaOGHMu1jg",
+                                          "url":  "https://www.youtube.com/watch?v=-JaOGHMu1jg",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Adidas (Instrumental)",
+                                          "youtube_id":  "M4b2YDnGnv4",
+                                          "url":  "https://www.youtube.com/watch?v=M4b2YDnGnv4",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Peter Piper (Instrumental)",
+                                          "youtube_id":  "C7wiXcfTza0",
+                                          "url":  "https://www.youtube.com/watch?v=C7wiXcfTza0",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Walk This Way (Instrumental)",
+                                          "youtube_id":  "cmqJQykfVoY",
+                                          "url":  "https://www.youtube.com/watch?v=cmqJQykfVoY",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Be Illin\u0027 (Instrumental)",
+                                          "youtube_id":  "_rw9-2uVi6I",
+                                          "url":  "https://www.youtube.com/watch?v=_rw9-2uVi6I",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Christmas In Hollis (Official Instrumental Version)",
+                                          "youtube_id":  "2VVzuOMw1wE",
+                                          "url":  "https://www.youtube.com/watch?v=2VVzuOMw1wE",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Run\u0027s House (Instrumental)",
+                                          "youtube_id":  "owKew5e9_X8",
+                                          "url":  "https://www.youtube.com/watch?v=owKew5e9_X8",
+                                          "duration_sec":  203
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Mixes",
+                       "album_id":  "OLAK5uy_ndwzx8fxQ4utHxmrgAnLMZtkLyvlAqlrI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Like That (12\" Version)",
+                                          "youtube_id":  "4KTN6RgfYg8",
+                                          "url":  "https://www.youtube.com/watch?v=4KTN6RgfYg8",
+                                          "duration_sec":  443
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Hard Times (Official Audio)",
+                                          "youtube_id":  "bNPsMe7u74o",
+                                          "url":  "https://www.youtube.com/watch?v=bNPsMe7u74o",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rock Box (Vocal Dub Version)",
+                                          "youtube_id":  "7gqdLOH-2_4",
+                                          "url":  "https://www.youtube.com/watch?v=7gqdLOH-2_4",
+                                          "duration_sec":  359
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - You Talk Too Much (Official Video)",
+                                          "youtube_id":  "EheLN-MDzrA",
+                                          "url":  "https://www.youtube.com/watch?v=EheLN-MDzrA",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Here We Go (Live at the Funhouse Bleeped Version)",
+                                          "youtube_id":  "H_DAMcgZI1w",
+                                          "url":  "https://www.youtube.com/watch?v=H_DAMcgZI1w",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Jam-Master Jammin\u0027 (Remix, Short Version)",
+                                          "youtube_id":  "xJXukb-WWMo",
+                                          "url":  "https://www.youtube.com/watch?v=xJXukb-WWMo",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Be Illin\u0027 (Remix)",
+                                          "youtube_id":  "AOtOT7gPKzM",
+                                          "url":  "https://www.youtube.com/watch?v=AOtOT7gPKzM",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027m Not Going Out Like That (House Mix)",
+                                          "youtube_id":  "WCvfs4kEXQ0",
+                                          "url":  "https://www.youtube.com/watch?v=WCvfs4kEXQ0",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ghostbusters (12\" Version)",
+                                          "youtube_id":  "D7_6S76826s",
+                                          "url":  "https://www.youtube.com/watch?v=D7_6S76826s",
+                                          "duration_sec":  362
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Pause (Official Video - Version 2)",
+                                          "youtube_id":  "12lf8JcK3FE",
+                                          "url":  "https://www.youtube.com/watch?v=12lf8JcK3FE",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - The Ave. (Official Video)",
+                                          "youtube_id":  "W2WsJ74_CZc",
+                                          "url":  "https://www.youtube.com/watch?v=W2WsJ74_CZc",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Faces (Official Video)",
+                                          "youtube_id":  "EPJsNVBWb8c",
+                                          "url":  "https://www.youtube.com/watch?v=EPJsNVBWb8c",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Back from Hell (Radio Version)",
+                                          "youtube_id":  "_mdc6DONObc",
+                                          "url":  "https://www.youtube.com/watch?v=_mdc6DONObc",
+                                          "duration_sec":  283
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Down With The King (Official Video)",
+                                          "youtube_id":  "RUXpNMMqW1A",
+                                          "url":  "https://www.youtube.com/watch?v=RUXpNMMqW1A",
+                                          "duration_sec":  255
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ooh, Whatcha Gonna Do (Radio Version)",
+                                          "youtube_id":  "xOTP9D-mQN8",
+                                          "url":  "https://www.youtube.com/watch?v=xOTP9D-mQN8",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Can I Get It, Yo (Ruffness Mix)",
+                                          "youtube_id":  "PnG9ySc5u9o",
+                                          "url":  "https://www.youtube.com/watch?v=PnG9ySc5u9o",
+                                          "duration_sec":  289
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Simmons Incorporated",
+                                          "youtube_id":  "ISW2BgJUUzc",
+                                          "url":  "https://www.youtube.com/watch?v=ISW2BgJUUzc",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Over (Radio Mix)",
+                                          "youtube_id":  "f75kO3W_9cU",
+                                          "url":  "https://www.youtube.com/watch?v=f75kO3W_9cU",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Beginning (No Further Delay) (Radio Mix)",
+                                          "youtube_id":  "pqzA0Wo-PRQ",
+                                          "url":  "https://www.youtube.com/watch?v=pqzA0Wo-PRQ",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Let\u0027s Stay Together (Together Forever) (Official Video) ft. Jagged Edge",
+                                          "youtube_id":  "k5Dn4baDCPc",
+                                          "url":  "https://www.youtube.com/watch?v=k5Dn4baDCPc",
+                                          "duration_sec":  198
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Essential Run DMC",
+                       "album_id":  "OLAK5uy_nz0JawbaSVuqn6l16VZ_XkXaGkepnUFB4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Sucker MC\u0027s (Official Video)",
+                                          "youtube_id":  "iOKMWSR2Aio",
+                                          "url":  "https://www.youtube.com/watch?v=iOKMWSR2Aio",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "They Call Us Run-D.M.C.",
+                                          "youtube_id":  "-Sb9N6IsDEk",
+                                          "url":  "https://www.youtube.com/watch?v=-Sb9N6IsDEk",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Peter Piper (Official Audio)",
+                                          "youtube_id":  "Sd5gFx001qg",
+                                          "url":  "https://www.youtube.com/watch?v=Sd5gFx001qg",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Rock Box (Official Video)",
+                                          "youtube_id":  "GND7sPNwWko",
+                                          "url":  "https://www.youtube.com/watch?v=GND7sPNwWko",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Beats To The Rhyme (Official Video)",
+                                          "youtube_id":  "8oNOAXJDJio",
+                                          "url":  "https://www.youtube.com/watch?v=8oNOAXJDJio",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ooh, Watcha Gonna Do",
+                                          "youtube_id":  "aXHFfQlxuVg",
+                                          "url":  "https://www.youtube.com/watch?v=aXHFfQlxuVg",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dumb Girl",
+                                          "youtube_id":  "uN0pojV20UU",
+                                          "url":  "https://www.youtube.com/watch?v=uN0pojV20UU",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mary, Mary",
+                                          "youtube_id":  "We6xh0kYM0A",
+                                          "url":  "https://www.youtube.com/watch?v=We6xh0kYM0A",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The School Of Old",
+                                          "youtube_id":  "JhgoFUTZF9Q",
+                                          "url":  "https://www.youtube.com/watch?v=JhgoFUTZF9Q",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - King Of Rock (Official Video)",
+                                          "youtube_id":  "qXzWlPL_TKw",
+                                          "url":  "https://www.youtube.com/watch?v=qXzWlPL_TKw",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Together Forever (Krush-Groove 4) (Live at Hollis Park, NYC - 1984)",
+                                          "youtube_id":  "-C6IdDMEjdc",
+                                          "url":  "https://www.youtube.com/watch?v=-C6IdDMEjdc",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - My Adidas (Official Audio)",
+                                          "youtube_id":  "Qx0huz6TiLo",
+                                          "url":  "https://www.youtube.com/watch?v=Qx0huz6TiLo",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hollis Crew (Krush-Groove 2)",
+                                          "youtube_id":  "wJX0xvT-Npo",
+                                          "url":  "https://www.youtube.com/watch?v=wJX0xvT-Npo",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Back From Hell (Remix)",
+                                          "youtube_id":  "26Hh2AYfw2U",
+                                          "url":  "https://www.youtube.com/watch?v=26Hh2AYfw2U",
+                                          "duration_sec":  300
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Pause (Official Video - Version 2)",
+                                          "youtube_id":  "12lf8JcK3FE",
+                                          "url":  "https://www.youtube.com/watch?v=12lf8JcK3FE",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Down With The King (Official Video)",
+                                          "youtube_id":  "RUXpNMMqW1A",
+                                          "url":  "https://www.youtube.com/watch?v=RUXpNMMqW1A",
+                                          "duration_sec":  255
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Walk This Way (Official HD Video) ft. Aerosmith",
+                                          "youtube_id":  "4B_UYYPb-Gk",
+                                          "url":  "https://www.youtube.com/watch?v=4B_UYYPb-Gk",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Christmas In Hollis (Official HD Video)",
+                                          "youtube_id":  "OR07r0ZMFb8",
+                                          "url":  "https://www.youtube.com/watch?v=OR07r0ZMFb8",
+                                          "duration_sec":  242
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Hard Times (Official Audio)",
+                                          "youtube_id":  "bNPsMe7u74o",
+                                          "url":  "https://www.youtube.com/watch?v=bNPsMe7u74o",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Here We Go (Live at the Funhouse, NYC - 1984)",
+                                          "youtube_id":  "4jGnaLSLr6M",
+                                          "url":  "https://www.youtube.com/watch?v=4jGnaLSLr6M",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Come On Everybody",
+                                          "youtube_id":  "-z9IQdnLXEs",
+                                          "url":  "https://www.youtube.com/watch?v=-z9IQdnLXEs",
+                                          "duration_sec":  271
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - The Ave. (Official Video)",
+                                          "youtube_id":  "W2WsJ74_CZc",
+                                          "url":  "https://www.youtube.com/watch?v=W2WsJ74_CZc",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Run\u0027s House (Official HD Video)",
+                                          "youtube_id":  "0xMJZHrG_94",
+                                          "url":  "https://www.youtube.com/watch?v=0xMJZHrG_94",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - It\u0027s Tricky (Official HD Video)",
+                                          "youtube_id":  "l-O5IHVhWj0",
+                                          "url":  "https://www.youtube.com/watch?v=l-O5IHVhWj0",
+                                          "duration_sec":  279
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tougher Than Leather",
+                                          "youtube_id":  "h8dlL3UgebM",
+                                          "url":  "https://www.youtube.com/watch?v=h8dlL3UgebM",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - You Talk Too Much (Official Video)",
+                                          "youtube_id":  "EheLN-MDzrA",
+                                          "url":  "https://www.youtube.com/watch?v=EheLN-MDzrA",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - You Be Illin\u0027 (Official Audio)",
+                                          "youtube_id":  "19tjJ0G-8V4",
+                                          "url":  "https://www.youtube.com/watch?v=19tjJ0G-8V4",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Like That",
+                                          "youtube_id":  "ryWKMwoij4g",
+                                          "url":  "https://www.youtube.com/watch?v=ryWKMwoij4g",
+                                          "duration_sec":  291
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Jam-Master Jammin\u0027 (Long Version Remix)",
+                                          "youtube_id":  "4HK4dvNOmvQ",
+                                          "url":  "https://www.youtube.com/watch?v=4HK4dvNOmvQ",
+                                          "duration_sec":  405
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "RUN DMC \"High Profile: The Original Rhymes\"",
+                       "album_id":  "OLAK5uy_knGywovtU94hsIi3TyfHpH7URyw9IoJcI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bounce",
+                                          "youtube_id":  "0YUyxs2lTnY",
+                                          "url":  "https://www.youtube.com/watch?v=0YUyxs2lTnY",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - You Be Illin\u0027 (Official Audio)",
+                                          "youtube_id":  "19tjJ0G-8V4",
+                                          "url":  "https://www.youtube.com/watch?v=19tjJ0G-8V4",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Sucker MC\u0027s (Official Video)",
+                                          "youtube_id":  "iOKMWSR2Aio",
+                                          "url":  "https://www.youtube.com/watch?v=iOKMWSR2Aio",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Like That",
+                                          "youtube_id":  "rtRzFZH6CaY",
+                                          "url":  "https://www.youtube.com/watch?v=rtRzFZH6CaY",
+                                          "duration_sec":  290
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - King Of Rock (Official Video)",
+                                          "youtube_id":  "qXzWlPL_TKw",
+                                          "url":  "https://www.youtube.com/watch?v=qXzWlPL_TKw",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - It\u0027s Tricky (Official HD Video)",
+                                          "youtube_id":  "l-O5IHVhWj0",
+                                          "url":  "https://www.youtube.com/watch?v=l-O5IHVhWj0",
+                                          "duration_sec":  279
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Can You Rock It Like This",
+                                          "youtube_id":  "ShgNLgL85qg",
+                                          "url":  "https://www.youtube.com/watch?v=ShgNLgL85qg",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Walk This Way (Official HD Video) ft. Aerosmith",
+                                          "youtube_id":  "4B_UYYPb-Gk",
+                                          "url":  "https://www.youtube.com/watch?v=4B_UYYPb-Gk",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Rock Box (Official Video)",
+                                          "youtube_id":  "GND7sPNwWko",
+                                          "url":  "https://www.youtube.com/watch?v=GND7sPNwWko",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - You Talk Too Much (Official Video)",
+                                          "youtube_id":  "EheLN-MDzrA",
+                                          "url":  "https://www.youtube.com/watch?v=EheLN-MDzrA",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Run\u0027s House (Official HD Video)",
+                                          "youtube_id":  "0xMJZHrG_94",
+                                          "url":  "https://www.youtube.com/watch?v=0xMJZHrG_94",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Peter Piper (Official Audio)",
+                                          "youtube_id":  "Sd5gFx001qg",
+                                          "url":  "https://www.youtube.com/watch?v=Sd5gFx001qg",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - My Adidas (Official Audio)",
+                                          "youtube_id":  "Qx0huz6TiLo",
+                                          "url":  "https://www.youtube.com/watch?v=Qx0huz6TiLo",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Beats To The Rhyme (Official Video)",
+                                          "youtube_id":  "8oNOAXJDJio",
+                                          "url":  "https://www.youtube.com/watch?v=8oNOAXJDJio",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Jam-Master Jay",
+                                          "youtube_id":  "6d33cXn4bLM",
+                                          "url":  "https://www.youtube.com/watch?v=6d33cXn4bLM",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Hard Times (Official Audio)",
+                                          "youtube_id":  "bNPsMe7u74o",
+                                          "url":  "https://www.youtube.com/watch?v=bNPsMe7u74o",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Down With The King (Official Video)",
+                                          "youtube_id":  "RUXpNMMqW1A",
+                                          "url":  "https://www.youtube.com/watch?v=RUXpNMMqW1A",
+                                          "duration_sec":  255
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mary, Mary",
+                                          "youtube_id":  "rHft666tkMU",
+                                          "url":  "https://www.youtube.com/watch?v=rHft666tkMU",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ghostbusters",
+                                          "youtube_id":  "zF482dEyROQ",
+                                          "url":  "https://www.youtube.com/watch?v=zF482dEyROQ",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Christmas In Hollis (Official HD Video)",
+                                          "youtube_id":  "OR07r0ZMFb8",
+                                          "url":  "https://www.youtube.com/watch?v=OR07r0ZMFb8",
+                                          "duration_sec":  242
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Greatest Hits",
+                       "album_id":  "OLAK5uy_nrYXb6Lc3SLZUmouDsApSIoOMdAunNL8w",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - King Of Rock (Official Video)",
+                                          "youtube_id":  "qXzWlPL_TKw",
+                                          "url":  "https://www.youtube.com/watch?v=qXzWlPL_TKw",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - It\u0027s Tricky (Official HD Video)",
+                                          "youtube_id":  "l-O5IHVhWj0",
+                                          "url":  "https://www.youtube.com/watch?v=l-O5IHVhWj0",
+                                          "duration_sec":  279
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Beats To The Rhyme (Official Video)",
+                                          "youtube_id":  "8oNOAXJDJio",
+                                          "url":  "https://www.youtube.com/watch?v=8oNOAXJDJio",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Can You Rock It Like This",
+                                          "youtube_id":  "fcqpAMiZ2_8",
+                                          "url":  "https://www.youtube.com/watch?v=fcqpAMiZ2_8",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Walk This Way (Official HD Video) ft. Aerosmith",
+                                          "youtube_id":  "4B_UYYPb-Gk",
+                                          "url":  "https://www.youtube.com/watch?v=4B_UYYPb-Gk",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Run\u0027s House (Official HD Video)",
+                                          "youtube_id":  "0xMJZHrG_94",
+                                          "url":  "https://www.youtube.com/watch?v=0xMJZHrG_94",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Rock Box (Official Video)",
+                                          "youtube_id":  "GND7sPNwWko",
+                                          "url":  "https://www.youtube.com/watch?v=GND7sPNwWko",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Peter Piper (Official Audio)",
+                                          "youtube_id":  "Sd5gFx001qg",
+                                          "url":  "https://www.youtube.com/watch?v=Sd5gFx001qg",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mary, Mary",
+                                          "youtube_id":  "g47BMMJrWmk",
+                                          "url":  "https://www.youtube.com/watch?v=g47BMMJrWmk",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Hard Times (Official Audio)",
+                                          "youtube_id":  "bNPsMe7u74o",
+                                          "url":  "https://www.youtube.com/watch?v=bNPsMe7u74o",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - You Be Illin\u0027 (Official Audio)",
+                                          "youtube_id":  "19tjJ0G-8V4",
+                                          "url":  "https://www.youtube.com/watch?v=19tjJ0G-8V4",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Like That",
+                                          "youtube_id":  "6ZDV5LmOoV8",
+                                          "url":  "https://www.youtube.com/watch?v=6ZDV5LmOoV8",
+                                          "duration_sec":  290
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - My Adidas (Official Audio)",
+                                          "youtube_id":  "Qx0huz6TiLo",
+                                          "url":  "https://www.youtube.com/watch?v=Qx0huz6TiLo",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Sucker MC\u0027s (Official Video)",
+                                          "youtube_id":  "iOKMWSR2Aio",
+                                          "url":  "https://www.youtube.com/watch?v=iOKMWSR2Aio",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - You Talk Too Much (Official Video)",
+                                          "youtube_id":  "EheLN-MDzrA",
+                                          "url":  "https://www.youtube.com/watch?v=EheLN-MDzrA",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Jam-Master Jay",
+                                          "youtube_id":  "kCNd8FNZfro",
+                                          "url":  "https://www.youtube.com/watch?v=kCNd8FNZfro",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Down With The King (Official Video)",
+                                          "youtube_id":  "RUXpNMMqW1A",
+                                          "url":  "https://www.youtube.com/watch?v=RUXpNMMqW1A",
+                                          "duration_sec":  255
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Christmas In Hollis (Official HD Video)",
+                                          "youtube_id":  "OR07r0ZMFb8",
+                                          "url":  "https://www.youtube.com/watch?v=OR07r0ZMFb8",
+                                          "duration_sec":  242
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Down with the King EP",
+                       "album_id":  "OLAK5uy_l8-F2Cee1bsOe3S43wg-bc48okav-cfU0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Down With The King (Official Video)",
+                                          "youtube_id":  "RUXpNMMqW1A",
+                                          "url":  "https://www.youtube.com/watch?v=RUXpNMMqW1A",
+                                          "duration_sec":  255
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Down with the King (Cool Breeze Mix)",
+                                          "youtube_id":  "CoX5CN3cUJk",
+                                          "url":  "https://www.youtube.com/watch?v=CoX5CN3cUJk",
+                                          "duration_sec":  325
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Down with the King (Landcruiser Mix)",
+                                          "youtube_id":  "TkbGyjUiFTg",
+                                          "url":  "https://www.youtube.com/watch?v=TkbGyjUiFTg",
+                                          "duration_sec":  339
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Down with the King (Richard Russell Mix)",
+                                          "youtube_id":  "LznzC5WyLg0",
+                                          "url":  "https://www.youtube.com/watch?v=LznzC5WyLg0",
+                                          "duration_sec":  325
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Down with the King (Ruffness Mix)",
+                                          "youtube_id":  "xEpbQN0HNvQ",
+                                          "url":  "https://www.youtube.com/watch?v=xEpbQN0HNvQ",
+                                          "duration_sec":  325
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Simmons Incorporated (A cappella)",
+                                          "youtube_id":  "rAXDYNkRFuo",
+                                          "url":  "https://www.youtube.com/watch?v=rAXDYNkRFuo",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Over (A cappella)",
+                                          "youtube_id":  "al1dAkSTmQU",
+                                          "url":  "https://www.youtube.com/watch?v=al1dAkSTmQU",
+                                          "duration_sec":  194
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "It\u0027s Tricky (And More)",
+                       "album_id":  "OLAK5uy_lQp1vTXawscZevGSbWLL0F1uoHfRbzvpc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Tricky (Club Mix)",
+                                          "youtube_id":  "IxtMmLgI-gw",
+                                          "url":  "https://www.youtube.com/watch?v=IxtMmLgI-gw",
+                                          "duration_sec":  440
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Uptempo",
+                                          "youtube_id":  "WOzYyLUmSx8",
+                                          "url":  "https://www.youtube.com/watch?v=WOzYyLUmSx8",
+                                          "duration_sec":  154
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Tricky (Remix)",
+                                          "youtube_id":  "L96BJJWenh4",
+                                          "url":  "https://www.youtube.com/watch?v=L96BJJWenh4",
+                                          "duration_sec":  274
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Tricky (Scratchapella)",
+                                          "youtube_id":  "orMs7Ylnn7s",
+                                          "url":  "https://www.youtube.com/watch?v=orMs7Ylnn7s",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tricky Reprise",
+                                          "youtube_id":  "oW8UZQtk7NE",
+                                          "url":  "https://www.youtube.com/watch?v=oW8UZQtk7NE",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Proud to Be Black (Official Audio)",
+                                          "youtube_id":  "e-T_SF27CBs",
+                                          "url":  "https://www.youtube.com/watch?v=e-T_SF27CBs",
+                                          "duration_sec":  197
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "My Adidas",
+                       "album_id":  "OLAK5uy_lZqv-wAtDW1UEbP4JpGgcsvEA7TI5C8VI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - My Adidas (Official Audio)",
+                                          "youtube_id":  "Qx0huz6TiLo",
+                                          "url":  "https://www.youtube.com/watch?v=Qx0huz6TiLo",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RUN DMC - Peter Piper (Official Audio)",
+                                          "youtube_id":  "Sd5gFx001qg",
+                                          "url":  "https://www.youtube.com/watch?v=Sd5gFx001qg",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Adidas (Instrumental)",
+                                          "youtube_id":  "PVq78IHgESU",
+                                          "url":  "https://www.youtube.com/watch?v=PVq78IHgESU",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Peter Piper (Instrumental)",
+                                          "youtube_id":  "8DlboSVUqAo",
+                                          "url":  "https://www.youtube.com/watch?v=8DlboSVUqAo",
+                                          "duration_sec":  194
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Christmas In Hollis (Instrumental)",
+                       "album_id":  "OLAK5uy_nhOqdZbAgiclu_dp1pSy23A7JqhWshY2A",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Christmas In Hollis (Instrumental)",
+                                          "youtube_id":  "ewNURtVE1YI",
+                                          "url":  "https://www.youtube.com/watch?v=ewNURtVE1YI",
+                                          "duration_sec":  179
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Walk This Way",
+                       "album_id":  "OLAK5uy_kYB-5JN4B4oFoRh-Oj7hEa49qm4d0ZT2k",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Walk This Way",
+                                          "youtube_id":  "Vl-hxtTEpLU",
+                                          "url":  "https://www.youtube.com/watch?v=Vl-hxtTEpLU",
+                                          "duration_sec":  311
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Walk This Way",
+                                          "youtube_id":  "xUScFNXAq0w",
+                                          "url":  "https://www.youtube.com/watch?v=xUScFNXAq0w",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Walk This Way (Instrumental)",
+                                          "youtube_id":  "dVrpJWlwcO0",
+                                          "url":  "https://www.youtube.com/watch?v=dVrpJWlwcO0",
+                                          "duration_sec":  242
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "It\u0027s Tricky (SSX Pretty Lights Remix)",
+                       "album_id":  "OLAK5uy_k5ZtJh6v-1j0hJWcsR8VdCxkts1Y-c_Mg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Tricky (SSX Pretty Lights Remix)",
+                                          "youtube_id":  "8oRz91AUrUQ",
+                                          "url":  "https://www.youtube.com/watch?v=8oRz91AUrUQ",
+                                          "duration_sec":  279
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Hard Times",
+                       "album_id":  "OLAK5uy_m00Pilo45eNeb_CBKSo-rOvi1_GDWmCSM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hard Times (Vocal Mix)",
+                                          "youtube_id":  "YVNIRCROpPI",
+                                          "url":  "https://www.youtube.com/watch?v=YVNIRCROpPI",
+                                          "duration_sec":  450
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hard Times (Dub)",
+                                          "youtube_id":  "mv8awnDjOIA",
+                                          "url":  "https://www.youtube.com/watch?v=mv8awnDjOIA",
+                                          "duration_sec":  450
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hard Times (Radio Edit)",
+                                          "youtube_id":  "v4LAOFqKuzo",
+                                          "url":  "https://www.youtube.com/watch?v=v4LAOFqKuzo",
+                                          "duration_sec":  231
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "You Be Illin\u0027 (Remix)",
+                       "album_id":  "OLAK5uy_lhqwgPcPBWwGo960pt3z39g8zlvZQfwuo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Be Illin\u0027 (Remix)",
+                                          "youtube_id":  "MWzepL8tlUI",
+                                          "url":  "https://www.youtube.com/watch?v=MWzepL8tlUI",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hit It Run",
+                                          "youtube_id":  "GV23aVuD7rc",
+                                          "url":  "https://www.youtube.com/watch?v=GV23aVuD7rc",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Be Illin\u0027 (Instrumental)",
+                                          "youtube_id":  "hVQolWQt2VI",
+                                          "url":  "https://www.youtube.com/watch?v=hVQolWQt2VI",
+                                          "duration_sec":  208
+                                      }
+                                  ]
+                   }
+               ]
+}

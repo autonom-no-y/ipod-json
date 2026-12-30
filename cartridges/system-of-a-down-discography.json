@@ -1,0 +1,559 @@
+﻿{
+    "cartridge_title":  " discography",
+    "artist":  null,
+    "albums":  [
+                   {
+                       "album_title":  "Protect The Land / Genocidal Humanoidz",
+                       "album_id":  "OLAK5uy_lvT9kmNao6-ZoqeO4Vs_dA5Ol80SXk3Ig",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Protect The Land (Official Video)",
+                                          "youtube_id":  "XqmknZNg1yw",
+                                          "url":  "https://www.youtube.com/watch?v=XqmknZNg1yw",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Genocidal Humanoidz (Official Video)",
+                                          "youtube_id":  "9VvmixeowNI",
+                                          "url":  "https://www.youtube.com/watch?v=9VvmixeowNI",
+                                          "duration_sec":  169
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Hypnotize",
+                       "album_id":  "OLAK5uy_k0JS7wXMiLcvCNgcbZunGaPiTt1KX3rY4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Attack",
+                                          "youtube_id":  "tf1xUGRGLtM",
+                                          "url":  "https://www.youtube.com/watch?v=tf1xUGRGLtM",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dreaming",
+                                          "youtube_id":  "wVO7zmHfedw",
+                                          "url":  "https://www.youtube.com/watch?v=wVO7zmHfedw",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kill Rock \u0027n Roll",
+                                          "youtube_id":  "9fh-3tvRBbk",
+                                          "url":  "https://www.youtube.com/watch?v=9fh-3tvRBbk",
+                                          "duration_sec":  148
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Hypnotize (Official HD Video)",
+                                          "youtube_id":  "LoheCz4t2xc",
+                                          "url":  "https://www.youtube.com/watch?v=LoheCz4t2xc",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stealing Society",
+                                          "youtube_id":  "8gDJglYeCDU",
+                                          "url":  "https://www.youtube.com/watch?v=8gDJglYeCDU",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tentative",
+                                          "youtube_id":  "Qxxum5ungsA",
+                                          "url":  "https://www.youtube.com/watch?v=Qxxum5ungsA",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "U-Fig",
+                                          "youtube_id":  "S6j21wkpiDE",
+                                          "url":  "https://www.youtube.com/watch?v=S6j21wkpiDE",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Holy Mountains",
+                                          "youtube_id":  "WgV6zVxRsIc",
+                                          "url":  "https://www.youtube.com/watch?v=WgV6zVxRsIc",
+                                          "duration_sec":  329
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Vicinity Of Obscenity",
+                                          "youtube_id":  "FEskZcvVul4",
+                                          "url":  "https://www.youtube.com/watch?v=FEskZcvVul4",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "She\u0027s Like Heroin",
+                                          "youtube_id":  "1dYbbcaFWeg",
+                                          "url":  "https://www.youtube.com/watch?v=1dYbbcaFWeg",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Lonely Day (Official HD Video)",
+                                          "youtube_id":  "DnGdoEa1tPg",
+                                          "url":  "https://www.youtube.com/watch?v=DnGdoEa1tPg",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Soldier Side (Official Audio)",
+                                          "youtube_id":  "KAEBfiaY6Rc",
+                                          "url":  "https://www.youtube.com/watch?v=KAEBfiaY6Rc",
+                                          "duration_sec":  222
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Mezmerize",
+                       "album_id":  "OLAK5uy_kTJeZXfriqNa_00DjGWvAIICYRRiOISGs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Soldier Side - Intro",
+                                          "youtube_id":  "D_RCCXH3PPg",
+                                          "url":  "https://www.youtube.com/watch?v=D_RCCXH3PPg",
+                                          "duration_sec":  64
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - B.Y.O.B. (Official HD Video)",
+                                          "youtube_id":  "zUzd9KyIDrM",
+                                          "url":  "https://www.youtube.com/watch?v=zUzd9KyIDrM",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Revenga",
+                                          "youtube_id":  "qOl7m52TQk8",
+                                          "url":  "https://www.youtube.com/watch?v=qOl7m52TQk8",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Cigaro (Official Audio)",
+                                          "youtube_id":  "L4M98z22pgI",
+                                          "url":  "https://www.youtube.com/watch?v=L4M98z22pgI",
+                                          "duration_sec":  134
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Radio/Video (Official Audio)",
+                                          "youtube_id":  "DmmYAX8Phig",
+                                          "url":  "https://www.youtube.com/watch?v=DmmYAX8Phig",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "This Cocaine Makes Me Feel Like I\u0027m On This Song",
+                                          "youtube_id":  "oaDnuExc1sI",
+                                          "url":  "https://www.youtube.com/watch?v=oaDnuExc1sI",
+                                          "duration_sec":  129
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Violent Pornography (Official Audio)",
+                                          "youtube_id":  "WWXcpWliHSY",
+                                          "url":  "https://www.youtube.com/watch?v=WWXcpWliHSY",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Question! (Official HD Video)",
+                                          "youtube_id":  "ENBv2i88g6Y",
+                                          "url":  "https://www.youtube.com/watch?v=ENBv2i88g6Y",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sad Statue",
+                                          "youtube_id":  "8IH1JFoiGqU",
+                                          "url":  "https://www.youtube.com/watch?v=8IH1JFoiGqU",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Old School Hollywood",
+                                          "youtube_id":  "Mi5oHdNAa4Q",
+                                          "url":  "https://www.youtube.com/watch?v=Mi5oHdNAa4Q",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Lost In Hollywood (Official Audio)",
+                                          "youtube_id":  "mna8mZP9eSg",
+                                          "url":  "https://www.youtube.com/watch?v=mna8mZP9eSg",
+                                          "duration_sec":  323
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Steal This Album!",
+                       "album_id":  "OLAK5uy_nTgNbKalmllvDQkCl1AnGtl6qYlqHOV04",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Chic \u0027N\u0027 Stu",
+                                          "youtube_id":  "6bfKbly65JI",
+                                          "url":  "https://www.youtube.com/watch?v=6bfKbly65JI",
+                                          "duration_sec":  144
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Innervision",
+                                          "youtube_id":  "jjnt-KS0ozE",
+                                          "url":  "https://www.youtube.com/watch?v=jjnt-KS0ozE",
+                                          "duration_sec":  154
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bubbles",
+                                          "youtube_id":  "YW2Pq8YZtE8",
+                                          "url":  "https://www.youtube.com/watch?v=YW2Pq8YZtE8",
+                                          "duration_sec":  117
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Boom! (Official HD Video)",
+                                          "youtube_id":  "bE2r7r7VVic",
+                                          "url":  "https://www.youtube.com/watch?v=bE2r7r7VVic",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Nüguns",
+                                          "youtube_id":  "Ld492Q3i7I0",
+                                          "url":  "https://www.youtube.com/watch?v=Ld492Q3i7I0",
+                                          "duration_sec":  151
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "A.D.D. (American Dream Denial)",
+                                          "youtube_id":  "1vXHbJJYwb0",
+                                          "url":  "https://www.youtube.com/watch?v=1vXHbJJYwb0",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mr. Jack",
+                                          "youtube_id":  "J3XnZyz__oU",
+                                          "url":  "https://www.youtube.com/watch?v=J3XnZyz__oU",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - I-E-A-I-A-I-O (Official Audio)",
+                                          "youtube_id":  "eudOwe3Rz-0",
+                                          "url":  "https://www.youtube.com/watch?v=eudOwe3Rz-0",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "36",
+                                          "youtube_id":  "MT1aHShfMvk",
+                                          "url":  "https://www.youtube.com/watch?v=MT1aHShfMvk",
+                                          "duration_sec":  47
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pictures",
+                                          "youtube_id":  "gpHbg2SFmRc",
+                                          "url":  "https://www.youtube.com/watch?v=gpHbg2SFmRc",
+                                          "duration_sec":  127
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Highway Song",
+                                          "youtube_id":  "st5EaJsXz64",
+                                          "url":  "https://www.youtube.com/watch?v=st5EaJsXz64",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fuck the System",
+                                          "youtube_id":  "RST4ExJTRH4",
+                                          "url":  "https://www.youtube.com/watch?v=RST4ExJTRH4",
+                                          "duration_sec":  133
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ego Brain",
+                                          "youtube_id":  "SCXdbOsP5Ew",
+                                          "url":  "https://www.youtube.com/watch?v=SCXdbOsP5Ew",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Thetawaves",
+                                          "youtube_id":  "3vG143YLg6s",
+                                          "url":  "https://www.youtube.com/watch?v=3vG143YLg6s",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Roulette (Official Audio)",
+                                          "youtube_id":  "PllrpKGJbOY",
+                                          "url":  "https://www.youtube.com/watch?v=PllrpKGJbOY",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Streamline",
+                                          "youtube_id":  "WkCeY4HK1xk",
+                                          "url":  "https://www.youtube.com/watch?v=WkCeY4HK1xk",
+                                          "duration_sec":  218
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Toxicity",
+                       "album_id":  "OLAK5uy_kb1yvg1bLW2yKdKxO1qvzGK7pFl9TuFBw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Prison Song (Official Audio)",
+                                          "youtube_id":  "m4L20t8Dvlg",
+                                          "url":  "https://www.youtube.com/watch?v=m4L20t8Dvlg",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Needles",
+                                          "youtube_id":  "Y45oADjAAuQ",
+                                          "url":  "https://www.youtube.com/watch?v=Y45oADjAAuQ",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Deer Dance (Official Audio)",
+                                          "youtube_id":  "1xD2ItImFEU",
+                                          "url":  "https://www.youtube.com/watch?v=1xD2ItImFEU",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Jet Pilot",
+                                          "youtube_id":  "QwyZ1gOhU_o",
+                                          "url":  "https://www.youtube.com/watch?v=QwyZ1gOhU_o",
+                                          "duration_sec":  127
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "X",
+                                          "youtube_id":  "-s3pZTbS724",
+                                          "url":  "https://www.youtube.com/watch?v=-s3pZTbS724",
+                                          "duration_sec":  119
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Chop Suey! (Official HD Video)",
+                                          "youtube_id":  "CSvFpBOe8eY",
+                                          "url":  "https://www.youtube.com/watch?v=CSvFpBOe8eY",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Bounce (Official Audio)",
+                                          "youtube_id":  "wz1ca1-_-MY",
+                                          "url":  "https://www.youtube.com/watch?v=wz1ca1-_-MY",
+                                          "duration_sec":  116
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Forest",
+                                          "youtube_id":  "GkPna4xPJmE",
+                                          "url":  "https://www.youtube.com/watch?v=GkPna4xPJmE",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - ATWA (Official Audio)",
+                                          "youtube_id":  "g3x3qI5ttXg",
+                                          "url":  "https://www.youtube.com/watch?v=g3x3qI5ttXg",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Science",
+                                          "youtube_id":  "n4W31QsA8NA",
+                                          "url":  "https://www.youtube.com/watch?v=n4W31QsA8NA",
+                                          "duration_sec":  163
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Shimmy",
+                                          "youtube_id":  "CEtm75L0NAw",
+                                          "url":  "https://www.youtube.com/watch?v=CEtm75L0NAw",
+                                          "duration_sec":  111
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Toxicity (Official HD Video)",
+                                          "youtube_id":  "iywaBOMvYLI",
+                                          "url":  "https://www.youtube.com/watch?v=iywaBOMvYLI",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Psycho (Official Audio)",
+                                          "youtube_id":  "ZsHOnGF6_8Y",
+                                          "url":  "https://www.youtube.com/watch?v=ZsHOnGF6_8Y",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Aerials (Official HD Video)",
+                                          "youtube_id":  "L-iepu3EtyE",
+                                          "url":  "https://www.youtube.com/watch?v=L-iepu3EtyE",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Der Voghormia",
+                                          "youtube_id":  "qNG7H0r2-SE",
+                                          "url":  "https://www.youtube.com/watch?v=qNG7H0r2-SE",
+                                          "duration_sec":  134
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "System Of A Down",
+                       "album_id":  "OLAK5uy_ld_QngiUfBzcKb1CnnoBS-b7xauS6N2Us",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Suite-Pee (Clean Version)",
+                                          "youtube_id":  "JmCfWoBQejY",
+                                          "url":  "https://www.youtube.com/watch?v=JmCfWoBQejY",
+                                          "duration_sec":  152
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Know (Clean Version)",
+                                          "youtube_id":  "rvfwot5IElA",
+                                          "url":  "https://www.youtube.com/watch?v=rvfwot5IElA",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Sugar (Official HD Video)",
+                                          "youtube_id":  "5vBGOrI6yBk",
+                                          "url":  "https://www.youtube.com/watch?v=5vBGOrI6yBk",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Suggestions",
+                                          "youtube_id":  "JVXzXNR7hCk",
+                                          "url":  "https://www.youtube.com/watch?v=JVXzXNR7hCk",
+                                          "duration_sec":  164
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Spiders (Official HD Video)",
+                                          "youtube_id":  "SqZNMvIEHhs",
+                                          "url":  "https://www.youtube.com/watch?v=SqZNMvIEHhs",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "DDevil",
+                                          "youtube_id":  "TNop7hmGtqg",
+                                          "url":  "https://www.youtube.com/watch?v=TNop7hmGtqg",
+                                          "duration_sec":  103
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Soil (Clean Version)",
+                                          "youtube_id":  "WIuWHUkg1Rs",
+                                          "url":  "https://www.youtube.com/watch?v=WIuWHUkg1Rs",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "War?",
+                                          "youtube_id":  "wmkXQeqEbL8",
+                                          "url":  "https://www.youtube.com/watch?v=wmkXQeqEbL8",
+                                          "duration_sec":  161
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mind (Clean Version)",
+                                          "youtube_id":  "2rgz22u1ffg",
+                                          "url":  "https://www.youtube.com/watch?v=2rgz22u1ffg",
+                                          "duration_sec":  377
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Peephole",
+                                          "youtube_id":  "GhLdgUrJ2pg",
+                                          "url":  "https://www.youtube.com/watch?v=GhLdgUrJ2pg",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "CUBErt (Clean Version)",
+                                          "youtube_id":  "c9XEZ9QhhYo",
+                                          "url":  "https://www.youtube.com/watch?v=c9XEZ9QhhYo",
+                                          "duration_sec":  110
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Darts",
+                                          "youtube_id":  "-W-X18_anN4",
+                                          "url":  "https://www.youtube.com/watch?v=-W-X18_anN4",
+                                          "duration_sec":  163
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "P.L.U.C.K. (Clean Version)",
+                                          "youtube_id":  "5GDno_y-l80",
+                                          "url":  "https://www.youtube.com/watch?v=5GDno_y-l80",
+                                          "duration_sec":  217
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Hypnotize",
+                       "album_id":  "OLAK5uy_lUD1Djl4je7mXMCx32dFikQt6LFVycw3s",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Hypnotize (Official HD Video)",
+                                          "youtube_id":  "LoheCz4t2xc",
+                                          "url":  "https://www.youtube.com/watch?v=LoheCz4t2xc",
+                                          "duration_sec":  229
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Johnny",
+                       "album_id":  "OLAK5uy_l7D1-uksQBj1FQM3_3zfCx-OzBwmFyyN8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "System Of A Down - Johnny (Official Audio)",
+                                          "youtube_id":  "_7VB2L9vcjQ",
+                                          "url":  "https://www.youtube.com/watch?v=_7VB2L9vcjQ",
+                                          "duration_sec":  129
+                                      }
+                                  ]
+                   }
+               ]
+}

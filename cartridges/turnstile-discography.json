@@ -1,0 +1,1084 @@
+﻿{
+    "cartridge_title":  " discography",
+    "artist":  null,
+    "albums":  [
+                   {
+                       "album_title":  "NEVER ENOUGH: VERSIONS",
+                       "album_id":  "OLAK5uy_ntafLFGdJOTcY-ZGQvOzhA2CHU7ly5ELg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - NEVER ENOUGH: PORCHES VERSION",
+                                          "youtube_id":  "zEzXHanMajg",
+                                          "url":  "https://www.youtube.com/watch?v=zEzXHanMajg",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - BIRDS: SLAYYYTER VERSION",
+                                          "youtube_id":  "H_WzsroHkEE",
+                                          "url":  "https://www.youtube.com/watch?v=H_WzsroHkEE",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - SOLE: FLOATING POINTS VERSION",
+                                          "youtube_id":  "dOoFcUAZRc0",
+                                          "url":  "https://www.youtube.com/watch?v=dOoFcUAZRc0",
+                                          "duration_sec":  456
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - LIGHT DESIGN: BLOOD ORANGE VERSION",
+                                          "youtube_id":  "anDRVcLb9P4",
+                                          "url":  "https://www.youtube.com/watch?v=anDRVcLb9P4",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - DREAMING: DAN DEACON VERSION",
+                                          "youtube_id":  "DZQM_51nL14",
+                                          "url":  "https://www.youtube.com/watch?v=DZQM_51nL14",
+                                          "duration_sec":  288
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - I CARE: FAYE WEBSTER VERSION",
+                                          "youtube_id":  "XaMlVX668tI",
+                                          "url":  "https://www.youtube.com/watch?v=XaMlVX668tI",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - SUNSHOWER: ANGEL DU$T VERSION",
+                                          "youtube_id":  "aNtMNbt3TIc",
+                                          "url":  "https://www.youtube.com/watch?v=aNtMNbt3TIc",
+                                          "duration_sec":  184
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - DULL: CHANEL BEADS VERSION",
+                                          "youtube_id":  "k8zL3p7ULL0",
+                                          "url":  "https://www.youtube.com/watch?v=k8zL3p7ULL0",
+                                          "duration_sec":  141
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - LOOK OUT FOR ME: FOUR TET VERSION",
+                                          "youtube_id":  "wrFUhB5ygCY",
+                                          "url":  "https://www.youtube.com/watch?v=wrFUhB5ygCY",
+                                          "duration_sec":  367
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - DREAMING: BRANDON WOODY VERSION",
+                                          "youtube_id":  "_0qoBO83fYI",
+                                          "url":  "https://www.youtube.com/watch?v=_0qoBO83fYI",
+                                          "duration_sec":  296
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - SEEIN\u0027 STARS: ELTON JOHN VERSION",
+                                          "youtube_id":  "_gT_7kYdwhA",
+                                          "url":  "https://www.youtube.com/watch?v=_gT_7kYdwhA",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - MAGIC MAN: PANDA BEAR VERSION",
+                                          "youtube_id":  "8B6nS2DNY1M",
+                                          "url":  "https://www.youtube.com/watch?v=8B6nS2DNY1M",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "BIRDS: DYING FETUS VERSION",
+                                          "youtube_id":  "H4KBquPuCpM",
+                                          "url":  "https://www.youtube.com/watch?v=H4KBquPuCpM",
+                                          "duration_sec":  118
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - DULL: A. G. COOK VERSION",
+                                          "youtube_id":  "cvIMI5Qrhbk",
+                                          "url":  "https://www.youtube.com/watch?v=cvIMI5Qrhbk",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - CEILING: HAYLEY WILLIAMS VERSION",
+                                          "youtube_id":  "cI0Ysc-HdoM",
+                                          "url":  "https://www.youtube.com/watch?v=cI0Ysc-HdoM",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - SLOWDIVE: SHABAKA VERSION",
+                                          "youtube_id":  "bWyqGGFdcao",
+                                          "url":  "https://www.youtube.com/watch?v=bWyqGGFdcao",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - SUNSHOWER: NOURISHED BY TIME VERSION",
+                                          "youtube_id":  "o9t4xSk7TqQ",
+                                          "url":  "https://www.youtube.com/watch?v=o9t4xSk7TqQ",
+                                          "duration_sec":  110
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - LIGHT DESIGN: OKLOU VERSION",
+                                          "youtube_id":  "2QVSU-hDGGQ",
+                                          "url":  "https://www.youtube.com/watch?v=2QVSU-hDGGQ",
+                                          "duration_sec":  167
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - LOOK OUT FOR ME: KETTAMA VERSION",
+                                          "youtube_id":  "BL2r9FZdJbo",
+                                          "url":  "https://www.youtube.com/watch?v=BL2r9FZdJbo",
+                                          "duration_sec":  285
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - NEVER ENOUGH: ROD LEE VERSION",
+                                          "youtube_id":  "gZIx4aCLK68",
+                                          "url":  "https://www.youtube.com/watch?v=gZIx4aCLK68",
+                                          "duration_sec":  136
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - MAGIC MAN: ALEX G VERSION",
+                                          "youtube_id":  "qjTq2LzYSXA",
+                                          "url":  "https://www.youtube.com/watch?v=qjTq2LzYSXA",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - TIME IS HAPPENING: MUSTAFA \u0026 JULIEN BAKER VERSION",
+                                          "youtube_id":  "rP6A3id3Chc",
+                                          "url":  "https://www.youtube.com/watch?v=rP6A3id3Chc",
+                                          "duration_sec":  151
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - NEVER ENOUGH [OFFICIAL VIDEO]",
+                                          "youtube_id":  "Nfk1Su1Q8SI",
+                                          "url":  "https://www.youtube.com/watch?v=Nfk1Su1Q8SI",
+                                          "duration_sec":  293
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - SOLE (Audio)",
+                                          "youtube_id":  "2iry0ssksZg",
+                                          "url":  "https://www.youtube.com/watch?v=2iry0ssksZg",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - I CARE (Audio)",
+                                          "youtube_id":  "PnYzk4nsJAo",
+                                          "url":  "https://www.youtube.com/watch?v=PnYzk4nsJAo",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - DREAMING (Audio)",
+                                          "youtube_id":  "qJzSJB6YNgg",
+                                          "url":  "https://www.youtube.com/watch?v=qJzSJB6YNgg",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - LIGHT DESIGN [OFFICIAL VIDEO]",
+                                          "youtube_id":  "-4PqfyMA968",
+                                          "url":  "https://www.youtube.com/watch?v=-4PqfyMA968",
+                                          "duration_sec":  144
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - DULL (Audio)",
+                                          "youtube_id":  "5bpXxD00Uxk",
+                                          "url":  "https://www.youtube.com/watch?v=5bpXxD00Uxk",
+                                          "duration_sec":  139
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - SUNSHOWER (Audio)",
+                                          "youtube_id":  "NtplWCVbdRc",
+                                          "url":  "https://www.youtube.com/watch?v=NtplWCVbdRc",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - LOOK OUT FOR ME [OFFICIAL VIDEO]",
+                                          "youtube_id":  "hfrnipyNcu0",
+                                          "url":  "https://www.youtube.com/watch?v=hfrnipyNcu0",
+                                          "duration_sec":  432
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - CEILING (Audio)",
+                                          "youtube_id":  "l0xfkDb2h0w",
+                                          "url":  "https://www.youtube.com/watch?v=l0xfkDb2h0w",
+                                          "duration_sec":  74
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - SEEIN’ STARS / BIRDS [OFFICIAL VIDEO]",
+                                          "youtube_id":  "a95G2GzB3t0",
+                                          "url":  "https://www.youtube.com/watch?v=a95G2GzB3t0",
+                                          "duration_sec":  342
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - SEEIN’ STARS / BIRDS [OFFICIAL VIDEO]",
+                                          "youtube_id":  "a95G2GzB3t0",
+                                          "url":  "https://www.youtube.com/watch?v=a95G2GzB3t0",
+                                          "duration_sec":  342
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - SLOW DIVE (Audio)",
+                                          "youtube_id":  "t0o6Jg9GI98",
+                                          "url":  "https://www.youtube.com/watch?v=t0o6Jg9GI98",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - TIME IS HAPPENING (Audio)",
+                                          "youtube_id":  "cyGDvaNh6Io",
+                                          "url":  "https://www.youtube.com/watch?v=cyGDvaNh6Io",
+                                          "duration_sec":  127
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - MAGIC MAN (Audio)",
+                                          "youtube_id":  "GUfnUvxYlIg",
+                                          "url":  "https://www.youtube.com/watch?v=GUfnUvxYlIg",
+                                          "duration_sec":  194
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "NEVER ENOUGH",
+                       "album_id":  "OLAK5uy_lJ56x2mK904RW6utrH46s-m2nKnBg340I",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - NEVER ENOUGH [OFFICIAL VIDEO]",
+                                          "youtube_id":  "Nfk1Su1Q8SI",
+                                          "url":  "https://www.youtube.com/watch?v=Nfk1Su1Q8SI",
+                                          "duration_sec":  293
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - SOLE (Audio)",
+                                          "youtube_id":  "2iry0ssksZg",
+                                          "url":  "https://www.youtube.com/watch?v=2iry0ssksZg",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - I CARE (Audio)",
+                                          "youtube_id":  "PnYzk4nsJAo",
+                                          "url":  "https://www.youtube.com/watch?v=PnYzk4nsJAo",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - DREAMING (Audio)",
+                                          "youtube_id":  "qJzSJB6YNgg",
+                                          "url":  "https://www.youtube.com/watch?v=qJzSJB6YNgg",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - LIGHT DESIGN [OFFICIAL VIDEO]",
+                                          "youtube_id":  "-4PqfyMA968",
+                                          "url":  "https://www.youtube.com/watch?v=-4PqfyMA968",
+                                          "duration_sec":  144
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - DULL (Audio)",
+                                          "youtube_id":  "5bpXxD00Uxk",
+                                          "url":  "https://www.youtube.com/watch?v=5bpXxD00Uxk",
+                                          "duration_sec":  139
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - SUNSHOWER (Audio)",
+                                          "youtube_id":  "NtplWCVbdRc",
+                                          "url":  "https://www.youtube.com/watch?v=NtplWCVbdRc",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - LOOK OUT FOR ME [OFFICIAL VIDEO]",
+                                          "youtube_id":  "hfrnipyNcu0",
+                                          "url":  "https://www.youtube.com/watch?v=hfrnipyNcu0",
+                                          "duration_sec":  432
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - CEILING (Audio)",
+                                          "youtube_id":  "l0xfkDb2h0w",
+                                          "url":  "https://www.youtube.com/watch?v=l0xfkDb2h0w",
+                                          "duration_sec":  74
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - SEEIN’ STARS / BIRDS [OFFICIAL VIDEO]",
+                                          "youtube_id":  "a95G2GzB3t0",
+                                          "url":  "https://www.youtube.com/watch?v=a95G2GzB3t0",
+                                          "duration_sec":  342
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - SEEIN’ STARS / BIRDS [OFFICIAL VIDEO]",
+                                          "youtube_id":  "a95G2GzB3t0",
+                                          "url":  "https://www.youtube.com/watch?v=a95G2GzB3t0",
+                                          "duration_sec":  342
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - SLOW DIVE (Audio)",
+                                          "youtube_id":  "t0o6Jg9GI98",
+                                          "url":  "https://www.youtube.com/watch?v=t0o6Jg9GI98",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - TIME IS HAPPENING (Audio)",
+                                          "youtube_id":  "cyGDvaNh6Io",
+                                          "url":  "https://www.youtube.com/watch?v=cyGDvaNh6Io",
+                                          "duration_sec":  127
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - MAGIC MAN (Audio)",
+                                          "youtube_id":  "GUfnUvxYlIg",
+                                          "url":  "https://www.youtube.com/watch?v=GUfnUvxYlIg",
+                                          "duration_sec":  194
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "GLOW ON",
+                       "album_id":  "OLAK5uy_kARhnFyRNF_JmRGgnsP27SGTq4hsiwyWs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - MYSTERY [OFFICIAL VIDEO]",
+                                          "youtube_id":  "C5_QkWHzOa0",
+                                          "url":  "https://www.youtube.com/watch?v=C5_QkWHzOa0",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - BLACKOUT [OFFICIAL VIDEO]",
+                                          "youtube_id":  "YtGRLKVzzdg",
+                                          "url":  "https://www.youtube.com/watch?v=YtGRLKVzzdg",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - DON\u0027T PLAY (Audio)",
+                                          "youtube_id":  "zfnZ63egal4",
+                                          "url":  "https://www.youtube.com/watch?v=zfnZ63egal4",
+                                          "duration_sec":  134
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - UNDERWATER BOI [OFFICIAL VIDEO]",
+                                          "youtube_id":  "LH4DMwJAugA",
+                                          "url":  "https://www.youtube.com/watch?v=LH4DMwJAugA",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - HOLIDAY [OFFICIAL VIDEO]",
+                                          "youtube_id":  "D6yaJur9JUE",
+                                          "url":  "https://www.youtube.com/watch?v=D6yaJur9JUE",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE -  HUMANOID / SHAKE IT UP (Audio)",
+                                          "youtube_id":  "XuIX82F7hdM",
+                                          "url":  "https://www.youtube.com/watch?v=XuIX82F7hdM",
+                                          "duration_sec":  70
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - ENDLESS (Audio)",
+                                          "youtube_id":  "ccLAgkz2eGI",
+                                          "url":  "https://www.youtube.com/watch?v=ccLAgkz2eGI",
+                                          "duration_sec":  119
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - FLY AGAIN (Audio)",
+                                          "youtube_id":  "-xHt98f5JxI",
+                                          "url":  "https://www.youtube.com/watch?v=-xHt98f5JxI",
+                                          "duration_sec":  152
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - ALIEN LOVE CALL (FT. BLOOD ORANGE) [OFFICIAL VIDEO]",
+                                          "youtube_id":  "9EXzz9QyWd0",
+                                          "url":  "https://www.youtube.com/watch?v=9EXzz9QyWd0",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - WILD WRLD (Audio)",
+                                          "youtube_id":  "84Y9PjfLZZE",
+                                          "url":  "https://www.youtube.com/watch?v=84Y9PjfLZZE",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - DANCE-OFF (Audio)",
+                                          "youtube_id":  "Q_UNfiy9A2w",
+                                          "url":  "https://www.youtube.com/watch?v=Q_UNfiy9A2w",
+                                          "duration_sec":  130
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - NEW HEART DESIGN [OFFICIAL VIDEO]",
+                                          "youtube_id":  "qZWeJR8Bxig",
+                                          "url":  "https://www.youtube.com/watch?v=qZWeJR8Bxig",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - T.L.C. (TURNSTILE LOVE CONNECTION) (Audio)",
+                                          "youtube_id":  "l6xTWMznbtU",
+                                          "url":  "https://www.youtube.com/watch?v=l6xTWMznbtU",
+                                          "duration_sec":  103
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - NO SURPRISE (Audio)",
+                                          "youtube_id":  "SRH5r-RG7W0",
+                                          "url":  "https://www.youtube.com/watch?v=SRH5r-RG7W0",
+                                          "duration_sec":  46
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - LONELY DEZIRES (FT. BLOOD ORANGE) (Audio)",
+                                          "youtube_id":  "NV_WfZC37Ec",
+                                          "url":  "https://www.youtube.com/watch?v=NV_WfZC37Ec",
+                                          "duration_sec":  164
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Time \u0026 Space",
+                       "album_id":  "OLAK5uy_klqdtzrbs2UlJfrLX9GBIbaDiCVXwWCwg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Real Thing [OFFICIAL VIDEO]",
+                                          "youtube_id":  "NBMi-KYUl8c",
+                                          "url":  "https://www.youtube.com/watch?v=NBMi-KYUl8c",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Big Smile (Audio)",
+                                          "youtube_id":  "QWvGQKHwp9U",
+                                          "url":  "https://www.youtube.com/watch?v=QWvGQKHwp9U",
+                                          "duration_sec":  90
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Generator",
+                                          "youtube_id":  "MDRUwlqa6N0",
+                                          "url":  "https://www.youtube.com/watch?v=MDRUwlqa6N0",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bomb",
+                                          "youtube_id":  "JWeydR51V_o",
+                                          "url":  "https://www.youtube.com/watch?v=JWeydR51V_o",
+                                          "duration_sec":  25
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Bomb / I Don\u0027t Wanna Be Blind [OFFICIAL VIDEO]",
+                                          "youtube_id":  "HYzzmGjsWoE",
+                                          "url":  "https://www.youtube.com/watch?v=HYzzmGjsWoE",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - High Pressure (Audio)",
+                                          "youtube_id":  "vrPSasP1GA0",
+                                          "url":  "https://www.youtube.com/watch?v=vrPSasP1GA0",
+                                          "duration_sec":  117
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - (Lost Another) Piece Of My World (Audio)",
+                                          "youtube_id":  "MGmDi7PNj48",
+                                          "url":  "https://www.youtube.com/watch?v=MGmDi7PNj48",
+                                          "duration_sec":  112
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Can\u0027t Get Away (Audio)",
+                                          "youtube_id":  "JSTlAaq5kkk",
+                                          "url":  "https://www.youtube.com/watch?v=JSTlAaq5kkk",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Moon [OFFICIAL VIDEO]",
+                                          "youtube_id":  "5S7ls-X81mI",
+                                          "url":  "https://www.youtube.com/watch?v=5S7ls-X81mI",
+                                          "duration_sec":  118
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Come Back For More/H.O.Y. (Audio)",
+                                          "youtube_id":  "swXXFmf0giQ",
+                                          "url":  "https://www.youtube.com/watch?v=swXXFmf0giQ",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Right To Be (Audio)",
+                                          "youtube_id":  "FVevwiybHiA",
+                                          "url":  "https://www.youtube.com/watch?v=FVevwiybHiA",
+                                          "duration_sec":  125
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Disco (Audio)",
+                                          "youtube_id":  "ScHfB2XEY2s",
+                                          "url":  "https://www.youtube.com/watch?v=ScHfB2XEY2s",
+                                          "duration_sec":  47
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Disco / Time + Space [OFFICIAL VIDEO]",
+                                          "youtube_id":  "GRskI6ZNcyc",
+                                          "url":  "https://www.youtube.com/watch?v=GRskI6ZNcyc",
+                                          "duration_sec":  148
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Nonstop Feeling",
+                       "album_id":  "OLAK5uy_lyltA4pW3Ji6GIp6sVb5wFK_Hp2YIzKpU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Gravity (audio)",
+                                          "youtube_id":  "_yQTDyqW_lg",
+                                          "url":  "https://www.youtube.com/watch?v=_yQTDyqW_lg",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drop",
+                                          "youtube_id":  "aCu6z1gFkcQ",
+                                          "url":  "https://www.youtube.com/watch?v=aCu6z1gFkcQ",
+                                          "duration_sec":  97
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Fazed Out (Audio)",
+                                          "youtube_id":  "7upip4LcCYI",
+                                          "url":  "https://www.youtube.com/watch?v=7upip4LcCYI",
+                                          "duration_sec":  173
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Can\u0027t Deny It (Audio)",
+                                          "youtube_id":  "jV9OVSyXWhY",
+                                          "url":  "https://www.youtube.com/watch?v=jV9OVSyXWhY",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bleach Temple",
+                                          "youtube_id":  "2B5debZGVdI",
+                                          "url":  "https://www.youtube.com/watch?v=2B5debZGVdI",
+                                          "duration_sec":  115
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Bad Wave (Audio)",
+                                          "youtube_id":  "TrrFOWGbYho",
+                                          "url":  "https://www.youtube.com/watch?v=TrrFOWGbYho",
+                                          "duration_sec":  137
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blue by You",
+                                          "youtube_id":  "mCsvjP4NlGo",
+                                          "url":  "https://www.youtube.com/watch?v=mCsvjP4NlGo",
+                                          "duration_sec":  79
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Out Of Rage (Audio)",
+                                          "youtube_id":  "qK7UNMb9gxc",
+                                          "url":  "https://www.youtube.com/watch?v=qK7UNMb9gxc",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Bring It Back (Audio)",
+                                          "youtube_id":  "GlICGJGFbJU",
+                                          "url":  "https://www.youtube.com/watch?v=GlICGJGFbJU",
+                                          "duration_sec":  141
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Addicted",
+                                          "youtube_id":  "CijUkhwC2c8",
+                                          "url":  "https://www.youtube.com/watch?v=CijUkhwC2c8",
+                                          "duration_sec":  74
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Love Lasso",
+                                          "youtube_id":  "pU_j05iYY78",
+                                          "url":  "https://www.youtube.com/watch?v=pU_j05iYY78",
+                                          "duration_sec":  109
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Stress (Audio)",
+                                          "youtube_id":  "rgpjDOtehns",
+                                          "url":  "https://www.youtube.com/watch?v=rgpjDOtehns",
+                                          "duration_sec":  193
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Step to Rhythm",
+                       "album_id":  "OLAK5uy_ml3tzPjR3AqRN7CZ6bMsKZ1TAOc-Tpi7s",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "7",
+                                          "youtube_id":  "_JpFGsEkWsQ",
+                                          "url":  "https://www.youtube.com/watch?v=_JpFGsEkWsQ",
+                                          "duration_sec":  98
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Keep It Moving",
+                                          "youtube_id":  "55ZdTKiEZC8",
+                                          "url":  "https://www.youtube.com/watch?v=55ZdTKiEZC8",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Canned Heat",
+                                          "youtube_id":  "0z6Z3PnF6-A",
+                                          "url":  "https://www.youtube.com/watch?v=0z6Z3PnF6-A",
+                                          "duration_sec":  59
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pushing Me Away",
+                                          "youtube_id":  "tum-X5oMkvY",
+                                          "url":  "https://www.youtube.com/watch?v=tum-X5oMkvY",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Better Way",
+                                          "youtube_id":  "FTrcMWeYEpc",
+                                          "url":  "https://www.youtube.com/watch?v=FTrcMWeYEpc",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Snaked",
+                                          "youtube_id":  "nz8yKgdWdDY",
+                                          "url":  "https://www.youtube.com/watch?v=nz8yKgdWdDY",
+                                          "duration_sec":  94
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Step to Rhythm",
+                                          "youtube_id":  "jKRLboYhwBw",
+                                          "url":  "https://www.youtube.com/watch?v=jKRLboYhwBw",
+                                          "duration_sec":  261
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Move Thru Me",
+                       "album_id":  "OLAK5uy_n9cfse6jw9pvCQb3pzCdpuJyRSAN5ENCw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Come Back For More",
+                                          "youtube_id":  "rfskqftqR2U",
+                                          "url":  "https://www.youtube.com/watch?v=rfskqftqR2U",
+                                          "duration_sec":  124
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Harder On You",
+                                          "youtube_id":  "WOpGVJbfFbA",
+                                          "url":  "https://www.youtube.com/watch?v=WOpGVJbfFbA",
+                                          "duration_sec":  65
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Move Thru Me",
+                                          "youtube_id":  "lVT5G7dfqOw",
+                                          "url":  "https://www.youtube.com/watch?v=lVT5G7dfqOw",
+                                          "duration_sec":  139
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Fuck Me Blind",
+                                          "youtube_id":  "0xWAvHSlyRk",
+                                          "url":  "https://www.youtube.com/watch?v=0xWAvHSlyRk",
+                                          "duration_sec":  143
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Pressure to Succeed",
+                       "album_id":  "OLAK5uy_kTo5m7jNgRuMCyyZd5UPUyz9QEagnM4xQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Death Grip",
+                                          "youtube_id":  "fHbXAxruNS0",
+                                          "url":  "https://www.youtube.com/watch?v=fHbXAxruNS0",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Dream",
+                                          "youtube_id":  "pCaeopcbU2k",
+                                          "url":  "https://www.youtube.com/watch?v=pCaeopcbU2k",
+                                          "duration_sec":  104
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "New Rules",
+                                          "youtube_id":  "UMgfvXybSUg",
+                                          "url":  "https://www.youtube.com/watch?v=UMgfvXybSUg",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pressure to Succeed",
+                                          "youtube_id":  "SnefI7nNz5A",
+                                          "url":  "https://www.youtube.com/watch?v=SnefI7nNz5A",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Things You Do",
+                                          "youtube_id":  "cMamZ7SL92g",
+                                          "url":  "https://www.youtube.com/watch?v=cMamZ7SL92g",
+                                          "duration_sec":  64
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Heavy Hand",
+                                          "youtube_id":  "CdzPt4hSgI4",
+                                          "url":  "https://www.youtube.com/watch?v=CdzPt4hSgI4",
+                                          "duration_sec":  176
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "LOOK OUT FOR ME",
+                       "album_id":  "OLAK5uy_kfMTdi9BdwE3E_zEtJs85VNPbe-4LV13w",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - LOOK OUT FOR ME [OFFICIAL VIDEO]",
+                                          "youtube_id":  "hfrnipyNcu0",
+                                          "url":  "https://www.youtube.com/watch?v=hfrnipyNcu0",
+                                          "duration_sec":  432
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - SEEIN’ STARS / BIRDS [OFFICIAL VIDEO]",
+                                          "youtube_id":  "a95G2GzB3t0",
+                                          "url":  "https://www.youtube.com/watch?v=a95G2GzB3t0",
+                                          "duration_sec":  342
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - SEEIN’ STARS / BIRDS [OFFICIAL VIDEO]",
+                                          "youtube_id":  "a95G2GzB3t0",
+                                          "url":  "https://www.youtube.com/watch?v=a95G2GzB3t0",
+                                          "duration_sec":  342
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - NEVER ENOUGH [OFFICIAL VIDEO]",
+                                          "youtube_id":  "Nfk1Su1Q8SI",
+                                          "url":  "https://www.youtube.com/watch?v=Nfk1Su1Q8SI",
+                                          "duration_sec":  293
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "SEEIN’ STARS / BIRDS",
+                       "album_id":  "OLAK5uy_mU0Gu2oFRmeKkJSYZmK0-UJ9Yr-SKb5FA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - SEEIN’ STARS / BIRDS [OFFICIAL VIDEO]",
+                                          "youtube_id":  "a95G2GzB3t0",
+                                          "url":  "https://www.youtube.com/watch?v=a95G2GzB3t0",
+                                          "duration_sec":  342
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - SEEIN’ STARS / BIRDS [OFFICIAL VIDEO]",
+                                          "youtube_id":  "a95G2GzB3t0",
+                                          "url":  "https://www.youtube.com/watch?v=a95G2GzB3t0",
+                                          "duration_sec":  342
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "NEVER ENOUGH",
+                       "album_id":  "OLAK5uy_kCKZcyiX0Oh5X3-98tTdU-SYIF8zKIYKw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - NEVER ENOUGH [OFFICIAL VIDEO]",
+                                          "youtube_id":  "Nfk1Su1Q8SI",
+                                          "url":  "https://www.youtube.com/watch?v=Nfk1Su1Q8SI",
+                                          "duration_sec":  293
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "New Heart Designs",
+                       "album_id":  "OLAK5uy_kmEHg4dsiq1G4jrRb4YeIBnF7yW21bQ9I",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mystery",
+                                          "youtube_id":  "gt703-yUIko",
+                                          "url":  "https://www.youtube.com/watch?v=gt703-yUIko",
+                                          "duration_sec":  142
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Alien Love Call",
+                                          "youtube_id":  "rMGsUYh2E6s",
+                                          "url":  "https://www.youtube.com/watch?v=rMGsUYh2E6s",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Underwater Boi",
+                                          "youtube_id":  "CGR76JxtcnM",
+                                          "url":  "https://www.youtube.com/watch?v=CGR76JxtcnM",
+                                          "duration_sec":  237
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "FLY AGAIN",
+                       "album_id":  "OLAK5uy_ldjQ2K0siCghB360gata43zhFw1rT4sbA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - FLY AGAIN (Audio)",
+                                          "youtube_id":  "-xHt98f5JxI",
+                                          "url":  "https://www.youtube.com/watch?v=-xHt98f5JxI",
+                                          "duration_sec":  152
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "BLACKOUT",
+                       "album_id":  "OLAK5uy_ln5U4TsElAic8l-zVRiCiBnIb2--CbzRY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - BLACKOUT [OFFICIAL VIDEO]",
+                                          "youtube_id":  "YtGRLKVzzdg",
+                                          "url":  "https://www.youtube.com/watch?v=YtGRLKVzzdg",
+                                          "duration_sec":  180
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "ALIEN LOVE CALL",
+                       "album_id":  "OLAK5uy_mwSu-nbE8LxsPcn8mK1KKfxHg5bOrccVw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - ALIEN LOVE CALL (FT. BLOOD ORANGE) [OFFICIAL VIDEO]",
+                                          "youtube_id":  "9EXzz9QyWd0",
+                                          "url":  "https://www.youtube.com/watch?v=9EXzz9QyWd0",
+                                          "duration_sec":  193
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "TURNSTILE LOVE CONNECTION",
+                       "album_id":  "OLAK5uy_kPAVs0ZSUohmCS-Savc-LOJwFEltgfsJQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - HOLIDAY [OFFICIAL VIDEO]",
+                                          "youtube_id":  "D6yaJur9JUE",
+                                          "url":  "https://www.youtube.com/watch?v=D6yaJur9JUE",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - NO SURPRISE (Audio)",
+                                          "youtube_id":  "SRH5r-RG7W0",
+                                          "url":  "https://www.youtube.com/watch?v=SRH5r-RG7W0",
+                                          "duration_sec":  46
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - MYSTERY [OFFICIAL VIDEO]",
+                                          "youtube_id":  "C5_QkWHzOa0",
+                                          "url":  "https://www.youtube.com/watch?v=C5_QkWHzOa0",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - T.L.C. (TURNSTILE LOVE CONNECTION) (Audio)",
+                                          "youtube_id":  "l6xTWMznbtU",
+                                          "url":  "https://www.youtube.com/watch?v=l6xTWMznbtU",
+                                          "duration_sec":  103
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "MYSTERY",
+                       "album_id":  "OLAK5uy_nuDg792FdBsGjAanJAFJq5XcPoGwtNTZc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TURNSTILE - MYSTERY [OFFICIAL VIDEO]",
+                                          "youtube_id":  "C5_QkWHzOa0",
+                                          "url":  "https://www.youtube.com/watch?v=C5_QkWHzOa0",
+                                          "duration_sec":  166
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Share A View",
+                       "album_id":  "OLAK5uy_kGOSEBaTqRmxWaqEM3CXC4VUDrkWaYZig",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile \u0026 Mall Grab - Yes I Need My Generator",
+                                          "youtube_id":  "YrfXJaV1VxM",
+                                          "url":  "https://www.youtube.com/watch?v=YrfXJaV1VxM",
+                                          "duration_sec":  309
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile \u0026 Mall Grab - The Real Thing",
+                                          "youtube_id":  "hZqJQjh1cJ8",
+                                          "url":  "https://www.youtube.com/watch?v=hZqJQjh1cJ8",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile \u0026 Mall Grab - I Wanna Be Blind",
+                                          "youtube_id":  "d6CtS1UMVMk",
+                                          "url":  "https://www.youtube.com/watch?v=d6CtS1UMVMk",
+                                          "duration_sec":  282
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "I Don\u0027t Wanna Be Blind",
+                       "album_id":  "OLAK5uy_krsGc3MAeQeJ7ThmenkghJiak-SZyWxTY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Bomb / I Don\u0027t Wanna Be Blind [OFFICIAL VIDEO]",
+                                          "youtube_id":  "HYzzmGjsWoE",
+                                          "url":  "https://www.youtube.com/watch?v=HYzzmGjsWoE",
+                                          "duration_sec":  193
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Moon",
+                       "album_id":  "OLAK5uy_mx2DK7Bs2biE-vNX1ud5T9EWMWts_43ps",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Moon [OFFICIAL VIDEO]",
+                                          "youtube_id":  "5S7ls-X81mI",
+                                          "url":  "https://www.youtube.com/watch?v=5S7ls-X81mI",
+                                          "duration_sec":  118
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Generator",
+                       "album_id":  "OLAK5uy_lrxJqUZOqr1ttRbUagnMhw9xRI9LmFGeU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Generator",
+                                          "youtube_id":  "MDRUwlqa6N0",
+                                          "url":  "https://www.youtube.com/watch?v=MDRUwlqa6N0",
+                                          "duration_sec":  196
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Real Thing",
+                       "album_id":  "OLAK5uy_mleHwrIxRElmgIbga3dbc3ikECsYwcjiU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turnstile - Real Thing [OFFICIAL VIDEO]",
+                                          "youtube_id":  "NBMi-KYUl8c",
+                                          "url":  "https://www.youtube.com/watch?v=NBMi-KYUl8c",
+                                          "duration_sec":  189
+                                      }
+                                  ]
+                   }
+               ]
+}

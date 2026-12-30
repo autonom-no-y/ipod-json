@@ -1,0 +1,1854 @@
+﻿{
+    "cartridge_title":  " discography",
+    "artist":  null,
+    "albums":  [
+                   {
+                       "album_title":  "Veridis Quo",
+                       "album_id":  "OLAK5uy_mn9U2w_602dvM2QUcbw7cfsmIKZeeD8qw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Veridis Quo (Official Video)",
+                                          "youtube_id":  "HhZaHf8RP6g",
+                                          "url":  "https://www.youtube.com/watch?v=HhZaHf8RP6g",
+                                          "duration_sec":  407
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Veridis Quo (Official Video)",
+                                          "youtube_id":  "HhZaHf8RP6g",
+                                          "url":  "https://www.youtube.com/watch?v=HhZaHf8RP6g",
+                                          "duration_sec":  407
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Random Access Memories (Drumless Edition)",
+                       "album_id":  "OLAK5uy_neuzTO2KMn_6ilgyHagsib6AXTq8Wv13o",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Give Life Back to Music (Drumless Edition) (Official Audio)",
+                                          "youtube_id":  "v9j_blPbiUk",
+                                          "url":  "https://www.youtube.com/watch?v=v9j_blPbiUk",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - The Game of Love (Drumless Edition) (Official Audio)",
+                                          "youtube_id":  "SSM4fCuCeAk",
+                                          "url":  "https://www.youtube.com/watch?v=SSM4fCuCeAk",
+                                          "duration_sec":  324
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Giorgio by Moroder (Official Audio)",
+                                          "youtube_id":  "zhl-Cs1-sG4",
+                                          "url":  "https://www.youtube.com/watch?v=zhl-Cs1-sG4",
+                                          "duration_sec":  554
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Within (Drumless Edition) (Official Lyric Video)",
+                                          "youtube_id":  "WLa3JlGANuU",
+                                          "url":  "https://www.youtube.com/watch?v=WLa3JlGANuU",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Instant Crush (Official Video) ft. Julian Casablancas",
+                                          "youtube_id":  "a5uQMwRMHcs",
+                                          "url":  "https://www.youtube.com/watch?v=a5uQMwRMHcs",
+                                          "duration_sec":  340
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Lose Yourself to Dance (Drumless Edition) (Audio)",
+                                          "youtube_id":  "RrUa-lm4BMY",
+                                          "url":  "https://www.youtube.com/watch?v=RrUa-lm4BMY",
+                                          "duration_sec":  356
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Touch (Official Audio) ft. Paul Williams",
+                                          "youtube_id":  "0Gkhol2Q1og",
+                                          "url":  "https://www.youtube.com/watch?v=0Gkhol2Q1og",
+                                          "duration_sec":  509
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Get Lucky (Drumless Edition) (Audio)",
+                                          "youtube_id":  "IT27gX6vbkU",
+                                          "url":  "https://www.youtube.com/watch?v=IT27gX6vbkU",
+                                          "duration_sec":  371
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Beyond (Official Audio)",
+                                          "youtube_id":  "3T0NqvdUiWI",
+                                          "url":  "https://www.youtube.com/watch?v=3T0NqvdUiWI",
+                                          "duration_sec":  300
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Motherboard (Drumless Edition) (Official Audio)",
+                                          "youtube_id":  "Twp55oTHlxQ",
+                                          "url":  "https://www.youtube.com/watch?v=Twp55oTHlxQ",
+                                          "duration_sec":  349
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Fragments of Time (Official Audio) ft. Todd Edwards",
+                                          "youtube_id":  "_ScM9pKlCfo",
+                                          "url":  "https://www.youtube.com/watch?v=_ScM9pKlCfo",
+                                          "duration_sec":  289
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Doin\u0027 it Right (Drumless Edition) (feat. Panda Bear)",
+                                          "youtube_id":  "1-V7b70sCzQ",
+                                          "url":  "https://www.youtube.com/watch?v=1-V7b70sCzQ",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Contact (Drumless Edition) (Official Audio)",
+                                          "youtube_id":  "eQQubmdYtMY",
+                                          "url":  "https://www.youtube.com/watch?v=eQQubmdYtMY",
+                                          "duration_sec":  385
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Random Access Memories",
+                       "album_id":  "OLAK5uy_nZZjkBu_E4olFSb5Ey-fQ-4a0ZCqJICdQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Give Life Back to Music (Official Audio)",
+                                          "youtube_id":  "IluRBvnYMoY",
+                                          "url":  "https://www.youtube.com/watch?v=IluRBvnYMoY",
+                                          "duration_sec":  284
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - The Game of Love (Official Audio)",
+                                          "youtube_id":  "ajGKWk0auOc",
+                                          "url":  "https://www.youtube.com/watch?v=ajGKWk0auOc",
+                                          "duration_sec":  332
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Giorgio by Moroder (Official Audio)",
+                                          "youtube_id":  "zhl-Cs1-sG4",
+                                          "url":  "https://www.youtube.com/watch?v=zhl-Cs1-sG4",
+                                          "duration_sec":  554
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Within (Drumless Edition) (Official Lyric Video)",
+                                          "youtube_id":  "WLa3JlGANuU",
+                                          "url":  "https://www.youtube.com/watch?v=WLa3JlGANuU",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Instant Crush (Official Video) ft. Julian Casablancas",
+                                          "youtube_id":  "a5uQMwRMHcs",
+                                          "url":  "https://www.youtube.com/watch?v=a5uQMwRMHcs",
+                                          "duration_sec":  340
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Lose Yourself to Dance (Official Version)",
+                                          "youtube_id":  "NF-kLy44Hls",
+                                          "url":  "https://www.youtube.com/watch?v=NF-kLy44Hls",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Touch (Official Audio) ft. Paul Williams",
+                                          "youtube_id":  "0Gkhol2Q1og",
+                                          "url":  "https://www.youtube.com/watch?v=0Gkhol2Q1og",
+                                          "duration_sec":  509
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Get Lucky (Official Audio) ft. Pharrell Williams, Nile Rodgers",
+                                          "youtube_id":  "5NV6Rdv1a3I",
+                                          "url":  "https://www.youtube.com/watch?v=5NV6Rdv1a3I",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Beyond (Official Audio)",
+                                          "youtube_id":  "3T0NqvdUiWI",
+                                          "url":  "https://www.youtube.com/watch?v=3T0NqvdUiWI",
+                                          "duration_sec":  300
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Motherboard (Official Audio)",
+                                          "youtube_id":  "wz7YiQdNmZ8",
+                                          "url":  "https://www.youtube.com/watch?v=wz7YiQdNmZ8",
+                                          "duration_sec":  351
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Fragments of Time (Official Audio) ft. Todd Edwards",
+                                          "youtube_id":  "_ScM9pKlCfo",
+                                          "url":  "https://www.youtube.com/watch?v=_ScM9pKlCfo",
+                                          "duration_sec":  289
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Doin\u0027 it Right (Official Audio) ft. Panda Bear",
+                                          "youtube_id":  "LL-gyhZVvx0",
+                                          "url":  "https://www.youtube.com/watch?v=LL-gyhZVvx0",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Contact (Official Music Video)",
+                                          "youtube_id":  "ZbbTmR6Xaag",
+                                          "url":  "https://www.youtube.com/watch?v=ZbbTmR6Xaag",
+                                          "duration_sec":  288
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Human After All",
+                       "album_id":  "OLAK5uy_msPNeRpnTCKJlHBEhn3MAiR_hJ28_emHg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Human After All (Official Music Video)",
+                                          "youtube_id":  "UsXubuXq1lM",
+                                          "url":  "https://www.youtube.com/watch?v=UsXubuXq1lM",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - The Prime Time Of Your Life (Official Music Video Remastered)",
+                                          "youtube_id":  "QwRlt1XyOg0",
+                                          "url":  "https://www.youtube.com/watch?v=QwRlt1XyOg0",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Robot Rock (Official Music Video Remastered)",
+                                          "youtube_id":  "sFZjqVnWBhc",
+                                          "url":  "https://www.youtube.com/watch?v=sFZjqVnWBhc",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Steam Machine (Official Audio)",
+                                          "youtube_id":  "0sa2R-PM0Uk",
+                                          "url":  "https://www.youtube.com/watch?v=0sa2R-PM0Uk",
+                                          "duration_sec":  322
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Make Love (Official Visualizer)",
+                                          "youtube_id":  "0dbnYJRp6n8",
+                                          "url":  "https://www.youtube.com/watch?v=0dbnYJRp6n8",
+                                          "duration_sec":  291
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - The Brainwasher (Official Audio)",
+                                          "youtube_id":  "RdVEQbWjaTE",
+                                          "url":  "https://www.youtube.com/watch?v=RdVEQbWjaTE",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "On / Off",
+                                          "youtube_id":  "0hpKgRFE4K0",
+                                          "url":  "https://www.youtube.com/watch?v=0hpKgRFE4K0",
+                                          "duration_sec":  20
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Television Rules the Nation (Official Music Video)",
+                                          "youtube_id":  "StACmxSQKY8",
+                                          "url":  "https://www.youtube.com/watch?v=StACmxSQKY8",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Technologic (Official Music Video Remastered)",
+                                          "youtube_id":  "D8K90hX4PrE",
+                                          "url":  "https://www.youtube.com/watch?v=D8K90hX4PrE",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Emotion (Official Audio)",
+                                          "youtube_id":  "d-OGBZSDKBU",
+                                          "url":  "https://www.youtube.com/watch?v=d-OGBZSDKBU",
+                                          "duration_sec":  418
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Discovery",
+                       "album_id":  "OLAK5uy_lMA_iEf3aqk5YSDsnrPKojXegOiecSF94",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - One More Time (Official Video)",
+                                          "youtube_id":  "FGBhQbmPwH8",
+                                          "url":  "https://www.youtube.com/watch?v=FGBhQbmPwH8",
+                                          "duration_sec":  322
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Aerodynamic (Official Video)",
+                                          "youtube_id":  "L93-7vRfxNs",
+                                          "url":  "https://www.youtube.com/watch?v=L93-7vRfxNs",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Digital Love (Official Audio)",
+                                          "youtube_id":  "4whD6uAryMs",
+                                          "url":  "https://www.youtube.com/watch?v=4whD6uAryMs",
+                                          "duration_sec":  302
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Harder, Better, Faster, Stronger (Official Video)",
+                                          "youtube_id":  "gAjR4_CbPpQ",
+                                          "url":  "https://www.youtube.com/watch?v=gAjR4_CbPpQ",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Crescendolls (Official Video)",
+                                          "youtube_id":  "6S3ISlvlEbs",
+                                          "url":  "https://www.youtube.com/watch?v=6S3ISlvlEbs",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Nightvision (Official Video)",
+                                          "youtube_id":  "xBTqRd09y3E",
+                                          "url":  "https://www.youtube.com/watch?v=xBTqRd09y3E",
+                                          "duration_sec":  112
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Superheroes (Official Video)",
+                                          "youtube_id":  "bRt5z880CFY",
+                                          "url":  "https://www.youtube.com/watch?v=bRt5z880CFY",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - High Life (Official Video)",
+                                          "youtube_id":  "HoQN7K6HdRw",
+                                          "url":  "https://www.youtube.com/watch?v=HoQN7K6HdRw",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Something About Us (Official Video)",
+                                          "youtube_id":  "sOS9aOIXPEk",
+                                          "url":  "https://www.youtube.com/watch?v=sOS9aOIXPEk",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Voyager (Official Video)",
+                                          "youtube_id":  "CqZgd6-xQl8",
+                                          "url":  "https://www.youtube.com/watch?v=CqZgd6-xQl8",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Veridis Quo (Official Video)",
+                                          "youtube_id":  "HhZaHf8RP6g",
+                                          "url":  "https://www.youtube.com/watch?v=HhZaHf8RP6g",
+                                          "duration_sec":  407
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Short Circuit (Official Video)",
+                                          "youtube_id":  "1-yzqgwTVi8",
+                                          "url":  "https://www.youtube.com/watch?v=1-yzqgwTVi8",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Face to Face (Official Video)",
+                                          "youtube_id":  "dKJfJMMsqX4",
+                                          "url":  "https://www.youtube.com/watch?v=dKJfJMMsqX4",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Too Long (Official Video)",
+                                          "youtube_id":  "Z6_ZNW1DACE",
+                                          "url":  "https://www.youtube.com/watch?v=Z6_ZNW1DACE",
+                                          "duration_sec":  600
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Homework (25th Anniversary Edition)",
+                       "album_id":  "OLAK5uy_mEsIguFz_qxWaG4BoK1NAR2lhytSdyoEU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Daftendirekt (Official Audio)",
+                                          "youtube_id":  "yuoghR-5-Xs",
+                                          "url":  "https://www.youtube.com/watch?v=yuoghR-5-Xs",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Wdpk 83.7 FM (Official Audio)",
+                                          "youtube_id":  "OzZAHvq_UqI",
+                                          "url":  "https://www.youtube.com/watch?v=OzZAHvq_UqI",
+                                          "duration_sec":  29
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Revolution 909 (Official Music Video Remastered)",
+                                          "youtube_id":  "uURB-vo9rZ4",
+                                          "url":  "https://www.youtube.com/watch?v=uURB-vo9rZ4",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Da Funk (Official Audio)",
+                                          "youtube_id":  "PwILkY9gRrc",
+                                          "url":  "https://www.youtube.com/watch?v=PwILkY9gRrc",
+                                          "duration_sec":  329
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Phœnix (Official Audio)",
+                                          "youtube_id":  "5AJ8yHebaok",
+                                          "url":  "https://www.youtube.com/watch?v=5AJ8yHebaok",
+                                          "duration_sec":  298
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Fresh (Official Audio)",
+                                          "youtube_id":  "LMNlm7khYwA",
+                                          "url":  "https://www.youtube.com/watch?v=LMNlm7khYwA",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Around The World (Official Music Video Remastered)",
+                                          "youtube_id":  "K0HSD_i2DvA",
+                                          "url":  "https://www.youtube.com/watch?v=K0HSD_i2DvA",
+                                          "duration_sec":  242
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Rollin\u0027 \u0026 Scratchin\u0027 (Official Audio)",
+                                          "youtube_id":  "q27KtfR1ESA",
+                                          "url":  "https://www.youtube.com/watch?v=q27KtfR1ESA",
+                                          "duration_sec":  449
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Teachers (Official Audio)",
+                                          "youtube_id":  "3yq-NFiEywo",
+                                          "url":  "https://www.youtube.com/watch?v=3yq-NFiEywo",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - High Fidelity (Official Audio)",
+                                          "youtube_id":  "JXWkKO4eplY",
+                                          "url":  "https://www.youtube.com/watch?v=JXWkKO4eplY",
+                                          "duration_sec":  363
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Rock\u0027n Roll (Official Audio)",
+                                          "youtube_id":  "ZW7WfdTuth8",
+                                          "url":  "https://www.youtube.com/watch?v=ZW7WfdTuth8",
+                                          "duration_sec":  454
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oh Yeah",
+                                          "youtube_id":  "ZcaA1zHwUq0",
+                                          "url":  "https://www.youtube.com/watch?v=ZcaA1zHwUq0",
+                                          "duration_sec":  122
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Burnin\u0027 (Official Music Video Remastered)",
+                                          "youtube_id":  "DBHipNYuAZk",
+                                          "url":  "https://www.youtube.com/watch?v=DBHipNYuAZk",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Indo Silver Club (Official Audio)",
+                                          "youtube_id":  "VubH7FuW6TQ",
+                                          "url":  "https://www.youtube.com/watch?v=VubH7FuW6TQ",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Alive (Official Audio)",
+                                          "youtube_id":  "WY8hqzYT_uk",
+                                          "url":  "https://www.youtube.com/watch?v=WY8hqzYT_uk",
+                                          "duration_sec":  317
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Funk Ad (Official Audio)",
+                                          "youtube_id":  "YqUyNvGsM9s",
+                                          "url":  "https://www.youtube.com/watch?v=YqUyNvGsM9s",
+                                          "duration_sec":  52
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Around the World (I:Cube Remix)",
+                                          "youtube_id":  "XSPKFmj6k8M",
+                                          "url":  "https://www.youtube.com/watch?v=XSPKFmj6k8M",
+                                          "duration_sec":  379
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Revolution 909 (Roger Sanchez \u0026 Junior Sanchez Remix)",
+                                          "youtube_id":  "0xKEpKxQghY",
+                                          "url":  "https://www.youtube.com/watch?v=0xKEpKxQghY",
+                                          "duration_sec":  537
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Around the World (Tee\u0027s Frozen Sun Mix)",
+                                          "youtube_id":  "2JXIfuCTelo",
+                                          "url":  "https://www.youtube.com/watch?v=2JXIfuCTelo",
+                                          "duration_sec":  478
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Around the World (Mellow Mix)",
+                                          "youtube_id":  "Na-eqJLFhdU",
+                                          "url":  "https://www.youtube.com/watch?v=Na-eqJLFhdU",
+                                          "duration_sec":  472
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Burnin\u0027 (DJ Sneak Main Mix)",
+                                          "youtube_id":  "BCWljcd0w3I",
+                                          "url":  "https://www.youtube.com/watch?v=BCWljcd0w3I",
+                                          "duration_sec":  551
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Around The World (Kenlou Mix) (Official Music Video)",
+                                          "youtube_id":  "w4ht5oHbd5w",
+                                          "url":  "https://www.youtube.com/watch?v=w4ht5oHbd5w",
+                                          "duration_sec":  310
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Burnin\u0027 (Ian Pooley Cut Up MIx) (Official Music Video)",
+                                          "youtube_id":  "PVTSrcOmyuE",
+                                          "url":  "https://www.youtube.com/watch?v=PVTSrcOmyuE",
+                                          "duration_sec":  328
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Around the World (Motorbass Vice Mix)",
+                                          "youtube_id":  "TOxkIzTPllY",
+                                          "url":  "https://www.youtube.com/watch?v=TOxkIzTPllY",
+                                          "duration_sec":  398
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Around the World (M.A.W Remix)",
+                                          "youtube_id":  "P8M22p9X_SI",
+                                          "url":  "https://www.youtube.com/watch?v=P8M22p9X_SI",
+                                          "duration_sec":  564
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Burnin\u0027 (Slam Mix)",
+                                          "youtube_id":  "5B6sjmrC2K4",
+                                          "url":  "https://www.youtube.com/watch?v=5B6sjmrC2K4",
+                                          "duration_sec":  408
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Around the World (Original Lead On Mix)",
+                                          "youtube_id":  "0aYHqFhH9Ug",
+                                          "url":  "https://www.youtube.com/watch?v=0aYHqFhH9Ug",
+                                          "duration_sec":  451
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Burnin\u0027 (DJ Sneak Mongowarrier Mix)",
+                                          "youtube_id":  "yahl-2y4Vvo",
+                                          "url":  "https://www.youtube.com/watch?v=yahl-2y4Vvo",
+                                          "duration_sec":  624
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Around the World (RAW Dub)",
+                                          "youtube_id":  "jUA4fY4XMrM",
+                                          "url":  "https://www.youtube.com/watch?v=jUA4fY4XMrM",
+                                          "duration_sec":  415
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Teachers (Official Audio)",
+                                          "youtube_id":  "3yq-NFiEywo",
+                                          "url":  "https://www.youtube.com/watch?v=3yq-NFiEywo",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Revolution 909 (Revolution A Cappella)",
+                                          "youtube_id":  "B9gzwkIwSJI",
+                                          "url":  "https://www.youtube.com/watch?v=B9gzwkIwSJI",
+                                          "duration_sec":  65
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Alive 2007",
+                       "album_id":  "OLAK5uy_ndzMGozj4WUls-asc1dYQ_srOAacIY4yM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Robot Rock / Oh Yeah (Live 2007 - Official Audio)",
+                                          "youtube_id":  "lVKbF8khsrI",
+                                          "url":  "https://www.youtube.com/watch?v=lVKbF8khsrI",
+                                          "duration_sec":  388
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Touch It / Technologic (Live 2007 - Official Audio)",
+                                          "youtube_id":  "NFxyYYRqobw",
+                                          "url":  "https://www.youtube.com/watch?v=NFxyYYRqobw",
+                                          "duration_sec":  330
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Television Rules the Nation / Crescendolls (Live 2007 - Official Audio)",
+                                          "youtube_id":  "Hg3G1E2tNCA",
+                                          "url":  "https://www.youtube.com/watch?v=Hg3G1E2tNCA",
+                                          "duration_sec":  291
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Too Long / Steam Machine",
+                                          "youtube_id":  "ifJxwoDmQqY",
+                                          "url":  "https://www.youtube.com/watch?v=ifJxwoDmQqY",
+                                          "duration_sec":  422
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Around the World / Harder Better Faster Stronger (Official Live Video 2007)",
+                                          "youtube_id":  "x84m3YyO2oU",
+                                          "url":  "https://www.youtube.com/watch?v=x84m3YyO2oU",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Burnin\u0027 / Too Long",
+                                          "youtube_id":  "sa1T2s09Rgs",
+                                          "url":  "https://www.youtube.com/watch?v=sa1T2s09Rgs",
+                                          "duration_sec":  432
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Face to Face / Short Circuit (Live 2007 - Official Audio)",
+                                          "youtube_id":  "ZXhwXhv37Ps",
+                                          "url":  "https://www.youtube.com/watch?v=ZXhwXhv37Ps",
+                                          "duration_sec":  296
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - One More Time / Aerodynamic (Live 2007 - Official Audio)",
+                                          "youtube_id":  "evqx5HLm9iM",
+                                          "url":  "https://www.youtube.com/watch?v=evqx5HLm9iM",
+                                          "duration_sec":  371
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Aerodynamic Beats / Forget About the World (Live 2007 - Official Audio)",
+                                          "youtube_id":  "TycgkK2gFvA",
+                                          "url":  "https://www.youtube.com/watch?v=TycgkK2gFvA",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - The Prime Time of Your Life/The Brainwasher/Rollin\u0027/Alive (Live 2007 - Official Audio)",
+                                          "youtube_id":  "3AsRI_cSie0",
+                                          "url":  "https://www.youtube.com/watch?v=3AsRI_cSie0",
+                                          "duration_sec":  623
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Da Funk / Daftendirekt (Live 2007 - Official Audio)",
+                                          "youtube_id":  "Im6Fsd92n3k",
+                                          "url":  "https://www.youtube.com/watch?v=Im6Fsd92n3k",
+                                          "duration_sec":  397
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Superheroes / Human After All / Rock\u0027n Roll (Live 2007 - Official Audio)",
+                                          "youtube_id":  "Kccj6KPAKcE",
+                                          "url":  "https://www.youtube.com/watch?v=Kccj6KPAKcE",
+                                          "duration_sec":  342
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Human After All / Together / One More Time / Music Sounds (Live 2007 - Official Audio)",
+                                          "youtube_id":  "uOdm7-YMoUU",
+                                          "url":  "https://www.youtube.com/watch?v=uOdm7-YMoUU",
+                                          "duration_sec":  599
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "TRON: Legacy Reconfigured",
+                       "album_id":  "OLAK5uy_kz9Brj8gmLAVi9Whaqoec5alD-m6N0tks",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Derezzed (Remixed by The Glitch Mob)",
+                                          "youtube_id":  "ejwwxJQF8lw",
+                                          "url":  "https://www.youtube.com/watch?v=ejwwxJQF8lw",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fall (Remixed by M83 VS Big Black Delta)",
+                                          "youtube_id":  "LILZ8OtroMk",
+                                          "url":  "https://www.youtube.com/watch?v=LILZ8OtroMk",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Grid (Remixed by The Crystal Method)",
+                                          "youtube_id":  "aP_GsUh4uNE",
+                                          "url":  "https://www.youtube.com/watch?v=aP_GsUh4uNE",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Adagio for TRON (Remixed by Teddybears)",
+                                          "youtube_id":  "wDhhD-0GvAg",
+                                          "url":  "https://www.youtube.com/watch?v=wDhhD-0GvAg",
+                                          "duration_sec":  335
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Son of Flynn (Remixed by Ki:Theory)",
+                                          "youtube_id":  "Cnm5UZlcJzU",
+                                          "url":  "https://www.youtube.com/watch?v=Cnm5UZlcJzU",
+                                          "duration_sec":  292
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "C.L.U. (Remixed by Paul Oakenfold)",
+                                          "youtube_id":  "aJvwcYoxGDI",
+                                          "url":  "https://www.youtube.com/watch?v=aJvwcYoxGDI",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Son of Flynn (Remixed by Moby)",
+                                          "youtube_id":  "8YZmH7omGgU",
+                                          "url":  "https://www.youtube.com/watch?v=8YZmH7omGgU",
+                                          "duration_sec":  393
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "End of Line (Remixed by Boys Noize)",
+                                          "youtube_id":  "ui63KWIooq8",
+                                          "url":  "https://www.youtube.com/watch?v=ui63KWIooq8",
+                                          "duration_sec":  341
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rinzler (Remixed by Kaskade)",
+                                          "youtube_id":  "cQW2day4QS8",
+                                          "url":  "https://www.youtube.com/watch?v=cQW2day4QS8",
+                                          "duration_sec":  413
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Encom Part 2 (Remixed by Com Truise)",
+                                          "youtube_id":  "gyDZ1mDPCVw",
+                                          "url":  "https://www.youtube.com/watch?v=gyDZ1mDPCVw",
+                                          "duration_sec":  293
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "End of Line (Remixed by Photek)",
+                                          "youtube_id":  "uH0HT9oc8Rg",
+                                          "url":  "https://www.youtube.com/watch?v=uH0HT9oc8Rg",
+                                          "duration_sec":  319
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Arena (Remixed by The Japanese Popstars)",
+                                          "youtube_id":  "uy9zRMjYgDU",
+                                          "url":  "https://www.youtube.com/watch?v=uy9zRMjYgDU",
+                                          "duration_sec":  368
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Derezzed (Remixed by Avicii)",
+                                          "youtube_id":  "FPohMBj0aKE",
+                                          "url":  "https://www.youtube.com/watch?v=FPohMBj0aKE",
+                                          "duration_sec":  304
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Solar Sailer (Remixed by Pretty Lights)",
+                                          "youtube_id":  "LXetZiLyiIw",
+                                          "url":  "https://www.youtube.com/watch?v=LXetZiLyiIw",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TRON Legacy (End Titles) (Remixed by Sander Kleinenberg)",
+                                          "youtube_id":  "k5MVvJXr3vw",
+                                          "url":  "https://www.youtube.com/watch?v=k5MVvJXr3vw",
+                                          "duration_sec":  305
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Daft Club",
+                       "album_id":  "OLAK5uy_nRu4UGOPvrTUNie4OzCkypG-DpGd5KxP0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Ouverture (Official Audio)",
+                                          "youtube_id":  "HU7KlDJVINc",
+                                          "url":  "https://www.youtube.com/watch?v=HU7KlDJVINc",
+                                          "duration_sec":  161
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Aerodynamic (Daft Punk Remix) (Official Audio)",
+                                          "youtube_id":  "NPgsadG-lwk",
+                                          "url":  "https://www.youtube.com/watch?v=NPgsadG-lwk",
+                                          "duration_sec":  371
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Harder, Better, Faster, Stronger (The Neptunes Remix) (Official Audio)",
+                                          "youtube_id":  "quXWcWyuS9k",
+                                          "url":  "https://www.youtube.com/watch?v=quXWcWyuS9k",
+                                          "duration_sec":  313
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Face to Face (Cosmo Vitelli Remix) (Official Audio)",
+                                          "youtube_id":  "JysC2r5_qis",
+                                          "url":  "https://www.youtube.com/watch?v=JysC2r5_qis",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Phœnix (Basement Jaxx Remix) (Official Audio)",
+                                          "youtube_id":  "XbLHx3bqqpA",
+                                          "url":  "https://www.youtube.com/watch?v=XbLHx3bqqpA",
+                                          "duration_sec":  474
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Digital Love (Boris Dlugosh Remix) (Official Audio)",
+                                          "youtube_id":  "WzHjINunubY",
+                                          "url":  "https://www.youtube.com/watch?v=WzHjINunubY",
+                                          "duration_sec":  451
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Harder, Better, Faster, Stronger (Jess \u0026 Crabbe Mix) (Official Audio)",
+                                          "youtube_id":  "-nnnK8FnZ0M",
+                                          "url":  "https://www.youtube.com/watch?v=-nnnK8FnZ0M",
+                                          "duration_sec":  361
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Face to Face (Demon Remix) (Official Audio)",
+                                          "youtube_id":  "uguMN4BEU3k",
+                                          "url":  "https://www.youtube.com/watch?v=uguMN4BEU3k",
+                                          "duration_sec":  420
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Crescendolls (Laidback Remix) (Official Audio)",
+                                          "youtube_id":  "PCc3S-hPqS8",
+                                          "url":  "https://www.youtube.com/watch?v=PCc3S-hPqS8",
+                                          "duration_sec":  326
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Aerodynamic (Slum Village Remix) (Official Audio)",
+                                          "youtube_id":  "AmLFjE0Z0bk",
+                                          "url":  "https://www.youtube.com/watch?v=AmLFjE0Z0bk",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Too Long (Gonzales Version) (Official Audio)",
+                                          "youtube_id":  "FemuqkKWK4A",
+                                          "url":  "https://www.youtube.com/watch?v=FemuqkKWK4A",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Aerodynamite (Official Audio)",
+                                          "youtube_id":  "g30oA4GUfEg",
+                                          "url":  "https://www.youtube.com/watch?v=g30oA4GUfEg",
+                                          "duration_sec":  469
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - One More Time (Romanthony\u0027s Unplugged) (Official Audio)",
+                                          "youtube_id":  "wOEwqc2H57E",
+                                          "url":  "https://www.youtube.com/watch?v=wOEwqc2H57E",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Something About Us (Official Video)",
+                                          "youtube_id":  "sOS9aOIXPEk",
+                                          "url":  "https://www.youtube.com/watch?v=sOS9aOIXPEk",
+                                          "duration_sec":  229
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Human After All (Remixes)",
+                       "album_id":  "OLAK5uy_mXjb4Tnr6_lJutzAO_F6TzYPq57f5VYeQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Robot Rock (Soulwax Remix) (Official Audio)",
+                                          "youtube_id":  "iuPrdT_CuoI",
+                                          "url":  "https://www.youtube.com/watch?v=iuPrdT_CuoI",
+                                          "duration_sec":  391
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Human After All (SebastiAn Remix) (Official Audio)",
+                                          "youtube_id":  "1PGHlxyz82U",
+                                          "url":  "https://www.youtube.com/watch?v=1PGHlxyz82U",
+                                          "duration_sec":  288
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Technologic (Peaches No Logic Remix) (Official Audio)",
+                                          "youtube_id":  "9jqwg4NrIoo",
+                                          "url":  "https://www.youtube.com/watch?v=9jqwg4NrIoo",
+                                          "duration_sec":  281
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - The Brainwasher (Erol Alkan\u0027s Horrorhouse Dub) (Official Audio)",
+                                          "youtube_id":  "asWlF4cH-9w",
+                                          "url":  "https://www.youtube.com/watch?v=asWlF4cH-9w",
+                                          "duration_sec":  365
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - The Prime Time Of Your Life (Para One Remix) (Official Audio)",
+                                          "youtube_id":  "OSoSNJCg-Io",
+                                          "url":  "https://www.youtube.com/watch?v=OSoSNJCg-Io",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Human After All («Guy-Man After All» Justice Remix) (Official Audio)",
+                                          "youtube_id":  "ljP5JHeth_w",
+                                          "url":  "https://www.youtube.com/watch?v=ljP5JHeth_w",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Technologic (Digitalism Remix) (Official Audio)",
+                                          "youtube_id":  "cUC4BY7CdY4",
+                                          "url":  "https://www.youtube.com/watch?v=cUC4BY7CdY4",
+                                          "duration_sec":  362
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Human After All (Alter Ego Remix) (Official Audio)",
+                                          "youtube_id":  "W3HMtXMzRos",
+                                          "url":  "https://www.youtube.com/watch?v=W3HMtXMzRos",
+                                          "duration_sec":  566
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Technologic (Vitalic Remix) (Official Audio)",
+                                          "youtube_id":  "erAODxtYVKI",
+                                          "url":  "https://www.youtube.com/watch?v=erAODxtYVKI",
+                                          "duration_sec":  325
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Robot Rock - Maximum Overdrive Mix (Official Music Video Remastered)",
+                                          "youtube_id":  "uejC3tt5euQ",
+                                          "url":  "https://www.youtube.com/watch?v=uejC3tt5euQ",
+                                          "duration_sec":  360
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Technologic (Liquid Twins Remix) (Official Audio)",
+                                          "youtube_id":  "Ni-sBFiWGGI",
+                                          "url":  "https://www.youtube.com/watch?v=Ni-sBFiWGGI",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Technologic (Basement Jaxx Kontrol Mixx) (Official Audio)",
+                                          "youtube_id":  "0Q7_ZQmqVa0",
+                                          "url":  "https://www.youtube.com/watch?v=0Q7_ZQmqVa0",
+                                          "duration_sec":  332
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Human After All (The Juan Maclean Remix) (Official Audio)",
+                                          "youtube_id":  "s5NjOW43hJo",
+                                          "url":  "https://www.youtube.com/watch?v=s5NjOW43hJo",
+                                          "duration_sec":  404
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Human After All (Emperor Machine Version) (Official Audio)",
+                                          "youtube_id":  "Yuqgz3dVnQM",
+                                          "url":  "https://www.youtube.com/watch?v=Yuqgz3dVnQM",
+                                          "duration_sec":  365
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Technologic (Le Knight Club Remix) (Official Audio)",
+                                          "youtube_id":  "TCuHN_tttGc",
+                                          "url":  "https://www.youtube.com/watch?v=TCuHN_tttGc",
+                                          "duration_sec":  329
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Musique, Vol. 1",
+                       "album_id":  "OLAK5uy_krTIHEnMJVDSL3ywQiMm4l9IlsKdM9m4U",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Musique",
+                                          "youtube_id":  "RxJG6ZHmrO8",
+                                          "url":  "https://www.youtube.com/watch?v=RxJG6ZHmrO8",
+                                          "duration_sec":  414
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Da Funk (Official Audio)",
+                                          "youtube_id":  "PwILkY9gRrc",
+                                          "url":  "https://www.youtube.com/watch?v=PwILkY9gRrc",
+                                          "duration_sec":  329
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Around The World (Official Music Video Remastered)",
+                                          "youtube_id":  "K0HSD_i2DvA",
+                                          "url":  "https://www.youtube.com/watch?v=K0HSD_i2DvA",
+                                          "duration_sec":  242
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Revolution 909 (Official Music Video Remastered)",
+                                          "youtube_id":  "uURB-vo9rZ4",
+                                          "url":  "https://www.youtube.com/watch?v=uURB-vo9rZ4",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Alive (Official Audio)",
+                                          "youtube_id":  "WY8hqzYT_uk",
+                                          "url":  "https://www.youtube.com/watch?v=WY8hqzYT_uk",
+                                          "duration_sec":  317
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Rollin\u0027 \u0026 Scratchin\u0027 (Official Audio)",
+                                          "youtube_id":  "q27KtfR1ESA",
+                                          "url":  "https://www.youtube.com/watch?v=q27KtfR1ESA",
+                                          "duration_sec":  449
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - One More Time (Official Video)",
+                                          "youtube_id":  "FGBhQbmPwH8",
+                                          "url":  "https://www.youtube.com/watch?v=FGBhQbmPwH8",
+                                          "duration_sec":  322
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Harder, Better, Faster, Stronger (Official Video)",
+                                          "youtube_id":  "gAjR4_CbPpQ",
+                                          "url":  "https://www.youtube.com/watch?v=gAjR4_CbPpQ",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Something About Us (Official Video)",
+                                          "youtube_id":  "sOS9aOIXPEk",
+                                          "url":  "https://www.youtube.com/watch?v=sOS9aOIXPEk",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Robot Rock (Official Music Video Remastered)",
+                                          "youtube_id":  "sFZjqVnWBhc",
+                                          "url":  "https://www.youtube.com/watch?v=sFZjqVnWBhc",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Technologic (Official Music Video Remastered)",
+                                          "youtube_id":  "D8K90hX4PrE",
+                                          "url":  "https://www.youtube.com/watch?v=D8K90hX4PrE",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Human After All (Official Music Video)",
+                                          "youtube_id":  "UsXubuXq1lM",
+                                          "url":  "https://www.youtube.com/watch?v=UsXubuXq1lM",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Scott Grooves Feat. Parliament / Funkadelic - Mothership Reconnection (Daft Punk Remix) (1080p HD)",
+                                          "youtube_id":  "HC8gY7GU3eo",
+                                          "url":  "https://www.youtube.com/watch?v=HC8gY7GU3eo",
+                                          "duration_sec":  265
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ian Pooley \u0027\u0027Chord Memory\u0027\u0027 (Daft Punk Remix)",
+                                          "youtube_id":  "_glQWax1Anw",
+                                          "url":  "https://www.youtube.com/watch?v=_glQWax1Anw",
+                                          "duration_sec":  416
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Digital Love (Official Audio)",
+                                          "youtube_id":  "4whD6uAryMs",
+                                          "url":  "https://www.youtube.com/watch?v=4whD6uAryMs",
+                                          "duration_sec":  302
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "TRON: Legacy",
+                       "album_id":  "OLAK5uy_mQpLBz0N6mCebSVw7xfyf_x7UZKoVHm_Q",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Overture (From \"TRON: Legacy\"/Score)",
+                                          "youtube_id":  "mGCnOLGwzg0",
+                                          "url":  "https://www.youtube.com/watch?v=mGCnOLGwzg0",
+                                          "duration_sec":  149
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Grid (From \"TRON: Legacy\"/Score)",
+                                          "youtube_id":  "4-J4duzP8Ng",
+                                          "url":  "https://www.youtube.com/watch?v=4-J4duzP8Ng",
+                                          "duration_sec":  97
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Son of Flynn (From \"TRON: Legacy\"/Score)",
+                                          "youtube_id":  "mqgEYRtWMJU",
+                                          "url":  "https://www.youtube.com/watch?v=mqgEYRtWMJU",
+                                          "duration_sec":  96
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Recognizer (From \"TRON: Legacy\"/Score)",
+                                          "youtube_id":  "vsD70GAtVac",
+                                          "url":  "https://www.youtube.com/watch?v=vsD70GAtVac",
+                                          "duration_sec":  158
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Armory (From \"TRON: Legacy\"/Score)",
+                                          "youtube_id":  "i3BpEAV1WnM",
+                                          "url":  "https://www.youtube.com/watch?v=i3BpEAV1WnM",
+                                          "duration_sec":  123
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Arena (From \"TRON: Legacy\"/Score)",
+                                          "youtube_id":  "Z2tDvcy7s-4",
+                                          "url":  "https://www.youtube.com/watch?v=Z2tDvcy7s-4",
+                                          "duration_sec":  94
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rinzler (From \"TRON: Legacy\"/Score)",
+                                          "youtube_id":  "E-OY8K3cEmI",
+                                          "url":  "https://www.youtube.com/watch?v=E-OY8K3cEmI",
+                                          "duration_sec":  138
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Game Has Changed (From \"TRON: Legacy\"/Score)",
+                                          "youtube_id":  "AISkUx8iaBo",
+                                          "url":  "https://www.youtube.com/watch?v=AISkUx8iaBo",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Outlands (From \"TRON: Legacy\"/Score)",
+                                          "youtube_id":  "UM6Cts99XdA",
+                                          "url":  "https://www.youtube.com/watch?v=UM6Cts99XdA",
+                                          "duration_sec":  163
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Adagio For TRON (From \"TRON: Legacy\"/Score)",
+                                          "youtube_id":  "-gKrIBR83b8",
+                                          "url":  "https://www.youtube.com/watch?v=-gKrIBR83b8",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Nocturne (From \"TRON: Legacy\"/Score)",
+                                          "youtube_id":  "yFnKYQR_tjY",
+                                          "url":  "https://www.youtube.com/watch?v=yFnKYQR_tjY",
+                                          "duration_sec":  102
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "End of Line (From \"TRON: Legacy\"/Score)",
+                                          "youtube_id":  "NOMa56y_Was",
+                                          "url":  "https://www.youtube.com/watch?v=NOMa56y_Was",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Derezzed (from TRON: Legacy)",
+                                          "youtube_id":  "m4cgLL8JaVI",
+                                          "url":  "https://www.youtube.com/watch?v=m4cgLL8JaVI",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fall (From \"TRON: Legacy\"/Score)",
+                                          "youtube_id":  "q-wvw-oqR9M",
+                                          "url":  "https://www.youtube.com/watch?v=q-wvw-oqR9M",
+                                          "duration_sec":  83
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Solar Sailer (From \"TRON: Legacy\"/Score)",
+                                          "youtube_id":  "f9cKyVJuV2Y",
+                                          "url":  "https://www.youtube.com/watch?v=f9cKyVJuV2Y",
+                                          "duration_sec":  163
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rectifier (From \"TRON: Legacy\"/Score)",
+                                          "youtube_id":  "0mcSoEQ9UOU",
+                                          "url":  "https://www.youtube.com/watch?v=0mcSoEQ9UOU",
+                                          "duration_sec":  135
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Disc Wars (From \"TRON: Legacy\"/Score)",
+                                          "youtube_id":  "nRZLV_LcZ-E",
+                                          "url":  "https://www.youtube.com/watch?v=nRZLV_LcZ-E",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "C.L.U. (From \"TRON: Legacy\"/Score)",
+                                          "youtube_id":  "QrSLugN8WHc",
+                                          "url":  "https://www.youtube.com/watch?v=QrSLugN8WHc",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Arrival (From \"TRON: Legacy\"/Score)",
+                                          "youtube_id":  "OdzHOsuuoRU",
+                                          "url":  "https://www.youtube.com/watch?v=OdzHOsuuoRU",
+                                          "duration_sec":  121
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Flynn Lives (From \"TRON: Legacy\"/Score)",
+                                          "youtube_id":  "8ktxLCvvAo0",
+                                          "url":  "https://www.youtube.com/watch?v=8ktxLCvvAo0",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TRON Legacy (End Titles) (From \"TRON: Legacy\"/Score)",
+                                          "youtube_id":  "G6tuvKE6_lA",
+                                          "url":  "https://www.youtube.com/watch?v=G6tuvKE6_lA",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Finale (From \"TRON: Legacy\"/Score)",
+                                          "youtube_id":  "oafPcETlgwo",
+                                          "url":  "https://www.youtube.com/watch?v=oafPcETlgwo",
+                                          "duration_sec":  263
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Around the World",
+                       "album_id":  "OLAK5uy_lJra1oZHshbY5PG3WuNunENxB9FQF38ys",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Around The World (Official Music Video Remastered)",
+                                          "youtube_id":  "K0HSD_i2DvA",
+                                          "url":  "https://www.youtube.com/watch?v=K0HSD_i2DvA",
+                                          "duration_sec":  242
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Around The World (Official Music Video Remastered)",
+                                          "youtube_id":  "K0HSD_i2DvA",
+                                          "url":  "https://www.youtube.com/watch?v=K0HSD_i2DvA",
+                                          "duration_sec":  242
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Teachers (Official Audio)",
+                                          "youtube_id":  "3yq-NFiEywo",
+                                          "url":  "https://www.youtube.com/watch?v=3yq-NFiEywo",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Around the World (Motorbass Vice Mix)",
+                                          "youtube_id":  "rLsE69qpLYk",
+                                          "url":  "https://www.youtube.com/watch?v=rLsE69qpLYk",
+                                          "duration_sec":  398
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "GLBTM (Studio Outtakes)",
+                       "album_id":  "OLAK5uy_lww1LTibMUQ9MRsHw--W2bkVYYkFWgdyE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - GLBTM (Studio Outtakes) (Official Audio)",
+                                          "youtube_id":  "YiZfLvLU5Jc",
+                                          "url":  "https://www.youtube.com/watch?v=YiZfLvLU5Jc",
+                                          "duration_sec":  384
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - GLBTM (Studio Outtakes) (Official Audio)",
+                                          "youtube_id":  "YiZfLvLU5Jc",
+                                          "url":  "https://www.youtube.com/watch?v=YiZfLvLU5Jc",
+                                          "duration_sec":  384
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Give Life Back to Music (Official Audio)",
+                                          "youtube_id":  "IluRBvnYMoY",
+                                          "url":  "https://www.youtube.com/watch?v=IluRBvnYMoY",
+                                          "duration_sec":  284
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Writing of Fragments of Time",
+                       "album_id":  "OLAK5uy_kztzxnBCSCBdYEr-cEeOStFg0VZo8BQ6w",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - The Writing of Fragments of Time (RAM 10th Anniversary) ft. Todd Edwards",
+                                          "youtube_id":  "CYKekR6661o",
+                                          "url":  "https://www.youtube.com/watch?v=CYKekR6661o",
+                                          "duration_sec":  506
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Fragments of Time (Official Audio) ft. Todd Edwards",
+                                          "youtube_id":  "_ScM9pKlCfo",
+                                          "url":  "https://www.youtube.com/watch?v=_ScM9pKlCfo",
+                                          "duration_sec":  289
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "prime time of your life",
+                       "album_id":  "OLAK5uy_l88x8jACSShk1PJDZOmgnw3k_coxBnOC8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - The Prime Time Of Your Life (Para One Remix) (Official Audio)",
+                                          "youtube_id":  "OSoSNJCg-Io",
+                                          "url":  "https://www.youtube.com/watch?v=OSoSNJCg-Io",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - The Brainwasher (Erol Alkan\u0027s Horrorhouse Dub) (Official Audio)",
+                                          "youtube_id":  "asWlF4cH-9w",
+                                          "url":  "https://www.youtube.com/watch?v=asWlF4cH-9w",
+                                          "duration_sec":  365
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Human After All",
+                       "album_id":  "OLAK5uy_l93ulOtImEYzEWrJwcgMUNbZFdOPFxuVg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Human After All (Emperor Machine Version) (Official Audio)",
+                                          "youtube_id":  "Yuqgz3dVnQM",
+                                          "url":  "https://www.youtube.com/watch?v=Yuqgz3dVnQM",
+                                          "duration_sec":  365
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Technologic",
+                       "album_id":  "OLAK5uy_kpoAxH4kRfQVHqIn0Wgc-qE-7s7J93ydA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Technologic (Basement Jaxx Kontrol Mixx) (Official Audio)",
+                                          "youtube_id":  "0Q7_ZQmqVa0",
+                                          "url":  "https://www.youtube.com/watch?v=0Q7_ZQmqVa0",
+                                          "duration_sec":  332
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Robot Rock",
+                       "album_id":  "OLAK5uy_lxqnXqkoiPKEWLLGU_4k3EDOKM_fktnQw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Robot Rock (Official Music Video Remastered)",
+                                          "youtube_id":  "sFZjqVnWBhc",
+                                          "url":  "https://www.youtube.com/watch?v=sFZjqVnWBhc",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Robot Rock (Soulwax Remix) (Official Audio)",
+                                          "youtube_id":  "iuPrdT_CuoI",
+                                          "url":  "https://www.youtube.com/watch?v=iuPrdT_CuoI",
+                                          "duration_sec":  391
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Robot Rock - Maximum Overdrive Mix (Official Music Video Remastered)",
+                                          "youtube_id":  "uejC3tt5euQ",
+                                          "url":  "https://www.youtube.com/watch?v=uejC3tt5euQ",
+                                          "duration_sec":  360
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Robot Rock (Official Music Video Remastered)",
+                                          "youtube_id":  "sFZjqVnWBhc",
+                                          "url":  "https://www.youtube.com/watch?v=sFZjqVnWBhc",
+                                          "duration_sec":  197
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Robot Rock (Edit)",
+                       "album_id":  "OLAK5uy_myx-dSVfDd5lorORvb97tcN2bSerf5RKI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Robot Rock (Official Music Video Remastered)",
+                                          "youtube_id":  "sFZjqVnWBhc",
+                                          "url":  "https://www.youtube.com/watch?v=sFZjqVnWBhc",
+                                          "duration_sec":  197
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Something About Us (Love Theme from Interstella)",
+                       "album_id":  "OLAK5uy_ljvue0TO7Qu_qjkTXvAo0WAxlReFvbX0A",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Something About Us (Official Video)",
+                                          "youtube_id":  "sOS9aOIXPEk",
+                                          "url":  "https://www.youtube.com/watch?v=sOS9aOIXPEk",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Veridis Quo (Official Video)",
+                                          "youtube_id":  "HhZaHf8RP6g",
+                                          "url":  "https://www.youtube.com/watch?v=HhZaHf8RP6g",
+                                          "duration_sec":  407
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Voyager (Dominique Torti\u0027s Wild Style Edit)",
+                                          "youtube_id":  "c8a-XCZjTRs",
+                                          "url":  "https://www.youtube.com/watch?v=c8a-XCZjTRs",
+                                          "duration_sec":  393
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Something About Us (Official Video)",
+                                          "youtube_id":  "sOS9aOIXPEk",
+                                          "url":  "https://www.youtube.com/watch?v=sOS9aOIXPEk",
+                                          "duration_sec":  229
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Digital Love",
+                       "album_id":  "OLAK5uy_lKiskT4nBkUBuqgXR6iOiUlkAk27CbXIc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Digital Love (Official Audio)",
+                                          "youtube_id":  "4whD6uAryMs",
+                                          "url":  "https://www.youtube.com/watch?v=4whD6uAryMs",
+                                          "duration_sec":  302
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Digital Love (Official Audio)",
+                                          "youtube_id":  "4whD6uAryMs",
+                                          "url":  "https://www.youtube.com/watch?v=4whD6uAryMs",
+                                          "duration_sec":  302
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Digital Dub",
+                                          "youtube_id":  "R6mzgCxJY9k",
+                                          "url":  "https://www.youtube.com/watch?v=R6mzgCxJY9k",
+                                          "duration_sec":  300
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "One More Time",
+                       "album_id":  "OLAK5uy_ka5CKyFIc_HAKHEc4Ljl1H4ik6GU6405o",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - One More Time (Official Video)",
+                                          "youtube_id":  "FGBhQbmPwH8",
+                                          "url":  "https://www.youtube.com/watch?v=FGBhQbmPwH8",
+                                          "duration_sec":  322
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - One More Time (Official Video)",
+                                          "youtube_id":  "FGBhQbmPwH8",
+                                          "url":  "https://www.youtube.com/watch?v=FGBhQbmPwH8",
+                                          "duration_sec":  322
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - One More Time (Official Video)",
+                                          "youtube_id":  "FGBhQbmPwH8",
+                                          "url":  "https://www.youtube.com/watch?v=FGBhQbmPwH8",
+                                          "duration_sec":  322
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Revolution 909",
+                       "album_id":  "OLAK5uy_mbEluL7Gxgzlln_s0FCl7lMquZoh_bSRY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Revolution 909 (Official Music Video Remastered)",
+                                          "youtube_id":  "uURB-vo9rZ4",
+                                          "url":  "https://www.youtube.com/watch?v=uURB-vo9rZ4",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Revolution 909 (Roger Sanchez \u0026 Junior Sanchez Remix)",
+                                          "youtube_id":  "vLEo5ZyxxPI",
+                                          "url":  "https://www.youtube.com/watch?v=vLEo5ZyxxPI",
+                                          "duration_sec":  537
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Revolution 909 (Revolution A Cappella)",
+                                          "youtube_id":  "-bm8ZmyUa0s",
+                                          "url":  "https://www.youtube.com/watch?v=-bm8ZmyUa0s",
+                                          "duration_sec":  65
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Revolution 909 (Official Music Video Remastered)",
+                                          "youtube_id":  "uURB-vo9rZ4",
+                                          "url":  "https://www.youtube.com/watch?v=uURB-vo9rZ4",
+                                          "duration_sec":  235
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Burnin\u0027",
+                       "album_id":  "OLAK5uy_myesRdItDkJ3G8YpjfmCngXQ5SmPqxMuA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Burnin\u0027 (Official Music Video Remastered)",
+                                          "youtube_id":  "DBHipNYuAZk",
+                                          "url":  "https://www.youtube.com/watch?v=DBHipNYuAZk",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Burnin\u0027 (Ian Pooley Cut Up MIx) (Official Music Video)",
+                                          "youtube_id":  "PVTSrcOmyuE",
+                                          "url":  "https://www.youtube.com/watch?v=PVTSrcOmyuE",
+                                          "duration_sec":  328
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Burnin\u0027 (Slam Mix)",
+                                          "youtube_id":  "o81oVCkywAI",
+                                          "url":  "https://www.youtube.com/watch?v=o81oVCkywAI",
+                                          "duration_sec":  408
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Burnin\u0027 (Official Music Video Remastered)",
+                                          "youtube_id":  "DBHipNYuAZk",
+                                          "url":  "https://www.youtube.com/watch?v=DBHipNYuAZk",
+                                          "duration_sec":  226
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Da Funk",
+                       "album_id":  "OLAK5uy_mO0MfJBBIK7oDGPcvfjsZE-RP85HfG3Bk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Da Funk (Official Audio)",
+                                          "youtube_id":  "PwILkY9gRrc",
+                                          "url":  "https://www.youtube.com/watch?v=PwILkY9gRrc",
+                                          "duration_sec":  329
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Musique",
+                                          "youtube_id":  "JwdZy7OExlY",
+                                          "url":  "https://www.youtube.com/watch?v=JwdZy7OExlY",
+                                          "duration_sec":  414
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Da Funk (Official Audio)",
+                                          "youtube_id":  "PwILkY9gRrc",
+                                          "url":  "https://www.youtube.com/watch?v=PwILkY9gRrc",
+                                          "duration_sec":  329
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Alive 1997",
+                       "album_id":  "OLAK5uy_mPZC_JzZZw-eOfEpYrK4PACchxT606QJc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Alive 1997",
+                                          "youtube_id":  "wZ0910QYB78",
+                                          "url":  "https://www.youtube.com/watch?v=wZ0910QYB78",
+                                          "duration_sec":  2732
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Derezzed ((From “TRON: Legacy”) [Avicii \"So Amazing Mix\"] )",
+                       "album_id":  "OLAK5uy_nLxGqWVEKxspjSM8WoRjJpp6XyIhWjgkY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Derezzed (From TRON: Legacy/Avicii \"So Amazing Mix\")",
+                                          "youtube_id":  "Z9rQJ4SotYo",
+                                          "url":  "https://www.youtube.com/watch?v=Z9rQJ4SotYo",
+                                          "duration_sec":  304
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Get Lucky",
+                       "album_id":  "OLAK5uy_mVfu0157fyvxF27hwO3wftXZ-BFHa152s",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Get Lucky (Daft Punk Remix)",
+                                          "youtube_id":  "NnC2MtBSdsg",
+                                          "url":  "https://www.youtube.com/watch?v=NnC2MtBSdsg",
+                                          "duration_sec":  633
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Human After All",
+                       "album_id":  "OLAK5uy_lSK2nXjEzUdnt81WR1y6A19tuRoZj9KmY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Human After All (Alter Ego Remix) (Official Audio)",
+                                          "youtube_id":  "W3HMtXMzRos",
+                                          "url":  "https://www.youtube.com/watch?v=W3HMtXMzRos",
+                                          "duration_sec":  566
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Human After All",
+                       "album_id":  "OLAK5uy_k3mTFA_tx0TNScbT2criSNJ6RFQKsra1g",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Human After All (The Juan Maclean Remix) (Official Audio)",
+                                          "youtube_id":  "s5NjOW43hJo",
+                                          "url":  "https://www.youtube.com/watch?v=s5NjOW43hJo",
+                                          "duration_sec":  404
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Human After All",
+                       "album_id":  "OLAK5uy_lVcXbtYoTdDrD865TjfhuIu1I3xTPcK-Y",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Human After All (SebastiAn Remix) (Official Audio)",
+                                          "youtube_id":  "1PGHlxyz82U",
+                                          "url":  "https://www.youtube.com/watch?v=1PGHlxyz82U",
+                                          "duration_sec":  288
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Human After All",
+                       "album_id":  "OLAK5uy_mDRN3QYgUFnUSD1xKYRKMqiQt-IGP6vss",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Human After All («Guy-Man After All» Justice Remix) (Official Audio)",
+                                          "youtube_id":  "ljP5JHeth_w",
+                                          "url":  "https://www.youtube.com/watch?v=ljP5JHeth_w",
+                                          "duration_sec":  241
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Technologic (Vitalic Remix)",
+                       "album_id":  "OLAK5uy_ldwOQg1ZpziCwaU-n6f4U-nZr65cR078s",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Technologic (Vitalic Remix) (Official Audio)",
+                                          "youtube_id":  "erAODxtYVKI",
+                                          "url":  "https://www.youtube.com/watch?v=erAODxtYVKI",
+                                          "duration_sec":  325
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Aerodynamic (Slum Village Remix)",
+                       "album_id":  "OLAK5uy_k0s-PgggkDwLYLA6xqbTPU2x-TEVXMNwk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Aerodynamic (Slum Village Remix) (Official Audio)",
+                                          "youtube_id":  "AmLFjE0Z0bk",
+                                          "url":  "https://www.youtube.com/watch?v=AmLFjE0Z0bk",
+                                          "duration_sec":  218
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Phoenix (Basement Jaxx Remix)",
+                       "album_id":  "OLAK5uy_koAvfwq3iqcT36HFWTV9qJX3A-qI9UoCc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Phœnix (Basement Jaxx Remix) (Official Audio)",
+                                          "youtube_id":  "XbLHx3bqqpA",
+                                          "url":  "https://www.youtube.com/watch?v=XbLHx3bqqpA",
+                                          "duration_sec":  474
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Harder, Better, Faster, Stronger (The Neptunes Remix)",
+                       "album_id":  "OLAK5uy_nblTCTSwdkRPFCLqAOwpYcghv2Wvn-C0o",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daft Punk - Harder, Better, Faster, Stronger (The Neptunes Remix) (Official Audio)",
+                                          "youtube_id":  "quXWcWyuS9k",
+                                          "url":  "https://www.youtube.com/watch?v=quXWcWyuS9k",
+                                          "duration_sec":  313
+                                      }
+                                  ]
+                   }
+               ]
+}

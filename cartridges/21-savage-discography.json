@@ -1,0 +1,1980 @@
+﻿{
+    "cartridge_title":  " discography",
+    "artist":  null,
+    "albums":  [
+                   {
+                       "album_title":  "Cookin (from GTAVI: The Album)",
+                       "album_id":  "OLAK5uy_ngSlwDtmIm4KOaWxqNLqjFsmsq0azgNWQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cookin (from GTAVI: The Album)",
+                                          "youtube_id":  "JJ-n3m1fiL0",
+                                          "url":  "https://www.youtube.com/watch?v=JJ-n3m1fiL0",
+                                          "duration_sec":  163
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "WHAT HAPPENED TO THE STREETS?",
+                       "album_id":  "OLAK5uy_leRRXdId5YzkGNDv_n7vJbGKLTHuAi6aw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - WHERE YOU FROM (Official Audio)",
+                                          "youtube_id":  "NN_FDo92Fuw",
+                                          "url":  "https://www.youtube.com/watch?v=NN_FDo92Fuw",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - HA (Official Music Video)",
+                                          "youtube_id":  "fvvEkicKuPo",
+                                          "url":  "https://www.youtube.com/watch?v=fvvEkicKuPo",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - STEPBROTHERS ft Young Nudy (Official Music Video)",
+                                          "youtube_id":  "seppD-MuFvQ",
+                                          "url":  "https://www.youtube.com/watch?v=seppD-MuFvQ",
+                                          "duration_sec":  281
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - CUP FULL (Official Audio)",
+                                          "youtube_id":  "31D23obmXA0",
+                                          "url":  "https://www.youtube.com/watch?v=31D23obmXA0",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage, Latto - POP IT (Official Audio)",
+                                          "youtube_id":  "vleqr8r8rSc",
+                                          "url":  "https://www.youtube.com/watch?v=vleqr8r8rSc",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage, Drake - MR RECOUP (Official Audio)",
+                                          "youtube_id":  "kWLTdcWBejU",
+                                          "url":  "https://www.youtube.com/watch?v=kWLTdcWBejU",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - J.O.W.Y.H (JUMP OUT) (Official Audio)",
+                                          "youtube_id":  "aJDhq-YWcTI",
+                                          "url":  "https://www.youtube.com/watch?v=aJDhq-YWcTI",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage, GloRilla - DOG $HIT (Official Audio)",
+                                          "youtube_id":  "B3wbcLGojuI",
+                                          "url":  "https://www.youtube.com/watch?v=B3wbcLGojuI",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage, G Herbo - CODE OF HONOR (Official Audio)",
+                                          "youtube_id":  "HQXYLMztiQY",
+                                          "url":  "https://www.youtube.com/watch?v=HQXYLMztiQY",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage, Metro Boomin - GANG OVER EVERYTHING (Official Audio)",
+                                          "youtube_id":  "dE3PcZ6S-d4",
+                                          "url":  "https://www.youtube.com/watch?v=dE3PcZ6S-d4",
+                                          "duration_sec":  271
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - HALFTIME INTERLUDE (Official Audio)",
+                                          "youtube_id":  "5RjtlAPzTQI",
+                                          "url":  "https://www.youtube.com/watch?v=5RjtlAPzTQI",
+                                          "duration_sec":  121
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - BIG STEPPER (Official Audio)",
+                                          "youtube_id":  "WqtSigQkVUI",
+                                          "url":  "https://www.youtube.com/watch?v=WqtSigQkVUI",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage, Lil Baby - ATLANTA TEARS (Official Audio)",
+                                          "youtube_id":  "uaNd7wflN-k",
+                                          "url":  "https://www.youtube.com/watch?v=uaNd7wflN-k",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage, Jawan - I WISH (Official Audio)",
+                                          "youtube_id":  "BFDKrMRLE6I",
+                                          "url":  "https://www.youtube.com/watch?v=BFDKrMRLE6I",
+                                          "duration_sec":  201
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "american dream (nightcore version)",
+                       "album_id":  "OLAK5uy_nKSPpotuZJh2CuYLbwrEEohlKgTy75Z5E",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "american dream (nightcore version)",
+                                          "youtube_id":  "8ZIE9OwBYR0",
+                                          "url":  "https://www.youtube.com/watch?v=8ZIE9OwBYR0",
+                                          "duration_sec":  60
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "all of me (nightcore version)",
+                                          "youtube_id":  "5pU_Nlj276E",
+                                          "url":  "https://www.youtube.com/watch?v=5pU_Nlj276E",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "redrum (nightcore version)",
+                                          "youtube_id":  "xMBpeiAsOAs",
+                                          "url":  "https://www.youtube.com/watch?v=xMBpeiAsOAs",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage, Doja Cat - n.h.i.e. (Official Audio)",
+                                          "youtube_id":  "xDmb610okx0",
+                                          "url":  "https://www.youtube.com/watch?v=xDmb610okx0",
+                                          "duration_sec":  146
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "sneaky (nightcore version)",
+                                          "youtube_id":  "yBMboi9ON5Y",
+                                          "url":  "https://www.youtube.com/watch?v=yBMboi9ON5Y",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "pop ur shit (nightcore version)",
+                                          "youtube_id":  "YJXIuFmMNq8",
+                                          "url":  "https://www.youtube.com/watch?v=YJXIuFmMNq8",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "letter to my brudda (nightcore version)",
+                                          "youtube_id":  "wyOtlOeBBCQ",
+                                          "url":  "https://www.youtube.com/watch?v=wyOtlOeBBCQ",
+                                          "duration_sec":  149
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage, Lil Durk, Metro Boomin - dangerous (Official Audio)",
+                                          "youtube_id":  "Gy6urUcig5A",
+                                          "url":  "https://www.youtube.com/watch?v=Gy6urUcig5A",
+                                          "duration_sec":  267
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "née-nah (nightcore version)",
+                                          "youtube_id":  "stBXQAP_sB8",
+                                          "url":  "https://www.youtube.com/watch?v=stBXQAP_sB8",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "see the real (nightcore version)",
+                                          "youtube_id":  "q4hfgx2VMAc",
+                                          "url":  "https://www.youtube.com/watch?v=q4hfgx2VMAc",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "prove it (nightcore version)",
+                                          "youtube_id":  "C2R7WlE7SL4",
+                                          "url":  "https://www.youtube.com/watch?v=C2R7WlE7SL4",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "should\u0027ve wore a bonnet (nightcore version)",
+                                          "youtube_id":  "QRd92HIg1QY",
+                                          "url":  "https://www.youtube.com/watch?v=QRd92HIg1QY",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "just like me (nightcore version)",
+                                          "youtube_id":  "VMYuulo56xE",
+                                          "url":  "https://www.youtube.com/watch?v=VMYuulo56xE",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "red sky (nightcore version)",
+                                          "youtube_id":  "KJIX5nMn--Y",
+                                          "url":  "https://www.youtube.com/watch?v=KJIX5nMn--Y",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "dark days (nightcore version)",
+                                          "youtube_id":  "qT0IjqOPfL0",
+                                          "url":  "https://www.youtube.com/watch?v=qT0IjqOPfL0",
+                                          "duration_sec":  276
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "american dream (slowed down)",
+                       "album_id":  "OLAK5uy_k-h3icWNMNtSZQ89ZL97f9c5po1ct8LV8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "american dream (slowed down)",
+                                          "youtube_id":  "7tcAR9V1FyY",
+                                          "url":  "https://www.youtube.com/watch?v=7tcAR9V1FyY",
+                                          "duration_sec":  73
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "all of me (slowed down)",
+                                          "youtube_id":  "2HzaDDyQgXY",
+                                          "url":  "https://www.youtube.com/watch?v=2HzaDDyQgXY",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "redrum (slowed down)",
+                                          "youtube_id":  "1nW-2JXeJp8",
+                                          "url":  "https://www.youtube.com/watch?v=1nW-2JXeJp8",
+                                          "duration_sec":  305
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "n.h.i.e. (slowed down)",
+                                          "youtube_id":  "6cf3AdNgyZg",
+                                          "url":  "https://www.youtube.com/watch?v=6cf3AdNgyZg",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "sneaky (slowed down)",
+                                          "youtube_id":  "-Y_bFjkJa4I",
+                                          "url":  "https://www.youtube.com/watch?v=-Y_bFjkJa4I",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "pop ur shit (slowed down)",
+                                          "youtube_id":  "pMAEuJp3Ugc",
+                                          "url":  "https://www.youtube.com/watch?v=pMAEuJp3Ugc",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "letter to my brudda (slowed down)",
+                                          "youtube_id":  "OabanQKqvGg",
+                                          "url":  "https://www.youtube.com/watch?v=OabanQKqvGg",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "dangerous (slowed down)",
+                                          "youtube_id":  "n4luyaEzdIE",
+                                          "url":  "https://www.youtube.com/watch?v=n4luyaEzdIE",
+                                          "duration_sec":  299
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "née-nah (slowed down)",
+                                          "youtube_id":  "Jts4Kz7uKak",
+                                          "url":  "https://www.youtube.com/watch?v=Jts4Kz7uKak",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "see the real (slowed down)",
+                                          "youtube_id":  "zPxG1N0knRE",
+                                          "url":  "https://www.youtube.com/watch?v=zPxG1N0knRE",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "prove it (slowed down)",
+                                          "youtube_id":  "-93r_pb65f0",
+                                          "url":  "https://www.youtube.com/watch?v=-93r_pb65f0",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "should\u0027ve wore a bonnet (slowed down)",
+                                          "youtube_id":  "g-T-hA6d8BA",
+                                          "url":  "https://www.youtube.com/watch?v=g-T-hA6d8BA",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "just like me (slowed down)",
+                                          "youtube_id":  "InFyExWE2Fo",
+                                          "url":  "https://www.youtube.com/watch?v=InFyExWE2Fo",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "red sky (slowed down)",
+                                          "youtube_id":  "GkH-cVq-o4s",
+                                          "url":  "https://www.youtube.com/watch?v=GkH-cVq-o4s",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "dark days (slowed down)",
+                                          "youtube_id":  "yeVRhIz_rkE",
+                                          "url":  "https://www.youtube.com/watch?v=yeVRhIz_rkE",
+                                          "duration_sec":  332
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "american dream (sped up)",
+                       "album_id":  "OLAK5uy_k_69D238PseToC772WmcmnCg3Xl5H_fNg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "american dream (sped up)",
+                                          "youtube_id":  "5YR5ACbrdOk",
+                                          "url":  "https://www.youtube.com/watch?v=5YR5ACbrdOk",
+                                          "duration_sec":  48
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "all of me (sped up)",
+                                          "youtube_id":  "4hDiKFqLPE4",
+                                          "url":  "https://www.youtube.com/watch?v=4hDiKFqLPE4",
+                                          "duration_sec":  162
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "redrum (sped up)",
+                                          "youtube_id":  "acZabKrOw9s",
+                                          "url":  "https://www.youtube.com/watch?v=acZabKrOw9s",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "n.h.i.e. (sped up)",
+                                          "youtube_id":  "N5STvIgeA9U",
+                                          "url":  "https://www.youtube.com/watch?v=N5STvIgeA9U",
+                                          "duration_sec":  108
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "sneaky (sped up)",
+                                          "youtube_id":  "pMpRvQl0gfE",
+                                          "url":  "https://www.youtube.com/watch?v=pMpRvQl0gfE",
+                                          "duration_sec":  152
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "pop ur shit (sped up)",
+                                          "youtube_id":  "D82oGmhKejo",
+                                          "url":  "https://www.youtube.com/watch?v=D82oGmhKejo",
+                                          "duration_sec":  145
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "letter to my brudda (sped up)",
+                                          "youtube_id":  "o0zT_U0F6Fw",
+                                          "url":  "https://www.youtube.com/watch?v=o0zT_U0F6Fw",
+                                          "duration_sec":  120
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "dangerous (sped up)",
+                                          "youtube_id":  "UmnXfzFn2AQ",
+                                          "url":  "https://www.youtube.com/watch?v=UmnXfzFn2AQ",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "née-nah (sped up)",
+                                          "youtube_id":  "WYH0IVoZPJ4",
+                                          "url":  "https://www.youtube.com/watch?v=WYH0IVoZPJ4",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "see the real (sped up)",
+                                          "youtube_id":  "VgTWKgO3szs",
+                                          "url":  "https://www.youtube.com/watch?v=VgTWKgO3szs",
+                                          "duration_sec":  137
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "prove it (sped up)",
+                                          "youtube_id":  "ULsGy9L9qdk",
+                                          "url":  "https://www.youtube.com/watch?v=ULsGy9L9qdk",
+                                          "duration_sec":  156
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "should\u0027ve wore a bonnet (sped up)",
+                                          "youtube_id":  "Pg1me1elWxA",
+                                          "url":  "https://www.youtube.com/watch?v=Pg1me1elWxA",
+                                          "duration_sec":  141
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "just like me (sped up)",
+                                          "youtube_id":  "v1zrcp_ZraI",
+                                          "url":  "https://www.youtube.com/watch?v=v1zrcp_ZraI",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "red sky (sped up)",
+                                          "youtube_id":  "M-NAxWARzC0",
+                                          "url":  "https://www.youtube.com/watch?v=M-NAxWARzC0",
+                                          "duration_sec":  133
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "dark days (sped up)",
+                                          "youtube_id":  "PyxoS-k6dS4",
+                                          "url":  "https://www.youtube.com/watch?v=PyxoS-k6dS4",
+                                          "duration_sec":  222
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Her Loss",
+                       "album_id":  "OLAK5uy_n0o6QjTVAp-TJ2rpwFeSMD98sBe_Gzzks",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drake and 21 Savage - Rich Flex Her Loss Recap",
+                                          "youtube_id":  "PrSBuEFdRFU",
+                                          "url":  "https://www.youtube.com/watch?v=PrSBuEFdRFU",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drake, 21 Savage - Major Distribution (Audio)",
+                                          "youtube_id":  "LfPYX03_4rA",
+                                          "url":  "https://www.youtube.com/watch?v=LfPYX03_4rA",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drake and 21 Savage performing “On BS” live on SNL",
+                                          "youtube_id":  "vZo3KgqU6oY",
+                                          "url":  "https://www.youtube.com/watch?v=vZo3KgqU6oY",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drake - BackOutsideBoyz (Audio)",
+                                          "youtube_id":  "srlxBpbKz70",
+                                          "url":  "https://www.youtube.com/watch?v=srlxBpbKz70",
+                                          "duration_sec":  154
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drake \u0026 21 Savage - Privileged Rappers | A COLORS SHOW",
+                                          "youtube_id":  "WlaGHS_qs58",
+                                          "url":  "https://www.youtube.com/watch?v=WlaGHS_qs58",
+                                          "duration_sec":  146
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drake, 21 Savage - Spin Bout U",
+                                          "youtube_id":  "T8nbNQpRwNo",
+                                          "url":  "https://www.youtube.com/watch?v=T8nbNQpRwNo",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drake, 21 Savage - Hours In Silence (Audio)",
+                                          "youtube_id":  "6hfbHSItskQ",
+                                          "url":  "https://www.youtube.com/watch?v=6hfbHSItskQ",
+                                          "duration_sec":  400
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drake, 21 Savage - Treacherous Twins (Audio)",
+                                          "youtube_id":  "jCtsnNpCDo0",
+                                          "url":  "https://www.youtube.com/watch?v=jCtsnNpCDo0",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drake, 21 Savage - Circo Loco (Audio)",
+                                          "youtube_id":  "jxILuhLm6hs",
+                                          "url":  "https://www.youtube.com/watch?v=jxILuhLm6hs",
+                                          "duration_sec":  237
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drake, 21 Savage - Pussy \u0026 Millions (Audio) ft. Travis Scott",
+                                          "youtube_id":  "8LpAtRIakkk",
+                                          "url":  "https://www.youtube.com/watch?v=8LpAtRIakkk",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drake, 21 Savage - Broke Boys (Audio)",
+                                          "youtube_id":  "cE0iNes-bMQ",
+                                          "url":  "https://www.youtube.com/watch?v=cE0iNes-bMQ",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drake - Middle of the Ocean (Audio)",
+                                          "youtube_id":  "IEueorPNpT0",
+                                          "url":  "https://www.youtube.com/watch?v=IEueorPNpT0",
+                                          "duration_sec":  357
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drake - Jumbotron Shit Poppin",
+                                          "youtube_id":  "Iu9xmEaHwpU",
+                                          "url":  "https://www.youtube.com/watch?v=Iu9xmEaHwpU",
+                                          "duration_sec":  143
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drake, 21 Savage - More M\u0027s (Audio)",
+                                          "youtube_id":  "KyDdFcIDVJw",
+                                          "url":  "https://www.youtube.com/watch?v=KyDdFcIDVJw",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "3AM on Glenwood",
+                                          "youtube_id":  "Nqg9ounrKkg",
+                                          "url":  "https://www.youtube.com/watch?v=Nqg9ounrKkg",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drake - I Guess It’s Fuck Me (Audio)",
+                                          "youtube_id":  "sA5oJZ20CnU",
+                                          "url":  "https://www.youtube.com/watch?v=sA5oJZ20CnU",
+                                          "duration_sec":  265
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "SAVAGE MODE II (CHOPPED NOT SLOPPED)",
+                       "album_id":  "OLAK5uy_lkoLmXDyuMJtazBrVXRuWA1wS3DhPQsFE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - Purple Savage Mode 2 Intro (ChopNotSlop Remix)",
+                                          "youtube_id":  "Ed2muFVzOCQ",
+                                          "url":  "https://www.youtube.com/watch?v=Ed2muFVzOCQ",
+                                          "duration_sec":  122
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - Many Men (ChopNotSlop Remix)",
+                                          "youtube_id":  "qv31c97uk7A",
+                                          "url":  "https://www.youtube.com/watch?v=qv31c97uk7A",
+                                          "duration_sec":  293
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - Runnin (ChopNotSlop Remix)",
+                                          "youtube_id":  "xA-DpqV1VTc",
+                                          "url":  "https://www.youtube.com/watch?v=xA-DpqV1VTc",
+                                          "duration_sec":  304
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - My Dawg (ChopNotSlop Remix)",
+                                          "youtube_id":  "C9zWGqH0mjA",
+                                          "url":  "https://www.youtube.com/watch?v=C9zWGqH0mjA",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin ft Young Nudy - Snitches \u0026 Rats (ChopNotSlop Remix)",
+                                          "youtube_id":  "lvz7bGnEhjA",
+                                          "url":  "https://www.youtube.com/watch?v=lvz7bGnEhjA",
+                                          "duration_sec":  297
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - Glock In My Lap (ChopNotSlop Remix)",
+                                          "youtube_id":  "rPFGcH2acYs",
+                                          "url":  "https://www.youtube.com/watch?v=rPFGcH2acYs",
+                                          "duration_sec":  324
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - Slidin (ChopNotSlop Remix)",
+                                          "youtube_id":  "48jdasdgUCk",
+                                          "url":  "https://www.youtube.com/watch?v=48jdasdgUCk",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Brand New Draco [ChopNotSlop Remix]",
+                                          "youtube_id":  "4sWasfUj2Ss",
+                                          "url":  "https://www.youtube.com/watch?v=4sWasfUj2Ss",
+                                          "duration_sec":  248
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - No Opp Left Behind (ChopNotSlop Remix)",
+                                          "youtube_id":  "4bddNn6Fchg",
+                                          "url":  "https://www.youtube.com/watch?v=4bddNn6Fchg",
+                                          "duration_sec":  242
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - Steppin On Niggas (ChopNotSlop Remix)",
+                                          "youtube_id":  "QDibgGbIChY",
+                                          "url":  "https://www.youtube.com/watch?v=QDibgGbIChY",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin ft Drake - Mr. Right Now (ChopNotSlop Remix)",
+                                          "youtube_id":  "klEqbOVu9ho",
+                                          "url":  "https://www.youtube.com/watch?v=klEqbOVu9ho",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin ft Young Thug - Rich Nigga Shit (ChopNotSlop Remix)",
+                                          "youtube_id":  "dH0iX8Umj38",
+                                          "url":  "https://www.youtube.com/watch?v=dH0iX8Umj38",
+                                          "duration_sec":  329
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - Rip Luv (ChopNotSlop Remix)",
+                                          "youtube_id":  "FpB5SW9fX0U",
+                                          "url":  "https://www.youtube.com/watch?v=FpB5SW9fX0U",
+                                          "duration_sec":  282
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - Said N Done (ChopNotSlop Remix)",
+                                          "youtube_id":  "QXAb20b9sXY",
+                                          "url":  "https://www.youtube.com/watch?v=QXAb20b9sXY",
+                                          "duration_sec":  298
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Intro",
+                                          "youtube_id":  "nb6WvWZ2rrk",
+                                          "url":  "https://www.youtube.com/watch?v=nb6WvWZ2rrk",
+                                          "duration_sec":  71
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - Runnin (Official Music Video)",
+                                          "youtube_id":  "ZZ6VhTBcc-c",
+                                          "url":  "https://www.youtube.com/watch?v=ZZ6VhTBcc-c",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage \u0026 Metro Boomin - Glock In My Lap (Official Music Video)",
+                                          "youtube_id":  "acYUqMd9k2I",
+                                          "url":  "https://www.youtube.com/watch?v=acYUqMd9k2I",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin ft Drake - Mr. Right Now (Official Audio)",
+                                          "youtube_id":  "f4RmrWhQxrM",
+                                          "url":  "https://www.youtube.com/watch?v=f4RmrWhQxrM",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin ft Young Thug - Rich Nigga Shit (Official Audio)",
+                                          "youtube_id":  "zlNCU09gzwc",
+                                          "url":  "https://www.youtube.com/watch?v=zlNCU09gzwc",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - Slidin (Official Audio)",
+                                          "youtube_id":  "9lVt20ogzoY",
+                                          "url":  "https://www.youtube.com/watch?v=9lVt20ogzoY",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - Many Men (Official Audio)",
+                                          "youtube_id":  "VX4e4l7aKeo",
+                                          "url":  "https://www.youtube.com/watch?v=VX4e4l7aKeo",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Snitches \u0026 Rats (Interlude)",
+                                          "youtube_id":  "vEXeBvGFqkg",
+                                          "url":  "https://www.youtube.com/watch?v=vEXeBvGFqkg",
+                                          "duration_sec":  58
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin ft Young Nudy - Snitches \u0026 Rats (Official Audio)",
+                                          "youtube_id":  "rTz5CSQXChE",
+                                          "url":  "https://www.youtube.com/watch?v=rTz5CSQXChE",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - My Dawg (Official Music Video)",
+                                          "youtube_id":  "aVoKeHRQVlE",
+                                          "url":  "https://www.youtube.com/watch?v=aVoKeHRQVlE",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - Steppin On Niggas (Official Audio)",
+                                          "youtube_id":  "GlbufnAnSTE",
+                                          "url":  "https://www.youtube.com/watch?v=GlbufnAnSTE",
+                                          "duration_sec":  141
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage \u0026 Metro Boomin - Brand New Draco (Official Music Video)",
+                                          "youtube_id":  "wXBO0pMkIPk",
+                                          "url":  "https://www.youtube.com/watch?v=wXBO0pMkIPk",
+                                          "duration_sec":  322
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - No Opp Left Behind (Official Audio)",
+                                          "youtube_id":  "KkXvCRuIVns",
+                                          "url":  "https://www.youtube.com/watch?v=KkXvCRuIVns",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - Rip Luv (Official Audio)",
+                                          "youtube_id":  "-lo5np2zHD0",
+                                          "url":  "https://www.youtube.com/watch?v=-lo5np2zHD0",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - Said N Done (Official Audio)",
+                                          "youtube_id":  "_zXBotJmdOs",
+                                          "url":  "https://www.youtube.com/watch?v=_zXBotJmdOs",
+                                          "duration_sec":  232
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "SAVAGE MODE II",
+                       "album_id":  "OLAK5uy_kOqLxfasIlaW_Pv0deo7TNLlGCEzGlbWk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Intro",
+                                          "youtube_id":  "18ZKacEpVrs",
+                                          "url":  "https://www.youtube.com/watch?v=18ZKacEpVrs",
+                                          "duration_sec":  71
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - Runnin (Official Music Video)",
+                                          "youtube_id":  "ZZ6VhTBcc-c",
+                                          "url":  "https://www.youtube.com/watch?v=ZZ6VhTBcc-c",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage \u0026 Metro Boomin - Glock In My Lap (Official Music Video)",
+                                          "youtube_id":  "acYUqMd9k2I",
+                                          "url":  "https://www.youtube.com/watch?v=acYUqMd9k2I",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin ft Drake - Mr. Right Now (Official Audio)",
+                                          "youtube_id":  "f4RmrWhQxrM",
+                                          "url":  "https://www.youtube.com/watch?v=f4RmrWhQxrM",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin ft Young Thug - Rich Nigga Shit (Official Audio)",
+                                          "youtube_id":  "zlNCU09gzwc",
+                                          "url":  "https://www.youtube.com/watch?v=zlNCU09gzwc",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - Slidin (Official Audio)",
+                                          "youtube_id":  "9lVt20ogzoY",
+                                          "url":  "https://www.youtube.com/watch?v=9lVt20ogzoY",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - Many Men (Official Audio)",
+                                          "youtube_id":  "VX4e4l7aKeo",
+                                          "url":  "https://www.youtube.com/watch?v=VX4e4l7aKeo",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Snitches \u0026 Rats (Interlude)",
+                                          "youtube_id":  "yuhREG3WYBM",
+                                          "url":  "https://www.youtube.com/watch?v=yuhREG3WYBM",
+                                          "duration_sec":  58
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin ft Young Nudy - Snitches \u0026 Rats (Official Audio)",
+                                          "youtube_id":  "rTz5CSQXChE",
+                                          "url":  "https://www.youtube.com/watch?v=rTz5CSQXChE",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - My Dawg (Official Music Video)",
+                                          "youtube_id":  "aVoKeHRQVlE",
+                                          "url":  "https://www.youtube.com/watch?v=aVoKeHRQVlE",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - Steppin On Niggas (Official Audio)",
+                                          "youtube_id":  "GlbufnAnSTE",
+                                          "url":  "https://www.youtube.com/watch?v=GlbufnAnSTE",
+                                          "duration_sec":  141
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage \u0026 Metro Boomin - Brand New Draco (Official Music Video)",
+                                          "youtube_id":  "wXBO0pMkIPk",
+                                          "url":  "https://www.youtube.com/watch?v=wXBO0pMkIPk",
+                                          "duration_sec":  322
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - No Opp Left Behind (Official Audio)",
+                                          "youtube_id":  "KkXvCRuIVns",
+                                          "url":  "https://www.youtube.com/watch?v=KkXvCRuIVns",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - Rip Luv (Official Audio)",
+                                          "youtube_id":  "-lo5np2zHD0",
+                                          "url":  "https://www.youtube.com/watch?v=-lo5np2zHD0",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage x Metro Boomin - Said N Done (Official Audio)",
+                                          "youtube_id":  "_zXBotJmdOs",
+                                          "url":  "https://www.youtube.com/watch?v=_zXBotJmdOs",
+                                          "duration_sec":  232
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "i am \u003e i was",
+                       "album_id":  "OLAK5uy_nFwUg8nPQnJYusnYYiEsSC5CeSva22QuQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - a lot (Official Video) ft. J. Cole",
+                                          "youtube_id":  "DmWWqogr_r8",
+                                          "url":  "https://www.youtube.com/watch?v=DmWWqogr_r8",
+                                          "duration_sec":  392
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Break Da Law (Official Audio)",
+                                          "youtube_id":  "whxKTWgG1ds",
+                                          "url":  "https://www.youtube.com/watch?v=whxKTWgG1ds",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - A\u0026T (Official Audio)",
+                                          "youtube_id":  "zYE7Y0xNgLc",
+                                          "url":  "https://www.youtube.com/watch?v=zYE7Y0xNgLc",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Out For The Night Pt 2 (Official Audio)",
+                                          "youtube_id":  "KCSGXv04Syc",
+                                          "url":  "https://www.youtube.com/watch?v=KCSGXv04Syc",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Gun Smoke (Official Audio)",
+                                          "youtube_id":  "HdgsbpNlJyM",
+                                          "url":  "https://www.youtube.com/watch?v=HdgsbpNlJyM",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - 1.5 (Official Audio)",
+                                          "youtube_id":  "GRTNpSVrMoU",
+                                          "url":  "https://www.youtube.com/watch?v=GRTNpSVrMoU",
+                                          "duration_sec":  149
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "all my friends",
+                                          "youtube_id":  "AlsA2GtlpFY",
+                                          "url":  "https://www.youtube.com/watch?v=AlsA2GtlpFY",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Can\u0027t Leave Without It (Official Audio)",
+                                          "youtube_id":  "l5M64JuiZAE",
+                                          "url":  "https://www.youtube.com/watch?v=l5M64JuiZAE",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - ASMR (Official Audio)",
+                                          "youtube_id":  "SiuQXje057M",
+                                          "url":  "https://www.youtube.com/watch?v=SiuQXje057M",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Ball w/o You (Official Audio)",
+                                          "youtube_id":  "G68rIXiy0Bo",
+                                          "url":  "https://www.youtube.com/watch?v=G68rIXiy0Bo",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Good Day (Official Audio)",
+                                          "youtube_id":  "kCekaW3ZlmU",
+                                          "url":  "https://www.youtube.com/watch?v=kCekaW3ZlmU",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Pad Lock (Official Audio)",
+                                          "youtube_id":  "WUUePkaVxIQ",
+                                          "url":  "https://www.youtube.com/watch?v=WUUePkaVxIQ",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Monster (Official Audio)",
+                                          "youtube_id":  "EfikUUvjh34",
+                                          "url":  "https://www.youtube.com/watch?v=EfikUUvjh34",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Letter 2 My Momma (Official Audio)",
+                                          "youtube_id":  "RdmrS0jOIbg",
+                                          "url":  "https://www.youtube.com/watch?v=RdmrS0jOIbg",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - 4L (Official Audio)",
+                                          "youtube_id":  "LPFXR4ER890",
+                                          "url":  "https://www.youtube.com/watch?v=LPFXR4ER890",
+                                          "duration_sec":  289
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Without Warning",
+                       "album_id":  "OLAK5uy_mSeuT7IJZQxEAYVcvbVg1p6Nc0MLdZzh4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage, Offset \u0026 Metro Boomin - \"Ghostface Killers\" Ft Travis Scott (Official Audio)",
+                                          "youtube_id":  "bmc890o0yYY",
+                                          "url":  "https://www.youtube.com/watch?v=bmc890o0yYY",
+                                          "duration_sec":  269
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage, Offset \u0026 Metro Boomin - \"Rap Saved Me\" Ft Quavo (Official Audio)",
+                                          "youtube_id":  "LK9rgGmrH7I",
+                                          "url":  "https://www.youtube.com/watch?v=LK9rgGmrH7I",
+                                          "duration_sec":  258
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Offset \u0026 Metro Boomin - Ric Flair Drip (Without Warning)",
+                                          "youtube_id":  "hxeG_E6BWTg",
+                                          "url":  "https://www.youtube.com/watch?v=hxeG_E6BWTg",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage \u0026 Metro Boomin - \"My Choppa Hate N****s\" (Official Audio)",
+                                          "youtube_id":  "EBxb33-8Ysc",
+                                          "url":  "https://www.youtube.com/watch?v=EBxb33-8Ysc",
+                                          "duration_sec":  149
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Offset \u0026 Metro Boomin - Nightmare (Without Warning)",
+                                          "youtube_id":  "E3Xu9C1a9JE",
+                                          "url":  "https://www.youtube.com/watch?v=E3Xu9C1a9JE",
+                                          "duration_sec":  150
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage, Offset \u0026 Metro Boomin - \"Mad Stalkers\" (Official Audio)",
+                                          "youtube_id":  "ETPBnOlNeOw",
+                                          "url":  "https://www.youtube.com/watch?v=ETPBnOlNeOw",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage, Offset \u0026 Metro Boomin - \"Disrespectful\" (Official Audio)",
+                                          "youtube_id":  "WunhSG04ww8",
+                                          "url":  "https://www.youtube.com/watch?v=WunhSG04ww8",
+                                          "duration_sec":  161
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage \u0026 Metro Boomin - \"Run Up the Racks\"",
+                                          "youtube_id":  "wEJsKsM6o8g",
+                                          "url":  "https://www.youtube.com/watch?v=wEJsKsM6o8g",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage, Offset \u0026 Metro Boomin - \"Still Serving\" (Official Audio)",
+                                          "youtube_id":  "J2fMsKwvGv8",
+                                          "url":  "https://www.youtube.com/watch?v=J2fMsKwvGv8",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage, Offset \u0026 Metro Boomin - \"Darth Vader\" (Official Audio)",
+                                          "youtube_id":  "bWv-bR_X-VM",
+                                          "url":  "https://www.youtube.com/watch?v=bWv-bR_X-VM",
+                                          "duration_sec":  229
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Issa Album",
+                       "album_id":  "OLAK5uy_kw5--Vkrb2rsHXWBsX1A63w8_paEo3ZeE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Famous (Official Audio)",
+                                          "youtube_id":  "djscsRpjGc4",
+                                          "url":  "https://www.youtube.com/watch?v=djscsRpjGc4",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Bank Account (Official Music Video)",
+                                          "youtube_id":  "H1KBHFXm2Bg",
+                                          "url":  "https://www.youtube.com/watch?v=H1KBHFXm2Bg",
+                                          "duration_sec":  317
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Close My Eyes (Official Audio)",
+                                          "youtube_id":  "AaZEFEOUkVg",
+                                          "url":  "https://www.youtube.com/watch?v=AaZEFEOUkVg",
+                                          "duration_sec":  293
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Bad Business (Official Audio)",
+                                          "youtube_id":  "P1WclURKfXY",
+                                          "url":  "https://www.youtube.com/watch?v=P1WclURKfXY",
+                                          "duration_sec":  163
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Baby Girl (Official Audio)",
+                                          "youtube_id":  "9Jk-7vGvhno",
+                                          "url":  "https://www.youtube.com/watch?v=9Jk-7vGvhno",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Thug Life (Official Audio)",
+                                          "youtube_id":  "kGqEoXQjHEk",
+                                          "url":  "https://www.youtube.com/watch?v=kGqEoXQjHEk",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - FaceTime (Official Audio)",
+                                          "youtube_id":  "8QbYtqrrB4M",
+                                          "url":  "https://www.youtube.com/watch?v=8QbYtqrrB4M",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Nothin New (Official Music Video)",
+                                          "youtube_id":  "x2IttXFBYxc",
+                                          "url":  "https://www.youtube.com/watch?v=x2IttXFBYxc",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Numb (Official Audio)",
+                                          "youtube_id":  "txqS0QHOrzQ",
+                                          "url":  "https://www.youtube.com/watch?v=txqS0QHOrzQ",
+                                          "duration_sec":  272
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Dead People (Official Audio)",
+                                          "youtube_id":  "Z_OAGfLKJb4",
+                                          "url":  "https://www.youtube.com/watch?v=Z_OAGfLKJb4",
+                                          "duration_sec":  148
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Money Convo (Official Audio)",
+                                          "youtube_id":  "vwU2NSGHVa4",
+                                          "url":  "https://www.youtube.com/watch?v=vwU2NSGHVa4",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Special (Official Audio)",
+                                          "youtube_id":  "FcMLycqQF3Y",
+                                          "url":  "https://www.youtube.com/watch?v=FcMLycqQF3Y",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Whole Lot (Official Audio)",
+                                          "youtube_id":  "UgA3w-je7tg",
+                                          "url":  "https://www.youtube.com/watch?v=UgA3w-je7tg",
+                                          "duration_sec":  314
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - 7 Min Freestyle (Official Audio)",
+                                          "youtube_id":  "gBGe6GIm52A",
+                                          "url":  "https://www.youtube.com/watch?v=gBGe6GIm52A",
+                                          "duration_sec":  432
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Savage Mode",
+                       "album_id":  "OLAK5uy_lo1uehCeVPsZAowp2dBdMYVwnVp2CA4e4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage \u0026 Metro Boomin - No Advance (Official Audio)",
+                                          "youtube_id":  "0o4lgv5Bag4",
+                                          "url":  "https://www.youtube.com/watch?v=0o4lgv5Bag4",
+                                          "duration_sec":  277
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage \u0026 Metro Boomin - No Heart (Official Music Video)",
+                                          "youtube_id":  "6wtwpUwxQik",
+                                          "url":  "https://www.youtube.com/watch?v=6wtwpUwxQik",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage \u0026 Metro Boomin - X ft Future (Official Music Video)",
+                                          "youtube_id":  "SpXw0qiy3Wo",
+                                          "url":  "https://www.youtube.com/watch?v=SpXw0qiy3Wo",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage \u0026 Metro Boomin - Savage Mode (Official Audio)",
+                                          "youtube_id":  "XGlkEmr72FE",
+                                          "url":  "https://www.youtube.com/watch?v=XGlkEmr72FE",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage \u0026 Metro Boomin - Bad Guy (Official Audio)",
+                                          "youtube_id":  "LpzK0rY13Eo",
+                                          "url":  "https://www.youtube.com/watch?v=LpzK0rY13Eo",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage \u0026 Metro Boomin - Real Nigga (Official Audio)",
+                                          "youtube_id":  "8NXdxGOWQGs",
+                                          "url":  "https://www.youtube.com/watch?v=8NXdxGOWQGs",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage \u0026 Metro Boomin - Mad High (Official Audio)",
+                                          "youtube_id":  "8Mq56hiGL5Y",
+                                          "url":  "https://www.youtube.com/watch?v=8Mq56hiGL5Y",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage \u0026 Metro Boomin - \"Feel It\" (Official Music Video)",
+                                          "youtube_id":  "_eXEO7bzo4w",
+                                          "url":  "https://www.youtube.com/watch?v=_eXEO7bzo4w",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage \u0026 Metro Boomin - Ocean Drive (Official Audio)",
+                                          "youtube_id":  "ZkRJ59tB1D8",
+                                          "url":  "https://www.youtube.com/watch?v=ZkRJ59tB1D8",
+                                          "duration_sec":  228
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Slaughter King",
+                       "album_id":  "OLAK5uy_lyl6nJbGcPwEMXmSbKBU_5Ttjg1WlwbsA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Lord Forgive",
+                                          "youtube_id":  "_KIzJt0BW1U",
+                                          "url":  "https://www.youtube.com/watch?v=_KIzJt0BW1U",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage \"Dirty K\" Feat. Lotto Savage (WSHH Exclusive - Official Music Video)",
+                                          "youtube_id":  "W9upd6sV7Jg",
+                                          "url":  "https://www.youtube.com/watch?v=W9upd6sV7Jg",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Front Door (Prod By Will A Fool)",
+                                          "youtube_id":  "wzNpen-rg0Y",
+                                          "url":  "https://www.youtube.com/watch?v=wzNpen-rg0Y",
+                                          "duration_sec":  184
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Wow (Prod by Sonny Digital)",
+                                          "youtube_id":  "z7o7XApPbGw",
+                                          "url":  "https://www.youtube.com/watch?v=z7o7XApPbGw",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Slime ft Young Nudy",
+                                          "youtube_id":  "I_czx1wGnOg",
+                                          "url":  "https://www.youtube.com/watch?v=I_czx1wGnOg",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Mind Yo Business (Prod By Wheezy)",
+                                          "youtube_id":  "iUcNjvMlP2w",
+                                          "url":  "https://www.youtube.com/watch?v=iUcNjvMlP2w",
+                                          "duration_sec":  183
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - No Peace (Prod By Fukk 12 \u0026 DP)",
+                                          "youtube_id":  "qM8CEifXn-4",
+                                          "url":  "https://www.youtube.com/watch?v=qM8CEifXn-4",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Dip Dip (Official Music Video)",
+                                          "youtube_id":  "KQhD6izHFgg",
+                                          "url":  "https://www.youtube.com/watch?v=KQhD6izHFgg",
+                                          "duration_sec":  154
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage \"Motorcycle\" Feat. Dreezy (WSHH Exclusive - Official Music Video)",
+                                          "youtube_id":  "1cOH0TLoE-I",
+                                          "url":  "https://www.youtube.com/watch?v=1cOH0TLoE-I",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Deserve (Prod By Metro Boomin)",
+                                          "youtube_id":  "WfIvT5z22fg",
+                                          "url":  "https://www.youtube.com/watch?v=WfIvT5z22fg",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Partments (Prod By Dolan)",
+                                          "youtube_id":  "8M7r3BTc5xU",
+                                          "url":  "https://www.youtube.com/watch?v=8M7r3BTc5xU",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Vette ft Trouble (Prod By Spiffy)",
+                                          "youtube_id":  "pbApZI8kArY",
+                                          "url":  "https://www.youtube.com/watch?v=pbApZI8kArY",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bitch Niggas Please",
+                                          "youtube_id":  "pJKCuBH0V6U",
+                                          "url":  "https://www.youtube.com/watch?v=pJKCuBH0V6U",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Help Me",
+                                          "youtube_id":  "k71vkrEDuY4",
+                                          "url":  "https://www.youtube.com/watch?v=k71vkrEDuY4",
+                                          "duration_sec":  212
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Slaughter Tape",
+                       "album_id":  "OLAK5uy_mLnABrXISDnggEDQT6PKWnyFuV76rAFDY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Skrrt Skrrt",
+                                          "youtube_id":  "00BjDfsK2Xk",
+                                          "url":  "https://www.youtube.com/watch?v=00BjDfsK2Xk",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pimp",
+                                          "youtube_id":  "D84_VUN81b8",
+                                          "url":  "https://www.youtube.com/watch?v=D84_VUN81b8",
+                                          "duration_sec":  145
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gang",
+                                          "youtube_id":  "_Hp57KnmavM",
+                                          "url":  "https://www.youtube.com/watch?v=_Hp57KnmavM",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Picky",
+                                          "youtube_id":  "g-WM9m0HxmQ",
+                                          "url":  "https://www.youtube.com/watch?v=g-WM9m0HxmQ",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Slaughter Ya Daughter",
+                                          "youtube_id":  "n46kry-Km7E",
+                                          "url":  "https://www.youtube.com/watch?v=n46kry-Km7E",
+                                          "duration_sec":  258
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drip",
+                                          "youtube_id":  "cpHhaONwpak",
+                                          "url":  "https://www.youtube.com/watch?v=cpHhaONwpak",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Out The Bowl",
+                                          "youtube_id":  "qAi_Al8JgLg",
+                                          "url":  "https://www.youtube.com/watch?v=qAi_Al8JgLg",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drinkin And Driving",
+                                          "youtube_id":  "wpZQ8FK2U1g",
+                                          "url":  "https://www.youtube.com/watch?v=wpZQ8FK2U1g",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Start Dyin",
+                                          "youtube_id":  "4a_8kaNQAXc",
+                                          "url":  "https://www.youtube.com/watch?v=4a_8kaNQAXc",
+                                          "duration_sec":  161
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fuckin Niggaz Bitches",
+                                          "youtube_id":  "1zWHxbU1KAk",
+                                          "url":  "https://www.youtube.com/watch?v=1zWHxbU1KAk",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Million Dollar Liq ft. ManMan Savage (prod. by Fukk 12)",
+                                          "youtube_id":  "1NCqFBl5-OY",
+                                          "url":  "https://www.youtube.com/watch?v=1NCqFBl5-OY",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Seeing Double",
+                                          "youtube_id":  "fipy9o_z29c",
+                                          "url":  "https://www.youtube.com/watch?v=fipy9o_z29c",
+                                          "duration_sec":  237
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Heart So Cold",
+                                          "youtube_id":  "9xHXvdLt6_8",
+                                          "url":  "https://www.youtube.com/watch?v=9xHXvdLt6_8",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage-\"Woah\" (prod. by Zaytoven) (Official Video dir. by Byrd Films)",
+                                          "youtube_id":  "9dA-lSL4VoA",
+                                          "url":  "https://www.youtube.com/watch?v=9dA-lSL4VoA",
+                                          "duration_sec":  178
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Slaughter King, Vol. 1",
+                       "album_id":  "OLAK5uy_nVQDCTipShHmN-tFpQ4GQqmMJd2i4MewI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Lord Forgive",
+                                          "youtube_id":  "_KIzJt0BW1U",
+                                          "url":  "https://www.youtube.com/watch?v=_KIzJt0BW1U",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage \"Dirty K\" Feat. Lotto Savage (WSHH Exclusive - Official Music Video)",
+                                          "youtube_id":  "W9upd6sV7Jg",
+                                          "url":  "https://www.youtube.com/watch?v=W9upd6sV7Jg",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Front Door",
+                                          "youtube_id":  "wtsGEvprWEk",
+                                          "url":  "https://www.youtube.com/watch?v=wtsGEvprWEk",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Wow (Prod by Sonny Digital)",
+                                          "youtube_id":  "z7o7XApPbGw",
+                                          "url":  "https://www.youtube.com/watch?v=z7o7XApPbGw",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Slime ft Young Nudy",
+                                          "youtube_id":  "I_czx1wGnOg",
+                                          "url":  "https://www.youtube.com/watch?v=I_czx1wGnOg",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Mind Yo Business (Prod By Wheezy)",
+                                          "youtube_id":  "iUcNjvMlP2w",
+                                          "url":  "https://www.youtube.com/watch?v=iUcNjvMlP2w",
+                                          "duration_sec":  183
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - No Peace (Prod By Fukk 12 \u0026 DP)",
+                                          "youtube_id":  "qM8CEifXn-4",
+                                          "url":  "https://www.youtube.com/watch?v=qM8CEifXn-4",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dip Dip",
+                                          "youtube_id":  "GRjnE02kJZU",
+                                          "url":  "https://www.youtube.com/watch?v=GRjnE02kJZU",
+                                          "duration_sec":  154
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage \"Motorcycle\" Feat. Dreezy (WSHH Exclusive - Official Music Video)",
+                                          "youtube_id":  "1cOH0TLoE-I",
+                                          "url":  "https://www.youtube.com/watch?v=1cOH0TLoE-I",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Deserve (Prod By Metro Boomin)",
+                                          "youtube_id":  "WfIvT5z22fg",
+                                          "url":  "https://www.youtube.com/watch?v=WfIvT5z22fg",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Partments (Prod By Dolan)",
+                                          "youtube_id":  "8M7r3BTc5xU",
+                                          "url":  "https://www.youtube.com/watch?v=8M7r3BTc5xU",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Vette ft Trouble (Prod By Spiffy)",
+                                          "youtube_id":  "pbApZI8kArY",
+                                          "url":  "https://www.youtube.com/watch?v=pbApZI8kArY",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bitch Nigga",
+                                          "youtube_id":  "1O4Dzx12BwY",
+                                          "url":  "https://www.youtube.com/watch?v=1O4Dzx12BwY",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Help Me",
+                                          "youtube_id":  "lA-vfNy4gY8",
+                                          "url":  "https://www.youtube.com/watch?v=lA-vfNy4gY8",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Twenty1",
+                                          "youtube_id":  "2gZ-grzBxyc",
+                                          "url":  "https://www.youtube.com/watch?v=2gZ-grzBxyc",
+                                          "duration_sec":  162
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "H2O",
+                                          "youtube_id":  "VpsBcFKs8qU",
+                                          "url":  "https://www.youtube.com/watch?v=VpsBcFKs8qU",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - One Foot (Official Audio)",
+                                          "youtube_id":  "jX1jr_JCIwk",
+                                          "url":  "https://www.youtube.com/watch?v=jX1jr_JCIwk",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "12 AM",
+                                          "youtube_id":  "Yn1O582Wqq0",
+                                          "url":  "https://www.youtube.com/watch?v=Yn1O582Wqq0",
+                                          "duration_sec":  173
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Red Opps (Official Audio)",
+                                          "youtube_id":  "uMUW5t2MJiI",
+                                          "url":  "https://www.youtube.com/watch?v=uMUW5t2MJiI",
+                                          "duration_sec":  164
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Free Gucci",
+                                          "youtube_id":  "dAubzIbByhE",
+                                          "url":  "https://www.youtube.com/watch?v=dAubzIbByhE",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage \"Supply\" (WSHH Exclusive - Official Music Video)",
+                                          "youtube_id":  "_8_t5i04BNY",
+                                          "url":  "https://www.youtube.com/watch?v=_8_t5i04BNY",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage-\"Woah\" (prod. by Zaytoven) (Official Video dir. by Byrd Films)",
+                                          "youtube_id":  "9dA-lSL4VoA",
+                                          "url":  "https://www.youtube.com/watch?v=9dA-lSL4VoA",
+                                          "duration_sec":  178
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Spiral: From The Book of Saw Soundtrack",
+                       "album_id":  "OLAK5uy_nVGapZSyMSuQ2ULN0gn9hmpYJyT5-Q-Bc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Spiral (Official Music Video)",
+                                          "youtube_id":  "3Nwx6be__oU",
+                                          "url":  "https://www.youtube.com/watch?v=3Nwx6be__oU",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Ain\u0027t Hard",
+                                          "youtube_id":  "oXxSJdKJiX8",
+                                          "url":  "https://www.youtube.com/watch?v=oXxSJdKJiX8",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Real Recognize Rio, 21 Lil Harold \u0026 SG Tip - Down Bad ft Millie Go Lightly (Official Audio)",
+                                          "youtube_id":  "VF_ycTu4te8",
+                                          "url":  "https://www.youtube.com/watch?v=VF_ycTu4te8",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Emergency ft Young Thug \u0026 Gunna (Official Audio)",
+                                          "youtube_id":  "kMDOCRHBh7c",
+                                          "url":  "https://www.youtube.com/watch?v=kMDOCRHBh7c",
+                                          "duration_sec":  178
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "WTF GOIN (feat. 21 Savage)",
+                       "album_id":  "OLAK5uy_nlvnvwP7gtmLamEaux96egrkxsB6neWLM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Belly Gang Kushington - WTF GOIN (Official Music Video) ft. 21 Savage",
+                                          "youtube_id":  "xxFjwI1qYmc",
+                                          "url":  "https://www.youtube.com/watch?v=xxFjwI1qYmc",
+                                          "duration_sec":  187
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Whistle",
+                       "album_id":  "OLAK5uy_k1W1PcwI2ewrPsywR_Oni48W2UvLg5g8U",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hooligan Hefs - Whistle (feat. Savage) [Official Music Video]",
+                                          "youtube_id":  "PGSloIOkJG8",
+                                          "url":  "https://www.youtube.com/watch?v=PGSloIOkJG8",
+                                          "duration_sec":  184
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Outfit",
+                       "album_id":  "OLAK5uy_nMQf3jEm1pxir9p-OfIWyb_hcRhSCtXo8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Baby - Outfit Feat 21 Savage (Official Visualizer)",
+                                          "youtube_id":  "C_CzwJ1Cfy4",
+                                          "url":  "https://www.youtube.com/watch?v=C_CzwJ1Cfy4",
+                                          "duration_sec":  178
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Good Good",
+                       "album_id":  "OLAK5uy_lTsN3UQvvt6GUumMk2ZJEn2Jq86G7EMrE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "USHER, Summer Walker, 21 Savage - Good Good (Official Visualizer)",
+                                          "youtube_id":  "jKZc_iuA55g",
+                                          "url":  "https://www.youtube.com/watch?v=jKZc_iuA55g",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "USHER, Summer Walker, 21 Savage - Good Good (Official Music Video)",
+                                          "youtube_id":  "7jA-tE-4BYI",
+                                          "url":  "https://www.youtube.com/watch?v=7jA-tE-4BYI",
+                                          "duration_sec":  231
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "One Mic, One Gun",
+                       "album_id":  "OLAK5uy_mQC4LiQIzXyEeMQOVWw6o93ZGMDxxvJt0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Nas feat. 21 Savage -  One Mic, One Gun (Official Audio)",
+                                          "youtube_id":  "VMZefv4Vrwg",
+                                          "url":  "https://www.youtube.com/watch?v=VMZefv4Vrwg",
+                                          "duration_sec":  170
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "New Money",
+                       "album_id":  "OLAK5uy_kaSxZwrE3496k9p4Pk_1rM9h3-vDcVxNc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Calvin Harris - New Money (Official Audio) ft 21 Savage",
+                                          "youtube_id":  "TUVw1PTO6Sc",
+                                          "url":  "https://www.youtube.com/watch?v=TUVw1PTO6Sc",
+                                          "duration_sec":  166
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Run",
+                       "album_id":  "OLAK5uy_nAydCP6erFHkyYNxaG3QiUVrSQQrQ4s70",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "YG, Tyga, 21 Savage - Run ft. BIA",
+                                          "youtube_id":  "fJm22OUWg1g",
+                                          "url":  "https://www.youtube.com/watch?v=fJm22OUWg1g",
+                                          "duration_sec":  292
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Cash In Cash Out",
+                       "album_id":  "OLAK5uy_lkdIJaSbueXV0d6PJ6iUM04BKhtCm6v5Y",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pharrell Williams - Cash In Cash Out (Official Video) ft. 21 Savage, Tyler, The Creator",
+                                          "youtube_id":  "cKEwnhc8ItY",
+                                          "url":  "https://www.youtube.com/watch?v=cKEwnhc8ItY",
+                                          "duration_sec":  237
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Don\u0027t Play That",
+                       "album_id":  "OLAK5uy_nUw8yye0skKiemY7BKJ-mTAG_MmWfyECs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "King Von \u0026 21 Savage - Don\u0027t Play That (Official Video)",
+                                          "youtube_id":  "Nhd0Le08I08",
+                                          "url":  "https://www.youtube.com/watch?v=Nhd0Le08I08",
+                                          "duration_sec":  141
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Spiral",
+                       "album_id":  "OLAK5uy_lfZvM2Se1KnF_DB1wKuiEoQX6z9Qj6Ros",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Spiral (Official Music Video)",
+                                          "youtube_id":  "3Nwx6be__oU",
+                                          "url":  "https://www.youtube.com/watch?v=3Nwx6be__oU",
+                                          "duration_sec":  176
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Secret",
+                       "album_id":  "OLAK5uy_nZje5xl1__lKpEAt1K9B9fIbfd1uZx4yY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Secret ft Summer Walker (Official Audio)",
+                                          "youtube_id":  "utZqm5bZSrA",
+                                          "url":  "https://www.youtube.com/watch?v=utZqm5bZSrA",
+                                          "duration_sec":  211
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Immortal",
+                       "album_id":  "OLAK5uy_l5yYbcJ240ou3MXDyPFXoX7iP1yuqovSk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Immortal (Official Audio)",
+                                          "youtube_id":  "cUtDb-blEMQ",
+                                          "url":  "https://www.youtube.com/watch?v=cUtDb-blEMQ",
+                                          "duration_sec":  255
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "6AM in Havendale",
+                       "album_id":  "OLAK5uy_lOaSqm64_7eDUMejP8TtoC6WvQh4Ucgsw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Paradise - The Paradise \u0026 21 Savage - 6AM In Havendale (Explicit) (Audio)",
+                                          "youtube_id":  "Hg7YkaLiFFg",
+                                          "url":  "https://www.youtube.com/watch?v=Hg7YkaLiFFg",
+                                          "duration_sec":  232
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Cocky",
+                       "album_id":  "OLAK5uy_k9pekMq1XnYNwPAwikGKAtPOAaDj7ciFk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cocky",
+                                          "youtube_id":  "gq5qGctRf7c",
+                                          "url":  "https://www.youtube.com/watch?v=gq5qGctRf7c",
+                                          "duration_sec":  233
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Red Opps",
+                       "album_id":  "OLAK5uy_nCcj0_L_uOhWIGte2p_fE4LAz0wEuACZA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Red Opps (Official Audio)",
+                                          "youtube_id":  "uMUW5t2MJiI",
+                                          "url":  "https://www.youtube.com/watch?v=uMUW5t2MJiI",
+                                          "duration_sec":  164
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "One Foot",
+                       "album_id":  "OLAK5uy_m_4sQH5K9Dg0y41CZYXLvBlQy2JAD0A2I",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - One Foot (Official Audio)",
+                                          "youtube_id":  "jX1jr_JCIwk",
+                                          "url":  "https://www.youtube.com/watch?v=jX1jr_JCIwk",
+                                          "duration_sec":  194
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Vette (feat. Trouble)",
+                       "album_id":  "OLAK5uy_kM944bQISsRZ1hIF0zL5gMQzsHP0yHgHU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "21 Savage - Vette ft Trouble (Prod By Spiffy)",
+                                          "youtube_id":  "pbApZI8kArY",
+                                          "url":  "https://www.youtube.com/watch?v=pbApZI8kArY",
+                                          "duration_sec":  217
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "BOTH (David Guetta \u0026 Seth Hills Remix)",
+                       "album_id":  "OLAK5uy_n6c3caK47DPZIGxLS_9rVzfEdVw4RZ5JU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tiësto \u0026 BIA - BOTH (with 21 Savage) (David Guetta \u0026 Seth Hills Remix) [Official Audio]",
+                                          "youtube_id":  "ky5saDqSFiE",
+                                          "url":  "https://www.youtube.com/watch?v=ky5saDqSFiE",
+                                          "duration_sec":  162
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Slide (Remix)",
+                       "album_id":  "OLAK5uy_lW-uEZsNYtA7M-Gm4qz9rQyR5E42m1GTc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Slide (Remix)",
+                                          "youtube_id":  "W-59-Au0kNk",
+                                          "url":  "https://www.youtube.com/watch?v=W-59-Au0kNk",
+                                          "duration_sec":  156
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mad Marcc - Slide (Official Video)",
+                                          "youtube_id":  "ik_9caL1Ydo",
+                                          "url":  "https://www.youtube.com/watch?v=ik_9caL1Ydo",
+                                          "duration_sec":  159
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Peru (Remix)",
+                       "album_id":  "OLAK5uy_kaY2Q0Pz7xggAhk5qS-vgfQr07PqVlYeM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fireboy DML, 21 Savage, Blxst - Peru (Remix) (Official Visualizer)",
+                                          "youtube_id":  "acDoYqJCfxQ",
+                                          "url":  "https://www.youtube.com/watch?v=acDoYqJCfxQ",
+                                          "duration_sec":  188
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Motivation (Savage Remix)",
+                       "album_id":  "OLAK5uy_kRF1D2eIGxGRmY0YaZJlh3XG921by8Oj8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Normani, 21 Savage - Motivation (Savage Remix)",
+                                          "youtube_id":  "nNPp13bTBOM",
+                                          "url":  "https://www.youtube.com/watch?v=nNPp13bTBOM",
+                                          "duration_sec":  207
+                                      }
+                                  ]
+                   }
+               ]
+}

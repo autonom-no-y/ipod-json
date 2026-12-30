@@ -1,0 +1,629 @@
+﻿{
+    "cartridge_title":  " discography",
+    "artist":  null,
+    "albums":  [
+                   {
+                       "album_title":  "Virgin",
+                       "album_id":  "OLAK5uy_nMxFnV-a7IrJ8Oma9KdiYIeQP5d2bVjdg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Hammer",
+                                          "youtube_id":  "P7xnBdx70GU",
+                                          "url":  "https://www.youtube.com/watch?v=P7xnBdx70GU",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - What Was That",
+                                          "youtube_id":  "1UpoZpMBM9Y",
+                                          "url":  "https://www.youtube.com/watch?v=1UpoZpMBM9Y",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Shapeshifter (Visualiser)",
+                                          "youtube_id":  "Bkv-Qn1XM7o",
+                                          "url":  "https://www.youtube.com/watch?v=Bkv-Qn1XM7o",
+                                          "duration_sec":  258
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Man Of The Year",
+                                          "youtube_id":  "ynrSkSYirB0",
+                                          "url":  "https://www.youtube.com/watch?v=ynrSkSYirB0",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Favourite Daughter (Visualiser)",
+                                          "youtube_id":  "ji2fQfwSf4E",
+                                          "url":  "https://www.youtube.com/watch?v=ji2fQfwSf4E",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Current Affairs (Visualiser)",
+                                          "youtube_id":  "8la0W5wYMkY",
+                                          "url":  "https://www.youtube.com/watch?v=8la0W5wYMkY",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Clearblue (Visualiser)",
+                                          "youtube_id":  "rqXRlZGckA0",
+                                          "url":  "https://www.youtube.com/watch?v=rqXRlZGckA0",
+                                          "duration_sec":  118
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - GRWM (Visualiser)",
+                                          "youtube_id":  "w8Jnw2xfXBk",
+                                          "url":  "https://www.youtube.com/watch?v=w8Jnw2xfXBk",
+                                          "duration_sec":  156
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Broken Glass (Visualiser)",
+                                          "youtube_id":  "tiOMnk4ThYA",
+                                          "url":  "https://www.youtube.com/watch?v=tiOMnk4ThYA",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - If She Could See Me Now (Visualiser)",
+                                          "youtube_id":  "grbKClkwO24",
+                                          "url":  "https://www.youtube.com/watch?v=grbKClkwO24",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - David (Visualiser)",
+                                          "youtube_id":  "pTcheoCpNuo",
+                                          "url":  "https://www.youtube.com/watch?v=pTcheoCpNuo",
+                                          "duration_sec":  206
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Solar Power (Deluxe Edition)",
+                       "album_id":  "OLAK5uy_kjYLCnA7naTF-FP_QPgy2aFrarlnckgM8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - The Path",
+                                          "youtube_id":  "IXwVSUexFyM",
+                                          "url":  "https://www.youtube.com/watch?v=IXwVSUexFyM",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Solar Power",
+                                          "youtube_id":  "wvsP_lzh2-8",
+                                          "url":  "https://www.youtube.com/watch?v=wvsP_lzh2-8",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - California (Visualiser)",
+                                          "youtube_id":  "Tu7K-ausdCY",
+                                          "url":  "https://www.youtube.com/watch?v=Tu7K-ausdCY",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Stoned at the Nail Salon (Visualiser)",
+                                          "youtube_id":  "V_A20lBsBMM",
+                                          "url":  "https://www.youtube.com/watch?v=V_A20lBsBMM",
+                                          "duration_sec":  267
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Fallen Fruit",
+                                          "youtube_id":  "3ae1f3F9B_A",
+                                          "url":  "https://www.youtube.com/watch?v=3ae1f3F9B_A",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Secrets from a Girl (Who\u0027s Seen it All)",
+                                          "youtube_id":  "bRoVXGRm5-Q",
+                                          "url":  "https://www.youtube.com/watch?v=bRoVXGRm5-Q",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - The Man with the Axe (Official Audio)",
+                                          "youtube_id":  "WGOiwQ7Be1c",
+                                          "url":  "https://www.youtube.com/watch?v=WGOiwQ7Be1c",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Dominoes (Visualiser)",
+                                          "youtube_id":  "CjVB1GtLjnk",
+                                          "url":  "https://www.youtube.com/watch?v=CjVB1GtLjnk",
+                                          "duration_sec":  124
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Big Star (Visualiser)",
+                                          "youtube_id":  "UfUqcpygFpY",
+                                          "url":  "https://www.youtube.com/watch?v=UfUqcpygFpY",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Leader of a New Regime",
+                                          "youtube_id":  "yuXI4XcGdns",
+                                          "url":  "https://www.youtube.com/watch?v=yuXI4XcGdns",
+                                          "duration_sec":  101
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Mood Ring",
+                                          "youtube_id":  "P103bWMdvtA",
+                                          "url":  "https://www.youtube.com/watch?v=P103bWMdvtA",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Oceanic Feeling",
+                                          "youtube_id":  "QkOXRUW2jsE",
+                                          "url":  "https://www.youtube.com/watch?v=QkOXRUW2jsE",
+                                          "duration_sec":  412
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Helen of Troy (Official Audio)",
+                                          "youtube_id":  "XeS6m309DTw",
+                                          "url":  "https://www.youtube.com/watch?v=XeS6m309DTw",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Hold No Grudge (Official Audio)",
+                                          "youtube_id":  "LMV-WYfR9ao",
+                                          "url":  "https://www.youtube.com/watch?v=LMV-WYfR9ao",
+                                          "duration_sec":  269
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Melodrama",
+                       "album_id":  "OLAK5uy_lpPcBO_vrXitOQ-4uPRMIqghbvUly0T2g",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Green Light",
+                                          "youtube_id":  "dMK_npDG12Q",
+                                          "url":  "https://www.youtube.com/watch?v=dMK_npDG12Q",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Sober",
+                                          "youtube_id":  "UvgigkaSCZA",
+                                          "url":  "https://www.youtube.com/watch?v=UvgigkaSCZA",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Homemade Dynamite",
+                                          "youtube_id":  "tjuIzZ8uldo",
+                                          "url":  "https://www.youtube.com/watch?v=tjuIzZ8uldo",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Louvre",
+                                          "youtube_id":  "fN6KvLfd9sE",
+                                          "url":  "https://www.youtube.com/watch?v=fN6KvLfd9sE",
+                                          "duration_sec":  272
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Liability",
+                                          "youtube_id":  "BtvJaNeELic",
+                                          "url":  "https://www.youtube.com/watch?v=BtvJaNeELic",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hard Feelings/Loveless",
+                                          "youtube_id":  "TVpvzcz2VMU",
+                                          "url":  "https://www.youtube.com/watch?v=TVpvzcz2VMU",
+                                          "duration_sec":  368
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sober II (Melodrama)",
+                                          "youtube_id":  "YE8RhxaaxMo",
+                                          "url":  "https://www.youtube.com/watch?v=YE8RhxaaxMo",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Writer In The Dark",
+                                          "youtube_id":  "JsWq1YfBzDc",
+                                          "url":  "https://www.youtube.com/watch?v=JsWq1YfBzDc",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Supercut",
+                                          "youtube_id":  "KxSzt51xnkU",
+                                          "url":  "https://www.youtube.com/watch?v=KxSzt51xnkU",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Liability (Reprise)",
+                                          "youtube_id":  "PCeHZtbxyPQ",
+                                          "url":  "https://www.youtube.com/watch?v=PCeHZtbxyPQ",
+                                          "duration_sec":  137
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Perfect Places",
+                                          "youtube_id":  "J0DjcsK_-HY",
+                                          "url":  "https://www.youtube.com/watch?v=J0DjcsK_-HY",
+                                          "duration_sec":  259
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Pure Heroine",
+                       "album_id":  "OLAK5uy_nPamPQG3Yr23yUuXbMsvyHeIB6nnUjxak",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Tennis Court",
+                                          "youtube_id":  "D8Ymd-OCucs",
+                                          "url":  "https://www.youtube.com/watch?v=D8Ymd-OCucs",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "400 Lux",
+                                          "youtube_id":  "2JA9dE52Myg",
+                                          "url":  "https://www.youtube.com/watch?v=2JA9dE52Myg",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Royals (US Version)",
+                                          "youtube_id":  "nlcIKh6sBtc",
+                                          "url":  "https://www.youtube.com/watch?v=nlcIKh6sBtc",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ribs",
+                                          "youtube_id":  "b7pE8AG1jjE",
+                                          "url":  "https://www.youtube.com/watch?v=b7pE8AG1jjE",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Buzzcut Season",
+                                          "youtube_id":  "pstVCGyaUBM",
+                                          "url":  "https://www.youtube.com/watch?v=pstVCGyaUBM",
+                                          "duration_sec":  247
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Team",
+                                          "youtube_id":  "f2JuxM-snGc",
+                                          "url":  "https://www.youtube.com/watch?v=f2JuxM-snGc",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Glory And Gore",
+                                          "youtube_id":  "uoBEyO1kKaE",
+                                          "url":  "https://www.youtube.com/watch?v=uoBEyO1kKaE",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Still Sane",
+                                          "youtube_id":  "YbWpIMFmA8I",
+                                          "url":  "https://www.youtube.com/watch?v=YbWpIMFmA8I",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "White Teeth Teens",
+                                          "youtube_id":  "lDwOa57FdBI",
+                                          "url":  "https://www.youtube.com/watch?v=lDwOa57FdBI",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "A World Alone",
+                                          "youtube_id":  "NOKHEamtVXI",
+                                          "url":  "https://www.youtube.com/watch?v=NOKHEamtVXI",
+                                          "duration_sec":  295
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Te Ao Mārama",
+                       "album_id":  "OLAK5uy_l-YKyTw4vCrUtWSk0JL2RHx4rFrvL_Jx0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Te Ara Tika / The Path",
+                                          "youtube_id":  "HmTxdO4LlK4",
+                                          "url":  "https://www.youtube.com/watch?v=HmTxdO4LlK4",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Te Ao Mārama / Solar Power",
+                                          "youtube_id":  "MB_GYYicY5o",
+                                          "url":  "https://www.youtube.com/watch?v=MB_GYYicY5o",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mata Kohore / Stoned at the Nail Salon",
+                                          "youtube_id":  "bHc1VWB0PiI",
+                                          "url":  "https://www.youtube.com/watch?v=bHc1VWB0PiI",
+                                          "duration_sec":  267
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hua Pirau / Fallen Fruit",
+                                          "youtube_id":  "VUJzG5EXwSY",
+                                          "url":  "https://www.youtube.com/watch?v=VUJzG5EXwSY",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hine-i-te-Awatea / Oceanic Feeling",
+                                          "youtube_id":  "Oi8sFdmMyjk",
+                                          "url":  "https://www.youtube.com/watch?v=Oi8sFdmMyjk",
+                                          "duration_sec":  400
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Love Club",
+                       "album_id":  "OLAK5uy_krpRWdysmZ07FKW4DA0sMzg01p_i2X9wE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bravado",
+                                          "youtube_id":  "I7pQAaa6NEo",
+                                          "url":  "https://www.youtube.com/watch?v=I7pQAaa6NEo",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Royals (US Version)",
+                                          "youtube_id":  "nlcIKh6sBtc",
+                                          "url":  "https://www.youtube.com/watch?v=nlcIKh6sBtc",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Million Dollar Bills",
+                                          "youtube_id":  "4EXPGZ3XX2Y",
+                                          "url":  "https://www.youtube.com/watch?v=4EXPGZ3XX2Y",
+                                          "duration_sec":  139
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Love Club",
+                                          "youtube_id":  "DraEQpMeF24",
+                                          "url":  "https://www.youtube.com/watch?v=DraEQpMeF24",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Biting Down",
+                                          "youtube_id":  "Iko4xJ4dnKs",
+                                          "url":  "https://www.youtube.com/watch?v=Iko4xJ4dnKs",
+                                          "duration_sec":  214
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Girl, so confusing featuring lorde",
+                       "album_id":  "OLAK5uy_kpAP9DNAXB74FeaeASGc87fWXm1AOykhQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Charli xcx - Girl, so confusing (official lyric video)",
+                                          "youtube_id":  "QXKvjyoH5lM",
+                                          "url":  "https://www.youtube.com/watch?v=QXKvjyoH5lM",
+                                          "duration_sec":  186
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Mood Ring",
+                       "album_id":  "OLAK5uy_n_3fkB615Z82D-im_wByl_jOS8sT6F8q0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Mood Ring",
+                                          "youtube_id":  "P103bWMdvtA",
+                                          "url":  "https://www.youtube.com/watch?v=P103bWMdvtA",
+                                          "duration_sec":  225
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Stoned at the Nail Salon",
+                       "album_id":  "OLAK5uy_ngCltKAjrvEEQ4ye2q0vZxHqa034MAobk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Stoned at the Nail Salon (Visualiser)",
+                                          "youtube_id":  "V_A20lBsBMM",
+                                          "url":  "https://www.youtube.com/watch?v=V_A20lBsBMM",
+                                          "duration_sec":  267
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Solar Power",
+                       "album_id":  "OLAK5uy_larOS8us6kGRbr2-7WFW1hFnU0esbNgKs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Solar Power",
+                                          "youtube_id":  "wvsP_lzh2-8",
+                                          "url":  "https://www.youtube.com/watch?v=wvsP_lzh2-8",
+                                          "duration_sec":  201
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Flicker (Kanye West Rework) (From The Hunger Games: Mockingjay Part 1)",
+                       "album_id":  "OLAK5uy_mPopexgGWkiauR59BEaiCvxbUVMSSK0Ws",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Flicker (Kanye West Rework) From The Hunger Games: Mockingjay Part 1 (Audio)",
+                                          "youtube_id":  "RuY4MSh1V-I",
+                                          "url":  "https://www.youtube.com/watch?v=RuY4MSh1V-I",
+                                          "duration_sec":  251
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Yellow Flicker Beat (From The Hunger Games: Mockingjay Part 1)",
+                       "album_id":  "OLAK5uy_njjAdJu6JSfjV-ZPtTnzZ8SwCPbUtCsg0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Yellow Flicker Beat (Hunger Games)",
+                                          "youtube_id":  "3PdILZ_1P74",
+                                          "url":  "https://www.youtube.com/watch?v=3PdILZ_1P74",
+                                          "duration_sec":  244
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "No Better",
+                       "album_id":  "OLAK5uy_l0DspRnlWliwzOV6IB777f8_9OPnKQgGc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "No Better",
+                                          "youtube_id":  "JJLpeiMXcGM",
+                                          "url":  "https://www.youtube.com/watch?v=JJLpeiMXcGM",
+                                          "duration_sec":  171
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Tennis Court",
+                       "album_id":  "OLAK5uy_mpeoX0Golk_oIOA06NGjp1ISXkNvFiqzQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Tennis Court",
+                                          "youtube_id":  "D8Ymd-OCucs",
+                                          "url":  "https://www.youtube.com/watch?v=D8Ymd-OCucs",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Swingin Party",
+                                          "youtube_id":  "CeZcIHEPYNY",
+                                          "url":  "https://www.youtube.com/watch?v=CeZcIHEPYNY",
+                                          "duration_sec":  223
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Supercut (El-P Remix)",
+                       "album_id":  "OLAK5uy_lzWd-8fYDe-Dz3cHPcfI7n_LBkPSfwneo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Supercut (El-P Remix) ft. Run The Jewels",
+                                          "youtube_id":  "8HhMvtKtD_g",
+                                          "url":  "https://www.youtube.com/watch?v=8HhMvtKtD_g",
+                                          "duration_sec":  214
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Homemade Dynamite (REMIX)",
+                       "album_id":  "OLAK5uy_la0mgIpnHTtLKGWDG1Y6q8oC9nTmiSIIY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Homemade Dynamite (Feat. Khalid, Post Malone \u0026 SZA) [REMIX]",
+                                          "youtube_id":  "LONIThD7vO8",
+                                          "url":  "https://www.youtube.com/watch?v=LONIThD7vO8",
+                                          "duration_sec":  215
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Green Light (Chromeo Remix)",
+                       "album_id":  "OLAK5uy_lS_mRY7dw-xK5ZCNgiFED-zAb5YnXofQU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Green Light (Chromeo Remix)",
+                                          "youtube_id":  "ofvkUS-SVvQ",
+                                          "url":  "https://www.youtube.com/watch?v=ofvkUS-SVvQ",
+                                          "duration_sec":  248
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Tennis Court (Flume Remix)",
+                       "album_id":  "OLAK5uy_mOAo58hTHaxre3vYO8FPXWBSOIsmeGOCs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lorde - Tennis Court (Flume Remix)",
+                                          "youtube_id":  "8ATu1BiOPZA",
+                                          "url":  "https://www.youtube.com/watch?v=8ATu1BiOPZA",
+                                          "duration_sec":  364
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Bravado (Fffrrannno Remix)",
+                       "album_id":  "OLAK5uy_lOXDL9aSk8EXzLhVUKGLzxEA2GVIgFtUA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bravado (Fffrrannno Remix)",
+                                          "youtube_id":  "1ezDHdaA_vY",
+                                          "url":  "https://www.youtube.com/watch?v=1ezDHdaA_vY",
+                                          "duration_sec":  222
+                                      }
+                                  ]
+                   }
+               ]
+}

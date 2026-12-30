@@ -1,0 +1,1035 @@
+﻿{
+    "cartridge_title":  " discography",
+    "artist":  null,
+    "albums":  [
+                   {
+                       "album_title":  "LUX (Complete Works)",
+                       "album_id":  "OLAK5uy_l10dy9J2aG58Uq2IwlW86QwUy2JorlcQc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Sexo, Violencia y Llantas (Official Lyric Video)",
+                                          "youtube_id":  "m6z1sW_qtyg",
+                                          "url":  "https://www.youtube.com/watch?v=m6z1sW_qtyg",
+                                          "duration_sec":  143
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Reliquia (Official Lyric Video)",
+                                          "youtube_id":  "xPaSuWrBAQI",
+                                          "url":  "https://www.youtube.com/watch?v=xPaSuWrBAQI",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Divinize (Official Lyric Video)",
+                                          "youtube_id":  "OxDmGz60hws",
+                                          "url":  "https://www.youtube.com/watch?v=OxDmGz60hws",
+                                          "duration_sec":  248
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA, Dougie F - Porcelana (Official Lyric Video)",
+                                          "youtube_id":  "2bFquRBvonc",
+                                          "url":  "https://www.youtube.com/watch?v=2bFquRBvonc",
+                                          "duration_sec":  255
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Mio Cristo Piange Diamanti (Official Lyric Video)",
+                                          "youtube_id":  "eUgcMXYvVxA",
+                                          "url":  "https://www.youtube.com/watch?v=eUgcMXYvVxA",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Berghain (Official Video) feat. Björk \u0026 Yves Tumor",
+                                          "youtube_id":  "htQBS2Ikz6c",
+                                          "url":  "https://www.youtube.com/watch?v=htQBS2Ikz6c",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - La Perla (Official Video) ft. Yahritza Y Su Esencia",
+                                          "youtube_id":  "GkTWxDB21cA",
+                                          "url":  "https://www.youtube.com/watch?v=GkTWxDB21cA",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Mundo Nuevo (Official Lyric Video)",
+                                          "youtube_id":  "fONox0tshw4",
+                                          "url":  "https://www.youtube.com/watch?v=fONox0tshw4",
+                                          "duration_sec":  145
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - De Madrugá (Official Lyric Video)",
+                                          "youtube_id":  "5tWVlufnZFQ",
+                                          "url":  "https://www.youtube.com/watch?v=5tWVlufnZFQ",
+                                          "duration_sec":  109
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Dios Es Un Stalker (versión Francotiradora - Official Lyric Video)",
+                                          "youtube_id":  "7ldaiICiRYo",
+                                          "url":  "https://www.youtube.com/watch?v=7ldaiICiRYo",
+                                          "duration_sec":  184
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - La Yugular (Official Lyric Video)",
+                                          "youtube_id":  "3-TsnIjVU8o",
+                                          "url":  "https://www.youtube.com/watch?v=3-TsnIjVU8o",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Focu \u0027Ranni (Official Video)",
+                                          "youtube_id":  "u7pr0p3ShXU",
+                                          "url":  "https://www.youtube.com/watch?v=u7pr0p3ShXU",
+                                          "duration_sec":  173
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Sauvignon Blanc (Official Video)",
+                                          "youtube_id":  "DEW8MDMqOXQ",
+                                          "url":  "https://www.youtube.com/watch?v=DEW8MDMqOXQ",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Jeanne (Official Lyric Video)",
+                                          "youtube_id":  "hJ3lvsBDbFg",
+                                          "url":  "https://www.youtube.com/watch?v=hJ3lvsBDbFg",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Novia Robot (Official Lyric Video)",
+                                          "youtube_id":  "jsbJODferJY",
+                                          "url":  "https://www.youtube.com/watch?v=jsbJODferJY",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA, Estrella Morente, Silvia Pérez Cruz - La Rumba Del Perdón (Official Lyric Video)",
+                                          "youtube_id":  "qVged3MgZAw",
+                                          "url":  "https://www.youtube.com/watch?v=qVged3MgZAw",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA, Carminho - Memória (Official Lyric Video)",
+                                          "youtube_id":  "2LrRw6AZEts",
+                                          "url":  "https://www.youtube.com/watch?v=2LrRw6AZEts",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Magnolias (Official Lyric Video)",
+                                          "youtube_id":  "KYVf37pRXCw",
+                                          "url":  "https://www.youtube.com/watch?v=KYVf37pRXCw",
+                                          "duration_sec":  199
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "LUX",
+                       "album_id":  "OLAK5uy_lKDUVVLWVAAtp0gw49cFWoZ-ygGskDNVQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Sexo, Violencia y Llantas (Official Lyric Video)",
+                                          "youtube_id":  "m6z1sW_qtyg",
+                                          "url":  "https://www.youtube.com/watch?v=m6z1sW_qtyg",
+                                          "duration_sec":  143
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Reliquia (Official Lyric Video)",
+                                          "youtube_id":  "xPaSuWrBAQI",
+                                          "url":  "https://www.youtube.com/watch?v=xPaSuWrBAQI",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Divinize (Official Lyric Video)",
+                                          "youtube_id":  "OxDmGz60hws",
+                                          "url":  "https://www.youtube.com/watch?v=OxDmGz60hws",
+                                          "duration_sec":  248
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA, Dougie F - Porcelana (Official Lyric Video)",
+                                          "youtube_id":  "2bFquRBvonc",
+                                          "url":  "https://www.youtube.com/watch?v=2bFquRBvonc",
+                                          "duration_sec":  255
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Mio Cristo Piange Diamanti (Official Lyric Video)",
+                                          "youtube_id":  "eUgcMXYvVxA",
+                                          "url":  "https://www.youtube.com/watch?v=eUgcMXYvVxA",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Berghain (Official Video) feat. Björk \u0026 Yves Tumor",
+                                          "youtube_id":  "htQBS2Ikz6c",
+                                          "url":  "https://www.youtube.com/watch?v=htQBS2Ikz6c",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - La Perla (Official Video) ft. Yahritza Y Su Esencia",
+                                          "youtube_id":  "GkTWxDB21cA",
+                                          "url":  "https://www.youtube.com/watch?v=GkTWxDB21cA",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Mundo Nuevo (Official Lyric Video)",
+                                          "youtube_id":  "fONox0tshw4",
+                                          "url":  "https://www.youtube.com/watch?v=fONox0tshw4",
+                                          "duration_sec":  145
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - De Madrugá (Official Lyric Video)",
+                                          "youtube_id":  "5tWVlufnZFQ",
+                                          "url":  "https://www.youtube.com/watch?v=5tWVlufnZFQ",
+                                          "duration_sec":  109
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Dios Es Un Stalker (Official Lyric Video)",
+                                          "youtube_id":  "fLmQbJ4SDTA",
+                                          "url":  "https://www.youtube.com/watch?v=fLmQbJ4SDTA",
+                                          "duration_sec":  139
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - La Yugular (Official Lyric Video)",
+                                          "youtube_id":  "3-TsnIjVU8o",
+                                          "url":  "https://www.youtube.com/watch?v=3-TsnIjVU8o",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Sauvignon Blanc (Official Video)",
+                                          "youtube_id":  "DEW8MDMqOXQ",
+                                          "url":  "https://www.youtube.com/watch?v=DEW8MDMqOXQ",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA, Estrella Morente, Silvia Pérez Cruz - La Rumba Del Perdón (Official Lyric Video)",
+                                          "youtube_id":  "qVged3MgZAw",
+                                          "url":  "https://www.youtube.com/watch?v=qVged3MgZAw",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA, Carminho - Memória (Official Lyric Video)",
+                                          "youtube_id":  "2LrRw6AZEts",
+                                          "url":  "https://www.youtube.com/watch?v=2LrRw6AZEts",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Magnolias (Official Lyric Video)",
+                                          "youtube_id":  "KYVf37pRXCw",
+                                          "url":  "https://www.youtube.com/watch?v=KYVf37pRXCw",
+                                          "duration_sec":  199
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "MOTOMAMI +",
+                       "album_id":  "OLAK5uy_nJYW1-hDvdGVx6kWFbrJF5cC3cDIcPvkE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - SAOKO (Official Video)",
+                                          "youtube_id":  "6o7bCAZSxsg",
+                                          "url":  "https://www.youtube.com/watch?v=6o7bCAZSxsg",
+                                          "duration_sec":  141
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - CANDY (Official Video)",
+                                          "youtube_id":  "MkR7NC-HNCA",
+                                          "url":  "https://www.youtube.com/watch?v=MkR7NC-HNCA",
+                                          "duration_sec":  162
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - LA FAMA (Official Video) ft. The Weeknd",
+                                          "youtube_id":  "e-CEd6xrRQc",
+                                          "url":  "https://www.youtube.com/watch?v=e-CEd6xrRQc",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - BULERÍAS (Official Audio)",
+                                          "youtube_id":  "Ncpw_4ioDQY",
+                                          "url":  "https://www.youtube.com/watch?v=Ncpw_4ioDQY",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - CHICKEN TERIYAKI (Official Video)",
+                                          "youtube_id":  "OG4gq9fCoRE",
+                                          "url":  "https://www.youtube.com/watch?v=OG4gq9fCoRE",
+                                          "duration_sec":  134
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - HENTAI (Official Video)",
+                                          "youtube_id":  "_6YCNd3ONUU",
+                                          "url":  "https://www.youtube.com/watch?v=_6YCNd3ONUU",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - BIZCOCHITO (Official Audio)",
+                                          "youtube_id":  "aG5C32aATKc",
+                                          "url":  "https://www.youtube.com/watch?v=aG5C32aATKc",
+                                          "duration_sec":  110
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - G3 N15 (Official Audio)",
+                                          "youtube_id":  "XlNtBPvPUTM",
+                                          "url":  "https://www.youtube.com/watch?v=XlNtBPvPUTM",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - MOTOMAMI (Official Video)",
+                                          "youtube_id":  "EslzthDFm2w",
+                                          "url":  "https://www.youtube.com/watch?v=EslzthDFm2w",
+                                          "duration_sec":  62
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - DIABLO (Official Audio)",
+                                          "youtube_id":  "0GMeqmqUjEQ",
+                                          "url":  "https://www.youtube.com/watch?v=0GMeqmqUjEQ",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - DELIRIO DE GRANDEZA (Official Video)",
+                                          "youtube_id":  "YT1ohp1KKLo",
+                                          "url":  "https://www.youtube.com/watch?v=YT1ohp1KKLo",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - CUUUUuuuuuute (Official Audio)",
+                                          "youtube_id":  "PHvhnnMa7Dc",
+                                          "url":  "https://www.youtube.com/watch?v=PHvhnnMa7Dc",
+                                          "duration_sec":  152
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Abcdefg (Official Audio)",
+                                          "youtube_id":  "WVhYayxJ_e8",
+                                          "url":  "https://www.youtube.com/watch?v=WVhYayxJ_e8",
+                                          "duration_sec":  67
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - LA COMBI VERSACE (Official Audio) ft. Tokischa",
+                                          "youtube_id":  "y28_bM8h_Cg",
+                                          "url":  "https://www.youtube.com/watch?v=y28_bM8h_Cg",
+                                          "duration_sec":  161
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - COMO UN G (Official Audio)",
+                                          "youtube_id":  "kKyIKHpqBj0",
+                                          "url":  "https://www.youtube.com/watch?v=kKyIKHpqBj0",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Thank Yu :) (Official Audio)",
+                                          "youtube_id":  "y3b_lSI91Tg",
+                                          "url":  "https://www.youtube.com/watch?v=y3b_lSI91Tg",
+                                          "duration_sec":  36
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - DESPECHÁ (Official Video)",
+                                          "youtube_id":  "5g2hT4GmAGU",
+                                          "url":  "https://www.youtube.com/watch?v=5g2hT4GmAGU",
+                                          "duration_sec":  159
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA, Chencho Corleone - CANDY (Remix - Official Audio)",
+                                          "youtube_id":  "bgOGGkhdgog",
+                                          "url":  "https://www.youtube.com/watch?v=bgOGGkhdgog",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - LA FAMA (Live en el Palau Sant Jordi - Official Audio)",
+                                          "youtube_id":  "A67GT70ypsc",
+                                          "url":  "https://www.youtube.com/watch?v=A67GT70ypsc",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - AISLAMIENTO (Official Audio)",
+                                          "youtube_id":  "VNTvganFO78",
+                                          "url":  "https://www.youtube.com/watch?v=VNTvganFO78",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - LA KILIÉ (Official Audio)",
+                                          "youtube_id":  "JlFS8IrMYd4",
+                                          "url":  "https://www.youtube.com/watch?v=JlFS8IrMYd4",
+                                          "duration_sec":  132
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - LAX (Official Audio)",
+                                          "youtube_id":  "IYc5hy5HZvU",
+                                          "url":  "https://www.youtube.com/watch?v=IYc5hy5HZvU",
+                                          "duration_sec":  91
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - CHIRI (Official Audio)",
+                                          "youtube_id":  "gONN93t5aPg",
+                                          "url":  "https://www.youtube.com/watch?v=gONN93t5aPg",
+                                          "duration_sec":  122
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - SAKURA (Official Audio)",
+                                          "youtube_id":  "5JeNKeb0glw",
+                                          "url":  "https://www.youtube.com/watch?v=5JeNKeb0glw",
+                                          "duration_sec":  203
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "El Mal Querer",
+                       "album_id":  "OLAK5uy_msgS-wQpygK1gcJAfd-H2XnhsZUl9kvu8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - MALAMENTE  (Cap.1: Augurio)",
+                                          "youtube_id":  "Rht7rBHuXW8",
+                                          "url":  "https://www.youtube.com/watch?v=Rht7rBHuXW8",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - QUE NO SALGA LA LUNA (Cap.2: Boda [Audio])",
+                                          "youtube_id":  "cENIOFk160c",
+                                          "url":  "https://www.youtube.com/watch?v=cENIOFk160c",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - PIENSO EN TU MIRÁ (Cap.3: Celos)",
+                                          "youtube_id":  "p_4coiRG_BI",
+                                          "url":  "https://www.youtube.com/watch?v=p_4coiRG_BI",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - DE AQUÍ NO SALES (Cap.4: Disputa)",
+                                          "youtube_id":  "vy4lZs8fVRQ",
+                                          "url":  "https://www.youtube.com/watch?v=vy4lZs8fVRQ",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - RENIEGO (Cap.5: Lamento [Audio])",
+                                          "youtube_id":  "EEskedtVklw",
+                                          "url":  "https://www.youtube.com/watch?v=EEskedtVklw",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - PRESO (Cap.6: Clausura [Audio])",
+                                          "youtube_id":  "-L3YxriHa-Y",
+                                          "url":  "https://www.youtube.com/watch?v=-L3YxriHa-Y",
+                                          "duration_sec":  41
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - BAGDAD (Cap.7: Liturgia)",
+                                          "youtube_id":  "Q2WOIGyGzUQ",
+                                          "url":  "https://www.youtube.com/watch?v=Q2WOIGyGzUQ",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - DI MI NOMBRE (Cap.8: Éxtasis)",
+                                          "youtube_id":  "mUBMPaj0L3o",
+                                          "url":  "https://www.youtube.com/watch?v=mUBMPaj0L3o",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - NANA (Cap.9: Concepción [Audio])",
+                                          "youtube_id":  "ZQ2e2tBQ9js",
+                                          "url":  "https://www.youtube.com/watch?v=ZQ2e2tBQ9js",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - MALDICIÓN (Cap.10: Cordura [Audio])",
+                                          "youtube_id":  "B8kDxi2eeMs",
+                                          "url":  "https://www.youtube.com/watch?v=B8kDxi2eeMs",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - A NINGÚN HOMBRE (Cap.11: Poder [Audio])",
+                                          "youtube_id":  "phrkADxA2uI",
+                                          "url":  "https://www.youtube.com/watch?v=phrkADxA2uI",
+                                          "duration_sec":  95
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Los Ángeles",
+                       "album_id":  "OLAK5uy_kWqsAkssqrOjW-1zOOB-uGX4a34iFgqRE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Si Tú Supieras Compañero",
+                                          "youtube_id":  "vi3GPPA6ylU",
+                                          "url":  "https://www.youtube.com/watch?v=vi3GPPA6ylU",
+                                          "duration_sec":  365
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - De Plata",
+                                          "youtube_id":  "NfDEEyg3AdA",
+                                          "url":  "https://www.youtube.com/watch?v=NfDEEyg3AdA",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Nos Quedamos Solitos",
+                                          "youtube_id":  "WrSlKsObA_Y",
+                                          "url":  "https://www.youtube.com/watch?v=WrSlKsObA_Y",
+                                          "duration_sec":  316
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Catalina",
+                                          "youtube_id":  "0OMwDZUWl5g",
+                                          "url":  "https://www.youtube.com/watch?v=0OMwDZUWl5g",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Día 14 De Abril",
+                                          "youtube_id":  "Lq0yieJcWas",
+                                          "url":  "https://www.youtube.com/watch?v=Lq0yieJcWas",
+                                          "duration_sec":  367
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Que Se Muere Que Se Muere",
+                                          "youtube_id":  "f2tzV-9c0vA",
+                                          "url":  "https://www.youtube.com/watch?v=f2tzV-9c0vA",
+                                          "duration_sec":  89
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Por Mi Puerta No Lo Pasen",
+                                          "youtube_id":  "9hVrP3KQosw",
+                                          "url":  "https://www.youtube.com/watch?v=9hVrP3KQosw",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Te Venero",
+                                          "youtube_id":  "-kc2mdKiVqI",
+                                          "url":  "https://www.youtube.com/watch?v=-kc2mdKiVqI",
+                                          "duration_sec":  247
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Por Castigarme Tan Fuerte",
+                                          "youtube_id":  "uG6d_dLKBAY",
+                                          "url":  "https://www.youtube.com/watch?v=uG6d_dLKBAY",
+                                          "duration_sec":  129
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "La Hija De Juan Simón",
+                                          "youtube_id":  "WasTzxpDVGg",
+                                          "url":  "https://www.youtube.com/watch?v=WasTzxpDVGg",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "El Redentor",
+                                          "youtube_id":  "Fh4dv8V5YAQ",
+                                          "url":  "https://www.youtube.com/watch?v=Fh4dv8V5YAQ",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I See A Darkness",
+                                          "youtube_id":  "fg7GJghu4Zo",
+                                          "url":  "https://www.youtube.com/watch?v=fg7GJghu4Zo",
+                                          "duration_sec":  249
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Sauvignon Blanc",
+                       "album_id":  "OLAK5uy_k1gd0vUSZxFDO2GUSCxqknX3KpuXgtaRY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Sauvignon Blanc (Official Video)",
+                                          "youtube_id":  "DEW8MDMqOXQ",
+                                          "url":  "https://www.youtube.com/watch?v=DEW8MDMqOXQ",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sauvignon Blanc (A Cappella)",
+                                          "youtube_id":  "Pn3APTglpY8",
+                                          "url":  "https://www.youtube.com/watch?v=Pn3APTglpY8",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sauvignon Blanc (Instrumental)",
+                                          "youtube_id":  "wiHWB_dEupw",
+                                          "url":  "https://www.youtube.com/watch?v=wiHWB_dEupw",
+                                          "duration_sec":  163
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Berghain",
+                       "album_id":  "OLAK5uy_m8z25uIeRDWF3-ix34R-RmKCiCp5UjLnA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Berghain (Official Video) feat. Björk \u0026 Yves Tumor",
+                                          "youtube_id":  "htQBS2Ikz6c",
+                                          "url":  "https://www.youtube.com/watch?v=htQBS2Ikz6c",
+                                          "duration_sec":  207
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Omega",
+                       "album_id":  "OLAK5uy_mumxixpHEBXLAxZxu6hWq8HaRxRRqKa7Y",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Omega (Official Video) ft. Ralphie Choo",
+                                          "youtube_id":  "XyTk7qJN23A",
+                                          "url":  "https://www.youtube.com/watch?v=XyTk7qJN23A",
+                                          "duration_sec":  208
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Oral",
+                       "album_id":  "OLAK5uy_nwfA_l6Q9TWC2kwj0hpKnQR_HhsBDs0kI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "björk ft. rosalía : oral",
+                                          "youtube_id":  "8jsi2Tgvx6A",
+                                          "url":  "https://www.youtube.com/watch?v=8jsi2Tgvx6A",
+                                          "duration_sec":  235
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "TUYA",
+                       "album_id":  "OLAK5uy_lOCX4kirDXJ1YUadI5ZNi67Tw6nuCLVN4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - TUYA (Official Video)",
+                                          "youtube_id":  "F84pjEryeC0",
+                                          "url":  "https://www.youtube.com/watch?v=F84pjEryeC0",
+                                          "duration_sec":  175
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "RR",
+                       "album_id":  "OLAK5uy_kaXnIOy_FIg-NikctgcQ1LlOg_1czdOrw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA, Rauw Alejandro - BESO (Official Video)",
+                                          "youtube_id":  "QXQQAsIhHMw",
+                                          "url":  "https://www.youtube.com/watch?v=QXQQAsIhHMw",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA, Rauw Alejandro - VAMPIROS (Official Video)",
+                                          "youtube_id":  "21xNk2eD77o",
+                                          "url":  "https://www.youtube.com/watch?v=21xNk2eD77o",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA, Rauw Alejandro - PROMESA (Official Visualizer)",
+                                          "youtube_id":  "fYCxC6V33wQ",
+                                          "url":  "https://www.youtube.com/watch?v=fYCxC6V33wQ",
+                                          "duration_sec":  198
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "LLYLM",
+                       "album_id":  "OLAK5uy_nA7SsQZ3PZtycHMriPODHRKTelj2tafhA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - LLYLM (Official Lyric Video)",
+                                          "youtube_id":  "rPG4XX_X9rs",
+                                          "url":  "https://www.youtube.com/watch?v=rPG4XX_X9rs",
+                                          "duration_sec":  174
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "DESPECHÁ RMX",
+                       "album_id":  "OLAK5uy_mqcRYnEsrW5DDfsLsiuvwJCWd-N-tR3PI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA, Cardi B - DESPECHÁ RMX (Official Audio)",
+                                          "youtube_id":  "O5LB6auKMDo",
+                                          "url":  "https://www.youtube.com/watch?v=O5LB6auKMDo",
+                                          "duration_sec":  173
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "DESPECHÁ",
+                       "album_id":  "OLAK5uy_mpL1H47bnjqq5jefRGD7isLnoX6flDGBU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - DESPECHÁ (Official Video)",
+                                          "youtube_id":  "5g2hT4GmAGU",
+                                          "url":  "https://www.youtube.com/watch?v=5g2hT4GmAGU",
+                                          "duration_sec":  159
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "CHICKEN TERIYAKI",
+                       "album_id":  "OLAK5uy_nggBEUl7PHPV8Mwh1QiwnShN6QuLx0QVU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - CHICKEN TERIYAKI (Official Video)",
+                                          "youtube_id":  "OG4gq9fCoRE",
+                                          "url":  "https://www.youtube.com/watch?v=OG4gq9fCoRE",
+                                          "duration_sec":  134
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Linda",
+                       "album_id":  "OLAK5uy_ncbA-cnIN61Gb4fak2VsBd17hYVYBsc_Y",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tokischa x ROSALÍA - Linda (Official Video)",
+                                          "youtube_id":  "CmmTz3W-JO0",
+                                          "url":  "https://www.youtube.com/watch?v=CmmTz3W-JO0",
+                                          "duration_sec":  175
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Lo Vas A Olvidar",
+                       "album_id":  "OLAK5uy_mwFvh81pitvjmBIR7uLJXGdZZxLCQ00HI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish, ROSALÍA - Lo Vas A Olvidar (Official Music Video)",
+                                          "youtube_id":  "8TsWkuWWXgc",
+                                          "url":  "https://www.youtube.com/watch?v=8TsWkuWWXgc",
+                                          "duration_sec":  233
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Multiplicar",
+                       "album_id":  "OLAK5uy_lblCaqqhM0pMxeaDPcDCGItZ8lYTmy1xg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Multiplicar (Alegrías) | Flamenco Kids · Flamenco Song for Children",
+                                          "youtube_id":  "gorqyhJ1NBs",
+                                          "url":  "https://www.youtube.com/watch?v=gorqyhJ1NBs",
+                                          "duration_sec":  172
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "TKN",
+                       "album_id":  "OLAK5uy_mELb6X1pg3irgaOXj-Ma7_7dTHUZt9ftY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA \u0026 Travis Scott - TKN (Official Video)",
+                                          "youtube_id":  "q5xIoeG4uVI",
+                                          "url":  "https://www.youtube.com/watch?v=q5xIoeG4uVI",
+                                          "duration_sec":  175
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Dolerme",
+                       "album_id":  "OLAK5uy_lh6Uaou5ooqGwgURUXYQlt2IsHKwxEpoU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Dolerme",
+                                          "youtube_id":  "VuUa9ZQL28w",
+                                          "url":  "https://www.youtube.com/watch?v=VuUa9ZQL28w",
+                                          "duration_sec":  145
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Juro Que",
+                       "album_id":  "OLAK5uy_l3hB7aumUZ5q-qd0pb0cmPIPjlSixYjhg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Juro Que (Official Video)",
+                                          "youtube_id":  "mtym36PG6R8",
+                                          "url":  "https://www.youtube.com/watch?v=mtym36PG6R8",
+                                          "duration_sec":  168
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "A Palé",
+                       "album_id":  "OLAK5uy_kyOqEbWV-YDYrdEu5MYNrdiH_ibBRWBfg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - A Palé (Official Video)",
+                                          "youtube_id":  "5zwpwbdGNIk",
+                                          "url":  "https://www.youtube.com/watch?v=5zwpwbdGNIk",
+                                          "duration_sec":  143
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Yo x Ti, Tu x Mi",
+                       "album_id":  "OLAK5uy_mlVhcyeiG-7AJvCMgwMMH4ujvEt8EWGjk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA, Ozuna - Yo x Ti, Tu x Mi (Official Video)",
+                                          "youtube_id":  "2j3x0VYnehg",
+                                          "url":  "https://www.youtube.com/watch?v=2j3x0VYnehg",
+                                          "duration_sec":  208
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Fucking Money Man",
+                       "album_id":  "OLAK5uy_klP48OcR9Z1pOHW0nNuSyEttf65S6dHyA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - F*cking Money Man (Milionària + Dio$ No$ Libre Del Dinero) (Official Video)",
+                                          "youtube_id":  "eQCpjOBJ5UQ",
+                                          "url":  "https://www.youtube.com/watch?v=eQCpjOBJ5UQ",
+                                          "duration_sec":  288
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - F*cking Money Man (Milionària + Dio$ No$ Libre Del Dinero) (Official Video)",
+                                          "youtube_id":  "eQCpjOBJ5UQ",
+                                          "url":  "https://www.youtube.com/watch?v=eQCpjOBJ5UQ",
+                                          "duration_sec":  288
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Aute Cuture",
+                       "album_id":  "OLAK5uy_lFkb0dcAn_YMhQ0QjxtjTr4PMOXMJf9AE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Aute Cuture (Official Video)",
+                                          "youtube_id":  "CLFUhty8EF4",
+                                          "url":  "https://www.youtube.com/watch?v=CLFUhty8EF4",
+                                          "duration_sec":  174
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Con Altura",
+                       "album_id":  "OLAK5uy_knU3Yk4GJ8E-N-m477VYi8dud0kO3lcrk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA, J Balvin - Con Altura (Official Video) ft. El Guincho",
+                                          "youtube_id":  "p7bfOZek9t4",
+                                          "url":  "https://www.youtube.com/watch?v=p7bfOZek9t4",
+                                          "duration_sec":  165
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "PIENSO EN TU MIRÁ (Cap.3: Celos)",
+                       "album_id":  "OLAK5uy_kKRUIb2a3vqXO5R708eVcISJyxH4Vu1_0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - PIENSO EN TU MIRÁ (Cap.3: Celos)",
+                                          "youtube_id":  "p_4coiRG_BI",
+                                          "url":  "https://www.youtube.com/watch?v=p_4coiRG_BI",
+                                          "duration_sec":  245
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "MALAMENTE (Cap.1: Augurio)",
+                       "album_id":  "OLAK5uy_khdNdLbSwAH-VrAmjA-pUMB6NkjKBHXOo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - MALAMENTE  (Cap.1: Augurio)",
+                                          "youtube_id":  "Rht7rBHuXW8",
+                                          "url":  "https://www.youtube.com/watch?v=Rht7rBHuXW8",
+                                          "duration_sec":  169
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Aunque Es De Noche",
+                       "album_id":  "OLAK5uy_kVGG038VAqUQBTSovrRx0-8m5cJY4roDw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Aunque Es De Noche",
+                                          "youtube_id":  "6s-MQzPZ6IE",
+                                          "url":  "https://www.youtube.com/watch?v=6s-MQzPZ6IE",
+                                          "duration_sec":  317
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Berghain (Remix)",
+                       "album_id":  "OLAK5uy_kwwLn5UiDqMzKVIS0PlmzZ2ko2IDM5w6E",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA, Björk, Yves Tumor - Berghain (Conrad Taylor Remix) [Official Video]",
+                                          "youtube_id":  "bdEKYKRsi-M",
+                                          "url":  "https://www.youtube.com/watch?v=bdEKYKRsi-M",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - Berghain (Official Video) feat. Björk \u0026 Yves Tumor",
+                                          "youtube_id":  "htQBS2Ikz6c",
+                                          "url":  "https://www.youtube.com/watch?v=htQBS2Ikz6c",
+                                          "duration_sec":  207
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "BIZCOCHITO (LEORD Y HARACA KIKO REMIX)",
+                       "album_id":  "OLAK5uy_lZqeoOxWKNVAqrQNSvLSi4Td9CUivxf7k",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ROSALÍA - BIZCOCHITO (LEORD Y HARACA KIKO REMIX) (Official Audio) ft. Haraca Kiko",
+                                          "youtube_id":  "KaUmYUTr96c",
+                                          "url":  "https://www.youtube.com/watch?v=KaUmYUTr96c",
+                                          "duration_sec":  131
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Blinding Lights (Remix)",
+                       "album_id":  "OLAK5uy_lyEI48bJ6DDAl9VU-Xe2tdEYxNMkddR9Y",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Weeknd ft. ROSALÍA - Blinding Lights [Remix] (Official Lyric Video)",
+                                          "youtube_id":  "Soly0ne467M",
+                                          "url":  "https://www.youtube.com/watch?v=Soly0ne467M",
+                                          "duration_sec":  215
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "A Palé (Gesaffelstein Remix)",
+                       "album_id":  "OLAK5uy_krvxiTJ-AlgsRJG3N5Q9Bjpv19Ton-kx8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gesaffelstein, ROSALÍA - A Palé (Gesaffelstein Remix - Official Audio)",
+                                          "youtube_id":  "RMiEG-4EGBg",
+                                          "url":  "https://www.youtube.com/watch?v=RMiEG-4EGBg",
+                                          "duration_sec":  206
+                                      }
+                                  ]
+                   }
+               ]
+}

@@ -1,0 +1,2267 @@
+﻿{
+    "cartridge_title":  " discography",
+    "artist":  null,
+    "albums":  [
+                   {
+                       "album_title":  "Tina Tuesday Freestyles",
+                       "album_id":  "OLAK5uy_nR6v0WIYqIB3ihAD_EsaG8li5BRlM3KzQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tina Tuesday",
+                                          "youtube_id":  "cnNCepGK_QM",
+                                          "url":  "https://www.youtube.com/watch?v=cnNCepGK_QM",
+                                          "duration_sec":  111
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Is You Cool",
+                                          "youtube_id":  "SHNKZnvW6Us",
+                                          "url":  "https://www.youtube.com/watch?v=SHNKZnvW6Us",
+                                          "duration_sec":  108
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Thin Ice - Tina Tuesday Freestyle",
+                                          "youtube_id":  "9ofUM-_3uQ4",
+                                          "url":  "https://www.youtube.com/watch?v=9ofUM-_3uQ4",
+                                          "duration_sec":  147
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "MEGAN: ACT II",
+                       "album_id":  "OLAK5uy_lmOI6Vs1j6ZFGxMPZtXaJ9DxSuxRUGEBw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Bigger In Texas [Official Video]",
+                                          "youtube_id":  "QxTkZTLWdo4",
+                                          "url":  "https://www.youtube.com/watch?v=QxTkZTLWdo4",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Bourbon Freestyle [Official Audio]",
+                                          "youtube_id":  "_MvAtLDUxqQ",
+                                          "url":  "https://www.youtube.com/watch?v=_MvAtLDUxqQ",
+                                          "duration_sec":  167
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Number One Rule [Official Audio]",
+                                          "youtube_id":  "RpNyQO9HGHE",
+                                          "url":  "https://www.youtube.com/watch?v=RpNyQO9HGHE",
+                                          "duration_sec":  142
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Roc Steady (feat. Flo Milli) [Official Video]",
+                                          "youtube_id":  "HozPPyqW0dY",
+                                          "url":  "https://www.youtube.com/watch?v=HozPPyqW0dY",
+                                          "duration_sec":  159
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Best Friend [Official Audio]",
+                                          "youtube_id":  "yl8l0apT3gw",
+                                          "url":  "https://www.youtube.com/watch?v=yl8l0apT3gw",
+                                          "duration_sec":  143
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Right Now [Official Audio]",
+                                          "youtube_id":  "oB9M6vWDrGw",
+                                          "url":  "https://www.youtube.com/watch?v=oB9M6vWDrGw",
+                                          "duration_sec":  173
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Mamushi (Remix) [feat. TWICE] [Official Audio]",
+                                          "youtube_id":  "5c0_u9PsrsQ",
+                                          "url":  "https://www.youtube.com/watch?v=5c0_u9PsrsQ",
+                                          "duration_sec":  156
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - TYG (feat. Spiritbox) [Official Audio]",
+                                          "youtube_id":  "-7Po45IjXYA",
+                                          "url":  "https://www.youtube.com/watch?v=-7Po45IjXYA",
+                                          "duration_sec":  148
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Motion [Official Audio]",
+                                          "youtube_id":  "4BPDFFdBnu0",
+                                          "url":  "https://www.youtube.com/watch?v=4BPDFFdBnu0",
+                                          "duration_sec":  136
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Fell In Love [Official Audio]",
+                                          "youtube_id":  "KUzFM69oSUw",
+                                          "url":  "https://www.youtube.com/watch?v=KUzFM69oSUw",
+                                          "duration_sec":  148
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - I Luv Her Freestyle [Official Audio]",
+                                          "youtube_id":  "WK9gEsYVMqo",
+                                          "url":  "https://www.youtube.com/watch?v=WK9gEsYVMqo",
+                                          "duration_sec":  96
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Like a Freak B!tch Freestyle [Official Audio]",
+                                          "youtube_id":  "I8em9_7_BNY",
+                                          "url":  "https://www.youtube.com/watch?v=I8em9_7_BNY",
+                                          "duration_sec":  78
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Neva Play (feat. RM) [Official Video]",
+                                          "youtube_id":  "TpYTyAaTRts",
+                                          "url":  "https://www.youtube.com/watch?v=TpYTyAaTRts",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - HISS [Official Video]",
+                                          "youtube_id":  "XVgCLQ_JQfU",
+                                          "url":  "https://www.youtube.com/watch?v=XVgCLQ_JQfU",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Rattle [Official Audio]",
+                                          "youtube_id":  "qY6qwqVCsww",
+                                          "url":  "https://www.youtube.com/watch?v=qY6qwqVCsww",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Figueroa [Official Audio]",
+                                          "youtube_id":  "vReCvOUP4C8",
+                                          "url":  "https://www.youtube.com/watch?v=vReCvOUP4C8",
+                                          "duration_sec":  144
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Where Them Girls At [Official Audio]",
+                                          "youtube_id":  "O3ZP8JlG8mY",
+                                          "url":  "https://www.youtube.com/watch?v=O3ZP8JlG8mY",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Broke His Heart [Official Audio]",
+                                          "youtube_id":  "N8FBY-9_MHE",
+                                          "url":  "https://www.youtube.com/watch?v=N8FBY-9_MHE",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - B.A.S. (feat. Kyle Richh) [Official Audio]",
+                                          "youtube_id":  "ybV3JIUrpvg",
+                                          "url":  "https://www.youtube.com/watch?v=ybV3JIUrpvg",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "OTAKU HOT GIRL (Japan BTS)",
+                                          "youtube_id":  "6t4Idr4Xq-Q",
+                                          "url":  "https://www.youtube.com/watch?v=6t4Idr4Xq-Q",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Find Out [Official Audio]",
+                                          "youtube_id":  "T1NPh8dS-Lw",
+                                          "url":  "https://www.youtube.com/watch?v=T1NPh8dS-Lw",
+                                          "duration_sec":  156
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - BOA [Official Video]",
+                                          "youtube_id":  "TKQY2ZlIEjY",
+                                          "url":  "https://www.youtube.com/watch?v=TKQY2ZlIEjY",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Mamushi (feat. Yuki Chiba) [Official Video]",
+                                          "youtube_id":  "OdxSbc0ap-s",
+                                          "url":  "https://www.youtube.com/watch?v=OdxSbc0ap-s",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Accent (feat. Glorilla) [Official Audio]",
+                                          "youtube_id":  "pP-TJ-7pJqs",
+                                          "url":  "https://www.youtube.com/watch?v=pP-TJ-7pJqs",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Paper Together (feat. UGK) [Official Audio]",
+                                          "youtube_id":  "s3VLNjHIsUA",
+                                          "url":  "https://www.youtube.com/watch?v=s3VLNjHIsUA",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Spin (feat. Victoria Monet) [Official Audio]",
+                                          "youtube_id":  "f_Q7nUyLtWw",
+                                          "url":  "https://www.youtube.com/watch?v=f_Q7nUyLtWw",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Down Stairs DJ [Official Audio]",
+                                          "youtube_id":  "4kIhDeKTw7Y",
+                                          "url":  "https://www.youtube.com/watch?v=4kIhDeKTw7Y",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Miami Blue [Official Audio]",
+                                          "youtube_id":  "9exQt_pud54",
+                                          "url":  "https://www.youtube.com/watch?v=9exQt_pud54",
+                                          "duration_sec":  158
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Worthy [Official Audio]",
+                                          "youtube_id":  "rUplhHcjkeg",
+                                          "url":  "https://www.youtube.com/watch?v=rUplhHcjkeg",
+                                          "duration_sec":  140
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Moody Girl [Official Audio]",
+                                          "youtube_id":  "zF7FfdkesX0",
+                                          "url":  "https://www.youtube.com/watch?v=zF7FfdkesX0",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Cobra [Official Video]",
+                                          "youtube_id":  "DOZNRoL0310",
+                                          "url":  "https://www.youtube.com/watch?v=DOZNRoL0310",
+                                          "duration_sec":  209
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "MEGAN",
+                       "album_id":  "OLAK5uy_k1iC0tGi6UB1UbuXeGW9uvs3LEWuuiFbI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - HISS [Official Video]",
+                                          "youtube_id":  "XVgCLQ_JQfU",
+                                          "url":  "https://www.youtube.com/watch?v=XVgCLQ_JQfU",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Rattle [Official Audio]",
+                                          "youtube_id":  "qY6qwqVCsww",
+                                          "url":  "https://www.youtube.com/watch?v=qY6qwqVCsww",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Figueroa [Official Audio]",
+                                          "youtube_id":  "vReCvOUP4C8",
+                                          "url":  "https://www.youtube.com/watch?v=vReCvOUP4C8",
+                                          "duration_sec":  144
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Where Them Girls At [Official Audio]",
+                                          "youtube_id":  "O3ZP8JlG8mY",
+                                          "url":  "https://www.youtube.com/watch?v=O3ZP8JlG8mY",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Broke His Heart [Official Audio]",
+                                          "youtube_id":  "N8FBY-9_MHE",
+                                          "url":  "https://www.youtube.com/watch?v=N8FBY-9_MHE",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - B.A.S. (feat. Kyle Richh) [Official Audio]",
+                                          "youtube_id":  "ybV3JIUrpvg",
+                                          "url":  "https://www.youtube.com/watch?v=ybV3JIUrpvg",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "OTAKU HOT GIRL (Japan BTS)",
+                                          "youtube_id":  "6t4Idr4Xq-Q",
+                                          "url":  "https://www.youtube.com/watch?v=6t4Idr4Xq-Q",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Find Out [Official Audio]",
+                                          "youtube_id":  "T1NPh8dS-Lw",
+                                          "url":  "https://www.youtube.com/watch?v=T1NPh8dS-Lw",
+                                          "duration_sec":  156
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - BOA [Official Video]",
+                                          "youtube_id":  "TKQY2ZlIEjY",
+                                          "url":  "https://www.youtube.com/watch?v=TKQY2ZlIEjY",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Mamushi (feat. Yuki Chiba) [Official Video]",
+                                          "youtube_id":  "OdxSbc0ap-s",
+                                          "url":  "https://www.youtube.com/watch?v=OdxSbc0ap-s",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Accent (feat. Glorilla) [Official Audio]",
+                                          "youtube_id":  "pP-TJ-7pJqs",
+                                          "url":  "https://www.youtube.com/watch?v=pP-TJ-7pJqs",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Paper Together (feat. UGK) [Official Audio]",
+                                          "youtube_id":  "s3VLNjHIsUA",
+                                          "url":  "https://www.youtube.com/watch?v=s3VLNjHIsUA",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Spin (feat. Victoria Monet) [Official Audio]",
+                                          "youtube_id":  "f_Q7nUyLtWw",
+                                          "url":  "https://www.youtube.com/watch?v=f_Q7nUyLtWw",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Down Stairs DJ [Official Audio]",
+                                          "youtube_id":  "4kIhDeKTw7Y",
+                                          "url":  "https://www.youtube.com/watch?v=4kIhDeKTw7Y",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Miami Blue [Official Audio]",
+                                          "youtube_id":  "9exQt_pud54",
+                                          "url":  "https://www.youtube.com/watch?v=9exQt_pud54",
+                                          "duration_sec":  158
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Worthy [Official Audio]",
+                                          "youtube_id":  "rUplhHcjkeg",
+                                          "url":  "https://www.youtube.com/watch?v=rUplhHcjkeg",
+                                          "duration_sec":  140
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Moody Girl [Official Audio]",
+                                          "youtube_id":  "zF7FfdkesX0",
+                                          "url":  "https://www.youtube.com/watch?v=zF7FfdkesX0",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Cobra [Official Video]",
+                                          "youtube_id":  "DOZNRoL0310",
+                                          "url":  "https://www.youtube.com/watch?v=DOZNRoL0310",
+                                          "duration_sec":  209
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Wanna Be (Alternate Versions)",
+                       "album_id":  "OLAK5uy_m92NPgsO_jEOPGQQcGbQFlhPURdh-ymCY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "GloRilla, Megan Thee Stallion - Wanna Be",
+                                          "youtube_id":  "BT_83vSP1es",
+                                          "url":  "https://www.youtube.com/watch?v=BT_83vSP1es",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "GloRilla, Megan Thee Stallion - Wanna Be",
+                                          "youtube_id":  "BT_83vSP1es",
+                                          "url":  "https://www.youtube.com/watch?v=BT_83vSP1es",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wanna Be (Chopped And Screwed)",
+                                          "youtube_id":  "3fzClWt3mLM",
+                                          "url":  "https://www.youtube.com/watch?v=3fzClWt3mLM",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wanna Be (Chopped And Screwed)",
+                                          "youtube_id":  "fXMljjxOyRk",
+                                          "url":  "https://www.youtube.com/watch?v=fXMljjxOyRk",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wanna Be (Sped Up)",
+                                          "youtube_id":  "ojvlofZ4SH0",
+                                          "url":  "https://www.youtube.com/watch?v=ojvlofZ4SH0",
+                                          "duration_sec":  144
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wanna Be (Sped Up)",
+                                          "youtube_id":  "NSnppF_ekNc",
+                                          "url":  "https://www.youtube.com/watch?v=NSnppF_ekNc",
+                                          "duration_sec":  144
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wanna Be (Slowed)",
+                                          "youtube_id":  "2T3H49O8v8I",
+                                          "url":  "https://www.youtube.com/watch?v=2T3H49O8v8I",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wanna Be (Slowed)",
+                                          "youtube_id":  "KykoOV3R2iM",
+                                          "url":  "https://www.youtube.com/watch?v=KykoOV3R2iM",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "GloRilla, Megan Thee Stallion - Wanna Be",
+                                          "youtube_id":  "BT_83vSP1es",
+                                          "url":  "https://www.youtube.com/watch?v=BT_83vSP1es",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "GloRilla, Megan Thee Stallion - Wanna Be",
+                                          "youtube_id":  "BT_83vSP1es",
+                                          "url":  "https://www.youtube.com/watch?v=BT_83vSP1es",
+                                          "duration_sec":  160
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Traumazine",
+                       "album_id":  "OLAK5uy_mrgC3RZhguemCBTW-CNrHV-AqpWc1_oA0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - NDA [Official Visualizer]",
+                                          "youtube_id":  "oRQupibQV2k",
+                                          "url":  "https://www.youtube.com/watch?v=oRQupibQV2k",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Ungrateful (feat. Key Glock) [Official Visualizer]",
+                                          "youtube_id":  "1flnACIZy5M",
+                                          "url":  "https://www.youtube.com/watch?v=1flnACIZy5M",
+                                          "duration_sec":  155
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Not Nice [Official Visualizer]",
+                                          "youtube_id":  "tmL2CGf_h8Y",
+                                          "url":  "https://www.youtube.com/watch?v=tmL2CGf_h8Y",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Budget (feat. Latto) [Official Visualizer]",
+                                          "youtube_id":  "J8YtRNuhp3M",
+                                          "url":  "https://www.youtube.com/watch?v=J8YtRNuhp3M",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Her [Official Video]",
+                                          "youtube_id":  "u_v2Rv4l-C0",
+                                          "url":  "https://www.youtube.com/watch?v=u_v2Rv4l-C0",
+                                          "duration_sec":  141
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Gift \u0026 A Curse [Official Visualizer]",
+                                          "youtube_id":  "oA9M928sL5Y",
+                                          "url":  "https://www.youtube.com/watch?v=oA9M928sL5Y",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Ms. Nasty [Official Visualizer]",
+                                          "youtube_id":  "XikASH4JLmk",
+                                          "url":  "https://www.youtube.com/watch?v=XikASH4JLmk",
+                                          "duration_sec":  132
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Who Me (feat. Pooh Shiesty) [Official Visualizer]",
+                                          "youtube_id":  "BJe-5RtL_uk",
+                                          "url":  "https://www.youtube.com/watch?v=BJe-5RtL_uk",
+                                          "duration_sec":  119
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Red Wine [Official Visualizer]",
+                                          "youtube_id":  "youOqNlLMbM",
+                                          "url":  "https://www.youtube.com/watch?v=youOqNlLMbM",
+                                          "duration_sec":  155
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Scary (feat. Rico Nasty) [Official Visualizer]",
+                                          "youtube_id":  "CYXCUwHBgEw",
+                                          "url":  "https://www.youtube.com/watch?v=CYXCUwHBgEw",
+                                          "duration_sec":  154
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Anxiety [Official Visualizer]",
+                                          "youtube_id":  "7D85hpcSbE8",
+                                          "url":  "https://www.youtube.com/watch?v=7D85hpcSbE8",
+                                          "duration_sec":  136
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Flip Flop [Official Visualizer]",
+                                          "youtube_id":  "M3uTC44FrFY",
+                                          "url":  "https://www.youtube.com/watch?v=M3uTC44FrFY",
+                                          "duration_sec":  128
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Consistency (feat. Jhené Aiko) [Official Visualizer]",
+                                          "youtube_id":  "hq5uVRnJBuM",
+                                          "url":  "https://www.youtube.com/watch?v=hq5uVRnJBuM",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Star (feat. Lucky Daye) [Official Visualizer]",
+                                          "youtube_id":  "Q5Un9NH3vUI",
+                                          "url":  "https://www.youtube.com/watch?v=Q5Un9NH3vUI",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Pressurelicious (feat. Future) [Official Visualizer]",
+                                          "youtube_id":  "YqaQY57KDd0",
+                                          "url":  "https://www.youtube.com/watch?v=YqaQY57KDd0",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Plan B [Official Video]",
+                                          "youtube_id":  "qQuQ8zDxGh0",
+                                          "url":  "https://www.youtube.com/watch?v=qQuQ8zDxGh0",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Southside Royalty Freestyle (ft. Sauce Walka, Big Pokey \u0026 Lil Keke) [Official]",
+                                          "youtube_id":  "9ZL32S6rKfI",
+                                          "url":  "https://www.youtube.com/watch?v=9ZL32S6rKfI",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion \u0026 Dua Lipa - Sweetest Pie [Official Video]",
+                                          "youtube_id":  "K7JrX7PHGBE",
+                                          "url":  "https://www.youtube.com/watch?v=K7JrX7PHGBE",
+                                          "duration_sec":  217
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Something for Thee Hotties",
+                       "album_id":  "OLAK5uy_kVHXtjy00c8s6sgWLvTTB-06m8MU3Ly6I",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Tuned In Freestyle [Official Audio]",
+                                          "youtube_id":  "PTmo_h4C2Gs",
+                                          "url":  "https://www.youtube.com/watch?v=PTmo_h4C2Gs",
+                                          "duration_sec":  124
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Megan Monday Freestyle [Official Audio]",
+                                          "youtube_id":  "GTCO3RHDgbA",
+                                          "url":  "https://www.youtube.com/watch?v=GTCO3RHDgbA",
+                                          "duration_sec":  114
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Trippy Skit (feat. Juicy J) [Official Audio]",
+                                          "youtube_id":  "0II1xcYjkmo",
+                                          "url":  "https://www.youtube.com/watch?v=0II1xcYjkmo",
+                                          "duration_sec":  73
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Southside Forever Freestyle [Official Audio]",
+                                          "youtube_id":  "8mTZAcgfeYw",
+                                          "url":  "https://www.youtube.com/watch?v=8mTZAcgfeYw",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Outta Town Freestyle [Official Audio]",
+                                          "youtube_id":  "8-Wp_e_4owU",
+                                          "url":  "https://www.youtube.com/watch?v=8-Wp_e_4owU",
+                                          "duration_sec":  81
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Megan\u0027s Piano [Official Audio]",
+                                          "youtube_id":  "77ZCb8tILCw",
+                                          "url":  "https://www.youtube.com/watch?v=77ZCb8tILCw",
+                                          "duration_sec":  114
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - VickeeLo and Dino Btw Skit [Official Audio]",
+                                          "youtube_id":  "T_4TPxAb7ww",
+                                          "url":  "https://www.youtube.com/watch?v=T_4TPxAb7ww",
+                                          "duration_sec":  63
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Eat It [Official Audio]",
+                                          "youtube_id":  "DF_Obg8jocs",
+                                          "url":  "https://www.youtube.com/watch?v=DF_Obg8jocs",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - All Of It [Official Audio]",
+                                          "youtube_id":  "j12LgCxc6SM",
+                                          "url":  "https://www.youtube.com/watch?v=j12LgCxc6SM",
+                                          "duration_sec":  114
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Warning [Official Audio]",
+                                          "youtube_id":  "1bOAiy-Ciac",
+                                          "url":  "https://www.youtube.com/watch?v=1bOAiy-Ciac",
+                                          "duration_sec":  155
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Kitty Kat [Official Audio]",
+                                          "youtube_id":  "U-r5KVdMMWg",
+                                          "url":  "https://www.youtube.com/watch?v=U-r5KVdMMWg",
+                                          "duration_sec":  126
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Tina Snow Interlude [Official Audio]",
+                                          "youtube_id":  "_0p9n5-D9hQ",
+                                          "url":  "https://www.youtube.com/watch?v=_0p9n5-D9hQ",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - God\u0027s Favorite [Official Audio]",
+                                          "youtube_id":  "9UP1TyYTXd8",
+                                          "url":  "https://www.youtube.com/watch?v=9UP1TyYTXd8",
+                                          "duration_sec":  91
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Let Me See It [Official Audio]",
+                                          "youtube_id":  "dcijfZBTKts",
+                                          "url":  "https://www.youtube.com/watch?v=dcijfZBTKts",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Opposite Day [Official Audio]",
+                                          "youtube_id":  "8o1dgB_XMm0",
+                                          "url":  "https://www.youtube.com/watch?v=8o1dgB_XMm0",
+                                          "duration_sec":  135
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Freakend [Official Audio]",
+                                          "youtube_id":  "g748KgoagT0",
+                                          "url":  "https://www.youtube.com/watch?v=g748KgoagT0",
+                                          "duration_sec":  115
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Bae Goals [Official Audio]",
+                                          "youtube_id":  "mvNbt4OyowE",
+                                          "url":  "https://www.youtube.com/watch?v=mvNbt4OyowE",
+                                          "duration_sec":  149
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Pipe Up [Official Audio]",
+                                          "youtube_id":  "JtQ_eMfG_ic",
+                                          "url":  "https://www.youtube.com/watch?v=JtQ_eMfG_ic",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Bless The Booth Freestyle [Official Audio]",
+                                          "youtube_id":  "tYKWG4fkaFA",
+                                          "url":  "https://www.youtube.com/watch?v=tYKWG4fkaFA",
+                                          "duration_sec":  127
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Thot Shit [Official Video]",
+                                          "youtube_id":  "KynkMn5Hv3Q",
+                                          "url":  "https://www.youtube.com/watch?v=KynkMn5Hv3Q",
+                                          "duration_sec":  293
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "To Thee Hotties",
+                                          "youtube_id":  "RXtdKsTGtUw",
+                                          "url":  "https://www.youtube.com/watch?v=RXtdKsTGtUw",
+                                          "duration_sec":  54
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Good News",
+                       "album_id":  "OLAK5uy_mmy9xd0RNolh9t84lf9D3c7PE2GlSotmk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Shots Fired [Official Audio]",
+                                          "youtube_id":  "P8jNPawT-aM",
+                                          "url":  "https://www.youtube.com/watch?v=P8jNPawT-aM",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Circles [Official Audio]",
+                                          "youtube_id":  "hfRWBM90OA4",
+                                          "url":  "https://www.youtube.com/watch?v=hfRWBM90OA4",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Cry Baby (feat. DaBaby) [Official Video]",
+                                          "youtube_id":  "AqaQsL-8I_M",
+                                          "url":  "https://www.youtube.com/watch?v=AqaQsL-8I_M",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Do It On The Tip (feat. City Girls \u0026 Hot Girl Meg) [Official Audio]",
+                                          "youtube_id":  "oKdKbxdDB2s",
+                                          "url":  "https://www.youtube.com/watch?v=oKdKbxdDB2s",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Sugar Baby [Official Audio]",
+                                          "youtube_id":  "PfgcVqf3c5I",
+                                          "url":  "https://www.youtube.com/watch?v=PfgcVqf3c5I",
+                                          "duration_sec":  147
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Movie (feat. Lil Durk) [Official Video]",
+                                          "youtube_id":  "KnEEw3BdwWQ",
+                                          "url":  "https://www.youtube.com/watch?v=KnEEw3BdwWQ",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Freaky Girls (feat. SZA) [Official Audio]",
+                                          "youtube_id":  "8wiTCL_gE_w",
+                                          "url":  "https://www.youtube.com/watch?v=8wiTCL_gE_w",
+                                          "duration_sec":  167
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Body [Official Video]",
+                                          "youtube_id":  "7PBYGu4Az8s",
+                                          "url":  "https://www.youtube.com/watch?v=7PBYGu4Az8s",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - What’s New [Official Audio]",
+                                          "youtube_id":  "CgCmsdJ86Uc",
+                                          "url":  "https://www.youtube.com/watch?v=CgCmsdJ86Uc",
+                                          "duration_sec":  156
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Work That",
+                                          "youtube_id":  "kkiKLMeK5l4",
+                                          "url":  "https://www.youtube.com/watch?v=kkiKLMeK5l4",
+                                          "duration_sec":  135
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Intercourse (feat. Popcaan \u0026 Mustard) [Official Audio]",
+                                          "youtube_id":  "cXmniReKkDk",
+                                          "url":  "https://www.youtube.com/watch?v=cXmniReKkDk",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Go Crazy (feat. Big Sean \u0026 2 Chainz) [Official Audio]",
+                                          "youtube_id":  "gde1pT3JvfE",
+                                          "url":  "https://www.youtube.com/watch?v=gde1pT3JvfE",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Don’t Rock Me To Sleep [Official Audio]",
+                                          "youtube_id":  "jHRRtIKwn7U",
+                                          "url":  "https://www.youtube.com/watch?v=jHRRtIKwn7U",
+                                          "duration_sec":  184
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Outside [Official Audio]",
+                                          "youtube_id":  "_k-blXxvcYA",
+                                          "url":  "https://www.youtube.com/watch?v=_k-blXxvcYA",
+                                          "duration_sec":  152
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Savage Remix (feat. Beyoncé) [TikTok Compilation]",
+                                          "youtube_id":  "VMWKgiohHaE",
+                                          "url":  "https://www.youtube.com/watch?v=VMWKgiohHaE",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Girls in the Hood [Lyric Video]",
+                                          "youtube_id":  "l3Cj7Esqr0c",
+                                          "url":  "https://www.youtube.com/watch?v=l3Cj7Esqr0c",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Don’t Stop (feat. Young Thug) [Official Video]",
+                                          "youtube_id":  "6iuwBio5EUA",
+                                          "url":  "https://www.youtube.com/watch?v=6iuwBio5EUA",
+                                          "duration_sec":  191
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Suga",
+                       "album_id":  "OLAK5uy_kVzkhbPevtzoMSkNa3BJZNoj5tngAIRck",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Ain\u0027t Equal [Official Audio]",
+                                          "youtube_id":  "xzw_K1pUzX8",
+                                          "url":  "https://www.youtube.com/watch?v=xzw_K1pUzX8",
+                                          "duration_sec":  145
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Savage [Animated Video]",
+                                          "youtube_id":  "lkQ6uHr0TQE",
+                                          "url":  "https://www.youtube.com/watch?v=lkQ6uHr0TQE",
+                                          "duration_sec":  161
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Captain Hook [Official Video]",
+                                          "youtube_id":  "n5LWsc-qCdA",
+                                          "url":  "https://www.youtube.com/watch?v=n5LWsc-qCdA",
+                                          "duration_sec":  184
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Hit My Phone (feat. Kehlani) [Official Audio]",
+                                          "youtube_id":  "OPVxR556Kxg",
+                                          "url":  "https://www.youtube.com/watch?v=OPVxR556Kxg",
+                                          "duration_sec":  151
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - B.I.T.C.H. [Official Video]",
+                                          "youtube_id":  "BF8TE5qsOCs",
+                                          "url":  "https://www.youtube.com/watch?v=BF8TE5qsOCs",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Rich [Official Audio]",
+                                          "youtube_id":  "Zfa8xlkNZCs",
+                                          "url":  "https://www.youtube.com/watch?v=Zfa8xlkNZCs",
+                                          "duration_sec":  96
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Stop Playing (feat. Gunna) [Official Audio]",
+                                          "youtube_id":  "m_pfgBCxRu0",
+                                          "url":  "https://www.youtube.com/watch?v=m_pfgBCxRu0",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Crying In The Car [Official Audio]",
+                                          "youtube_id":  "eKu45ui_v-I",
+                                          "url":  "https://www.youtube.com/watch?v=eKu45ui_v-I",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - What I Need [Official Audio]",
+                                          "youtube_id":  "ZIU6G2kY5iU",
+                                          "url":  "https://www.youtube.com/watch?v=ZIU6G2kY5iU",
+                                          "duration_sec":  201
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Fever",
+                       "album_id":  "OLAK5uy_mZmSFZZOJ-iNUZ7polnzLuefJHm2oqUaQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Realer (Official Video)",
+                                          "youtube_id":  "6BlWUh_iOKk",
+                                          "url":  "https://www.youtube.com/watch?v=6BlWUh_iOKk",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Hood Rat Shit (Official Audio)",
+                                          "youtube_id":  "QsDxEzsQBZU",
+                                          "url":  "https://www.youtube.com/watch?v=QsDxEzsQBZU",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Pimpin (Official Audio)",
+                                          "youtube_id":  "grrEPabL3Qo",
+                                          "url":  "https://www.youtube.com/watch?v=grrEPabL3Qo",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Cash Shit ft. Da Baby",
+                                          "youtube_id":  "2Xe7OAFljOA",
+                                          "url":  "https://www.youtube.com/watch?v=2Xe7OAFljOA",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Weak Azz Bitch (Official Audio)",
+                                          "youtube_id":  "SbJ6AW9ZK-o",
+                                          "url":  "https://www.youtube.com/watch?v=SbJ6AW9ZK-o",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Best You Ever Had (Official Audio)",
+                                          "youtube_id":  "nLZOMCSWWY4",
+                                          "url":  "https://www.youtube.com/watch?v=nLZOMCSWWY4",
+                                          "duration_sec":  161
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Simon Says ft. Juicy J (Official Audio)",
+                                          "youtube_id":  "i2wX5fDoJXg",
+                                          "url":  "https://www.youtube.com/watch?v=i2wX5fDoJXg",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Shake That (Official Audio)",
+                                          "youtube_id":  "UhxHlB7v1gE",
+                                          "url":  "https://www.youtube.com/watch?v=UhxHlB7v1gE",
+                                          "duration_sec":  173
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Money Good (Official Audio)",
+                                          "youtube_id":  "ob37Z2qDFGs",
+                                          "url":  "https://www.youtube.com/watch?v=ob37Z2qDFGs",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Dance (Official Audio)",
+                                          "youtube_id":  "5tTqL79xidY",
+                                          "url":  "https://www.youtube.com/watch?v=5tTqL79xidY",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Ratchet (Official Audio)",
+                                          "youtube_id":  "8O4OS5rzylE",
+                                          "url":  "https://www.youtube.com/watch?v=8O4OS5rzylE",
+                                          "duration_sec":  135
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Sex Talk [Official Audio]",
+                                          "youtube_id":  "9X01nwNL13k",
+                                          "url":  "https://www.youtube.com/watch?v=9X01nwNL13k",
+                                          "duration_sec":  132
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Big Drank (Official Audio)",
+                                          "youtube_id":  "raY36imNuog",
+                                          "url":  "https://www.youtube.com/watch?v=raY36imNuog",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Running Up Freestyle (Official Audio)",
+                                          "youtube_id":  "PiZjlHvBu4U",
+                                          "url":  "https://www.youtube.com/watch?v=PiZjlHvBu4U",
+                                          "duration_sec":  125
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Tina Snow",
+                       "album_id":  "OLAK5uy_mmyLpUUt7bPTZtPcBaO_YvlcB_l4q_C1Y",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "WTF I Want",
+                                          "youtube_id":  "X_TgDoS5e_k",
+                                          "url":  "https://www.youtube.com/watch?v=X_TgDoS5e_k",
+                                          "duration_sec":  138
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hot Girl",
+                                          "youtube_id":  "dclp4NJDdVo",
+                                          "url":  "https://www.youtube.com/watch?v=dclp4NJDdVo",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Good At",
+                                          "youtube_id":  "a8sHRdjHOJg",
+                                          "url":  "https://www.youtube.com/watch?v=a8sHRdjHOJg",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Freak Nasty - Megan Thee Stallion",
+                                          "youtube_id":  "DNVuhP8ehdo",
+                                          "url":  "https://www.youtube.com/watch?v=DNVuhP8ehdo",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cognac Queen",
+                                          "youtube_id":  "GGwVkl56DNo",
+                                          "url":  "https://www.youtube.com/watch?v=GGwVkl56DNo",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion- Neva",
+                                          "youtube_id":  "9ye2Xn5AfW4",
+                                          "url":  "https://www.youtube.com/watch?v=9ye2Xn5AfW4",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Big Ole Freak [Official Video]",
+                                          "youtube_id":  "oBYf6gpVvRA",
+                                          "url":  "https://www.youtube.com/watch?v=oBYf6gpVvRA",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tina Montana - Megan Thee Stallion",
+                                          "youtube_id":  "B8zWrEfuz-M",
+                                          "url":  "https://www.youtube.com/watch?v=B8zWrEfuz-M",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion X MoneyBaggYo- Make A Bag",
+                                          "youtube_id":  "o0fmU7rnS4Q",
+                                          "url":  "https://www.youtube.com/watch?v=o0fmU7rnS4Q",
+                                          "duration_sec":  159
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cocky Af",
+                                          "youtube_id":  "VgOLLAy0iSo",
+                                          "url":  "https://www.youtube.com/watch?v=VgOLLAy0iSo",
+                                          "duration_sec":  178
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Make It Hot",
+                       "album_id":  "OLAK5uy_lx3-DqaWXaQgdSH78BnjB5IGlO95NfKms",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Intro- Make It Hot",
+                                          "youtube_id":  "KKDgbO-6bPU",
+                                          "url":  "https://www.youtube.com/watch?v=KKDgbO-6bPU",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pull up Late",
+                                          "youtube_id":  "c-_v_L7JnyU",
+                                          "url":  "https://www.youtube.com/watch?v=c-_v_L7JnyU",
+                                          "duration_sec":  238
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Naturally",
+                                          "youtube_id":  "Y8Yn-6wmFC8",
+                                          "url":  "https://www.youtube.com/watch?v=Y8Yn-6wmFC8",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mustard \u0026 Mayonaise",
+                                          "youtube_id":  "aWTyDHlmPeE",
+                                          "url":  "https://www.youtube.com/watch?v=aWTyDHlmPeE",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "\u0027Last Week in HTx\u0027 - Megan Thee Stallion",
+                                          "youtube_id":  "IP6fsWbP-3I",
+                                          "url":  "https://www.youtube.com/watch?v=IP6fsWbP-3I",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Crazy",
+                                          "youtube_id":  "OUp8QhxZfbk",
+                                          "url":  "https://www.youtube.com/watch?v=OUp8QhxZfbk",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Geekin",
+                                          "youtube_id":  "m0peut8NRJM",
+                                          "url":  "https://www.youtube.com/watch?v=m0peut8NRJM",
+                                          "duration_sec":  221
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Wanna Be (Remix Alternate Versions)",
+                       "album_id":  "OLAK5uy_lF-Gb5QepWT7Q1Dx-mau2HVgsdM9WWZuY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "GloRilla – Wanna Be (Remix) (feat. Megan Thee Stallion \u0026 Cardi B) (Official Audio)",
+                                          "youtube_id":  "i1_wJJh2GWA",
+                                          "url":  "https://www.youtube.com/watch?v=i1_wJJh2GWA",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "GloRilla – Wanna Be (Remix) (feat. Megan Thee Stallion \u0026 Cardi B) (Official Audio)",
+                                          "youtube_id":  "i1_wJJh2GWA",
+                                          "url":  "https://www.youtube.com/watch?v=i1_wJJh2GWA",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wanna Be (Chopped And Screwed Remix)",
+                                          "youtube_id":  "l9G0D2AeDrI",
+                                          "url":  "https://www.youtube.com/watch?v=l9G0D2AeDrI",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wanna Be (Chopped And Screwed Remix)",
+                                          "youtube_id":  "vNIpuvSg50A",
+                                          "url":  "https://www.youtube.com/watch?v=vNIpuvSg50A",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wanna Be (Sped Up Remix)",
+                                          "youtube_id":  "UzW0dIjUG24",
+                                          "url":  "https://www.youtube.com/watch?v=UzW0dIjUG24",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wanna Be (Sped Up Remix)",
+                                          "youtube_id":  "PwC2yWdJuQU",
+                                          "url":  "https://www.youtube.com/watch?v=PwC2yWdJuQU",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wanna Be (Slowed Remix)",
+                                          "youtube_id":  "iagDalEBZQw",
+                                          "url":  "https://www.youtube.com/watch?v=iagDalEBZQw",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wanna Be (Slowed Remix)",
+                                          "youtube_id":  "7MWXpcTNxeU",
+                                          "url":  "https://www.youtube.com/watch?v=7MWXpcTNxeU",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "GloRilla – Wanna Be (Remix) (feat. Megan Thee Stallion \u0026 Cardi B) (Official Audio)",
+                                          "youtube_id":  "i1_wJJh2GWA",
+                                          "url":  "https://www.youtube.com/watch?v=i1_wJJh2GWA",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "GloRilla – Wanna Be (Remix) (feat. Megan Thee Stallion \u0026 Cardi B) (Official Audio)",
+                                          "youtube_id":  "i1_wJJh2GWA",
+                                          "url":  "https://www.youtube.com/watch?v=i1_wJJh2GWA",
+                                          "duration_sec":  224
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Suga (Chopnotslop Remix)",
+                       "album_id":  "OLAK5uy_lsi_DTY-iAmI0N6HL8dX3WbuCTX4OVhwc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - SUGA Intro (ChopNotSlop Remix) [Official Audio]",
+                                          "youtube_id":  "On2Byt91iuM",
+                                          "url":  "https://www.youtube.com/watch?v=On2Byt91iuM",
+                                          "duration_sec":  94
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Savage (Chopnotslop Remix)",
+                                          "youtube_id":  "kyfB9oamxJs",
+                                          "url":  "https://www.youtube.com/watch?v=kyfB9oamxJs",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - B.I.T.C.H. (ChopNotSlop Remix) [Official Audio]",
+                                          "youtube_id":  "rxEvhHrxbDk",
+                                          "url":  "https://www.youtube.com/watch?v=rxEvhHrxbDk",
+                                          "duration_sec":  301
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Captain Hook (ChopNotSlop Remix) [Official Audio]",
+                                          "youtube_id":  "dm4Jhz1yoZM",
+                                          "url":  "https://www.youtube.com/watch?v=dm4Jhz1yoZM",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - What I Need (ChopNotSlop Remix) [Official Audio]",
+                                          "youtube_id":  "1lvctxy1zRg",
+                                          "url":  "https://www.youtube.com/watch?v=1lvctxy1zRg",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Interlude (ChopNotSlop Remix) [Official Audio]",
+                                          "youtube_id":  "yuOVgZ0vETc",
+                                          "url":  "https://www.youtube.com/watch?v=yuOVgZ0vETc",
+                                          "duration_sec":  35
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Stop Playing (ChopNotSlop Remix) [Official Audio]",
+                                          "youtube_id":  "-esNLc55wF4",
+                                          "url":  "https://www.youtube.com/watch?v=-esNLc55wF4",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Crying In The Car (ChopNotSlop Remix) [Official Audio]",
+                                          "youtube_id":  "9AOr4HKYH2g",
+                                          "url":  "https://www.youtube.com/watch?v=9AOr4HKYH2g",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Rich (ChopNotSlop Remix) [Official Audio]",
+                                          "youtube_id":  "g9R6wjWQO1s",
+                                          "url":  "https://www.youtube.com/watch?v=g9R6wjWQO1s",
+                                          "duration_sec":  149
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Hit My Phone (ChopNotSlop Remix) [Official Audio]",
+                                          "youtube_id":  "yZePQtpxENA",
+                                          "url":  "https://www.youtube.com/watch?v=yZePQtpxENA",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Ain\u0027t Equal (ChopNotSlop Remix) [Official Audio]",
+                                          "youtube_id":  "IyocspMHuW0",
+                                          "url":  "https://www.youtube.com/watch?v=IyocspMHuW0",
+                                          "duration_sec":  159
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Make It Hot (ChopNotSlop Remix)",
+                       "album_id":  "OLAK5uy_kAf_5G7cZUpdb_6m3IHnSAfMNzvm1Mqus",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Intro (ChopNotSlop Remix)",
+                                          "youtube_id":  "769A_iR0rlQ",
+                                          "url":  "https://www.youtube.com/watch?v=769A_iR0rlQ",
+                                          "duration_sec":  41
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mustard \u0026 Mayonaise (ChopNotSlop Remix)",
+                                          "youtube_id":  "oda4w8KO1TY",
+                                          "url":  "https://www.youtube.com/watch?v=oda4w8KO1TY",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Make It Hot (ChopNotSlop Remix)",
+                                          "youtube_id":  "yFeVGfoXXW8",
+                                          "url":  "https://www.youtube.com/watch?v=yFeVGfoXXW8",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Geekin (ChopNotSlop Remix)",
+                                          "youtube_id":  "-DwgxgbTL8U",
+                                          "url":  "https://www.youtube.com/watch?v=-DwgxgbTL8U",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Crazy (ChopNotSlop Remix)",
+                                          "youtube_id":  "RHAykqolvsQ",
+                                          "url":  "https://www.youtube.com/watch?v=RHAykqolvsQ",
+                                          "duration_sec":  290
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pull Up Late (ChopNotSlop Remix)",
+                                          "youtube_id":  "3DtANpqTxo4",
+                                          "url":  "https://www.youtube.com/watch?v=3DtANpqTxo4",
+                                          "duration_sec":  302
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Last Week (ChopNotSlop Remix)",
+                                          "youtube_id":  "PF4DJ8DYQSo",
+                                          "url":  "https://www.youtube.com/watch?v=PF4DJ8DYQSo",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Naturally (ChopNotSlop Remix)",
+                                          "youtube_id":  "ikcv6mRO8no",
+                                          "url":  "https://www.youtube.com/watch?v=ikcv6mRO8no",
+                                          "duration_sec":  216
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Tina Tuesday Freestyles",
+                       "album_id":  "OLAK5uy_kyp_qYtvMeKVBa20SMhLSmoHdmNt2VkB0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tina Tuesday",
+                                          "youtube_id":  "FiiZAJemlRo",
+                                          "url":  "https://www.youtube.com/watch?v=FiiZAJemlRo",
+                                          "duration_sec":  111
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Is You Cool",
+                                          "youtube_id":  "BS8CanIb8uM",
+                                          "url":  "https://www.youtube.com/watch?v=BS8CanIb8uM",
+                                          "duration_sec":  108
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Thin Ice - Tina Tuesday Freestyle",
+                                          "youtube_id":  "9ofUM-_3uQ4",
+                                          "url":  "https://www.youtube.com/watch?v=9ofUM-_3uQ4",
+                                          "duration_sec":  147
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "DNA (More Than A Game) [FIFA World Cup 2026™]",
+                       "album_id":  "OLAK5uy_kCP7pMpS7kpsSA_9_JPfebTzbH50LAcKQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "DNA (More Than A Game)",
+                                          "youtube_id":  "HYIclJwMPus",
+                                          "url":  "https://www.youtube.com/watch?v=HYIclJwMPus",
+                                          "duration_sec":  177
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "B.B.B.",
+                       "album_id":  "OLAK5uy_mnMOuFln6DP55wtvledAR8F5BJpqaIqqw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Juvenile - B.B.B. ft. Genesisthegawd",
+                                          "youtube_id":  "D2TIY9dHQ6M",
+                                          "url":  "https://www.youtube.com/watch?v=D2TIY9dHQ6M",
+                                          "duration_sec":  145
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Juvenile - B.B.B. ft. Genesisthegawd",
+                                          "youtube_id":  "D2TIY9dHQ6M",
+                                          "url":  "https://www.youtube.com/watch?v=D2TIY9dHQ6M",
+                                          "duration_sec":  145
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "LOVER GIRL",
+                       "album_id":  "OLAK5uy_neLImInSZKq_jH01oElZgNOusNg7yLud0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - LOVER GIRL [Official Video]",
+                                          "youtube_id":  "VjtrfCDDelQ",
+                                          "url":  "https://www.youtube.com/watch?v=VjtrfCDDelQ",
+                                          "duration_sec":  250
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Whenever",
+                       "album_id":  "OLAK5uy_n_bAdrz3A2Y-xPtcvlVr9WjFTu6nUXe0I",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Whenever [Official Video]",
+                                          "youtube_id":  "yaCGMkxZv0k",
+                                          "url":  "https://www.youtube.com/watch?v=yaCGMkxZv0k",
+                                          "duration_sec":  167
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Neva Play",
+                       "album_id":  "OLAK5uy_l2ADbhHSmFNiNC6Q6n307NHRJ_oKiRQmA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Neva Play (feat. RM) [Official Video]",
+                                          "youtube_id":  "TpYTyAaTRts",
+                                          "url":  "https://www.youtube.com/watch?v=TpYTyAaTRts",
+                                          "duration_sec":  160
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "We Will Rock You (Megan Thee Stallion Version)",
+                       "album_id":  "OLAK5uy_mCfQcqVAA260fiM9uehvQYrunAZq0ESQ0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "We Will Rock You (Megan Thee Stallion Version)",
+                                          "youtube_id":  "LkDgT5gubOc",
+                                          "url":  "https://www.youtube.com/watch?v=LkDgT5gubOc",
+                                          "duration_sec":  104
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Mamushi [Instrumental]",
+                       "album_id":  "OLAK5uy_l2HnllDVIKh1xL8us3421y73OMr3xXGXI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mamushi (feat. Yuki Chiba) (Instrumental)",
+                                          "youtube_id":  "NKUZQSpVz4I",
+                                          "url":  "https://www.youtube.com/watch?v=NKUZQSpVz4I",
+                                          "duration_sec":  157
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "BOA",
+                       "album_id":  "OLAK5uy_lZkNHm4DOC4D3xntM0iWir6TArviSXE74",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - BOA [Official Video]",
+                                          "youtube_id":  "TKQY2ZlIEjY",
+                                          "url":  "https://www.youtube.com/watch?v=TKQY2ZlIEjY",
+                                          "duration_sec":  224
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "BOA (Chopped \u0026 Screwed)",
+                       "album_id":  "OLAK5uy_lMtFQr25CMte8gnUE3YKgxY84gOhLkV9c",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "BOA (Chopped \u0026 Screwed)",
+                                          "youtube_id":  "l7auNzeDG6g",
+                                          "url":  "https://www.youtube.com/watch?v=l7auNzeDG6g",
+                                          "duration_sec":  228
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "BOA (Acapella)",
+                       "album_id":  "OLAK5uy_nIh_GhIeMlyelODQNc1G8KujnaQzBo6Bo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "BOA (Acapella)",
+                                          "youtube_id":  "PW5ycE9i4Oc",
+                                          "url":  "https://www.youtube.com/watch?v=PW5ycE9i4Oc",
+                                          "duration_sec":  134
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "BOA (Sped Up)",
+                       "album_id":  "OLAK5uy_nOn1dqSjwYPI-a8ED9dZeCW6CgFocm2bk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "BOA (Sped Up)",
+                                          "youtube_id":  "zOMukjuEWX0",
+                                          "url":  "https://www.youtube.com/watch?v=zOMukjuEWX0",
+                                          "duration_sec":  137
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "BOA (Instrumental)",
+                       "album_id":  "OLAK5uy_mQxWzAsHy5k-vlcSDoAyorwGK2Y8WeuA0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "BOA (Instrumental)",
+                                          "youtube_id":  "7DdL__3W-fw",
+                                          "url":  "https://www.youtube.com/watch?v=7DdL__3W-fw",
+                                          "duration_sec":  155
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Wanna Be",
+                       "album_id":  "OLAK5uy_myT359h1qzGYh4XWDRHvtLDmKaAaEdNUM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "GloRilla, Megan Thee Stallion - Wanna Be",
+                                          "youtube_id":  "BT_83vSP1es",
+                                          "url":  "https://www.youtube.com/watch?v=BT_83vSP1es",
+                                          "duration_sec":  160
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "HISS (DJ Edit)",
+                       "album_id":  "OLAK5uy_mj8VsdxVj_mdBPkjlhUOLyCE1KEjKmszs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - HISS [Official Video]",
+                                          "youtube_id":  "XVgCLQ_JQfU",
+                                          "url":  "https://www.youtube.com/watch?v=XVgCLQ_JQfU",
+                                          "duration_sec":  195
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "HISS (Instrumental)",
+                       "album_id":  "OLAK5uy_lUdqXpQsHo-owGG9FNP7toIikRnmICYes",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - HISS (instrumental) [Official Visualizer]",
+                                          "youtube_id":  "8a3Nbm_IHyk",
+                                          "url":  "https://www.youtube.com/watch?v=8a3Nbm_IHyk",
+                                          "duration_sec":  193
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "HISS (chopped ‘n screwed)",
+                       "album_id":  "OLAK5uy_lT5somBbjV7c9AJCw7VY4SgvOA8xlZ3v0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - HISS (chopped \u0027n screwed) [Official Visualizer]",
+                                          "youtube_id":  "VAJS99Dky1s",
+                                          "url":  "https://www.youtube.com/watch?v=VAJS99Dky1s",
+                                          "duration_sec":  267
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "HISS",
+                       "album_id":  "OLAK5uy_mVIRHcZ4UagjSE2yjn0fho-YepwLnFRq4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - HISS [Official Video]",
+                                          "youtube_id":  "XVgCLQ_JQfU",
+                                          "url":  "https://www.youtube.com/watch?v=XVgCLQ_JQfU",
+                                          "duration_sec":  195
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Pussy Don\u0027t Lie (from the Netflix Series \"Big Mouth\")",
+                       "album_id":  "OLAK5uy_nKaPd_K6Nog8aCeCaqHaR13-pZ3AcZtk8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pussy Don\u0027t Lie (from the Netflix Series \"Big Mouth\")",
+                                          "youtube_id":  "PUCSaFW6K7A",
+                                          "url":  "https://www.youtube.com/watch?v=PUCSaFW6K7A",
+                                          "duration_sec":  142
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Not My Fault",
+                       "album_id":  "OLAK5uy_mEF28-DS5HbNGHix0SeJ-RpypFfoGgLxA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Reneé Rapp, Megan Thee Stallion - Not My Fault (Official Music Video)",
+                                          "youtube_id":  "C_kPDIXBCWQ",
+                                          "url":  "https://www.youtube.com/watch?v=C_kPDIXBCWQ",
+                                          "duration_sec":  171
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Cobra",
+                       "album_id":  "OLAK5uy_m6vCK62RoouTKEfjmoZ8DBpKGP_0dN_ew",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Cobra [Official Video]",
+                                          "youtube_id":  "DOZNRoL0310",
+                                          "url":  "https://www.youtube.com/watch?v=DOZNRoL0310",
+                                          "duration_sec":  209
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Out Alpha The Alpha",
+                       "album_id":  "OLAK5uy_kOpPdxyR73V2flbIQzDYKiehzyLFaEW80",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Out Alpha The Alpha",
+                                          "youtube_id":  "qPrqpX4qCmo",
+                                          "url":  "https://www.youtube.com/watch?v=qPrqpX4qCmo",
+                                          "duration_sec":  227
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Pressurelicious",
+                       "album_id":  "OLAK5uy_kxqBS7Be5x7h5-GZKMELcve3X3NDJim9E",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Pressurelicious (feat. Future) [Official Visualizer]",
+                                          "youtube_id":  "YqaQY57KDd0",
+                                          "url":  "https://www.youtube.com/watch?v=YqaQY57KDd0",
+                                          "duration_sec":  176
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Plan B",
+                       "album_id":  "OLAK5uy_kr77FCn_2C59IqzPnA1oJ1LNbBhuo0-P8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Plan B [Official Video]",
+                                          "youtube_id":  "qQuQ8zDxGh0",
+                                          "url":  "https://www.youtube.com/watch?v=qQuQ8zDxGh0",
+                                          "duration_sec":  169
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Sweetest Pie",
+                       "album_id":  "OLAK5uy_mhZJGX0gWV6QBq23aygRVl-foAmj2-dr8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion \u0026 Dua Lipa - Sweetest Pie [Official Video]",
+                                          "youtube_id":  "K7JrX7PHGBE",
+                                          "url":  "https://www.youtube.com/watch?v=K7JrX7PHGBE",
+                                          "duration_sec":  217
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Flamin’ Hottie",
+                       "album_id":  "OLAK5uy_mYZyZKT7wi1_QCfcG7f5j7_mqzygwMnfk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Flamin’ Hottie",
+                                          "youtube_id":  "ODwSvMz3oss",
+                                          "url":  "https://www.youtube.com/watch?v=ODwSvMz3oss",
+                                          "duration_sec":  109
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Lick",
+                       "album_id":  "OLAK5uy_n0R0CZSwxVvXKNNNkGov1hLkQMFHkflpk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Shenseea, Megan Thee Stallion - Lick (Official Music Video)",
+                                          "youtube_id":  "R6jzbvIua08",
+                                          "url":  "https://www.youtube.com/watch?v=R6jzbvIua08",
+                                          "duration_sec":  186
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "SG",
+                       "album_id":  "OLAK5uy_mlm0M1yla7YYJaJxfEj0yToVn3xsPNw0A",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "DJ Snake, Ozuna, Megan Thee Stallion, LISA of BLACKPINK - SG (Official Music Video)",
+                                          "youtube_id":  "tJXPfNDVF4I",
+                                          "url":  "https://www.youtube.com/watch?v=tJXPfNDVF4I",
+                                          "duration_sec":  242
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Crazy Family (From \"The Addams Family 2\")",
+                       "album_id":  "OLAK5uy_ll4gNvaLES9Tbtxp2L4XXuC1ZB0WkN3rw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Crazy Family (From \"The Addams Family 2\")",
+                                          "youtube_id":  "zQXbjCKR57Y",
+                                          "url":  "https://www.youtube.com/watch?v=zQXbjCKR57Y",
+                                          "duration_sec":  149
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Thot Shit",
+                       "album_id":  "OLAK5uy_khFci3-tAKNDDEekKKiC8aAbX4sP7a4Eo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Thot Shit [Official Video]",
+                                          "youtube_id":  "KynkMn5Hv3Q",
+                                          "url":  "https://www.youtube.com/watch?v=KynkMn5Hv3Q",
+                                          "duration_sec":  293
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Bad Bitches",
+                       "album_id":  "OLAK5uy_m8tBtVKYZWBCOyhmaDjh-0GAGbPH341fI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Marshmello x Nitti Gritti - Bad Bitches (Feat. Megan Thee Stallion) (Official Music Video)",
+                                          "youtube_id":  "0TQ8PiD1WQQ",
+                                          "url":  "https://www.youtube.com/watch?v=0TQ8PiD1WQQ",
+                                          "duration_sec":  163
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Don’t Stop",
+                       "album_id":  "OLAK5uy_nFMuZ1rvsYVhJlXOYdhg2FppKRxk0Epok",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Don’t Stop (feat. Young Thug) [Official Video]",
+                                          "youtube_id":  "6iuwBio5EUA",
+                                          "url":  "https://www.youtube.com/watch?v=6iuwBio5EUA",
+                                          "duration_sec":  191
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Girls in the Hood",
+                       "album_id":  "OLAK5uy_nVKp-7NwqojAdpU5RBToQSn_wesfTik6Q",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Girls in the Hood [Lyric Video]",
+                                          "youtube_id":  "l3Cj7Esqr0c",
+                                          "url":  "https://www.youtube.com/watch?v=l3Cj7Esqr0c",
+                                          "duration_sec":  165
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "FREAK",
+                       "album_id":  "OLAK5uy_l6X0RqS47hko6_Zm3E5gHCkgnpumVhVNc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tyga, Megan Thee Stallion - FREAK (Official Video)",
+                                          "youtube_id":  "pl5uV4NlaDg",
+                                          "url":  "https://www.youtube.com/watch?v=pl5uV4NlaDg",
+                                          "duration_sec":  175
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "B.I.T.C.H.",
+                       "album_id":  "OLAK5uy_l6An93ZxqjjMYhGCqW4C9ykwTOodOSXAQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - B.I.T.C.H. [Official Video]",
+                                          "youtube_id":  "BF8TE5qsOCs",
+                                          "url":  "https://www.youtube.com/watch?v=BF8TE5qsOCs",
+                                          "duration_sec":  210
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Diamonds (with Normani)",
+                       "album_id":  "OLAK5uy_mzjJRyElIwj0oAIAu4bRo6c-HVfuegcBc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion \u0026 Normani (Birds of Prey: The Album) - Diamonds [Official Music Video]",
+                                          "youtube_id":  "r1MxCSRWgI0",
+                                          "url":  "https://www.youtube.com/watch?v=r1MxCSRWgI0",
+                                          "duration_sec":  201
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Hot Girl Summer",
+                       "album_id":  "OLAK5uy_kXf6g69DVekshW-li2z4Mc4A8XE85Ozl4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Hot Girl Summer ft. Nicki Minaj \u0026 Ty Dolla $ign [Official Video]",
+                                          "youtube_id":  "FbcLcSY2au4",
+                                          "url":  "https://www.youtube.com/watch?v=FbcLcSY2au4",
+                                          "duration_sec":  277
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Sex Talk",
+                       "album_id":  "OLAK5uy_lKZymNwYaKqPCLgJQU8SH_rmnxlDW-cZo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Sex Talk [Official Audio]",
+                                          "youtube_id":  "9X01nwNL13k",
+                                          "url":  "https://www.youtube.com/watch?v=9X01nwNL13k",
+                                          "duration_sec":  132
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Cocky AF",
+                       "album_id":  "OLAK5uy_nFEXh9Fe9dvN-XnnW6FfsM26BIpFVC8nU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cocky AF",
+                                          "youtube_id":  "yX-KiXI3qOA",
+                                          "url":  "https://www.youtube.com/watch?v=yX-KiXI3qOA",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cocky AF",
+                                          "youtube_id":  "TDdpacdadpE",
+                                          "url":  "https://www.youtube.com/watch?v=TDdpacdadpE",
+                                          "duration_sec":  178
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Stalli Freestyle",
+                       "album_id":  "OLAK5uy_lzQUvFVvZgSjyR0yozOVGjxOkr_axNI_s",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stalli (Freestyle)",
+                                          "youtube_id":  "b-DRE6e9K24",
+                                          "url":  "https://www.youtube.com/watch?v=b-DRE6e9K24",
+                                          "duration_sec":  117
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Pull up Late",
+                       "album_id":  "OLAK5uy_nZZQdUhFKiUUGPtdKaZ5F31ainFm4ue3w",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pull up Late",
+                                          "youtube_id":  "1W5I2IybjTw",
+                                          "url":  "https://www.youtube.com/watch?v=1W5I2IybjTw",
+                                          "duration_sec":  238
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Motion Party (Remix)",
+                       "album_id":  "OLAK5uy_n9_2l62D7LAhSBv99-oyRJYFuvuhKU1pE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "BossMan Dlow - Motion Party (Remix) (feat. Megan Thee Stallion) [Official Lyric Video]",
+                                          "youtube_id":  "oV0CIQ9Z1pI",
+                                          "url":  "https://www.youtube.com/watch?v=oV0CIQ9Z1pI",
+                                          "duration_sec":  157
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Mamushi [Sped Up]",
+                       "album_id":  "OLAK5uy_mM2U7EmUQxXU8hFXBpiv-IekrEXwcoF7s",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mamushi (feat. Yuki Chiba) (Sped Up)",
+                                          "youtube_id":  "nHmjKeWgCb0",
+                                          "url":  "https://www.youtube.com/watch?v=nHmjKeWgCb0",
+                                          "duration_sec":  130
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Mamushi [Chopped \u0026 Screwed]",
+                       "album_id":  "OLAK5uy_mpV6Jrd1pWSOoEu976O8KEXPt6GWxULAU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mamushi (feat. Yuki Chiba) (Chopped \u0026 Screwed)",
+                                          "youtube_id":  "6jQjDoCkTjk",
+                                          "url":  "https://www.youtube.com/watch?v=6jQjDoCkTjk",
+                                          "duration_sec":  196
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Wanna Be (Remix)",
+                       "album_id":  "OLAK5uy_mvfsT24mrhKHaa6OIWL2A-VFYsQFLqLmo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "GloRilla – Wanna Be (Remix) (feat. Megan Thee Stallion \u0026 Cardi B) (Official Audio)",
+                                          "youtube_id":  "i1_wJJh2GWA",
+                                          "url":  "https://www.youtube.com/watch?v=i1_wJJh2GWA",
+                                          "duration_sec":  224
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Hell No! (Timbaland Remix) (From the Original Motion Picture “The Color Purple”)",
+                       "album_id":  "OLAK5uy_l2HGTyYHNvaPWffMbRc8tPC8Fh4UR3Meg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hell No! (Timbaland Remix) (From the Original Motion Picture “The Color Purple”)",
+                                          "youtube_id":  "cm2tMb0XEmI",
+                                          "url":  "https://www.youtube.com/watch?v=cm2tMb0XEmI",
+                                          "duration_sec":  179
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Cobra (Rock Remix)",
+                       "album_id":  "OLAK5uy_nOpx4vb9RJnky6B07QXmw-D6dJKBh9LmE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Cobra (Rock Remix) [feat. Spiritbox] [Official Visualizer]",
+                                          "youtube_id":  "Jqjr5Sn4kV4",
+                                          "url":  "https://www.youtube.com/watch?v=Jqjr5Sn4kV4",
+                                          "duration_sec":  185
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Sweetest Pie (David Guetta Remixes)",
+                       "album_id":  "OLAK5uy_nI_LFPMGVX8N0HVGVAEMyy2AcVqG50Tf4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion, Dua Lipa \u0026 David Guetta - Sweetest Pie (David Guetta Dance Remix)",
+                                          "youtube_id":  "gFWRcTCBa3Y",
+                                          "url":  "https://www.youtube.com/watch?v=gFWRcTCBa3Y",
+                                          "duration_sec":  140
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion, Dua Lipa \u0026 David Guetta - Sweetest Pie (David Guetta Festival Remix)",
+                                          "youtube_id":  "Hp4k2vTL-tg",
+                                          "url":  "https://www.youtube.com/watch?v=Hp4k2vTL-tg",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion, Dua Lipa \u0026 David Guetta - Sweetest Pie (David Guetta Dance Remix Extended)",
+                                          "youtube_id":  "3XzOMM1s_C0",
+                                          "url":  "https://www.youtube.com/watch?v=3XzOMM1s_C0",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion, Dua Lipa \u0026 David Guetta - Sweetest Pie (David Guetta Festival Remix)",
+                                          "youtube_id":  "Hp4k2vTL-tg",
+                                          "url":  "https://www.youtube.com/watch?v=Hp4k2vTL-tg",
+                                          "duration_sec":  181
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "On Me (Remix)",
+                       "album_id":  "OLAK5uy_nJoVJy1jeufwCM3ami648fpSPPdxJuNzo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Baby Feat. Megan Thee Stallion - On Me Remix (Official Video)",
+                                          "youtube_id":  "8BlQPORtSsQ",
+                                          "url":  "https://www.youtube.com/watch?v=8BlQPORtSsQ",
+                                          "duration_sec":  146
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Baby - On Me",
+                                          "youtube_id":  "ieTnO1Dvt-I",
+                                          "url":  "https://www.youtube.com/watch?v=ieTnO1Dvt-I",
+                                          "duration_sec":  166
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Body (Joel Corry Remix)",
+                       "album_id":  "OLAK5uy_lBWOL7NcYpKXJnM_1y9TguxoPA8WSjuVk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Body (Joel Corry Remix)",
+                                          "youtube_id":  "9iw47820ZQc",
+                                          "url":  "https://www.youtube.com/watch?v=9iw47820ZQc",
+                                          "duration_sec":  161
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "34+35 (Remix)",
+                       "album_id":  "OLAK5uy_k50NMLfJ_mtHk-c6HO_n5KDAUXM9ZVm7g",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ariana Grande - 34+35 (Remix) ft. Doja Cat, Megan Thee Stallion",
+                                          "youtube_id":  "ssq6X6alZ3w",
+                                          "url":  "https://www.youtube.com/watch?v=ssq6X6alZ3w",
+                                          "duration_sec":  244
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "THICK",
+                       "album_id":  "OLAK5uy_nSQsyKWMuvBxXEsk1jWMyMoF2bclppLfA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "DJ Chose \u0026 Feat Megan Thee Stallion - THICK [REMIX] (Official Casting Video)",
+                                          "youtube_id":  "H-dPA4Qtoho",
+                                          "url":  "https://www.youtube.com/watch?v=H-dPA4Qtoho",
+                                          "duration_sec":  257
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Savage Remix",
+                       "album_id":  "OLAK5uy_m92KVO7UJSAVu-hn4bc_5_dMrwVJ25Ya0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Savage Remix (feat. Beyoncé) [TikTok Compilation]",
+                                          "youtube_id":  "VMWKgiohHaE",
+                                          "url":  "https://www.youtube.com/watch?v=VMWKgiohHaE",
+                                          "duration_sec":  240
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Savage (Major Lazer Remix)",
+                       "album_id":  "OLAK5uy_mIJYyPhRJRq-n1XfGh9IkXrrP7Szq_E7o",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion - Savage (Major Lazer Remix) [Official Audio]",
+                                          "youtube_id":  "-EG4_0I22rw",
+                                          "url":  "https://www.youtube.com/watch?v=-EG4_0I22rw",
+                                          "duration_sec":  300
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Talk REMIX",
+                       "album_id":  "OLAK5uy_lor7pcJaJPYRSfzF0rK3u3LcIsqAPe8xg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Khalid, Megan Thee Stallion, Yo Gotti - Talk REMIX (Official Audio)",
+                                          "youtube_id":  "W8QNOWH7Jac",
+                                          "url":  "https://www.youtube.com/watch?v=W8QNOWH7Jac",
+                                          "duration_sec":  228
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "I\u0027m A King (Original Motion Picture Soundtrack)",
+                       "album_id":  "OLAK5uy_lamGiB6PH0V4QK46WTzqGbj3D84PQxfg4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bobby Sessions \u0026 Megan Thee Stallion - \"I\u0027m A King\" (TikTok Compilation)",
+                                          "youtube_id":  "NkiJ84VeDkA",
+                                          "url":  "https://www.youtube.com/watch?v=NkiJ84VeDkA",
+                                          "duration_sec":  197
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Ride Or Die (From \"Queen \u0026 Slim: The Soundtrack\")",
+                       "album_id":  "OLAK5uy_mOMaDjtLd7A4LHtIEAH6BbrAJZ_kjMVK4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Megan Thee Stallion x VickeeLo – Ride Or Die [Official Video]",
+                                          "youtube_id":  "HS5MHrCsE5U",
+                                          "url":  "https://www.youtube.com/watch?v=HS5MHrCsE5U",
+                                          "duration_sec":  148
+                                      }
+                                  ]
+                   }
+               ]
+}

@@ -1,0 +1,2967 @@
+﻿{
+    "cartridge_title":  " discography",
+    "artist":  null,
+    "albums":  [
+                   {
+                       "album_title":  "The Gaming EP",
+                       "album_id":  "OLAK5uy_kZUokKk_qVto2pUZ1NGpTzjHh15t6tBm4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MÖTLEY CRÜE - DIGITAL RE-MASTER OF ICONIC ALBUM DR. FEELGOOD",
+                                          "youtube_id":  "J69XCX3B2mE",
+                                          "url":  "https://www.youtube.com/watch?v=J69XCX3B2mE",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Wild Side (Lyric Video 2017)",
+                                          "youtube_id":  "h2snOk-QZH8",
+                                          "url":  "https://www.youtube.com/watch?v=h2snOk-QZH8",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Looks That Kill (Official Music Video)",
+                                          "youtube_id":  "9wPHxQMgdKs",
+                                          "url":  "https://www.youtube.com/watch?v=9wPHxQMgdKs",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Motley Crue - Too Young To Fall In Love (Official HD Remaster)",
+                                          "youtube_id":  "QlKaGou7D-g",
+                                          "url":  "https://www.youtube.com/watch?v=QlKaGou7D-g",
+                                          "duration_sec":  216
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Too Fast For Love (Leathür Records Version)",
+                       "album_id":  "OLAK5uy_nJTOvF9wuFqAO5qfvqGQQj_AUORZTkCdc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Live Wire (LEATHÜR RECORDS BLACK \u0026 WHITE 4K VERSION)",
+                                          "youtube_id":  "lpT7r7tJjQM",
+                                          "url":  "https://www.youtube.com/watch?v=lpT7r7tJjQM",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Public Enemy #1 (Leathür Records Version)",
+                                          "youtube_id":  "Kief2RMQ3bo",
+                                          "url":  "https://www.youtube.com/watch?v=Kief2RMQ3bo",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MÖTLEY CRÜE - TAKE ME TO THE TOP (LEATHÜR RECORDS VERSION) ",
+                                          "youtube_id":  "9CtilrBHQqE",
+                                          "url":  "https://www.youtube.com/watch?v=9CtilrBHQqE",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Merry-Go-Round (Leathür Records Version)",
+                                          "youtube_id":  "j_9XmrN-Ch0",
+                                          "url":  "https://www.youtube.com/watch?v=j_9XmrN-Ch0",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Piece Of Your Action (Leathür Records Version)",
+                                          "youtube_id":  "lR1YTyk2t78",
+                                          "url":  "https://www.youtube.com/watch?v=lR1YTyk2t78",
+                                          "duration_sec":  282
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Starry Eyes (Leathür Records Version)",
+                                          "youtube_id":  "ssINEmkWJew",
+                                          "url":  "https://www.youtube.com/watch?v=ssINEmkWJew",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stick To Your Guns (Leathür Records Version)",
+                                          "youtube_id":  "m0QIIULBqbs",
+                                          "url":  "https://www.youtube.com/watch?v=m0QIIULBqbs",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Come On And Dance (Leathür Records Version)",
+                                          "youtube_id":  "Ym4eAAJVlGk",
+                                          "url":  "https://www.youtube.com/watch?v=Ym4eAAJVlGk",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Too Fast for Love (Leathür Records Version)",
+                                          "youtube_id":  "19Jp-8HyDm8",
+                                          "url":  "https://www.youtube.com/watch?v=19Jp-8HyDm8",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "On with the Show (Leathür Records Version)",
+                                          "youtube_id":  "y4iclmwdQDU",
+                                          "url":  "https://www.youtube.com/watch?v=y4iclmwdQDU",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Nobody Knows What It’s Like To Be Lonely (Official Video)",
+                                          "youtube_id":  "hcHiozfNGdM",
+                                          "url":  "https://www.youtube.com/watch?v=hcHiozfNGdM",
+                                          "duration_sec":  361
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Theatre of Pain (40th Anniversary)",
+                       "album_id":  "OLAK5uy_kSrXTswiY35epdNvS81SeX9yong-sBb-o",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "City Boy Blues (2021- Remaster)",
+                                          "youtube_id":  "neWASjAoajw",
+                                          "url":  "https://www.youtube.com/watch?v=neWASjAoajw",
+                                          "duration_sec":  248
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Smokin In The Boys Room",
+                                          "youtube_id":  "5oVBvxA0mm0",
+                                          "url":  "https://www.youtube.com/watch?v=5oVBvxA0mm0",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Louder Than Hell (2021- Remaster)",
+                                          "youtube_id":  "inoCm5tZd4A",
+                                          "url":  "https://www.youtube.com/watch?v=inoCm5tZd4A",
+                                          "duration_sec":  152
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Keep Your Eye On The Money (2021- Remaster)",
+                                          "youtube_id":  "2M-rdvyNKCs",
+                                          "url":  "https://www.youtube.com/watch?v=2M-rdvyNKCs",
+                                          "duration_sec":  279
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Home Sweet Home (Official HD Remaster)",
+                                          "youtube_id":  "4OZuXAFsMSw",
+                                          "url":  "https://www.youtube.com/watch?v=4OZuXAFsMSw",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tonight (We Need A Lover) (2021- Remaster)",
+                                          "youtube_id":  "tkRjShrm2as",
+                                          "url":  "https://www.youtube.com/watch?v=tkRjShrm2as",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Use It or Lose It (2021- Remaster)",
+                                          "youtube_id":  "YeaglTPVx84",
+                                          "url":  "https://www.youtube.com/watch?v=YeaglTPVx84",
+                                          "duration_sec":  158
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Save Our Souls (2021- Remaster)",
+                                          "youtube_id":  "QlUhZfFHp50",
+                                          "url":  "https://www.youtube.com/watch?v=QlUhZfFHp50",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Raise Your Hands To Rock (2021- Remaster)",
+                                          "youtube_id":  "UGOQh8BDTdU",
+                                          "url":  "https://www.youtube.com/watch?v=UGOQh8BDTdU",
+                                          "duration_sec":  167
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fight for Your Rights (2021- Remaster)",
+                                          "youtube_id":  "GBU-YCf934M",
+                                          "url":  "https://www.youtube.com/watch?v=GBU-YCf934M",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Louder Than Hell / Drum Solo (Live In Long Beach)",
+                                          "youtube_id":  "G8v47HhWRgU",
+                                          "url":  "https://www.youtube.com/watch?v=G8v47HhWRgU",
+                                          "duration_sec":  493
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Smokin’ In The Boys Room (Live In Long Beach)",
+                                          "youtube_id":  "LFtIfuxFgYU",
+                                          "url":  "https://www.youtube.com/watch?v=LFtIfuxFgYU",
+                                          "duration_sec":  387
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "City Boy Blues (Live In Long Beach)",
+                                          "youtube_id":  "-djj9GTKbkk",
+                                          "url":  "https://www.youtube.com/watch?v=-djj9GTKbkk",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Home Sweet Home (Live In Long Beach)",
+                                          "youtube_id":  "LUVE4N9t_kM",
+                                          "url":  "https://www.youtube.com/watch?v=LUVE4N9t_kM",
+                                          "duration_sec":  237
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Keep Your Eye On The Money Live (Lyric Video)",
+                                          "youtube_id":  "G_A-M6P6v1Y",
+                                          "url":  "https://www.youtube.com/watch?v=G_A-M6P6v1Y",
+                                          "duration_sec":  245
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "From The Beginning",
+                       "album_id":  "OLAK5uy_lMkvkcTLONBUPPGACdaQINuc5Qe8VHMwU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Live Wire (Official Music Video)",
+                                          "youtube_id":  "Ahq4blDfU5s",
+                                          "url":  "https://www.youtube.com/watch?v=Ahq4blDfU5s",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Take Me To The Top (Official Music Video)",
+                                          "youtube_id":  "7RoP1uXIdwM",
+                                          "url":  "https://www.youtube.com/watch?v=7RoP1uXIdwM",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Shout At The Devil - 2019 (Official Music Video)",
+                                          "youtube_id":  "utyXQqZ35do",
+                                          "url":  "https://www.youtube.com/watch?v=utyXQqZ35do",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Looks That Kill (Official Music Video)",
+                                          "youtube_id":  "9wPHxQMgdKs",
+                                          "url":  "https://www.youtube.com/watch?v=9wPHxQMgdKs",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Motley Crue - Too Young To Fall In Love (Official HD Remaster)",
+                                          "youtube_id":  "QlKaGou7D-g",
+                                          "url":  "https://www.youtube.com/watch?v=QlKaGou7D-g",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Smokin In The Boys Room",
+                                          "youtube_id":  "5oVBvxA0mm0",
+                                          "url":  "https://www.youtube.com/watch?v=5oVBvxA0mm0",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Home Sweet Home (Official HD Remaster)",
+                                          "youtube_id":  "4OZuXAFsMSw",
+                                          "url":  "https://www.youtube.com/watch?v=4OZuXAFsMSw",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Girls Girls Girls (Lyric Video 2017)",
+                                          "youtube_id":  "TRkkxs5ULC4",
+                                          "url":  "https://www.youtube.com/watch?v=TRkkxs5ULC4",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Wild Side (Lyric Video 2017)",
+                                          "youtube_id":  "h2snOk-QZH8",
+                                          "url":  "https://www.youtube.com/watch?v=h2snOk-QZH8",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MÖTLEY CRÜE - DIGITAL RE-MASTER OF ICONIC ALBUM DR. FEELGOOD",
+                                          "youtube_id":  "J69XCX3B2mE",
+                                          "url":  "https://www.youtube.com/watch?v=J69XCX3B2mE",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Without You (Official Video)",
+                                          "youtube_id":  "aoHAV9WWui8",
+                                          "url":  "https://www.youtube.com/watch?v=aoHAV9WWui8",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kickstart My Heart (2024 Remaster)",
+                                          "youtube_id":  "m8ZLX1JWV4Y",
+                                          "url":  "https://www.youtube.com/watch?v=m8ZLX1JWV4Y",
+                                          "duration_sec":  284
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Don’t Go Away Mad (Just Go Away) (Official Music Video)",
+                                          "youtube_id":  "QNCM8IjtQ-o",
+                                          "url":  "https://www.youtube.com/watch?v=QNCM8IjtQ-o",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Same Ol\u0027 Situation (S.O.S.) (Official Music Video 2019)",
+                                          "youtube_id":  "C2UTzWKGJqw",
+                                          "url":  "https://www.youtube.com/watch?v=C2UTzWKGJqw",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Primal Scream (Uncensored)",
+                                          "youtube_id":  "neq4QhMtNFY",
+                                          "url":  "https://www.youtube.com/watch?v=neq4QhMtNFY",
+                                          "duration_sec":  321
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Saints of Los Angeles (Official Music Video)",
+                                          "youtube_id":  "IR2QmRJNS4w",
+                                          "url":  "https://www.youtube.com/watch?v=IR2QmRJNS4w",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - The Dirt (Est. 1981) (feat. Machine Gun Kelly)",
+                                          "youtube_id":  "QfenIwtoQzk",
+                                          "url":  "https://www.youtube.com/watch?v=QfenIwtoQzk",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Dogs Of War (Official Music Video)",
+                                          "youtube_id":  "6bCAizfzcgI",
+                                          "url":  "https://www.youtube.com/watch?v=6bCAizfzcgI",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Cancelled",
+                                          "youtube_id":  "3nQguts4uwk",
+                                          "url":  "https://www.youtube.com/watch?v=3nQguts4uwk",
+                                          "duration_sec":  299
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Home Sweet Home - Featuring Dolly Parton (Official Music Video)",
+                                          "youtube_id":  "U3Xw6Sm3lQY",
+                                          "url":  "https://www.youtube.com/watch?v=U3Xw6Sm3lQY",
+                                          "duration_sec":  252
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Shout At The Devil (40th Anniversary; Deluxe Version)",
+                       "album_id":  "OLAK5uy_kt_srea_fOfi2Wmk8_ZUB8U65Gvw7PphM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "In the Beginning (2021- Remaster)",
+                                          "youtube_id":  "u4IRT0eagiY",
+                                          "url":  "https://www.youtube.com/watch?v=u4IRT0eagiY",
+                                          "duration_sec":  75
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Shout At The Devil - 2019 (Official Music Video)",
+                                          "youtube_id":  "utyXQqZ35do",
+                                          "url":  "https://www.youtube.com/watch?v=utyXQqZ35do",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Looks That Kill (Official Music Video)",
+                                          "youtube_id":  "9wPHxQMgdKs",
+                                          "url":  "https://www.youtube.com/watch?v=9wPHxQMgdKs",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bastard (2021- Remaster)",
+                                          "youtube_id":  "V4BR5FLDRvU",
+                                          "url":  "https://www.youtube.com/watch?v=V4BR5FLDRvU",
+                                          "duration_sec":  173
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "God Bless the Children of the Beast (2021- Remaster)",
+                                          "youtube_id":  "E7ekPoIsQRw",
+                                          "url":  "https://www.youtube.com/watch?v=E7ekPoIsQRw",
+                                          "duration_sec":  91
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Helter Skelter (2021- Remaster)",
+                                          "youtube_id":  "l61kil2YhJ0",
+                                          "url":  "https://www.youtube.com/watch?v=l61kil2YhJ0",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Red Hot (Official Audio)",
+                                          "youtube_id":  "Oh7oXAtmzW0",
+                                          "url":  "https://www.youtube.com/watch?v=Oh7oXAtmzW0",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Motley Crue - Too Young To Fall In Love (Official HD Remaster)",
+                                          "youtube_id":  "QlKaGou7D-g",
+                                          "url":  "https://www.youtube.com/watch?v=QlKaGou7D-g",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Knock \u0027Em Dead, Kid (2021- Remaster)",
+                                          "youtube_id":  "BjltjW8ebZM",
+                                          "url":  "https://www.youtube.com/watch?v=BjltjW8ebZM",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ten Seconds to Love (2021- Remaster)",
+                                          "youtube_id":  "lEwaMmT6D44",
+                                          "url":  "https://www.youtube.com/watch?v=lEwaMmT6D44",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Danger (2021- Remaster)",
+                                          "youtube_id":  "B8F0bpZyW-s",
+                                          "url":  "https://www.youtube.com/watch?v=B8F0bpZyW-s",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Black Widow (Demo) (2023 Remaster)",
+                                          "youtube_id":  "4S9a5m7URLw",
+                                          "url":  "https://www.youtube.com/watch?v=4S9a5m7URLw",
+                                          "duration_sec":  271
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Motley Crüe - Hotter Than Hell (DEMO For Louder Than Hell) Remastered",
+                                          "youtube_id":  "4pVsDknoNtg",
+                                          "url":  "https://www.youtube.com/watch?v=4pVsDknoNtg",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Shout At The Devil (Demo) (2023 Remaster)",
+                                          "youtube_id":  "QDBO7-ZwESU",
+                                          "url":  "https://www.youtube.com/watch?v=QDBO7-ZwESU",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Looks That Kill (Demo) (2023 Remaster)",
+                                          "youtube_id":  "qLwPJrNXCeo",
+                                          "url":  "https://www.youtube.com/watch?v=qLwPJrNXCeo",
+                                          "duration_sec":  306
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Too Young To Fall In Love (Demo) (2023 Remaster)",
+                                          "youtube_id":  "VmHTxe2vshI",
+                                          "url":  "https://www.youtube.com/watch?v=VmHTxe2vshI",
+                                          "duration_sec":  185
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "New Tattoo",
+                       "album_id":  "OLAK5uy_noceF_piTOkud76zA11Nk06AtbIw4mmaY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Hell on High Heels (Official Visualizer)",
+                                          "youtube_id":  "sV_4IbiIKH8",
+                                          "url":  "https://www.youtube.com/watch?v=sV_4IbiIKH8",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Treat Me Like the Dog I Am (Official Visualizer)",
+                                          "youtube_id":  "8WpEQC0Hh24",
+                                          "url":  "https://www.youtube.com/watch?v=8WpEQC0Hh24",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - New Tattoo (Official Visualizer)",
+                                          "youtube_id":  "cJX5Of0vSQQ",
+                                          "url":  "https://www.youtube.com/watch?v=cJX5Of0vSQQ",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Dragstrip Superstar (Official Visualizer)",
+                                          "youtube_id":  "jcE8upY36oE",
+                                          "url":  "https://www.youtube.com/watch?v=jcE8upY36oE",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - 1st Band On The Moon (Official Visualizer)",
+                                          "youtube_id":  "lNrbsvKkadM",
+                                          "url":  "https://www.youtube.com/watch?v=lNrbsvKkadM",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - She Needs Rock \u0026 Roll (Official Visualizer)",
+                                          "youtube_id":  "uptb8rbhSt4",
+                                          "url":  "https://www.youtube.com/watch?v=uptb8rbhSt4",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Punched In The Teeth By Love (Official Audio)",
+                                          "youtube_id":  "vzRsniCZPRg",
+                                          "url":  "https://www.youtube.com/watch?v=vzRsniCZPRg",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Hollywood Ending (Official Audio)",
+                                          "youtube_id":  "50MlKr0EKxU",
+                                          "url":  "https://www.youtube.com/watch?v=50MlKr0EKxU",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Fake (Official Audio)",
+                                          "youtube_id":  "2wFBdFj2cKg",
+                                          "url":  "https://www.youtube.com/watch?v=2wFBdFj2cKg",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Porno Star (Official Audio)",
+                                          "youtube_id":  "NIv1Yyfd-hs",
+                                          "url":  "https://www.youtube.com/watch?v=NIv1Yyfd-hs",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - White Punks On Dope (Official Audio)",
+                                          "youtube_id":  "1zGh2xtcTNs",
+                                          "url":  "https://www.youtube.com/watch?v=1zGh2xtcTNs",
+                                          "duration_sec":  220
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Supersonic And Demonic Relics",
+                       "album_id":  "OLAK5uy_lD1nLatos2x4BMJYsMTX5RETQygSjFj50",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Teaser",
+                                          "youtube_id":  "XJbthwa9Yg4",
+                                          "url":  "https://www.youtube.com/watch?v=XJbthwa9Yg4",
+                                          "duration_sec":  318
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Primal Scream (Uncensored)",
+                                          "youtube_id":  "neq4QhMtNFY",
+                                          "url":  "https://www.youtube.com/watch?v=neq4QhMtNFY",
+                                          "duration_sec":  321
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sinners \u0026 Saints",
+                                          "youtube_id":  "f_E4ASMWUf8",
+                                          "url":  "https://www.youtube.com/watch?v=f_E4ASMWUf8",
+                                          "duration_sec":  147
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Monsterous",
+                                          "youtube_id":  "-A7jKYioo38",
+                                          "url":  "https://www.youtube.com/watch?v=-A7jKYioo38",
+                                          "duration_sec":  64
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Say Yeah",
+                                          "youtube_id":  "w7BdCFLNl9c",
+                                          "url":  "https://www.youtube.com/watch?v=w7BdCFLNl9c",
+                                          "duration_sec":  306
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Planet Boom",
+                                          "youtube_id":  "-5yDpKNfkkQ",
+                                          "url":  "https://www.youtube.com/watch?v=-5yDpKNfkkQ",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bittersuite",
+                                          "youtube_id":  "Zb3hR6Nd2Jk",
+                                          "url":  "https://www.youtube.com/watch?v=Zb3hR6Nd2Jk",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Father",
+                                          "youtube_id":  "vZauW28PP60",
+                                          "url":  "https://www.youtube.com/watch?v=vZauW28PP60",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Anarchy in the U.K. (Official Music Video)",
+                                          "youtube_id":  "qrUOd-L0mbA",
+                                          "url":  "https://www.youtube.com/watch?v=qrUOd-L0mbA",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "So Good, So Bad",
+                                          "youtube_id":  "6Zuat1dg6h4",
+                                          "url":  "https://www.youtube.com/watch?v=6Zuat1dg6h4",
+                                          "duration_sec":  238
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hooligan\u0027s Holiday (Extended Holiday Version by Skinny Puppy)",
+                                          "youtube_id":  "_D3S1RLbqrw",
+                                          "url":  "https://www.youtube.com/watch?v=_D3S1RLbqrw",
+                                          "duration_sec":  668
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rock \u0027N\u0027 Roll Junkie",
+                                          "youtube_id":  "bbFS9bGvCKw",
+                                          "url":  "https://www.youtube.com/watch?v=bbFS9bGvCKw",
+                                          "duration_sec":  242
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Angela",
+                                          "youtube_id":  "T-3RbQQ2SdY",
+                                          "url":  "https://www.youtube.com/watch?v=T-3RbQQ2SdY",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mood Ring",
+                                          "youtube_id":  "raP41DjKCPk",
+                                          "url":  "https://www.youtube.com/watch?v=raP41DjKCPk",
+                                          "duration_sec":  143
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dr. Feelgood (Live)",
+                                          "youtube_id":  "iQc43579bsA",
+                                          "url":  "https://www.youtube.com/watch?v=iQc43579bsA",
+                                          "duration_sec":  399
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Saints Of Los Angeles",
+                       "album_id":  "OLAK5uy_lzUhzpWzyrtSreMJPiNOtSaOEii4vUKms",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MÖTLEY CRÜE - L.A.M.F (Official Audio)",
+                                          "youtube_id":  "YH9Wqic0JqY",
+                                          "url":  "https://www.youtube.com/watch?v=YH9Wqic0JqY",
+                                          "duration_sec":  82
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MÖTLEY CRÜE - Face Down In The Dirt (Official Audio)",
+                                          "youtube_id":  "ImkrdgyRG0M",
+                                          "url":  "https://www.youtube.com/watch?v=ImkrdgyRG0M",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MÖTLEY CRÜE - What\u0027s It Gonna Take (Official Audio)",
+                                          "youtube_id":  "Q_EgDtHHpiI",
+                                          "url":  "https://www.youtube.com/watch?v=Q_EgDtHHpiI",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MÖTLEY CRÜE - Down at the Whisky (Official Audio)",
+                                          "youtube_id":  "WOd9AjF2o_E",
+                                          "url":  "https://www.youtube.com/watch?v=WOd9AjF2o_E",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Saints of Los Angeles (Official Music Video)",
+                                          "youtube_id":  "IR2QmRJNS4w",
+                                          "url":  "https://www.youtube.com/watch?v=IR2QmRJNS4w",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MÖTLEY CRÜE - Mutherfucker of the Year (Official Audio)",
+                                          "youtube_id":  "bIT0oH3Di7c",
+                                          "url":  "https://www.youtube.com/watch?v=bIT0oH3Di7c",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MÖTLEY CRÜE - The Animal in Me (Official Audio)",
+                                          "youtube_id":  "DXo1XIfxK8A",
+                                          "url":  "https://www.youtube.com/watch?v=DXo1XIfxK8A",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MÖTLEY CRÜE  - Welcome to the Machine (Official Audio)",
+                                          "youtube_id":  "sdmRHIu3_H4",
+                                          "url":  "https://www.youtube.com/watch?v=sdmRHIu3_H4",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MÖTLEY CRÜE - Just Another Psycho (Official Audio)",
+                                          "youtube_id":  "QQAK-7y1oGw",
+                                          "url":  "https://www.youtube.com/watch?v=QQAK-7y1oGw",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MÖTLEY CRÜE - Chicks = Trouble (Official Audio)",
+                                          "youtube_id":  "r78UXjeaXiY",
+                                          "url":  "https://www.youtube.com/watch?v=r78UXjeaXiY",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MÖTLEY CRÜE  - This Ain\u0027t a Love Song (Official Audio)",
+                                          "youtube_id":  "KsUEG8WNiAE",
+                                          "url":  "https://www.youtube.com/watch?v=KsUEG8WNiAE",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - White Trash Circus (Official Music Video)",
+                                          "youtube_id":  "WDvWzTiOesM",
+                                          "url":  "https://www.youtube.com/watch?v=WDvWzTiOesM",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MÖTLEY CRÜE - Goin\u0027 Out Swingin\u0027 (Official Audio)",
+                                          "youtube_id":  "j8rcRra_hGw",
+                                          "url":  "https://www.youtube.com/watch?v=j8rcRra_hGw",
+                                          "duration_sec":  208
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Too Fast For Love A Millennium Tribute To Motley",
+                       "album_id":  "OLAK5uy_mPjlS08fc1weGTWK_g9pTWMKPT570rOwI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Too Fast For Love- The RadioVipers",
+                                          "youtube_id":  "UHkrBOurMtc",
+                                          "url":  "https://www.youtube.com/watch?v=UHkrBOurMtc",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dr. Feelgood- Marko Pukkila/Phil Lewis/Keri Kelli/Erik Turner/Frankie Banali",
+                                          "youtube_id":  "vdOfpF9jHDM",
+                                          "url":  "https://www.youtube.com/watch?v=vdOfpF9jHDM",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Public Enemy # 1- Richard Kendrick",
+                                          "youtube_id":  "KWKGVLuuU88",
+                                          "url":  "https://www.youtube.com/watch?v=KWKGVLuuU88",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Power To The Music- Chris Catena/Blues Saraceno",
+                                          "youtube_id":  "a-iAIiwV5gU",
+                                          "url":  "https://www.youtube.com/watch?v=a-iAIiwV5gU",
+                                          "duration_sec":  286
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Starry Eyes- Rock N\u0027 Roll Junkies Ftring. Vince Neil Wharton",
+                                          "youtube_id":  "EVeg9OvRgNs",
+                                          "url":  "https://www.youtube.com/watch?v=EVeg9OvRgNs",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027T Go Away Mad (Just Go Away) - Pretty In Stereo",
+                                          "youtube_id":  "8Q0AytwN4j0",
+                                          "url":  "https://www.youtube.com/watch?v=8Q0AytwN4j0",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Piece Of Your Action- Derrick LeFevre",
+                                          "youtube_id":  "whTfNH5Fe14",
+                                          "url":  "https://www.youtube.com/watch?v=whTfNH5Fe14",
+                                          "duration_sec":  285
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Home Sweet Home- John Corabi/Fred Coury/Alex Grossi",
+                                          "youtube_id":  "C_8uukYRdZg",
+                                          "url":  "https://www.youtube.com/watch?v=C_8uukYRdZg",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Livewire- The Fakes",
+                                          "youtube_id":  "sCK1Rx_zhtI",
+                                          "url":  "https://www.youtube.com/watch?v=sCK1Rx_zhtI",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "City Boy Blues- Reckless Fortune (With Mark Hitt \u0026 Felix Hanneman)",
+                                          "youtube_id":  "7OpZXn5ugtw",
+                                          "url":  "https://www.youtube.com/watch?v=7OpZXn5ugtw",
+                                          "duration_sec":  274
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Use It Or Lose It- Corey Craven",
+                                          "youtube_id":  "3xsULeDOIpg",
+                                          "url":  "https://www.youtube.com/watch?v=3xsULeDOIpg",
+                                          "duration_sec":  150
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blue- Anthony Chue Ftring. Nataraj And The Clandestine",
+                                          "youtube_id":  "Yw1DAZDwepc",
+                                          "url":  "https://www.youtube.com/watch?v=Yw1DAZDwepc",
+                                          "duration_sec":  249
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Carnival Of Sins: Live",
+                       "album_id":  "OLAK5uy_mgLqKLOu5dOdOtBT3ygfUfHhs5pGa2-g4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Shout At The Devil - Carnival Of Sins (Live) [Official Audio]",
+                                          "youtube_id":  "klABMt_Ypas",
+                                          "url":  "https://www.youtube.com/watch?v=klABMt_Ypas",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Too Fast For Love - Carnival Of Sins (Live) [Official Audio]",
+                                          "youtube_id":  "NfnSfuBdIhg",
+                                          "url":  "https://www.youtube.com/watch?v=NfnSfuBdIhg",
+                                          "duration_sec":  242
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Ten Seconds to Love - Carnival Of Sins (Live) [Official Audio]",
+                                          "youtube_id":  "y41pyvZzacw",
+                                          "url":  "https://www.youtube.com/watch?v=y41pyvZzacw",
+                                          "duration_sec":  339
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Red Hot - Carnival Of Sins (Live) [Official Audio]",
+                                          "youtube_id":  "Sx_enZU9UL8",
+                                          "url":  "https://www.youtube.com/watch?v=Sx_enZU9UL8",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "On with the Show (Live)",
+                                          "youtube_id":  "nk3InRnCIbQ",
+                                          "url":  "https://www.youtube.com/watch?v=nk3InRnCIbQ",
+                                          "duration_sec":  282
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Too Young to Fall in Love - Carnival Of Sins (Live) [Official Audio]",
+                                          "youtube_id":  "M_Omm0Wld9A",
+                                          "url":  "https://www.youtube.com/watch?v=M_Omm0Wld9A",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Looks That Kill - Carnival of Sins (Live) [Official Audio]",
+                                          "youtube_id":  "VOnpkvGg_cM",
+                                          "url":  "https://www.youtube.com/watch?v=VOnpkvGg_cM",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Louder Than Hell - Carnival Of Sins (Live) [Official Audio]",
+                                          "youtube_id":  "B4oGo4-mVYg",
+                                          "url":  "https://www.youtube.com/watch?v=B4oGo4-mVYg",
+                                          "duration_sec":  156
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Live Wire - Carnival of Sins (Live) [Official Audio]",
+                                          "youtube_id":  "vpPvic9Z1qs",
+                                          "url":  "https://www.youtube.com/watch?v=vpPvic9Z1qs",
+                                          "duration_sec":  397
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Girls, Girls, Girls - Carnival Of Sins (Live) [Official Audio]",
+                                          "youtube_id":  "MbUaAHVURX0",
+                                          "url":  "https://www.youtube.com/watch?v=MbUaAHVURX0",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Wild Side - Carnival Of Sins (Live) [Official Audio]",
+                                          "youtube_id":  "Dhz4XS0GW9g",
+                                          "url":  "https://www.youtube.com/watch?v=Dhz4XS0GW9g",
+                                          "duration_sec":  311
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Don\u0027t Go Away Mad (Just Go Away) - Carnival Of Sins (Live) [Official Audio]",
+                                          "youtube_id":  "BpbpN6cZcsE",
+                                          "url":  "https://www.youtube.com/watch?v=BpbpN6cZcsE",
+                                          "duration_sec":  311
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Primal Scream - Carnival Of Sins (Live) [Official Audio]",
+                                          "youtube_id":  "8uaPiLgBq6I",
+                                          "url":  "https://www.youtube.com/watch?v=8uaPiLgBq6I",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Glitter - Carnival Of Sins (Live) [Official Audio]",
+                                          "youtube_id":  "SSrLOhGz8Mg",
+                                          "url":  "https://www.youtube.com/watch?v=SSrLOhGz8Mg",
+                                          "duration_sec":  152
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Without You - Carnival Of Sins (Live) [Official Audio]",
+                                          "youtube_id":  "TNFswJm39YQ",
+                                          "url":  "https://www.youtube.com/watch?v=TNFswJm39YQ",
+                                          "duration_sec":  100
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Home Sweet Home - Carnival Of Sins (Live) [Official Audio]",
+                                          "youtube_id":  "SZDuiDYyhOI",
+                                          "url":  "https://www.youtube.com/watch?v=SZDuiDYyhOI",
+                                          "duration_sec":  330
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Dr. Feelgood - Carnival Of Sins (Live) [Official Audio]",
+                                          "youtube_id":  "KiIOxwSiD9w",
+                                          "url":  "https://www.youtube.com/watch?v=KiIOxwSiD9w",
+                                          "duration_sec":  344
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Same Ol\u0027 Situation S.O.S - Carnival Of Sins (Live) [Official Audio]",
+                                          "youtube_id":  "7i1YHZbIOAA",
+                                          "url":  "https://www.youtube.com/watch?v=7i1YHZbIOAA",
+                                          "duration_sec":  279
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Sick Love Song - Carnival Of Sins (Live) [Official Audio]",
+                                          "youtube_id":  "I_tQKdd25_4",
+                                          "url":  "https://www.youtube.com/watch?v=I_tQKdd25_4",
+                                          "duration_sec":  258
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - If I Die Tomorrow - Carnival Of Sins (Live) [Official Audio]",
+                                          "youtube_id":  "0Gmry-lXA6U",
+                                          "url":  "https://www.youtube.com/watch?v=0Gmry-lXA6U",
+                                          "duration_sec":  269
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Kickstart My Heart - Carnival Of Sins (Live) [Official Audio]",
+                                          "youtube_id":  "yUTmeDtqlyk",
+                                          "url":  "https://www.youtube.com/watch?v=yUTmeDtqlyk",
+                                          "duration_sec":  422
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Helter Skelter - Carnival Of Sins (Live) [Official Audio]",
+                                          "youtube_id":  "mwIsXHZivu4",
+                                          "url":  "https://www.youtube.com/watch?v=mwIsXHZivu4",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Anarchy in the U.K. - Carnival Of Sins (Live) [Official Audio]",
+                                          "youtube_id":  "voscvXRMbq8",
+                                          "url":  "https://www.youtube.com/watch?v=voscvXRMbq8",
+                                          "duration_sec":  329
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Live: Entertainment Or Death",
+                       "album_id":  "OLAK5uy_mVPzMHoFoS9kX9WVr3bmPYPa8KYrYMSjc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Looks That Kill (Live)",
+                                          "youtube_id":  "xrUkLtKoXUg",
+                                          "url":  "https://www.youtube.com/watch?v=xrUkLtKoXUg",
+                                          "duration_sec":  367
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Knock \u0027Em Dead, Kid (Live)",
+                                          "youtube_id":  "Iriw3RePDj0",
+                                          "url":  "https://www.youtube.com/watch?v=Iriw3RePDj0",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Too Young to Fall in Love (Live)",
+                                          "youtube_id":  "vgDr_MafiBw",
+                                          "url":  "https://www.youtube.com/watch?v=vgDr_MafiBw",
+                                          "duration_sec":  238
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Live Wire (Live)",
+                                          "youtube_id":  "tuGFWtDiyrI",
+                                          "url":  "https://www.youtube.com/watch?v=tuGFWtDiyrI",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Public Enemy #1 (Live)",
+                                          "youtube_id":  "CYHw8rCeDKU",
+                                          "url":  "https://www.youtube.com/watch?v=CYHw8rCeDKU",
+                                          "duration_sec":  294
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Shout at the Devil (Live)",
+                                          "youtube_id":  "r6Ug-i_HXr0",
+                                          "url":  "https://www.youtube.com/watch?v=r6Ug-i_HXr0",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Merry-Go-Round (Live)",
+                                          "youtube_id":  "goawaXz7G7Q",
+                                          "url":  "https://www.youtube.com/watch?v=goawaXz7G7Q",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ten Seconds to Love (Live)",
+                                          "youtube_id":  "cEiMSXOfUPE",
+                                          "url":  "https://www.youtube.com/watch?v=cEiMSXOfUPE",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Piece Of Your Action (Live)",
+                                          "youtube_id":  "A4xsOmSW_MM",
+                                          "url":  "https://www.youtube.com/watch?v=A4xsOmSW_MM",
+                                          "duration_sec":  247
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Starry Eyes (Live)",
+                                          "youtube_id":  "ip0WN_2BKws",
+                                          "url":  "https://www.youtube.com/watch?v=ip0WN_2BKws",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Helter Skelter (Live)",
+                                          "youtube_id":  "2ET288wIKvs",
+                                          "url":  "https://www.youtube.com/watch?v=2ET288wIKvs",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Smokin\u0027 In The Boys Room (Live)",
+                                          "youtube_id":  "zcx40-Iedhc",
+                                          "url":  "https://www.youtube.com/watch?v=zcx40-Iedhc",
+                                          "duration_sec":  319
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Go Away Mad (Just Go Away) (Live)",
+                                          "youtube_id":  "XJcX_Wp_A_M",
+                                          "url":  "https://www.youtube.com/watch?v=XJcX_Wp_A_M",
+                                          "duration_sec":  255
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wild Side (Live)",
+                                          "youtube_id":  "pYufGgwo02U",
+                                          "url":  "https://www.youtube.com/watch?v=pYufGgwo02U",
+                                          "duration_sec":  353
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Girls, Girls, Girls (Live)",
+                                          "youtube_id":  "PyvNVhjcdC8",
+                                          "url":  "https://www.youtube.com/watch?v=PyvNVhjcdC8",
+                                          "duration_sec":  291
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dr. Feelgood (Live)",
+                                          "youtube_id":  "6X6pP-1z7cU",
+                                          "url":  "https://www.youtube.com/watch?v=6X6pP-1z7cU",
+                                          "duration_sec":  314
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Without You (Live)",
+                                          "youtube_id":  "6LhZ8RHsOlQ",
+                                          "url":  "https://www.youtube.com/watch?v=6LhZ8RHsOlQ",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Primal Scream (Live)",
+                                          "youtube_id":  "By7CpGGqCjs",
+                                          "url":  "https://www.youtube.com/watch?v=By7CpGGqCjs",
+                                          "duration_sec":  342
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Same Ol\u0027 Situation (S.O.S.) (Live)",
+                                          "youtube_id":  "sgEMC6WifJI",
+                                          "url":  "https://www.youtube.com/watch?v=sgEMC6WifJI",
+                                          "duration_sec":  274
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Home Sweet Home (Live)",
+                                          "youtube_id":  "wIUjlqxuNEo",
+                                          "url":  "https://www.youtube.com/watch?v=wIUjlqxuNEo",
+                                          "duration_sec":  247
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kickstart My Heart (Live)",
+                                          "youtube_id":  "jEPQaVLvvBE",
+                                          "url":  "https://www.youtube.com/watch?v=jEPQaVLvvBE",
+                                          "duration_sec":  335
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Generation Swine",
+                       "album_id":  "OLAK5uy_n8b6WS8PbCaHQKj80cfFPDeWO1Z3NBim4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Find Myself",
+                                          "youtube_id":  "Rwj8LxmvpS0",
+                                          "url":  "https://www.youtube.com/watch?v=Rwj8LxmvpS0",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Afraid (Official Music Video)",
+                                          "youtube_id":  "rjeFlRPxu8w",
+                                          "url":  "https://www.youtube.com/watch?v=rjeFlRPxu8w",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Flush",
+                                          "youtube_id":  "aYiVu8pF5I8",
+                                          "url":  "https://www.youtube.com/watch?v=aYiVu8pF5I8",
+                                          "duration_sec":  303
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Generation Swine",
+                                          "youtube_id":  "ZZVVgAgtf5Y",
+                                          "url":  "https://www.youtube.com/watch?v=ZZVVgAgtf5Y",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Confessions",
+                                          "youtube_id":  "a6hfjjr_aUY",
+                                          "url":  "https://www.youtube.com/watch?v=a6hfjjr_aUY",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Beauty",
+                                          "youtube_id":  "khqyb1V7lBI",
+                                          "url":  "https://www.youtube.com/watch?v=khqyb1V7lBI",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Glitter",
+                                          "youtube_id":  "7B9-e8wuyNQ",
+                                          "url":  "https://www.youtube.com/watch?v=7B9-e8wuyNQ",
+                                          "duration_sec":  301
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Anybody Out There?",
+                                          "youtube_id":  "bF3lNt8_Pkk",
+                                          "url":  "https://www.youtube.com/watch?v=bF3lNt8_Pkk",
+                                          "duration_sec":  111
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Let Us Prey",
+                                          "youtube_id":  "XHEs7aA86B0",
+                                          "url":  "https://www.youtube.com/watch?v=XHEs7aA86B0",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rocketship",
+                                          "youtube_id":  "dG8HraO8yVA",
+                                          "url":  "https://www.youtube.com/watch?v=dG8HraO8yVA",
+                                          "duration_sec":  125
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "A Rat Like Me",
+                                          "youtube_id":  "CK2vEWXO0hI",
+                                          "url":  "https://www.youtube.com/watch?v=CK2vEWXO0hI",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Shout At The Devil \u002797",
+                                          "youtube_id":  "gI7MyphDFNw",
+                                          "url":  "https://www.youtube.com/watch?v=gI7MyphDFNw",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Brandon",
+                                          "youtube_id":  "j5yhE5GemXc",
+                                          "url":  "https://www.youtube.com/watch?v=j5yhE5GemXc",
+                                          "duration_sec":  206
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Mötley Crüe (Deluxe Version)",
+                       "album_id":  "OLAK5uy_lhxwSqKM_zME5pj5YIAAlhSACnSOVP3xU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Power To The Music",
+                                          "youtube_id":  "twN9gkXFwtU",
+                                          "url":  "https://www.youtube.com/watch?v=twN9gkXFwtU",
+                                          "duration_sec":  313
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Uncle Jack",
+                                          "youtube_id":  "iJnTGm31m9c",
+                                          "url":  "https://www.youtube.com/watch?v=iJnTGm31m9c",
+                                          "duration_sec":  329
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hooligan\u0027s Holiday",
+                                          "youtube_id":  "ynkc_yqr4ZQ",
+                                          "url":  "https://www.youtube.com/watch?v=ynkc_yqr4ZQ",
+                                          "duration_sec":  352
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Misunderstood",
+                                          "youtube_id":  "LoS2_WjRHo8",
+                                          "url":  "https://www.youtube.com/watch?v=LoS2_WjRHo8",
+                                          "duration_sec":  397
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Loveshine",
+                                          "youtube_id":  "dvoniGNA-aY",
+                                          "url":  "https://www.youtube.com/watch?v=dvoniGNA-aY",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Poison Apples",
+                                          "youtube_id":  "mLPxuiI4JzU",
+                                          "url":  "https://www.youtube.com/watch?v=mLPxuiI4JzU",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hammered",
+                                          "youtube_id":  "KjdBHfAtE6k",
+                                          "url":  "https://www.youtube.com/watch?v=KjdBHfAtE6k",
+                                          "duration_sec":  316
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Til Death Do Us Part",
+                                          "youtube_id":  "OyrE1LZInms",
+                                          "url":  "https://www.youtube.com/watch?v=OyrE1LZInms",
+                                          "duration_sec":  364
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Welcome To The Numb",
+                                          "youtube_id":  "UsJdZn3wqYc",
+                                          "url":  "https://www.youtube.com/watch?v=UsJdZn3wqYc",
+                                          "duration_sec":  319
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Smoke The Sky",
+                                          "youtube_id":  "evysXm6POyc",
+                                          "url":  "https://www.youtube.com/watch?v=evysXm6POyc",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Droppin Like Flies",
+                                          "youtube_id":  "Wy7i4d-5xsA",
+                                          "url":  "https://www.youtube.com/watch?v=Wy7i4d-5xsA",
+                                          "duration_sec":  387
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Driftaway",
+                                          "youtube_id":  "N6woCWCP1sk",
+                                          "url":  "https://www.youtube.com/watch?v=N6woCWCP1sk",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hypnotized",
+                                          "youtube_id":  "nhro4GmLBt0",
+                                          "url":  "https://www.youtube.com/watch?v=nhro4GmLBt0",
+                                          "duration_sec":  330
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Babykills (From Quarternary)",
+                                          "youtube_id":  "8xgINU-BDd0",
+                                          "url":  "https://www.youtube.com/watch?v=8xgINU-BDd0",
+                                          "duration_sec":  327
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Livin\u0027 In The Know",
+                                          "youtube_id":  "nuv9_O6Gu3Q",
+                                          "url":  "https://www.youtube.com/watch?v=nuv9_O6Gu3Q",
+                                          "duration_sec":  264
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Dr. Feelgood",
+                       "album_id":  "OLAK5uy_lNyGnvYLVS8E6yOJL1auy4g26qvYE0ycY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "T.n.T (Terror \u0027n Tinseltown)",
+                                          "youtube_id":  "nhlPXMNP3Lc",
+                                          "url":  "https://www.youtube.com/watch?v=nhlPXMNP3Lc",
+                                          "duration_sec":  44
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MÖTLEY CRÜE - DIGITAL RE-MASTER OF ICONIC ALBUM DR. FEELGOOD",
+                                          "youtube_id":  "J69XCX3B2mE",
+                                          "url":  "https://www.youtube.com/watch?v=J69XCX3B2mE",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Slice Of Your Pie",
+                                          "youtube_id":  "P_FfvluPhbM",
+                                          "url":  "https://www.youtube.com/watch?v=P_FfvluPhbM",
+                                          "duration_sec":  272
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rattlesnake Shake",
+                                          "youtube_id":  "OpsojNvX0R4",
+                                          "url":  "https://www.youtube.com/watch?v=OpsojNvX0R4",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Motley Crue - Kickstart My Heart (Official HD Remaster)",
+                                          "youtube_id":  "k0WHSYFY21w",
+                                          "url":  "https://www.youtube.com/watch?v=k0WHSYFY21w",
+                                          "duration_sec":  312
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Without You (Official Video)",
+                                          "youtube_id":  "aoHAV9WWui8",
+                                          "url":  "https://www.youtube.com/watch?v=aoHAV9WWui8",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Same Ol\u0027 Situation (S.O.S.) (Official Music Video 2019)",
+                                          "youtube_id":  "C2UTzWKGJqw",
+                                          "url":  "https://www.youtube.com/watch?v=C2UTzWKGJqw",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sticky Sweet",
+                                          "youtube_id":  "sW1WKf4eDG4",
+                                          "url":  "https://www.youtube.com/watch?v=sW1WKf4eDG4",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "She Goes Down",
+                                          "youtube_id":  "g1gdRMQwrXI",
+                                          "url":  "https://www.youtube.com/watch?v=g1gdRMQwrXI",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Don’t Go Away Mad (Just Go Away) (Official Music Video)",
+                                          "youtube_id":  "QNCM8IjtQ-o",
+                                          "url":  "https://www.youtube.com/watch?v=QNCM8IjtQ-o",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Time For Change",
+                                          "youtube_id":  "YxoK3jlw6LM",
+                                          "url":  "https://www.youtube.com/watch?v=YxoK3jlw6LM",
+                                          "duration_sec":  299
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Girls, Girls, Girls (Deluxe Version)",
+                       "album_id":  "OLAK5uy_mfO8nJN6ToTVFi2njYpRP9OkiHGVXdc28",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Wild Side (Lyric Video 2017)",
+                                          "youtube_id":  "h2snOk-QZH8",
+                                          "url":  "https://www.youtube.com/watch?v=h2snOk-QZH8",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Girls Girls Girls (Lyric Video 2017)",
+                                          "youtube_id":  "TRkkxs5ULC4",
+                                          "url":  "https://www.youtube.com/watch?v=TRkkxs5ULC4",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dancing On Glass",
+                                          "youtube_id":  "xAcaqumTdp8",
+                                          "url":  "https://www.youtube.com/watch?v=xAcaqumTdp8",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bad Boy Boogie",
+                                          "youtube_id":  "jBHpOQVLoTo",
+                                          "url":  "https://www.youtube.com/watch?v=jBHpOQVLoTo",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Nona",
+                                          "youtube_id":  "u-x2HyMt6B0",
+                                          "url":  "https://www.youtube.com/watch?v=u-x2HyMt6B0",
+                                          "duration_sec":  87
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Five Years Dead",
+                                          "youtube_id":  "kl-cvNzTpMs",
+                                          "url":  "https://www.youtube.com/watch?v=kl-cvNzTpMs",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All In The Name Of...",
+                                          "youtube_id":  "pAlh7sLfSdg",
+                                          "url":  "https://www.youtube.com/watch?v=pAlh7sLfSdg",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sumthin\u0027 For Nuthin\u0027",
+                                          "youtube_id":  "O0Y7rAOGBNQ",
+                                          "url":  "https://www.youtube.com/watch?v=O0Y7rAOGBNQ",
+                                          "duration_sec":  290
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - You\u0027re All I Need (Official Music Video)",
+                                          "youtube_id":  "0dldfR1NMow",
+                                          "url":  "https://www.youtube.com/watch?v=0dldfR1NMow",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Jailhouse Rock (Live)",
+                                          "youtube_id":  "LOSa91jXxak",
+                                          "url":  "https://www.youtube.com/watch?v=LOSa91jXxak",
+                                          "duration_sec":  284
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Girls, Girls, Girls (Instrumental)",
+                                          "youtube_id":  "OTHbTcVdrnc",
+                                          "url":  "https://www.youtube.com/watch?v=OTHbTcVdrnc",
+                                          "duration_sec":  339
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wild Side (Instrumental)",
+                                          "youtube_id":  "ZtGO3w90-Vs",
+                                          "url":  "https://www.youtube.com/watch?v=ZtGO3w90-Vs",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rodeo",
+                                          "youtube_id":  "kXUTdwyHNcI",
+                                          "url":  "https://www.youtube.com/watch?v=kXUTdwyHNcI",
+                                          "duration_sec":  255
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Nona (Instrumental)",
+                                          "youtube_id":  "KifheGzbQkA",
+                                          "url":  "https://www.youtube.com/watch?v=KifheGzbQkA",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All In The Name Of... (Live)",
+                                          "youtube_id":  "bdyyEHn86ME",
+                                          "url":  "https://www.youtube.com/watch?v=bdyyEHn86ME",
+                                          "duration_sec":  303
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Theatre of Pain (Deluxe Version)",
+                       "album_id":  "OLAK5uy_mpiKpCU3D12zErtp64qUXUU-o9I08AxHM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "City Boy Blues",
+                                          "youtube_id":  "5hxF4Q7GmyY",
+                                          "url":  "https://www.youtube.com/watch?v=5hxF4Q7GmyY",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Smokin In The Boys Room",
+                                          "youtube_id":  "5oVBvxA0mm0",
+                                          "url":  "https://www.youtube.com/watch?v=5oVBvxA0mm0",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Louder Than Hell",
+                                          "youtube_id":  "eToD9aMTizc",
+                                          "url":  "https://www.youtube.com/watch?v=eToD9aMTizc",
+                                          "duration_sec":  153
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Keep Your Eye On The Money",
+                                          "youtube_id":  "AUmJCv9nvfE",
+                                          "url":  "https://www.youtube.com/watch?v=AUmJCv9nvfE",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Home Sweet Home (Official HD Remaster)",
+                                          "youtube_id":  "4OZuXAFsMSw",
+                                          "url":  "https://www.youtube.com/watch?v=4OZuXAFsMSw",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tonight (We Need A Lover)",
+                                          "youtube_id":  "NZf8PmACBuI",
+                                          "url":  "https://www.youtube.com/watch?v=NZf8PmACBuI",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Use It or Lose It",
+                                          "youtube_id":  "78Z-AVHePTs",
+                                          "url":  "https://www.youtube.com/watch?v=78Z-AVHePTs",
+                                          "duration_sec":  159
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Save Our Souls",
+                                          "youtube_id":  "RCZjqnqEWzI",
+                                          "url":  "https://www.youtube.com/watch?v=RCZjqnqEWzI",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Raise Your Hands To Rock",
+                                          "youtube_id":  "I5jmvyd2Uck",
+                                          "url":  "https://www.youtube.com/watch?v=I5jmvyd2Uck",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fight for Your Rights",
+                                          "youtube_id":  "12nP1YnE9G4",
+                                          "url":  "https://www.youtube.com/watch?v=12nP1YnE9G4",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Home Sweet Home (Demo)",
+                                          "youtube_id":  "Ij_Znz3bZfs",
+                                          "url":  "https://www.youtube.com/watch?v=Ij_Znz3bZfs",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Smokin\u0027 In The Boys Room (Alternate Guitar Solo-Rough Mix)",
+                                          "youtube_id":  "CkFKKwb11yY",
+                                          "url":  "https://www.youtube.com/watch?v=CkFKKwb11yY",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "City Boy Blues (Demo)",
+                                          "youtube_id":  "5MThEdf21Rs",
+                                          "url":  "https://www.youtube.com/watch?v=5MThEdf21Rs",
+                                          "duration_sec":  269
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Home Sweet Home (Instrumental)",
+                                          "youtube_id":  "LSIO4c1y288",
+                                          "url":  "https://www.youtube.com/watch?v=LSIO4c1y288",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Keep Your Eye On The Money (Demo)",
+                                          "youtube_id":  "t_cWq6QzVy0",
+                                          "url":  "https://www.youtube.com/watch?v=t_cWq6QzVy0",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tommy\u0027s Drum Piece From Cherokee Studios",
+                                          "youtube_id":  "jsA00x4w35o",
+                                          "url":  "https://www.youtube.com/watch?v=jsA00x4w35o",
+                                          "duration_sec":  195
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Shout At The Devil",
+                       "album_id":  "OLAK5uy_msp_4mB9Ze426rccLVVx1GgF-RWHApxSc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "In the Beginning",
+                                          "youtube_id":  "zDXuHRvAjl0",
+                                          "url":  "https://www.youtube.com/watch?v=zDXuHRvAjl0",
+                                          "duration_sec":  75
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Shout At The Devil - 2019 (Official Music Video)",
+                                          "youtube_id":  "utyXQqZ35do",
+                                          "url":  "https://www.youtube.com/watch?v=utyXQqZ35do",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Looks That Kill (Official Music Video)",
+                                          "youtube_id":  "9wPHxQMgdKs",
+                                          "url":  "https://www.youtube.com/watch?v=9wPHxQMgdKs",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bastard",
+                                          "youtube_id":  "IaiiOCFy-yk",
+                                          "url":  "https://www.youtube.com/watch?v=IaiiOCFy-yk",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "God Bless the Children of the Beast",
+                                          "youtube_id":  "m0NXnQOMZQw",
+                                          "url":  "https://www.youtube.com/watch?v=m0NXnQOMZQw",
+                                          "duration_sec":  91
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Helter Skelter",
+                                          "youtube_id":  "0v__1UigsCU",
+                                          "url":  "https://www.youtube.com/watch?v=0v__1UigsCU",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Red Hot (Official Audio)",
+                                          "youtube_id":  "Oh7oXAtmzW0",
+                                          "url":  "https://www.youtube.com/watch?v=Oh7oXAtmzW0",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Motley Crue - Too Young To Fall In Love (Official HD Remaster)",
+                                          "youtube_id":  "QlKaGou7D-g",
+                                          "url":  "https://www.youtube.com/watch?v=QlKaGou7D-g",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Knock \u0027Em Dead, Kid",
+                                          "youtube_id":  "ktm6ePHhA78",
+                                          "url":  "https://www.youtube.com/watch?v=ktm6ePHhA78",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ten Seconds to Love",
+                                          "youtube_id":  "-lp3rcuZ0Fk",
+                                          "url":  "https://www.youtube.com/watch?v=-lp3rcuZ0Fk",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Danger",
+                                          "youtube_id":  "vQt4FqxX1A4",
+                                          "url":  "https://www.youtube.com/watch?v=vQt4FqxX1A4",
+                                          "duration_sec":  232
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Greatest Hits (Deluxe)",
+                       "album_id":  "OLAK5uy_k2_DC9hzNxaVquYhxnwB464Vcgmbdt_ho",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Too Fast for Love (Leathür Records Version)",
+                                          "youtube_id":  "dnhvVVbpcKU",
+                                          "url":  "https://www.youtube.com/watch?v=dnhvVVbpcKU",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Shout At The Devil - 2019 (Official Music Video)",
+                                          "youtube_id":  "utyXQqZ35do",
+                                          "url":  "https://www.youtube.com/watch?v=utyXQqZ35do",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Looks That Kill (Official Music Video)",
+                                          "youtube_id":  "9wPHxQMgdKs",
+                                          "url":  "https://www.youtube.com/watch?v=9wPHxQMgdKs",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Motley Crue - Too Young To Fall In Love (Official HD Remaster)",
+                                          "youtube_id":  "QlKaGou7D-g",
+                                          "url":  "https://www.youtube.com/watch?v=QlKaGou7D-g",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Smokin In The Boys Room",
+                                          "youtube_id":  "5oVBvxA0mm0",
+                                          "url":  "https://www.youtube.com/watch?v=5oVBvxA0mm0",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Home Sweet Home (Official HD Remaster)",
+                                          "youtube_id":  "4OZuXAFsMSw",
+                                          "url":  "https://www.youtube.com/watch?v=4OZuXAFsMSw",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Wild Side (Lyric Video 2017)",
+                                          "youtube_id":  "h2snOk-QZH8",
+                                          "url":  "https://www.youtube.com/watch?v=h2snOk-QZH8",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Girls Girls Girls (Lyric Video 2017)",
+                                          "youtube_id":  "TRkkxs5ULC4",
+                                          "url":  "https://www.youtube.com/watch?v=TRkkxs5ULC4",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MÖTLEY CRÜE - DIGITAL RE-MASTER OF ICONIC ALBUM DR. FEELGOOD",
+                                          "youtube_id":  "J69XCX3B2mE",
+                                          "url":  "https://www.youtube.com/watch?v=J69XCX3B2mE",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Motley Crue - Kickstart My Heart (Official HD Remaster)",
+                                          "youtube_id":  "k0WHSYFY21w",
+                                          "url":  "https://www.youtube.com/watch?v=k0WHSYFY21w",
+                                          "duration_sec":  312
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Same Ol\u0027 Situation (S.O.S.) (Official Music Video 2019)",
+                                          "youtube_id":  "C2UTzWKGJqw",
+                                          "url":  "https://www.youtube.com/watch?v=C2UTzWKGJqw",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Don’t Go Away Mad (Just Go Away) (Official Music Video)",
+                                          "youtube_id":  "QNCM8IjtQ-o",
+                                          "url":  "https://www.youtube.com/watch?v=QNCM8IjtQ-o",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Without You (Official Video)",
+                                          "youtube_id":  "aoHAV9WWui8",
+                                          "url":  "https://www.youtube.com/watch?v=aoHAV9WWui8",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Primal Scream (Uncensored)",
+                                          "youtube_id":  "neq4QhMtNFY",
+                                          "url":  "https://www.youtube.com/watch?v=neq4QhMtNFY",
+                                          "duration_sec":  321
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sick Love Song",
+                                          "youtube_id":  "TLGfwKQgiEM",
+                                          "url":  "https://www.youtube.com/watch?v=TLGfwKQgiEM",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Afraid (Official Music Video)",
+                                          "youtube_id":  "rjeFlRPxu8w",
+                                          "url":  "https://www.youtube.com/watch?v=rjeFlRPxu8w",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "If I Die Tomorrow",
+                                          "youtube_id":  "FpKJ0KIsKBw",
+                                          "url":  "https://www.youtube.com/watch?v=FpKJ0KIsKBw",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Saints of Los Angeles (Official Music Video)",
+                                          "youtube_id":  "IR2QmRJNS4w",
+                                          "url":  "https://www.youtube.com/watch?v=IR2QmRJNS4w",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MÖTLEY CRÜE - The Animal in Me (Official Audio)",
+                                          "youtube_id":  "DXo1XIfxK8A",
+                                          "url":  "https://www.youtube.com/watch?v=DXo1XIfxK8A",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Girls, Girls, Girls (From Live Around the World 1989-1990)",
+                                          "youtube_id":  "W88Na6JalB4",
+                                          "url":  "https://www.youtube.com/watch?v=W88Na6JalB4",
+                                          "duration_sec":  343
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Red Hot (From Live Around the World 1989-1990)",
+                                          "youtube_id":  "QaERB5bwF9E",
+                                          "url":  "https://www.youtube.com/watch?v=QaERB5bwF9E",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All In The Name Of... (From Live Around the World 1989-1990)",
+                                          "youtube_id":  "BkicgtVcQag",
+                                          "url":  "https://www.youtube.com/watch?v=BkicgtVcQag",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dr. Feelgood (From Live Around the World 1989-1990)",
+                                          "youtube_id":  "tFHeDEtUOOY",
+                                          "url":  "https://www.youtube.com/watch?v=tFHeDEtUOOY",
+                                          "duration_sec":  402
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Greatest Hits",
+                       "album_id":  "OLAK5uy_mtJUxOkWJb-jdEt9xE4iDR0IjsyA0G6ZI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Too Fast for Love (Leathür Records Version)",
+                                          "youtube_id":  "EQnVJFQZMNw",
+                                          "url":  "https://www.youtube.com/watch?v=EQnVJFQZMNw",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Shout At The Devil - 2019 (Official Music Video)",
+                                          "youtube_id":  "utyXQqZ35do",
+                                          "url":  "https://www.youtube.com/watch?v=utyXQqZ35do",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Looks That Kill (Official Music Video)",
+                                          "youtube_id":  "9wPHxQMgdKs",
+                                          "url":  "https://www.youtube.com/watch?v=9wPHxQMgdKs",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Motley Crue - Too Young To Fall In Love (Official HD Remaster)",
+                                          "youtube_id":  "QlKaGou7D-g",
+                                          "url":  "https://www.youtube.com/watch?v=QlKaGou7D-g",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Smokin In The Boys Room",
+                                          "youtube_id":  "5oVBvxA0mm0",
+                                          "url":  "https://www.youtube.com/watch?v=5oVBvxA0mm0",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Home Sweet Home (Official HD Remaster)",
+                                          "youtube_id":  "4OZuXAFsMSw",
+                                          "url":  "https://www.youtube.com/watch?v=4OZuXAFsMSw",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Wild Side (Lyric Video 2017)",
+                                          "youtube_id":  "h2snOk-QZH8",
+                                          "url":  "https://www.youtube.com/watch?v=h2snOk-QZH8",
+                                          "duration_sec":  287
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Girls Girls Girls (Lyric Video 2017)",
+                                          "youtube_id":  "TRkkxs5ULC4",
+                                          "url":  "https://www.youtube.com/watch?v=TRkkxs5ULC4",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MÖTLEY CRÜE - DIGITAL RE-MASTER OF ICONIC ALBUM DR. FEELGOOD",
+                                          "youtube_id":  "J69XCX3B2mE",
+                                          "url":  "https://www.youtube.com/watch?v=J69XCX3B2mE",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Motley Crue - Kickstart My Heart (Official HD Remaster)",
+                                          "youtube_id":  "k0WHSYFY21w",
+                                          "url":  "https://www.youtube.com/watch?v=k0WHSYFY21w",
+                                          "duration_sec":  312
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Same Ol\u0027 Situation (S.O.S.) (Official Music Video 2019)",
+                                          "youtube_id":  "C2UTzWKGJqw",
+                                          "url":  "https://www.youtube.com/watch?v=C2UTzWKGJqw",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Don’t Go Away Mad (Just Go Away) (Official Music Video)",
+                                          "youtube_id":  "QNCM8IjtQ-o",
+                                          "url":  "https://www.youtube.com/watch?v=QNCM8IjtQ-o",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Without You (Official Video)",
+                                          "youtube_id":  "aoHAV9WWui8",
+                                          "url":  "https://www.youtube.com/watch?v=aoHAV9WWui8",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Primal Scream (Uncensored)",
+                                          "youtube_id":  "neq4QhMtNFY",
+                                          "url":  "https://www.youtube.com/watch?v=neq4QhMtNFY",
+                                          "duration_sec":  321
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sick Love Song",
+                                          "youtube_id":  "VpJREsqtvi8",
+                                          "url":  "https://www.youtube.com/watch?v=VpJREsqtvi8",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Afraid (Official Music Video)",
+                                          "youtube_id":  "rjeFlRPxu8w",
+                                          "url":  "https://www.youtube.com/watch?v=rjeFlRPxu8w",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "If I Die Tomorrow",
+                                          "youtube_id":  "pEbjf1gkgII",
+                                          "url":  "https://www.youtube.com/watch?v=pEbjf1gkgII",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Saints of Los Angeles (Official Music Video)",
+                                          "youtube_id":  "IR2QmRJNS4w",
+                                          "url":  "https://www.youtube.com/watch?v=IR2QmRJNS4w",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MÖTLEY CRÜE - The Animal in Me (Official Audio)",
+                                          "youtube_id":  "DXo1XIfxK8A",
+                                          "url":  "https://www.youtube.com/watch?v=DXo1XIfxK8A",
+                                          "duration_sec":  257
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Supersonic And Demonic Relics",
+                       "album_id":  "OLAK5uy_mfuAGyGKoAllBWOXPUWwxlJ0OwrZHUOck",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Teaser",
+                                          "youtube_id":  "uAHF7h04KWA",
+                                          "url":  "https://www.youtube.com/watch?v=uAHF7h04KWA",
+                                          "duration_sec":  318
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Primal Scream (Uncensored)",
+                                          "youtube_id":  "neq4QhMtNFY",
+                                          "url":  "https://www.youtube.com/watch?v=neq4QhMtNFY",
+                                          "duration_sec":  321
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sinners \u0026 Saints",
+                                          "youtube_id":  "1i6OndV81FQ",
+                                          "url":  "https://www.youtube.com/watch?v=1i6OndV81FQ",
+                                          "duration_sec":  147
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Monsterous",
+                                          "youtube_id":  "TcZkveMCI1I",
+                                          "url":  "https://www.youtube.com/watch?v=TcZkveMCI1I",
+                                          "duration_sec":  64
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Say Yeah",
+                                          "youtube_id":  "2o-6d9ZfsdY",
+                                          "url":  "https://www.youtube.com/watch?v=2o-6d9ZfsdY",
+                                          "duration_sec":  306
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Planet Boom",
+                                          "youtube_id":  "cSt_kX_iO8k",
+                                          "url":  "https://www.youtube.com/watch?v=cSt_kX_iO8k",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bittersuite",
+                                          "youtube_id":  "e7nIUUEe-98",
+                                          "url":  "https://www.youtube.com/watch?v=e7nIUUEe-98",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Father",
+                                          "youtube_id":  "f8bVBaANydQ",
+                                          "url":  "https://www.youtube.com/watch?v=f8bVBaANydQ",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Anarchy in the U.K. (Official Music Video)",
+                                          "youtube_id":  "qrUOd-L0mbA",
+                                          "url":  "https://www.youtube.com/watch?v=qrUOd-L0mbA",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "So Good, So Bad",
+                                          "youtube_id":  "jfJ15RssuW4",
+                                          "url":  "https://www.youtube.com/watch?v=jfJ15RssuW4",
+                                          "duration_sec":  238
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hooligan\u0027s Holiday (Extended Holiday Version by Skinny Puppy)",
+                                          "youtube_id":  "xWD83VfQpxs",
+                                          "url":  "https://www.youtube.com/watch?v=xWD83VfQpxs",
+                                          "duration_sec":  668
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rock \u0027N\u0027 Roll Junkie",
+                                          "youtube_id":  "bajsnZI955I",
+                                          "url":  "https://www.youtube.com/watch?v=bajsnZI955I",
+                                          "duration_sec":  242
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Angela",
+                                          "youtube_id":  "4j5RCguV1xc",
+                                          "url":  "https://www.youtube.com/watch?v=4j5RCguV1xc",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mood Ring",
+                                          "youtube_id":  "2Up5jvvYvg0",
+                                          "url":  "https://www.youtube.com/watch?v=2Up5jvvYvg0",
+                                          "duration_sec":  143
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dr. Feelgood (Live)",
+                                          "youtube_id":  "sbfIrJXaO-c",
+                                          "url":  "https://www.youtube.com/watch?v=sbfIrJXaO-c",
+                                          "duration_sec":  399
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Dirt Soundtrack",
+                       "album_id":  "OLAK5uy_mxtxf1UFTY7QcPh-zofzRTmBbMzn-ED6g",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - The Dirt (Est. 1981) (feat. Machine Gun Kelly)",
+                                          "youtube_id":  "QfenIwtoQzk",
+                                          "url":  "https://www.youtube.com/watch?v=QfenIwtoQzk",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Red Hot (Official Audio)",
+                                          "youtube_id":  "Oh7oXAtmzW0",
+                                          "url":  "https://www.youtube.com/watch?v=Oh7oXAtmzW0",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - On With The Show (Official Audio)",
+                                          "youtube_id":  "PDgDzLNw0ac",
+                                          "url":  "https://www.youtube.com/watch?v=PDgDzLNw0ac",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Live Wire (Official Music Video)",
+                                          "youtube_id":  "Ahq4blDfU5s",
+                                          "url":  "https://www.youtube.com/watch?v=Ahq4blDfU5s",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Merry-Go-Round (Official Audio)",
+                                          "youtube_id":  "HRcTR7Y_XK4",
+                                          "url":  "https://www.youtube.com/watch?v=HRcTR7Y_XK4",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Take Me To The Top (Official Music Video)",
+                                          "youtube_id":  "7RoP1uXIdwM",
+                                          "url":  "https://www.youtube.com/watch?v=7RoP1uXIdwM",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Piece Of Your Action (Official Audio)",
+                                          "youtube_id":  "8HZJanh9Ank",
+                                          "url":  "https://www.youtube.com/watch?v=8HZJanh9Ank",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Shout At The Devil - 2019 (Official Music Video)",
+                                          "youtube_id":  "utyXQqZ35do",
+                                          "url":  "https://www.youtube.com/watch?v=utyXQqZ35do",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Looks That Kill (Official Music Video)",
+                                          "youtube_id":  "9wPHxQMgdKs",
+                                          "url":  "https://www.youtube.com/watch?v=9wPHxQMgdKs",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Motley Crue - Too Young To Fall In Love (Official HD Remaster)",
+                                          "youtube_id":  "QlKaGou7D-g",
+                                          "url":  "https://www.youtube.com/watch?v=QlKaGou7D-g",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Home Sweet Home (Official HD Remaster)",
+                                          "youtube_id":  "4OZuXAFsMSw",
+                                          "url":  "https://www.youtube.com/watch?v=4OZuXAFsMSw",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Girls Girls Girls (Lyric Video 2017)",
+                                          "youtube_id":  "TRkkxs5ULC4",
+                                          "url":  "https://www.youtube.com/watch?v=TRkkxs5ULC4",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Same Ol\u0027 Situation (S.O.S.) (Official Music Video 2019)",
+                                          "youtube_id":  "C2UTzWKGJqw",
+                                          "url":  "https://www.youtube.com/watch?v=C2UTzWKGJqw",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Motley Crue - Kickstart My Heart (Official HD Remaster)",
+                                          "youtube_id":  "k0WHSYFY21w",
+                                          "url":  "https://www.youtube.com/watch?v=k0WHSYFY21w",
+                                          "duration_sec":  312
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MÖTLEY CRÜE - DIGITAL RE-MASTER OF ICONIC ALBUM DR. FEELGOOD",
+                                          "youtube_id":  "J69XCX3B2mE",
+                                          "url":  "https://www.youtube.com/watch?v=J69XCX3B2mE",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Ride With The Devil (Official Lyric Video)",
+                                          "youtube_id":  "ijGesPRut_o",
+                                          "url":  "https://www.youtube.com/watch?v=ijGesPRut_o",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Crash and Burn (Official Audio)",
+                                          "youtube_id":  "vvHBGf7Chwc",
+                                          "url":  "https://www.youtube.com/watch?v=vvHBGf7Chwc",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Like A Virgin (Official Audio)",
+                                          "youtube_id":  "TeoL4WtjdqA",
+                                          "url":  "https://www.youtube.com/watch?v=TeoL4WtjdqA",
+                                          "duration_sec":  189
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Live Around The World 1989-1990",
+                       "album_id":  "OLAK5uy_nYyh8G10rpL6htiu9SQorBe2WKKo3K6HY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Girls, Girls, Girls",
+                                          "youtube_id":  "2POOk4opdQU",
+                                          "url":  "https://www.youtube.com/watch?v=2POOk4opdQU",
+                                          "duration_sec":  343
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Red Hot",
+                                          "youtube_id":  "ZbhxZ9sgOQA",
+                                          "url":  "https://www.youtube.com/watch?v=ZbhxZ9sgOQA",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All In The Name Of...",
+                                          "youtube_id":  "b3JDFVRVGHw",
+                                          "url":  "https://www.youtube.com/watch?v=b3JDFVRVGHw",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dr. Feelgood",
+                                          "youtube_id":  "BqIFLHrbyw4",
+                                          "url":  "https://www.youtube.com/watch?v=BqIFLHrbyw4",
+                                          "duration_sec":  402
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Take Me To The Top (Leathür Records Version)",
+                       "album_id":  "OLAK5uy_k0Mz9d4rV5QxvK_LTerkZiPQcxqhuDAIE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MÖTLEY CRÜE - TAKE ME TO THE TOP (LEATHÜR RECORDS VERSION) ",
+                                          "youtube_id":  "9CtilrBHQqE",
+                                          "url":  "https://www.youtube.com/watch?v=9CtilrBHQqE",
+                                          "duration_sec":  230
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Nobody Knows What It’s Like To Be Lonely",
+                       "album_id":  "OLAK5uy_mMheqqsIgk1FwbxLSfxKDKaI85oiVyhDA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Nobody Knows What It’s Like To Be Lonely (Official Video)",
+                                          "youtube_id":  "hcHiozfNGdM",
+                                          "url":  "https://www.youtube.com/watch?v=hcHiozfNGdM",
+                                          "duration_sec":  361
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Home Sweet Home",
+                       "album_id":  "OLAK5uy_kIrDILOWdQScG_hZ5MWbRtwEn86tGzrzE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Home Sweet Home - Featuring Dolly Parton (Official Music Video)",
+                                          "youtube_id":  "U3Xw6Sm3lQY",
+                                          "url":  "https://www.youtube.com/watch?v=U3Xw6Sm3lQY",
+                                          "duration_sec":  252
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Cancelled",
+                       "album_id":  "OLAK5uy_mD9Po9buDAk5his-LTZcej279CO1zmXYA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Cancelled",
+                                          "youtube_id":  "3nQguts4uwk",
+                                          "url":  "https://www.youtube.com/watch?v=3nQguts4uwk",
+                                          "duration_sec":  299
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Dogs Of War (Official Music Video)",
+                                          "youtube_id":  "6bCAizfzcgI",
+                                          "url":  "https://www.youtube.com/watch?v=6bCAizfzcgI",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fight For Your Right",
+                                          "youtube_id":  "UpYS7OmZ5To",
+                                          "url":  "https://www.youtube.com/watch?v=UpYS7OmZ5To",
+                                          "duration_sec":  207
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Fight For Your Right",
+                       "album_id":  "OLAK5uy_mVD3RLL3r9jt-K23e0DASxNkw2NBksZcA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fight For Your Right",
+                                          "youtube_id":  "fQO2FV1OZj4",
+                                          "url":  "https://www.youtube.com/watch?v=fQO2FV1OZj4",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Dogs Of War (Official Music Video)",
+                                          "youtube_id":  "6bCAizfzcgI",
+                                          "url":  "https://www.youtube.com/watch?v=6bCAizfzcgI",
+                                          "duration_sec":  250
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Dogs Of War",
+                       "album_id":  "OLAK5uy_nzQeiDg4ghDMLVH-W5L5WgyrUAhjkXt-Q",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Dogs Of War (Official Music Video)",
+                                          "youtube_id":  "6bCAizfzcgI",
+                                          "url":  "https://www.youtube.com/watch?v=6bCAizfzcgI",
+                                          "duration_sec":  250
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Hotter Than Hell (Demo for Louder Than Hell; 2023 Remaster)",
+                       "album_id":  "OLAK5uy_lszWiD0jZi5iEXz5uG4SpaR57rvEt7b6k",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Motley Crüe - Hotter Than Hell (DEMO For Louder Than Hell) Remastered",
+                                          "youtube_id":  "4pVsDknoNtg",
+                                          "url":  "https://www.youtube.com/watch?v=4pVsDknoNtg",
+                                          "duration_sec":  172
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Black Widow (Demo; 2023 Remaster)",
+                       "album_id":  "OLAK5uy_nzDtfBuurATFiAdlpsX0RFrGssUZmZ__A",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Black Widow (Demo) (2023 Remaster)",
+                                          "youtube_id":  "je0gVGe4YSU",
+                                          "url":  "https://www.youtube.com/watch?v=je0gVGe4YSU",
+                                          "duration_sec":  271
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Retaliators Theme Song (21 Bullets)",
+                       "album_id":  "OLAK5uy_nh1eqW3RDdlGHHsLivyBf1i69QvZIGZJk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Retaliators – 21 Bullets ft. Motley Crue, Asking Alexandria, Ice Nine Kills \u0026 From Ashes To New",
+                                          "youtube_id":  "xsNLSVlpVA0",
+                                          "url":  "https://www.youtube.com/watch?v=xsNLSVlpVA0",
+                                          "duration_sec":  297
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Classless Act",
+                       "album_id":  "OLAK5uy_nI9JV1jEZVreKILeW40TNiD4OEgQc-sCs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "‘Classless Act’ featuring Vince Neil of Motley Crue by Classless Act",
+                                          "youtube_id":  "XvjcMsMThJ8",
+                                          "url":  "https://www.youtube.com/watch?v=XvjcMsMThJ8",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Classless Act - Time To Bleed (Official Music Video)",
+                                          "youtube_id":  "-Nq9SZeR9T4",
+                                          "url":  "https://www.youtube.com/watch?v=-Nq9SZeR9T4",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Classless Act - This Is For You ft. Justin Hawkins (Official Music Video)",
+                                          "youtube_id":  "XVIny0Ap1cg",
+                                          "url":  "https://www.youtube.com/watch?v=XVIny0Ap1cg",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Classless Act - Give It To Me (Official Music Video)",
+                                          "youtube_id":  "VejSdPOBP3w",
+                                          "url":  "https://www.youtube.com/watch?v=VejSdPOBP3w",
+                                          "duration_sec":  177
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Like a Virgin",
+                       "album_id":  "OLAK5uy_k38TNiYS-vhYq2qDumVsUFBRLUgzc2bTg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Like A Virgin (Official Audio)",
+                                          "youtube_id":  "TeoL4WtjdqA",
+                                          "url":  "https://www.youtube.com/watch?v=TeoL4WtjdqA",
+                                          "duration_sec":  189
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Dirt (Est. 1981)",
+                       "album_id":  "OLAK5uy_nd9cpr4oIpY3fdczp3URocfVZDAkLZRmo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - The Dirt (Est. 1981) (feat. Machine Gun Kelly)",
+                                          "youtube_id":  "QfenIwtoQzk",
+                                          "url":  "https://www.youtube.com/watch?v=QfenIwtoQzk",
+                                          "duration_sec":  232
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "All Bad Things",
+                       "album_id":  "OLAK5uy_lTZukq5y_Vla-Yc_HyRcyPtNc4B3HUWR4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - \"All Bad Things\" (Official Video) - Clean Version",
+                                          "youtube_id":  "joOuqnCQhYU",
+                                          "url":  "https://www.youtube.com/watch?v=joOuqnCQhYU",
+                                          "duration_sec":  187
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "I Will Survive",
+                       "album_id":  "OLAK5uy_kQC4xfb3OckTRdRdT8Q3vb5y007kGaVKg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Will Survive",
+                                          "youtube_id":  "IwYUtO4QGy4",
+                                          "url":  "https://www.youtube.com/watch?v=IwYUtO4QGy4",
+                                          "duration_sec":  203
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Live Wire",
+                       "album_id":  "OLAK5uy_lbYAGE4IotRTw61TezrLlJ15ODXwg37ac",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Live Wire (Live)",
+                                          "youtube_id":  "wvFE40xh1iI",
+                                          "url":  "https://www.youtube.com/watch?v=wvFE40xh1iI",
+                                          "duration_sec":  283
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Kiss The Sky",
+                       "album_id":  "OLAK5uy_mmVgApeKwSdVt58mLDTTrcbnMIBkq9QRQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kiss The Sky",
+                                          "youtube_id":  "bq9OW5rwSpg",
+                                          "url":  "https://www.youtube.com/watch?v=bq9OW5rwSpg",
+                                          "duration_sec":  287
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Hotter Than Hell",
+                       "album_id":  "OLAK5uy_maE83J26EW9Leb4ssXX6eyMhfKb0vGrRc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Motley Crüe - Hotter Than Hell (DEMO For Louder Than Hell) Remastered",
+                                          "youtube_id":  "4pVsDknoNtg",
+                                          "url":  "https://www.youtube.com/watch?v=4pVsDknoNtg",
+                                          "duration_sec":  172
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Saints of Los Angeles",
+                       "album_id":  "OLAK5uy_lv5-_aW9fkbsQiCF2naGHZpZMC5_ZtTeQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Saints of Los Angeles (Official Music Video)",
+                                          "youtube_id":  "IR2QmRJNS4w",
+                                          "url":  "https://www.youtube.com/watch?v=IR2QmRJNS4w",
+                                          "duration_sec":  230
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "1st Band On The Moon",
+                       "album_id":  "OLAK5uy_laX3hOIxTYavShpRfWPqv6wYZ_5_RD8w0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "1st Band On The Moon",
+                                          "youtube_id":  "LBmpJLLA0e4",
+                                          "url":  "https://www.youtube.com/watch?v=LBmpJLLA0e4",
+                                          "duration_sec":  274
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Afraid (Swine Mix/Jimbo Mix)",
+                       "album_id":  "OLAK5uy_mYfkZrRlVq81hprt5bJPBBKxFrNginQzY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Afraid (Swine Mix/Jimbo Mix)",
+                                          "youtube_id":  "GEvUEtN73gA",
+                                          "url":  "https://www.youtube.com/watch?v=GEvUEtN73gA",
+                                          "duration_sec":  238
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Hell on High Heels",
+                       "album_id":  "OLAK5uy_mRajVQUXEAdJ6_TxpmY_7Xk0Av3dXf-hs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hell on High Heels (Live)",
+                                          "youtube_id":  "3Coo42DAfGM",
+                                          "url":  "https://www.youtube.com/watch?v=3Coo42DAfGM",
+                                          "duration_sec":  260
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Wreck Me",
+                       "album_id":  "OLAK5uy_lqj8WTN9cBZe5UQ_xf2Q0motQvCVp8CfY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wreck Me",
+                                          "youtube_id":  "FAoEfoaWhrk",
+                                          "url":  "https://www.youtube.com/watch?v=FAoEfoaWhrk",
+                                          "duration_sec":  260
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Rocketship",
+                       "album_id":  "OLAK5uy_n67F1JT7BAEOry7cLMAzEdjWJJVgCEAxU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rocketship",
+                                          "youtube_id":  "z3lmLVRqCho",
+                                          "url":  "https://www.youtube.com/watch?v=z3lmLVRqCho",
+                                          "duration_sec":  98
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Porno Star (Demo)",
+                       "album_id":  "OLAK5uy_lqo4RjfLspgGKZ7M03LN1k1Xr-UaFUel8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Porno Star (Demo)",
+                                          "youtube_id":  "p4-67SJQVOk",
+                                          "url":  "https://www.youtube.com/watch?v=p4-67SJQVOk",
+                                          "duration_sec":  238
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Looks That Kill",
+                       "album_id":  "OLAK5uy_lRgqzsoJ-TztOW4DwoiAAwXl9PPn1sw24",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Looks That Kill",
+                                          "youtube_id":  "o-4Wrw7CQR8",
+                                          "url":  "https://www.youtube.com/watch?v=o-4Wrw7CQR8",
+                                          "duration_sec":  307
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Confessions",
+                       "album_id":  "OLAK5uy_nh2K1HZnkIRGKKgNPONo7f0zt_T1y1PlY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Confessions",
+                                          "youtube_id":  "zhlKl9J3Nx0",
+                                          "url":  "https://www.youtube.com/watch?v=zhlKl9J3Nx0",
+                                          "duration_sec":  214
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "SEX",
+                       "album_id":  "OLAK5uy_mIo1fxV6H0-U_GRyDdgNvc5845-OWvh9M",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "SEX",
+                                          "youtube_id":  "0YLgbi1bXx0",
+                                          "url":  "https://www.youtube.com/watch?v=0YLgbi1bXx0",
+                                          "duration_sec":  221
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Shout At The Devil (Demo)",
+                       "album_id":  "OLAK5uy_lGRB5f_4KZI6qLfuik3Y-tvR2BijzHMlk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Shout At The Devil (Demo)",
+                                          "youtube_id":  "Cn95cqLlEhE",
+                                          "url":  "https://www.youtube.com/watch?v=Cn95cqLlEhE",
+                                          "duration_sec":  199
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "White Trash Circus",
+                       "album_id":  "OLAK5uy_l-wD7YGzBdLiXW_NXxhmoJgDp1QUkKJ3M",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - White Trash Circus (Official Music Video)",
+                                          "youtube_id":  "WDvWzTiOesM",
+                                          "url":  "https://www.youtube.com/watch?v=WDvWzTiOesM",
+                                          "duration_sec":  179
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Home Sweet Home",
+                       "album_id":  "OLAK5uy_nfQHFUAX4w7MyMuUDRzwovShmhJaZanLs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Home Sweet Home",
+                                          "youtube_id":  "I8qmWyriIbg",
+                                          "url":  "https://www.youtube.com/watch?v=I8qmWyriIbg",
+                                          "duration_sec":  285
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Keep Your Eye On The Money (Live In Long Beach)",
+                       "album_id":  "OLAK5uy_liGp7UpD_PVii9ehp-z-drd92ZM1MSjbw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mötley Crüe - Keep Your Eye On The Money Live (Lyric Video)",
+                                          "youtube_id":  "G_A-M6P6v1Y",
+                                          "url":  "https://www.youtube.com/watch?v=G_A-M6P6v1Y",
+                                          "duration_sec":  245
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Smokin\u0027 In The Boys Room (Live In Long Beach)",
+                       "album_id":  "OLAK5uy_mCix3tdVY_C1mG7KEw4ZqNCKXSM7haCYs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Smokin’ In The Boys Room (Live In Long Beach)",
+                                          "youtube_id":  "HQPc3073mmc",
+                                          "url":  "https://www.youtube.com/watch?v=HQPc3073mmc",
+                                          "duration_sec":  387
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Don\u0027t Go Away Mad (Just Go Away) (Live; 2024 Remaster)",
+                       "album_id":  "OLAK5uy_liHgFLO3r5lAtXEzyjUW254B_q1e9o9hg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Go Away Mad (Just Go Away) (Live) (2024 Remaster)",
+                                          "youtube_id":  "My3N1W3di-M",
+                                          "url":  "https://www.youtube.com/watch?v=My3N1W3di-M",
+                                          "duration_sec":  257
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Dr. Feelgood (Live; 2024 Remaster)",
+                       "album_id":  "OLAK5uy_ksPxY3bHuXjMBgtcQPEkRjc0Hoo7UCllA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dr. Feelgood (Live) (2024 Remaster)",
+                                          "youtube_id":  "ozIRO7jY4lE",
+                                          "url":  "https://www.youtube.com/watch?v=ozIRO7jY4lE",
+                                          "duration_sec":  402
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Same Ol\u0027 Situation (Live)",
+                       "album_id":  "OLAK5uy_k5zfLeymJklBhbWp_U0VbuXCWeu2f8ris",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Same Ol\u0027 Situation (Live)",
+                                          "youtube_id":  "lbV1Q0AjRWA",
+                                          "url":  "https://www.youtube.com/watch?v=lbV1Q0AjRWA",
+                                          "duration_sec":  294
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "White Punks On Dope (Live)",
+                       "album_id":  "OLAK5uy_mlmEhP4cVUXT2H-Lh9Mle25oI8FMtPoQ0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "White Punks On Dope (Live)",
+                                          "youtube_id":  "Jy6ZuGjOOqc",
+                                          "url":  "https://www.youtube.com/watch?v=Jy6ZuGjOOqc",
+                                          "duration_sec":  254
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Kickstart My Heart (Live)",
+                       "album_id":  "OLAK5uy_ndHoP2D5DmQETS-pZe-_mkcfnapoSBM4g",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kickstart My Heart (Live)",
+                                          "youtube_id":  "P3UTgpx-EMg",
+                                          "url":  "https://www.youtube.com/watch?v=P3UTgpx-EMg",
+                                          "duration_sec":  442
+                                      }
+                                  ]
+                   }
+               ]
+}

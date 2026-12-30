@@ -1,6 +1,981 @@
 ﻿{
     "cartridges":  [
                        {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/acdc-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/rod-stewart-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/al-green-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/leonard-cohen-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/alicia-keys-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/post-malone-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/missy-elliott-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/the-strokes-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/bon-jovi-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/pearl-jam-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/miles-davis-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/lady-gaga-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/fiona-apple-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/slipknot-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/otis-redding-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/beck-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/tina-turner-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/usher-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/matchbox-twenty-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/kanye-west-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/britney-spears-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/the-beatles-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/wu-tang-clan-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/cardi-b-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/mariah-carey-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/pink-floyd-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/run-dmc-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/new-order-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/motorhead-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/janet-jackson-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/massive-attack-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/frank-sinatra-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/the-prodigy-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/phil-collins-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/50-cent-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/nirvana-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/zz-top-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/gorillaz-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/alice-in-chains-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/arcade-fire-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/simon-and-garfunkel-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/tom-petty-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/the-black-keys-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/jefferson-airplane-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/public-enemy-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/george-michael-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/paramore-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/slayer-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/blink-182-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/run-the-jewels-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/fall-out-boy-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/lana-del-rey-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/chappell-roan-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/daniel-caesar-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/ed-sheeran-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/ariana-grande-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/taylor-swift-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/young-thug-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/doja-cat-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/elton-john-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/bruno-mars-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/deftones-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/twenty-one-pilots-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/khruangbin-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/kaytranada-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/j-balvin-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/fontaines-dc-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/evanescence-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/olivia-rodrigo-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/sza-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/chris-stapleton-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/arctic-monkeys-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/prince-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/metallica-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/rihanna-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/foo-fighters-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/talking-heads-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/gucci-mane-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/kool-and-the-gang-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/motley-crue-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/van-halen-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/kendrick-lamar-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/bruce-springsteen-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/playboi-carti-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/ella-fitzgerald-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/jimi-hendrix-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/red-hot-chili-peppers-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/queen-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/mf-doom-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/the-beach-boys-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/dolly-parton-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/black-sabbath-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/blur-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/the-cure-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/childish-gambino-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/the-clash-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/judas-priest-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/elvis-presley-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/sublime-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/the-doors-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/eminem-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/bb-king-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/john-coltrane-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/roy-orbison-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/the-rolling-stones-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/bob-dylan-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/janis-joplin-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/stevie-wonder-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/the-supremes-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/santana-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/bill-withers-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/led-zeppelin-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/david-bowie-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/fleetwood-mac-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/aerosmith-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/billy-joel-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/bob-marley-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/ramones-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/rush-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/kiss-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/iron-maiden-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/earth-wind-and-fire-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/bee-gees-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/genesis-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/journey-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/willie-nelson-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/eric-clapton-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/michael-jackson-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/madonna-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/megadeth-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/guns-n-roses-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/def-leppard-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/ozzy-osbourne-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/depeche-mode-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/hall-and-oates-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/cyndi-lauper-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/lionel-richie-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/sonic-youth-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/beastie-boys-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/ll-cool-j-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/soundgarden-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/smashing-pumpkins-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/radiohead-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/green-day-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/weezer-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/no-doubt-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/system-of-a-down-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/311-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/goo-goo-dolls-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/bjork-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/daft-punk-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/snoop-dogg-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/a-tribe-called-quest-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/dmx-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/destinys-child-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/erykah-badu-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/shania-twain-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/linkin-park-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/the-white-stripes-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/coldplay-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/modest-mouse-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/vampire-weekend-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/my-chemical-romance-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/panic-at-the-disco-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/avenged-sevenfold-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/lil-wayne-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/kid-cudi-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/common-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/beyonce-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/adele-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/justin-timberlake-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/christina-aguilera-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/john-mayer-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/kings-of-leon-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/j-cole-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/21-savage-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/lil-uzi-vert-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/mac-miller-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/vince-staples-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/nicki-minaj-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/megan-thee-stallion-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/the-weeknd-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/anderson-paak-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/janelle-monae-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/billie-eilish-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/sabrina-carpenter-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/dua-lipa-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/harry-styles-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/lorde-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/tame-impala-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/turnstile-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/glass-animals-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/imagine-dragons-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/rosalia-discography.json"
+                       },
+                       {
+                           "title":  " discography",
+                           "artist":  null,
+                           "file":  "cartridges/kacey-musgraves-discography.json"
+                       },
+                       {
                            "title":  "1920s Music  - Roaring 20s, Jazz Age cartridge",
                            "artist":  "ClassyOldMusic",
                            "file":  "cartridges/1920s-swing.json"

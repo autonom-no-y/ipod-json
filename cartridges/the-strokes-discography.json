@@ -1,0 +1,895 @@
+﻿{
+    "cartridge_title":  " discography",
+    "artist":  null,
+    "albums":  [
+                   {
+                       "album_title":  "Reality Awaits",
+                       "album_id":  "OLAK5uy_kYXs_omnqyWK99QfiK-6RTIv2_6pbg3E0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Psycho Shit (Audio)",
+                                          "youtube_id":  "xoT_U9tFCJc",
+                                          "url":  "https://www.youtube.com/watch?v=xoT_U9tFCJc",
+                                          "duration_sec":  326
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Dine N\u0027Dash (Audio)",
+                                          "youtube_id":  "kCyUOEslzt8",
+                                          "url":  "https://www.youtube.com/watch?v=kCyUOEslzt8",
+                                          "duration_sec":  305
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Lonely in the Future (Official Video)",
+                                          "youtube_id":  "Yl6F10Bm44Q",
+                                          "url":  "https://www.youtube.com/watch?v=Yl6F10Bm44Q",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Falling out of Love (Audio)",
+                                          "youtube_id":  "-ZdSZN7LdqY",
+                                          "url":  "https://www.youtube.com/watch?v=-ZdSZN7LdqY",
+                                          "duration_sec":  383
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Going to Babble On (Audio)",
+                                          "youtube_id":  "_K00LBGLGrA",
+                                          "url":  "https://www.youtube.com/watch?v=_K00LBGLGrA",
+                                          "duration_sec":  248
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Going Shopping (Official Video)",
+                                          "youtube_id":  "4u3iI1WuU0k",
+                                          "url":  "https://www.youtube.com/watch?v=4u3iI1WuU0k",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Liar\u0027s Remorse (Audio)",
+                                          "youtube_id":  "r31Jl_7bBdE",
+                                          "url":  "https://www.youtube.com/watch?v=r31Jl_7bBdE",
+                                          "duration_sec":  293
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - The Fruits of Conquest (Audio)",
+                                          "youtube_id":  "vEB6a0eacxg",
+                                          "url":  "https://www.youtube.com/watch?v=vEB6a0eacxg",
+                                          "duration_sec":  310
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Tyrants of the Mellow Moon (Audio)",
+                                          "youtube_id":  "IQBgVjQ1roc",
+                                          "url":  "https://www.youtube.com/watch?v=IQBgVjQ1roc",
+                                          "duration_sec":  252
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Singles - Volume 01",
+                       "album_id":  "OLAK5uy_k26bdEJHMJyjxK1INmYn83YNXE0qGZVK0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - The Modern Age (Rough Trade Version)",
+                                          "youtube_id":  "Sz_FkEHKxAo",
+                                          "url":  "https://www.youtube.com/watch?v=Sz_FkEHKxAo",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Last Nite (Rough Trade Version)",
+                                          "youtube_id":  "WqbIGLaZq0Y",
+                                          "url":  "https://www.youtube.com/watch?v=WqbIGLaZq0Y",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Hard To Explain (Official HD Video)",
+                                          "youtube_id":  "BXkm6h6uq0k",
+                                          "url":  "https://www.youtube.com/watch?v=BXkm6h6uq0k",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "New York City Cops (Hard to Explain B-Side)",
+                                          "youtube_id":  "dgbEa5_656Y",
+                                          "url":  "https://www.youtube.com/watch?v=dgbEa5_656Y",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Last Nite",
+                                          "youtube_id":  "gGwwNCJdBRY",
+                                          "url":  "https://www.youtube.com/watch?v=gGwwNCJdBRY",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "When It Started (Last Nite B-Side)",
+                                          "youtube_id":  "pm6XoNoqDj8",
+                                          "url":  "https://www.youtube.com/watch?v=pm6XoNoqDj8",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Someday (Official HD Video)",
+                                          "youtube_id":  "knU9gRUWCno",
+                                          "url":  "https://www.youtube.com/watch?v=knU9gRUWCno",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Alone, Together (Home Recording - Someday B-Side)",
+                                          "youtube_id":  "jPlN369wTHE",
+                                          "url":  "https://www.youtube.com/watch?v=jPlN369wTHE",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Is This It (Home Recording - Someday B-Side)",
+                                          "youtube_id":  "I_B0e8lH7WE",
+                                          "url":  "https://www.youtube.com/watch?v=I_B0e8lH7WE",
+                                          "duration_sec":  74
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - 12:51 (Official HD Video)",
+                                          "youtube_id":  "LPAVDHo1Elc",
+                                          "url":  "https://www.youtube.com/watch?v=LPAVDHo1Elc",
+                                          "duration_sec":  153
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - The Way It Is (12:51 B-side)",
+                                          "youtube_id":  "UdUZ1Yq0Fr4",
+                                          "url":  "https://www.youtube.com/watch?v=UdUZ1Yq0Fr4",
+                                          "duration_sec":  85
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Reptilia (Official HD Video)",
+                                          "youtube_id":  "b8-tXG8KrWs",
+                                          "url":  "https://www.youtube.com/watch?v=b8-tXG8KrWs",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes, Regina Spektor - Modern Girls \u0026 Old Fashion Men (Reptilia b-side)",
+                                          "youtube_id":  "q34GQO2LFKU",
+                                          "url":  "https://www.youtube.com/watch?v=q34GQO2LFKU",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - The End Has No End (Official HD Video)",
+                                          "youtube_id":  "8sQoX12zo-A",
+                                          "url":  "https://www.youtube.com/watch?v=8sQoX12zo-A",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Clampdown (The End Has No End B-side)",
+                                          "youtube_id":  "dgBv6AGXMJE",
+                                          "url":  "https://www.youtube.com/watch?v=dgBv6AGXMJE",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Juicebox (Official HD Video)",
+                                          "youtube_id":  "GoltwBHXCx8",
+                                          "url":  "https://www.youtube.com/watch?v=GoltwBHXCx8",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Hawaii (Juicebox B-side)",
+                                          "youtube_id":  "Ccqyg58VAHI",
+                                          "url":  "https://www.youtube.com/watch?v=Ccqyg58VAHI",
+                                          "duration_sec":  237
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Heart In A Cage (Official HD Video)",
+                                          "youtube_id":  "3dyNbMVfeyM",
+                                          "url":  "https://www.youtube.com/watch?v=3dyNbMVfeyM",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - I\u0027ll Try Anything Once (\"You Only Live Once\" demo) (Heart In a Cage B-side)",
+                                          "youtube_id":  "pjmaj-wtAPs",
+                                          "url":  "https://www.youtube.com/watch?v=pjmaj-wtAPs",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - You Only Live Once (Official HD Video)",
+                                          "youtube_id":  "pT68FS3YbQ4",
+                                          "url":  "https://www.youtube.com/watch?v=pT68FS3YbQ4",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mercy Mercy Me (The Ecology) (You Only Live Once B-Side)",
+                                          "youtube_id":  "8sO0IcfrDj0",
+                                          "url":  "https://www.youtube.com/watch?v=8sO0IcfrDj0",
+                                          "duration_sec":  158
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The New Abnormal",
+                       "album_id":  "OLAK5uy_mIPgAqJi0-TwDIDkX8x0jvBb9TqXTEdVw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - The Adults Are Talking (Official Video)",
+                                          "youtube_id":  "ewOPQZZn4SY",
+                                          "url":  "https://www.youtube.com/watch?v=ewOPQZZn4SY",
+                                          "duration_sec":  288
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Selfless (Official Audio)",
+                                          "youtube_id":  "1-W6whvn8Bs",
+                                          "url":  "https://www.youtube.com/watch?v=1-W6whvn8Bs",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Brooklyn Bridge To Chorus (Official Audio)",
+                                          "youtube_id":  "2jna3dWEnzo",
+                                          "url":  "https://www.youtube.com/watch?v=2jna3dWEnzo",
+                                          "duration_sec":  238
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Bad Decisions (Official Video)",
+                                          "youtube_id":  "5fbZTnZDvPA",
+                                          "url":  "https://www.youtube.com/watch?v=5fbZTnZDvPA",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Eternal Summer (Official Audio)",
+                                          "youtube_id":  "5c3EjeP2x-Q",
+                                          "url":  "https://www.youtube.com/watch?v=5c3EjeP2x-Q",
+                                          "duration_sec":  377
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - At The Door (Official Video)",
+                                          "youtube_id":  "9CAz_vvsK9M",
+                                          "url":  "https://www.youtube.com/watch?v=9CAz_vvsK9M",
+                                          "duration_sec":  354
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Why Are Sundays So Depressing (Official Audio)",
+                                          "youtube_id":  "2KSpDNlsVF4",
+                                          "url":  "https://www.youtube.com/watch?v=2KSpDNlsVF4",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Not The Same Anymore (Official Audio)",
+                                          "youtube_id":  "EzrlnUiOMhc",
+                                          "url":  "https://www.youtube.com/watch?v=EzrlnUiOMhc",
+                                          "duration_sec":  339
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Ode To The Mets (Official Video)",
+                                          "youtube_id":  "BjC0KUxiMhc",
+                                          "url":  "https://www.youtube.com/watch?v=BjC0KUxiMhc",
+                                          "duration_sec":  409
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Comedown Machine",
+                       "album_id":  "OLAK5uy_mjWdvfzsg7VpVSb33xnv-6wCZFkgA4tI8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tap Out",
+                                          "youtube_id":  "6KOT5kg59KI",
+                                          "url":  "https://www.youtube.com/watch?v=6KOT5kg59KI",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - All The Time (Official Audio)",
+                                          "youtube_id":  "GXcRdUTk0SI",
+                                          "url":  "https://www.youtube.com/watch?v=GXcRdUTk0SI",
+                                          "duration_sec":  183
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - \"One Way Trigger\" (Audio)",
+                                          "youtube_id":  "jj6MJDpfjFA",
+                                          "url":  "https://www.youtube.com/watch?v=jj6MJDpfjFA",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Welcome To Japan",
+                                          "youtube_id":  "IZg4rz3cIDc",
+                                          "url":  "https://www.youtube.com/watch?v=IZg4rz3cIDc",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "80\u0027s Comedown Machine",
+                                          "youtube_id":  "rergwIA70Hw",
+                                          "url":  "https://www.youtube.com/watch?v=rergwIA70Hw",
+                                          "duration_sec":  299
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50/50",
+                                          "youtube_id":  "_3YYEU4_x_0",
+                                          "url":  "https://www.youtube.com/watch?v=_3YYEU4_x_0",
+                                          "duration_sec":  164
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Slow Animals",
+                                          "youtube_id":  "a-TXdA79XeQ",
+                                          "url":  "https://www.youtube.com/watch?v=a-TXdA79XeQ",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Partners In Crime",
+                                          "youtube_id":  "7w5tKFh9pd0",
+                                          "url":  "https://www.youtube.com/watch?v=7w5tKFh9pd0",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Chances",
+                                          "youtube_id":  "VapE5d5gOvo",
+                                          "url":  "https://www.youtube.com/watch?v=VapE5d5gOvo",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Happy Ending",
+                                          "youtube_id":  "z5RtXUiNZ2g",
+                                          "url":  "https://www.youtube.com/watch?v=z5RtXUiNZ2g",
+                                          "duration_sec":  173
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Call It Fate, Call It Karma",
+                                          "youtube_id":  "Txn5-dKLFHg",
+                                          "url":  "https://www.youtube.com/watch?v=Txn5-dKLFHg",
+                                          "duration_sec":  205
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Angles",
+                       "album_id":  "OLAK5uy_nV-SK8S60EH3x1ReOwNOSc0NIabJlc7Pc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Machu Picchu",
+                                          "youtube_id":  "Xt_F4J4O-xo",
+                                          "url":  "https://www.youtube.com/watch?v=Xt_F4J4O-xo",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Under Cover of Darkness (Official Video)",
+                                          "youtube_id":  "_l09H-3zzgA",
+                                          "url":  "https://www.youtube.com/watch?v=_l09H-3zzgA",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Two Kinds of Happiness",
+                                          "youtube_id":  "dr-KUP55hC8",
+                                          "url":  "https://www.youtube.com/watch?v=dr-KUP55hC8",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes- You\u0027re So Right",
+                                          "youtube_id":  "L-5Tdlhmh0Y",
+                                          "url":  "https://www.youtube.com/watch?v=L-5Tdlhmh0Y",
+                                          "duration_sec":  154
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Taken for a Fool (Official Video)",
+                                          "youtube_id":  "0U_jGVEKr9s",
+                                          "url":  "https://www.youtube.com/watch?v=0U_jGVEKr9s",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Games",
+                                          "youtube_id":  "FJx-AKKbrm0",
+                                          "url":  "https://www.youtube.com/watch?v=FJx-AKKbrm0",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Call Me Back (Official Video)",
+                                          "youtube_id":  "ToTNGU8Zaww",
+                                          "url":  "https://www.youtube.com/watch?v=ToTNGU8Zaww",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gratisfaction",
+                                          "youtube_id":  "5QvLP1_T_Fc",
+                                          "url":  "https://www.youtube.com/watch?v=5QvLP1_T_Fc",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Metabolism",
+                                          "youtube_id":  "5YEHqiyb7AE",
+                                          "url":  "https://www.youtube.com/watch?v=5YEHqiyb7AE",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Life Is Simple in the Moonlight",
+                                          "youtube_id":  "Ke4Zh0QkPFw",
+                                          "url":  "https://www.youtube.com/watch?v=Ke4Zh0QkPFw",
+                                          "duration_sec":  256
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "First Impressions Of Earth",
+                       "album_id":  "OLAK5uy_lyoMzkFYemmA7Mvzu0BI5ZkTCvdhucrqI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - You Only Live Once (Official HD Video)",
+                                          "youtube_id":  "pT68FS3YbQ4",
+                                          "url":  "https://www.youtube.com/watch?v=pT68FS3YbQ4",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Juicebox (Official HD Video)",
+                                          "youtube_id":  "GoltwBHXCx8",
+                                          "url":  "https://www.youtube.com/watch?v=GoltwBHXCx8",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Heart In A Cage (Official HD Video)",
+                                          "youtube_id":  "3dyNbMVfeyM",
+                                          "url":  "https://www.youtube.com/watch?v=3dyNbMVfeyM",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Razorblade",
+                                          "youtube_id":  "qcZcISJAEb4",
+                                          "url":  "https://www.youtube.com/watch?v=qcZcISJAEb4",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "On the Other Side",
+                                          "youtube_id":  "fzR1-OacD8o",
+                                          "url":  "https://www.youtube.com/watch?v=fzR1-OacD8o",
+                                          "duration_sec":  277
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Vision of Division",
+                                          "youtube_id":  "jBx9gQyiYoo",
+                                          "url":  "https://www.youtube.com/watch?v=jBx9gQyiYoo",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Ask Me Anything (Official Audio)",
+                                          "youtube_id":  "UsW040wrMNA",
+                                          "url":  "https://www.youtube.com/watch?v=UsW040wrMNA",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Electricityscape",
+                                          "youtube_id":  "6-4U1PMMcuc",
+                                          "url":  "https://www.youtube.com/watch?v=6-4U1PMMcuc",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Killing Lies",
+                                          "youtube_id":  "7BhWk7knpfo",
+                                          "url":  "https://www.youtube.com/watch?v=7BhWk7knpfo",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fear of Sleep",
+                                          "youtube_id":  "xMpVCjW8F8M",
+                                          "url":  "https://www.youtube.com/watch?v=xMpVCjW8F8M",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "15 Minutes",
+                                          "youtube_id":  "-ovJyxcWkro",
+                                          "url":  "https://www.youtube.com/watch?v=-ovJyxcWkro",
+                                          "duration_sec":  274
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ize of the World",
+                                          "youtube_id":  "MOE-fDy1Cgo",
+                                          "url":  "https://www.youtube.com/watch?v=MOE-fDy1Cgo",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Evening Sun",
+                                          "youtube_id":  "od7c3vQzVv4",
+                                          "url":  "https://www.youtube.com/watch?v=od7c3vQzVv4",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Red Light",
+                                          "youtube_id":  "AqJO7JMkTVk",
+                                          "url":  "https://www.youtube.com/watch?v=AqJO7JMkTVk",
+                                          "duration_sec":  192
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Room On Fire",
+                       "album_id":  "OLAK5uy_maPJVRMRXRbnI955d2PdBCIhy7Y-vTQDE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "What Ever Happened?",
+                                          "youtube_id":  "yQOJTLylm-A",
+                                          "url":  "https://www.youtube.com/watch?v=yQOJTLylm-A",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Reptilia (Official HD Video)",
+                                          "youtube_id":  "b8-tXG8KrWs",
+                                          "url":  "https://www.youtube.com/watch?v=b8-tXG8KrWs",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Automatic Stop",
+                                          "youtube_id":  "wveUjX6KFR8",
+                                          "url":  "https://www.youtube.com/watch?v=wveUjX6KFR8",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - 12:51 (Official HD Video)",
+                                          "youtube_id":  "LPAVDHo1Elc",
+                                          "url":  "https://www.youtube.com/watch?v=LPAVDHo1Elc",
+                                          "duration_sec":  153
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Talk Way Too Much",
+                                          "youtube_id":  "G9OLlofojX8",
+                                          "url":  "https://www.youtube.com/watch?v=G9OLlofojX8",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Between Love \u0026 Hate",
+                                          "youtube_id":  "b2A4gJnHsVg",
+                                          "url":  "https://www.youtube.com/watch?v=b2A4gJnHsVg",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Meet Me in the Bathroom",
+                                          "youtube_id":  "Ykvf7oR0JBY",
+                                          "url":  "https://www.youtube.com/watch?v=Ykvf7oR0JBY",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Under Control",
+                                          "youtube_id":  "4895ajU27b0",
+                                          "url":  "https://www.youtube.com/watch?v=4895ajU27b0",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Way It Is",
+                                          "youtube_id":  "Kj1a7WQta4w",
+                                          "url":  "https://www.youtube.com/watch?v=Kj1a7WQta4w",
+                                          "duration_sec":  142
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - The End Has No End (Official HD Video)",
+                                          "youtube_id":  "8sQoX12zo-A",
+                                          "url":  "https://www.youtube.com/watch?v=8sQoX12zo-A",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Can\u0027t Win",
+                                          "youtube_id":  "LPNGT5BE6RU",
+                                          "url":  "https://www.youtube.com/watch?v=LPNGT5BE6RU",
+                                          "duration_sec":  163
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Is This It",
+                       "album_id":  "OLAK5uy_kxPqiwIfVH7nzHfsH6gOCNB6FGpnJojNM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Is This It",
+                                          "youtube_id":  "RHrGj1IyE0Y",
+                                          "url":  "https://www.youtube.com/watch?v=RHrGj1IyE0Y",
+                                          "duration_sec":  152
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - The Modern Age (Official HD Video)",
+                                          "youtube_id":  "RzO7IGWGxu8",
+                                          "url":  "https://www.youtube.com/watch?v=RzO7IGWGxu8",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Soma",
+                                          "youtube_id":  "EY9nr4Lkfw0",
+                                          "url":  "https://www.youtube.com/watch?v=EY9nr4Lkfw0",
+                                          "duration_sec":  154
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Barely Legal",
+                                          "youtube_id":  "buBa8XHd0fo",
+                                          "url":  "https://www.youtube.com/watch?v=buBa8XHd0fo",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Someday (Official HD Video)",
+                                          "youtube_id":  "knU9gRUWCno",
+                                          "url":  "https://www.youtube.com/watch?v=knU9gRUWCno",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Alone, Together",
+                                          "youtube_id":  "Z_DXTFlj6wM",
+                                          "url":  "https://www.youtube.com/watch?v=Z_DXTFlj6wM",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Last Nite (Official HD Video)",
+                                          "youtube_id":  "TOypSnKFHrE",
+                                          "url":  "https://www.youtube.com/watch?v=TOypSnKFHrE",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Hard To Explain (Official HD Video)",
+                                          "youtube_id":  "BXkm6h6uq0k",
+                                          "url":  "https://www.youtube.com/watch?v=BXkm6h6uq0k",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "When It Started",
+                                          "youtube_id":  "5DheMMCksAI",
+                                          "url":  "https://www.youtube.com/watch?v=5DheMMCksAI",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Trying Your Luck",
+                                          "youtube_id":  "KadGvFjqGls",
+                                          "url":  "https://www.youtube.com/watch?v=KadGvFjqGls",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Take It Or Leave It",
+                                          "youtube_id":  "zThEe7YA8Ko",
+                                          "url":  "https://www.youtube.com/watch?v=zThEe7YA8Ko",
+                                          "duration_sec":  197
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Future Present Past",
+                       "album_id":  "OLAK5uy_nqbvwXTpzudp_3RnPnUNMx4qnOWMucNaA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Drag Queen (Official Lyric Video)",
+                                          "youtube_id":  "mBotY_n27VA",
+                                          "url":  "https://www.youtube.com/watch?v=mBotY_n27VA",
+                                          "duration_sec":  274
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - OBLIVIUS (Official Lyric Video)",
+                                          "youtube_id":  "CVQ4qJ2-8wg",
+                                          "url":  "https://www.youtube.com/watch?v=CVQ4qJ2-8wg",
+                                          "duration_sec":  300
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Threat of Joy (Official Audio)",
+                                          "youtube_id":  "Qvhcs93C2x8",
+                                          "url":  "https://www.youtube.com/watch?v=Qvhcs93C2x8",
+                                          "duration_sec":  265
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Oblivius (Moretti Remix)",
+                                          "youtube_id":  "_JywhFinbuw",
+                                          "url":  "https://www.youtube.com/watch?v=_JywhFinbuw",
+                                          "duration_sec":  333
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Hard To Explain/New York City Cops",
+                       "album_id":  "OLAK5uy_nml4LIKn8XRUw6QSaYZwwpnLCQv-8rdvs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Hard To Explain (Official HD Video)",
+                                          "youtube_id":  "BXkm6h6uq0k",
+                                          "url":  "https://www.youtube.com/watch?v=BXkm6h6uq0k",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "New York City Cops",
+                                          "youtube_id":  "OkLxi4Tsm2E",
+                                          "url":  "https://www.youtube.com/watch?v=OkLxi4Tsm2E",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Take It Or Leave It (Live in LA; Village Sessions)",
+                                          "youtube_id":  "c1WibpjMHeA",
+                                          "url":  "https://www.youtube.com/watch?v=c1WibpjMHeA",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Trying Your Luck (Live in LA; Village Sessions)",
+                                          "youtube_id":  "2MlCNdCb8UI",
+                                          "url":  "https://www.youtube.com/watch?v=2MlCNdCb8UI",
+                                          "duration_sec":  206
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Falling out of Love",
+                       "album_id":  "OLAK5uy_lUHPFPcbSw68QMQeUl3Pjrr8k_FhuOkI4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Falling out of Love (Audio)",
+                                          "youtube_id":  "-ZdSZN7LdqY",
+                                          "url":  "https://www.youtube.com/watch?v=-ZdSZN7LdqY",
+                                          "duration_sec":  383
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Going Shopping",
+                       "album_id":  "OLAK5uy_lcjPtS5DGQC7Ab9u6oRG5kjEu-VxquhZY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Going Shopping (Official Video)",
+                                          "youtube_id":  "4u3iI1WuU0k",
+                                          "url":  "https://www.youtube.com/watch?v=4u3iI1WuU0k",
+                                          "duration_sec":  278
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Fast Animals",
+                       "album_id":  "OLAK5uy_lGNKZCDv8IE3SADOmwYKB0Ay_CSgLB3Zc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fast Animals",
+                                          "youtube_id":  "YoXbF1ufhXY",
+                                          "url":  "https://www.youtube.com/watch?v=YoXbF1ufhXY",
+                                          "duration_sec":  225
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Taken For A Fool",
+                       "album_id":  "OLAK5uy_lI6AUZ0dICrCYfilfuo7BFAFHlG4sawM0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Strokes - Taken for a Fool (Official Video)",
+                                          "youtube_id":  "0U_jGVEKr9s",
+                                          "url":  "https://www.youtube.com/watch?v=0U_jGVEKr9s",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Taken For A Fool LIVE from MSG",
+                                          "youtube_id":  "d_i9C-MvPTw",
+                                          "url":  "https://www.youtube.com/watch?v=d_i9C-MvPTw",
+                                          "duration_sec":  218
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Soma (Live In Iceland)",
+                       "album_id":  "OLAK5uy_nnZw8ZuMqOiZFczQCyIGq21prbgC7YaaU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Soma (Live In Iceland)",
+                                          "youtube_id":  "OYSAa5ZJVrw",
+                                          "url":  "https://www.youtube.com/watch?v=OYSAa5ZJVrw",
+                                          "duration_sec":  176
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "New York City Cops (Live In Iceland)",
+                       "album_id":  "OLAK5uy_kQ2SWJ_pFyuc9h6WMueC4iuPrkUGEd-IY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "New York City Cops (Live In Iceland)",
+                                          "youtube_id":  "5Xy8C_XyG5g",
+                                          "url":  "https://www.youtube.com/watch?v=5Xy8C_XyG5g",
+                                          "duration_sec":  238
+                                      }
+                                  ]
+                   }
+               ]
+}

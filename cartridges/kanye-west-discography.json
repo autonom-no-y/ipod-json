@@ -1,0 +1,2666 @@
+﻿{
+    "cartridge_title":  " discography",
+    "artist":  null,
+    "albums":  [
+                   {
+                       "album_title":  "OUT OF MY MIND",
+                       "album_id":  "OLAK5uy_laS7MZtcoHSvFhurU1fDVx5o5gv-fqQkU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "YE - OUT OF MY MIND (VISUALIZER)",
+                                          "youtube_id":  "mimgWuGJKqE",
+                                          "url":  "https://www.youtube.com/watch?v=mimgWuGJKqE",
+                                          "duration_sec":  108
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "BULLY",
+                       "album_id":  "OLAK5uy_mE11l_ZG5_LgDK4WsoBI7dr-F0Y_gwBxc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "YE - KING",
+                                          "youtube_id":  "Aj-nPW-VEuo",
+                                          "url":  "https://www.youtube.com/watch?v=Aj-nPW-VEuo",
+                                          "duration_sec":  127
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "YE - THIS A MUST",
+                                          "youtube_id":  "NpcrGA3Mafg",
+                                          "url":  "https://www.youtube.com/watch?v=NpcrGA3Mafg",
+                                          "duration_sec":  87
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "YE - FATHER (feat. TRAVIS SCOTT)",
+                                          "youtube_id":  "HBMy-y2wb4I",
+                                          "url":  "https://www.youtube.com/watch?v=HBMy-y2wb4I",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "YE - ALL THE LOVE (feat. ANDRÉ TROUTMAN)",
+                                          "youtube_id":  "U2beixNMeWA",
+                                          "url":  "https://www.youtube.com/watch?v=U2beixNMeWA",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "YE - PUNCH DRUNK",
+                                          "youtube_id":  "H8bOPB65z3Q",
+                                          "url":  "https://www.youtube.com/watch?v=H8bOPB65z3Q",
+                                          "duration_sec":  109
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "YE - WHATEVER WORKS",
+                                          "youtube_id":  "SNCqYFYMkT8",
+                                          "url":  "https://www.youtube.com/watch?v=SNCqYFYMkT8",
+                                          "duration_sec":  120
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "YE - MAMA\u0027S FAVORITE",
+                                          "youtube_id":  "8jDVdq70zUI",
+                                          "url":  "https://www.youtube.com/watch?v=8jDVdq70zUI",
+                                          "duration_sec":  155
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "YE - SISTERS AND BROTHERS",
+                                          "youtube_id":  "iAwxgcVolYw",
+                                          "url":  "https://www.youtube.com/watch?v=iAwxgcVolYw",
+                                          "duration_sec":  167
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "YE - BULLY (feat. CEELO GREEN)",
+                                          "youtube_id":  "vrCD-rHYasU",
+                                          "url":  "https://www.youtube.com/watch?v=vrCD-rHYasU",
+                                          "duration_sec":  148
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "YE - HIGHS AND LOWS",
+                                          "youtube_id":  "kt_0b4RwerY",
+                                          "url":  "https://www.youtube.com/watch?v=kt_0b4RwerY",
+                                          "duration_sec":  112
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "YE - I CAN\u0027T WAIT",
+                                          "youtube_id":  "Tsn1Te8zEqw",
+                                          "url":  "https://www.youtube.com/watch?v=Tsn1Te8zEqw",
+                                          "duration_sec":  128
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "YE - WHITE LINES (feat. ANDRÉ TROUTMAN)",
+                                          "youtube_id":  "uA5w3_j-_gM",
+                                          "url":  "https://www.youtube.com/watch?v=uA5w3_j-_gM",
+                                          "duration_sec":  131
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  null,
+                                          "youtube_id":  "9M-TppDVujA",
+                                          "url":  "https://www.youtube.com/watch?v=9M-TppDVujA",
+                                          "duration_sec":  null
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "YE - PREACHER MAN",
+                                          "youtube_id":  "zDjpcmvZbTM",
+                                          "url":  "https://www.youtube.com/watch?v=zDjpcmvZbTM",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "YE - BEAUTY AND THE BEAST",
+                                          "youtube_id":  "0PtGHr3o5hc",
+                                          "url":  "https://www.youtube.com/watch?v=0PtGHr3o5hc",
+                                          "duration_sec":  106
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "YE - DAMN",
+                                          "youtube_id":  "lqzR7yMmQYs",
+                                          "url":  "https://www.youtube.com/watch?v=lqzR7yMmQYs",
+                                          "duration_sec":  123
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "YE - LAST BREATH (feat. PESO PLUMA)",
+                                          "youtube_id":  "_3geU-_6Srg",
+                                          "url":  "https://www.youtube.com/watch?v=_3geU-_6Srg",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "YE - THIS ONE HERE",
+                                          "youtube_id":  "ijKo1XyVN0s",
+                                          "url":  "https://www.youtube.com/watch?v=ijKo1XyVN0s",
+                                          "duration_sec":  182
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "VULTURES 2",
+                       "album_id":  "OLAK5uy_mbhx5Qj8VVMpiTspWWH1JxCGgh_fXRN6E",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "¥$, Ye, Ty Dolla $ign - SLIDE",
+                                          "youtube_id":  "IAh3r5egwzA",
+                                          "url":  "https://www.youtube.com/watch?v=IAh3r5egwzA",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TIME MOVING SLOW",
+                                          "youtube_id":  "TMEIoUR3t1Q",
+                                          "url":  "https://www.youtube.com/watch?v=TMEIoUR3t1Q",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  null,
+                                          "youtube_id":  "BWyOqO90Ue8",
+                                          "url":  "https://www.youtube.com/watch?v=BWyOqO90Ue8",
+                                          "duration_sec":  null
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "¥$, Ye, Ty Dolla $ign - FRIED",
+                                          "youtube_id":  "C8v7e4MUreA",
+                                          "url":  "https://www.youtube.com/watch?v=C8v7e4MUreA",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "ISABELLA",
+                                          "youtube_id":  "_1ll0eK_lA0",
+                                          "url":  "https://www.youtube.com/watch?v=_1ll0eK_lA0",
+                                          "duration_sec":  9
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "PROMOTION",
+                                          "youtube_id":  "QDMHozupzJs",
+                                          "url":  "https://www.youtube.com/watch?v=QDMHozupzJs",
+                                          "duration_sec":  159
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "530",
+                                          "youtube_id":  "h3130iA7O98",
+                                          "url":  "https://www.youtube.com/watch?v=h3130iA7O98",
+                                          "duration_sec":  288
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "DEAD",
+                                          "youtube_id":  "yp6rnEPq2tM",
+                                          "url":  "https://www.youtube.com/watch?v=yp6rnEPq2tM",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "FOREVER ROLLING",
+                                          "youtube_id":  "SxwFvC2NK-8",
+                                          "url":  "https://www.youtube.com/watch?v=SxwFvC2NK-8",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "¥$, North West, Chicago West, Yuno Miles - BOMB",
+                                          "youtube_id":  "qeWutl38TQw",
+                                          "url":  "https://www.youtube.com/watch?v=qeWutl38TQw",
+                                          "duration_sec":  152
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RIVER",
+                                          "youtube_id":  "LE_MtLGQXKE",
+                                          "url":  "https://www.youtube.com/watch?v=LE_MtLGQXKE",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "FOREVER",
+                                          "youtube_id":  "iREsvkj12Hw",
+                                          "url":  "https://www.youtube.com/watch?v=iREsvkj12Hw",
+                                          "duration_sec":  136
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "HUSBAND",
+                                          "youtube_id":  "KdpB9BY4Wl4",
+                                          "url":  "https://www.youtube.com/watch?v=KdpB9BY4Wl4",
+                                          "duration_sec":  138
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "LIFESTYLE",
+                                          "youtube_id":  "i5Po1gYsBsA",
+                                          "url":  "https://www.youtube.com/watch?v=i5Po1gYsBsA",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "SKY CITY",
+                                          "youtube_id":  "LCupFBaJt-c",
+                                          "url":  "https://www.youtube.com/watch?v=LCupFBaJt-c",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MY SOUL",
+                                          "youtube_id":  "q6XqeAeqRAE",
+                                          "url":  "https://www.youtube.com/watch?v=q6XqeAeqRAE",
+                                          "duration_sec":  238
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "VULTURES 1",
+                       "album_id":  "OLAK5uy_m52B5HTx3wf1akNuZjVncYqToZSRDOZjA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "STARS",
+                                          "youtube_id":  "j1BkA7KXV3c",
+                                          "url":  "https://www.youtube.com/watch?v=j1BkA7KXV3c",
+                                          "duration_sec":  116
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "KEYS TO MY LIFE",
+                                          "youtube_id":  "kX3ivxNp9PY",
+                                          "url":  "https://www.youtube.com/watch?v=kX3ivxNp9PY",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "PAID",
+                                          "youtube_id":  "oG1xb5KOcN4",
+                                          "url":  "https://www.youtube.com/watch?v=oG1xb5KOcN4",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "¥$, Ye, Ty Dolla $ign - TALKING ft. North West  (DIRECTED BY NORTH WEST)",
+                                          "youtube_id":  "owO44MQkgX0",
+                                          "url":  "https://www.youtube.com/watch?v=owO44MQkgX0",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "BACK TO ME",
+                                          "youtube_id":  "MiTIhSb-b2k",
+                                          "url":  "https://www.youtube.com/watch?v=MiTIhSb-b2k",
+                                          "duration_sec":  296
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "HOODRAT",
+                                          "youtube_id":  "eHHwQMxvVOU",
+                                          "url":  "https://www.youtube.com/watch?v=eHHwQMxvVOU",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "DO IT",
+                                          "youtube_id":  "G0hxhn7-Hps",
+                                          "url":  "https://www.youtube.com/watch?v=G0hxhn7-Hps",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "PAPERWORK",
+                                          "youtube_id":  "FmrXYkfv2eU",
+                                          "url":  "https://www.youtube.com/watch?v=FmrXYkfv2eU",
+                                          "duration_sec":  146
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "BURN",
+                                          "youtube_id":  "oAbX14IadBo",
+                                          "url":  "https://www.youtube.com/watch?v=oAbX14IadBo",
+                                          "duration_sec":  112
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "FUK SUMN",
+                                          "youtube_id":  "xd2SEKy6HIM",
+                                          "url":  "https://www.youtube.com/watch?v=xd2SEKy6HIM",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "¥$, Ye, Ty Dolla $ign - VULTURES (Juice Version) feat. Bump J \u0026 Lil Durk",
+                                          "youtube_id":  "kCMz7HW6O-g",
+                                          "url":  "https://www.youtube.com/watch?v=kCMz7HW6O-g",
+                                          "duration_sec":  265
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "¥$, Ye, Ty Dolla $ign - CARNIVAL ft. Playboi Carti \u0026 Rich The Kid",
+                                          "youtube_id":  "pEskP0ulPlA",
+                                          "url":  "https://www.youtube.com/watch?v=pEskP0ulPlA",
+                                          "duration_sec":  262
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "BEG FORGIVENESS",
+                                          "youtube_id":  "EXmMiBNDVz4",
+                                          "url":  "https://www.youtube.com/watch?v=EXmMiBNDVz4",
+                                          "duration_sec":  369
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "PROBLEMATIC",
+                                          "youtube_id":  "xcprkHw4cd8",
+                                          "url":  "https://www.youtube.com/watch?v=xcprkHw4cd8",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "KING",
+                                          "youtube_id":  "g6vAQpxo35g",
+                                          "url":  "https://www.youtube.com/watch?v=g6vAQpxo35g",
+                                          "duration_sec":  157
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "DONDA 2",
+                       "album_id":  "OLAK5uy_n1QU1l1n3OWAT5eMyKqlf4_W09HxRHyuw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "XXXTENTACION \u0026 Kanye West - True Love (Lyrics)",
+                                          "youtube_id":  "132CLvyeJos",
+                                          "url":  "https://www.youtube.com/watch?v=132CLvyeJos",
+                                          "duration_sec":  150
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "BROKEN ROAD",
+                                          "youtube_id":  "4cm-8RlSWJM",
+                                          "url":  "https://www.youtube.com/watch?v=4cm-8RlSWJM",
+                                          "duration_sec":  101
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "GET LOST",
+                                          "youtube_id":  "f0UQ3X2nBhY",
+                                          "url":  "https://www.youtube.com/watch?v=f0UQ3X2nBhY",
+                                          "duration_sec":  155
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "KEEP THE FLOWERS",
+                                          "youtube_id":  "2cLuyQyyhDI",
+                                          "url":  "https://www.youtube.com/watch?v=2cLuyQyyhDI",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "JESSE",
+                                          "youtube_id":  "f0tQQJ63_HY",
+                                          "url":  "https://www.youtube.com/watch?v=f0tQQJ63_HY",
+                                          "duration_sec":  128
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "TOO EASY",
+                                          "youtube_id":  "UX85xH-OxaU",
+                                          "url":  "https://www.youtube.com/watch?v=UX85xH-OxaU",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "PABLO",
+                                          "youtube_id":  "EvCRZ7duhdw",
+                                          "url":  "https://www.youtube.com/watch?v=EvCRZ7duhdw",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MR MIYAGI",
+                                          "youtube_id":  "wXHSUyuCfZs",
+                                          "url":  "https://www.youtube.com/watch?v=wXHSUyuCfZs",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "HAPPY",
+                                          "youtube_id":  "8sn2tk0t1wI",
+                                          "url":  "https://www.youtube.com/watch?v=8sn2tk0t1wI",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "SECURITY",
+                                          "youtube_id":  "xzmFTCDnxYs",
+                                          "url":  "https://www.youtube.com/watch?v=xzmFTCDnxYs",
+                                          "duration_sec":  139
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fivio Foreign, Kanye West, Alicia Keys - City of Gods (Official Video)",
+                                          "youtube_id":  "0yVdBlGSgRw",
+                                          "url":  "https://www.youtube.com/watch?v=0yVdBlGSgRw",
+                                          "duration_sec":  277
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "530",
+                                          "youtube_id":  "uM-gmAM8fvM",
+                                          "url":  "https://www.youtube.com/watch?v=uM-gmAM8fvM",
+                                          "duration_sec":  122
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "CITY OF CHI",
+                                          "youtube_id":  "sFIVeXloZOw",
+                                          "url":  "https://www.youtube.com/watch?v=sFIVeXloZOw",
+                                          "duration_sec":  163
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "SCIFI",
+                                          "youtube_id":  "1oA_rDdsp6k",
+                                          "url":  "https://www.youtube.com/watch?v=1oA_rDdsp6k",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "SUZY",
+                                          "youtube_id":  "0LoVe_C4HVk",
+                                          "url":  "https://www.youtube.com/watch?v=0LoVe_C4HVk",
+                                          "duration_sec":  85
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "BURN EVERYTHING",
+                                          "youtube_id":  "e4yBl6WBy7Y",
+                                          "url":  "https://www.youtube.com/watch?v=e4yBl6WBy7Y",
+                                          "duration_sec":  121
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "LOUIE BAGS",
+                                          "youtube_id":  "iYlGf6TCF8I",
+                                          "url":  "https://www.youtube.com/watch?v=iYlGf6TCF8I",
+                                          "duration_sec":  306
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "WE DID IT",
+                                          "youtube_id":  "23-sXMuvSIg",
+                                          "url":  "https://www.youtube.com/watch?v=23-sXMuvSIg",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "MAINTENANCE",
+                                          "youtube_id":  "JL7EPw4Nbtc",
+                                          "url":  "https://www.youtube.com/watch?v=JL7EPw4Nbtc",
+                                          "duration_sec":  74
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "LORD LIFT ME UP",
+                                          "youtube_id":  "BYPuwZ5cHH8",
+                                          "url":  "https://www.youtube.com/watch?v=BYPuwZ5cHH8",
+                                          "duration_sec":  130
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "FIRST TIME IN A LONG TIME",
+                                          "youtube_id":  "cWmwZCLYACQ",
+                                          "url":  "https://www.youtube.com/watch?v=cWmwZCLYACQ",
+                                          "duration_sec":  186
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Donda",
+                       "album_id":  "OLAK5uy_lKXGZm9W88ax74iCA8gsjO8u6ojF2PIPg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Donda Chant",
+                                          "youtube_id":  "J8k-73s2fHw",
+                                          "url":  "https://www.youtube.com/watch?v=J8k-73s2fHw",
+                                          "duration_sec":  53
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Jail (Audio)",
+                                          "youtube_id":  "IviYsgJXG5k",
+                                          "url":  "https://www.youtube.com/watch?v=IviYsgJXG5k",
+                                          "duration_sec":  297
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - God Breathed (Audio)",
+                                          "youtube_id":  "aIhdYj4tfFo",
+                                          "url":  "https://www.youtube.com/watch?v=aIhdYj4tfFo",
+                                          "duration_sec":  334
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Off The Grid (Audio)",
+                                          "youtube_id":  "EbDMNjT-QpI",
+                                          "url":  "https://www.youtube.com/watch?v=EbDMNjT-QpI",
+                                          "duration_sec":  340
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Hurricane",
+                                          "youtube_id":  "VRJiK-kdDb4",
+                                          "url":  "https://www.youtube.com/watch?v=VRJiK-kdDb4",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Praise God (Audio)",
+                                          "youtube_id":  "9sJZOGxRxwM",
+                                          "url":  "https://www.youtube.com/watch?v=9sJZOGxRxwM",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Jonah (Audio)",
+                                          "youtube_id":  "txion5seTBA",
+                                          "url":  "https://www.youtube.com/watch?v=txion5seTBA",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Ok Ok (Audio)",
+                                          "youtube_id":  "nQ94QQinn5o",
+                                          "url":  "https://www.youtube.com/watch?v=nQ94QQinn5o",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Junya (Audio)",
+                                          "youtube_id":  "uZET6hpfV-4",
+                                          "url":  "https://www.youtube.com/watch?v=uZET6hpfV-4",
+                                          "duration_sec":  148
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Believe What I Say (Audio)",
+                                          "youtube_id":  "Qp-O4eIUgf0",
+                                          "url":  "https://www.youtube.com/watch?v=Qp-O4eIUgf0",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - 24 (Official Video)",
+                                          "youtube_id":  "Np2IqqJ5otg",
+                                          "url":  "https://www.youtube.com/watch?v=Np2IqqJ5otg",
+                                          "duration_sec":  293
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Remote Control (Audio)",
+                                          "youtube_id":  "0Rtek05tOKU",
+                                          "url":  "https://www.youtube.com/watch?v=0Rtek05tOKU",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Moon",
+                                          "youtube_id":  "NGywD7LVnGY",
+                                          "url":  "https://www.youtube.com/watch?v=NGywD7LVnGY",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Heaven and Hell",
+                                          "youtube_id":  "XKWcAsT8Sqc",
+                                          "url":  "https://www.youtube.com/watch?v=XKWcAsT8Sqc",
+                                          "duration_sec":  159
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Donda (Audio)",
+                                          "youtube_id":  "ofIluxP1nEU",
+                                          "url":  "https://www.youtube.com/watch?v=ofIluxP1nEU",
+                                          "duration_sec":  129
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Keep My Spirit Alive (Audio)",
+                                          "youtube_id":  "V5VYKkx7N-g",
+                                          "url":  "https://www.youtube.com/watch?v=V5VYKkx7N-g",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Jesus Lord (Audio)",
+                                          "youtube_id":  "Fmz2IjrQiWM",
+                                          "url":  "https://www.youtube.com/watch?v=Fmz2IjrQiWM",
+                                          "duration_sec":  539
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - New Again (Audio)",
+                                          "youtube_id":  "X74OxXravDo",
+                                          "url":  "https://www.youtube.com/watch?v=X74OxXravDo",
+                                          "duration_sec":  184
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Tell The Vision (Audio)",
+                                          "youtube_id":  "5Z2NpIh1gV0",
+                                          "url":  "https://www.youtube.com/watch?v=5Z2NpIh1gV0",
+                                          "duration_sec":  105
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Lord I Need You (Audio)",
+                                          "youtube_id":  "U1JLaEBl7ik",
+                                          "url":  "https://www.youtube.com/watch?v=U1JLaEBl7ik",
+                                          "duration_sec":  163
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Pure Souls (Audio)",
+                                          "youtube_id":  "i1nindf1meE",
+                                          "url":  "https://www.youtube.com/watch?v=i1nindf1meE",
+                                          "duration_sec":  359
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Come to Life (Official Video)",
+                                          "youtube_id":  "7SsrVGHJvaA",
+                                          "url":  "https://www.youtube.com/watch?v=7SsrVGHJvaA",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - No Child Left Behind (Audio)",
+                                          "youtube_id":  "sDJBhQv85K0",
+                                          "url":  "https://www.youtube.com/watch?v=sDJBhQv85K0",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Jail pt 2 (Audio)",
+                                          "youtube_id":  "UArRcQEgxp8",
+                                          "url":  "https://www.youtube.com/watch?v=UArRcQEgxp8",
+                                          "duration_sec":  297
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Ok Ok pt 2 (Audio)",
+                                          "youtube_id":  "RVPEzbhSjFw",
+                                          "url":  "https://www.youtube.com/watch?v=RVPEzbhSjFw",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Junya pt 2 (Audio)",
+                                          "youtube_id":  "fRtqzjFLVF4",
+                                          "url":  "https://www.youtube.com/watch?v=fRtqzjFLVF4",
+                                          "duration_sec":  183
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Jesus Lord pt 2 (Audio)",
+                                          "youtube_id":  "HWzLbfkoztE",
+                                          "url":  "https://www.youtube.com/watch?v=HWzLbfkoztE",
+                                          "duration_sec":  691
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "JESUS IS KING",
+                       "album_id":  "OLAK5uy_nG0R7GxWTXwhsxxi_cwx8QwZe0QI1tED8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Every Hour",
+                                          "youtube_id":  "T58tRXzjC7c",
+                                          "url":  "https://www.youtube.com/watch?v=T58tRXzjC7c",
+                                          "duration_sec":  113
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Selah",
+                                          "youtube_id":  "6CNPg2IQoC0",
+                                          "url":  "https://www.youtube.com/watch?v=6CNPg2IQoC0",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Follow God",
+                                          "youtube_id":  "ivCY3Ec4iaU",
+                                          "url":  "https://www.youtube.com/watch?v=ivCY3Ec4iaU",
+                                          "duration_sec":  148
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Closed On Sunday (Official Video)",
+                                          "youtube_id":  "MKM90u7pf3U",
+                                          "url":  "https://www.youtube.com/watch?v=MKM90u7pf3U",
+                                          "duration_sec":  156
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "On God",
+                                          "youtube_id":  "AOBQkHy8_p8",
+                                          "url":  "https://www.youtube.com/watch?v=AOBQkHy8_p8",
+                                          "duration_sec":  137
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Everything We Need",
+                                          "youtube_id":  "Mrfu0FBB110",
+                                          "url":  "https://www.youtube.com/watch?v=Mrfu0FBB110",
+                                          "duration_sec":  117
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Water",
+                                          "youtube_id":  "-YfG1Xbo4OA",
+                                          "url":  "https://www.youtube.com/watch?v=-YfG1Xbo4OA",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "God Is",
+                                          "youtube_id":  "G8u3P7Xqlvo",
+                                          "url":  "https://www.youtube.com/watch?v=G8u3P7Xqlvo",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hands On",
+                                          "youtube_id":  "dojATOk1GHA",
+                                          "url":  "https://www.youtube.com/watch?v=dojATOk1GHA",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Use This Gospel",
+                                          "youtube_id":  "8yQVcGkbpAc",
+                                          "url":  "https://www.youtube.com/watch?v=8yQVcGkbpAc",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Jesus Is Lord",
+                                          "youtube_id":  "rns_n82HiMo",
+                                          "url":  "https://www.youtube.com/watch?v=rns_n82HiMo",
+                                          "duration_sec":  50
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "KIDS SEE GHOSTS",
+                       "album_id":  "OLAK5uy_lCQIipymSm8jFCYtkwOMZ84L3EgjqGfdk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Feel The Love",
+                                          "youtube_id":  "rnZQvgWhM5s",
+                                          "url":  "https://www.youtube.com/watch?v=rnZQvgWhM5s",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fire",
+                                          "youtube_id":  "ZBIzL1OdKMI",
+                                          "url":  "https://www.youtube.com/watch?v=ZBIzL1OdKMI",
+                                          "duration_sec":  141
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "4th Dimension",
+                                          "youtube_id":  "6Hj5tucYv1Q",
+                                          "url":  "https://www.youtube.com/watch?v=6Hj5tucYv1Q",
+                                          "duration_sec":  154
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Freeee (Ghost Town Pt. 2)",
+                                          "youtube_id":  "5bZqAfJBsSk",
+                                          "url":  "https://www.youtube.com/watch?v=5bZqAfJBsSk",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Reborn",
+                                          "youtube_id":  "hQC8COGQ4BM",
+                                          "url":  "https://www.youtube.com/watch?v=hQC8COGQ4BM",
+                                          "duration_sec":  325
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kids See Ghosts",
+                                          "youtube_id":  "cHFzyFMT0pw",
+                                          "url":  "https://www.youtube.com/watch?v=cHFzyFMT0pw",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cudi Montage",
+                                          "youtube_id":  "RaTAlvbC_T4",
+                                          "url":  "https://www.youtube.com/watch?v=RaTAlvbC_T4",
+                                          "duration_sec":  198
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "ye",
+                       "album_id":  "OLAK5uy_lIQVIH0lL1H4fGumjG1ddsD1QEDZ5lz8Y",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Thought About Killing You",
+                                          "youtube_id":  "no1YszVVybo",
+                                          "url":  "https://www.youtube.com/watch?v=no1YszVVybo",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Yikes",
+                                          "youtube_id":  "kPPyUO6m3-4",
+                                          "url":  "https://www.youtube.com/watch?v=kPPyUO6m3-4",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - All Mine (Lyric Video)",
+                                          "youtube_id":  "TrQ7w1bdNvY",
+                                          "url":  "https://www.youtube.com/watch?v=TrQ7w1bdNvY",
+                                          "duration_sec":  147
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wouldn\u0027t Leave",
+                                          "youtube_id":  "nMkXJohQiuQ",
+                                          "url":  "https://www.youtube.com/watch?v=nMkXJohQiuQ",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "No Mistakes",
+                                          "youtube_id":  "4I8gDpuvZt4",
+                                          "url":  "https://www.youtube.com/watch?v=4I8gDpuvZt4",
+                                          "duration_sec":  124
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ghost Town",
+                                          "youtube_id":  "5S6az6odzPI",
+                                          "url":  "https://www.youtube.com/watch?v=5S6az6odzPI",
+                                          "duration_sec":  272
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Violent Crimes (Lyric Video)",
+                                          "youtube_id":  "DSY7u8Jg9c0",
+                                          "url":  "https://www.youtube.com/watch?v=DSY7u8Jg9c0",
+                                          "duration_sec":  217
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Life Of Pablo",
+                       "album_id":  "OLAK5uy_keyJA-JsoAdfCylvyyIQMRjenzX6MzmnE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ultralight Beam",
+                                          "youtube_id":  "6oHdAA3AqnE",
+                                          "url":  "https://www.youtube.com/watch?v=6oHdAA3AqnE",
+                                          "duration_sec":  321
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Father Stretch My Hands Pt. 1",
+                                          "youtube_id":  "wuO4_P_8p-Q",
+                                          "url":  "https://www.youtube.com/watch?v=wuO4_P_8p-Q",
+                                          "duration_sec":  136
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pt. 2",
+                                          "youtube_id":  "xp8z7pconzw",
+                                          "url":  "https://www.youtube.com/watch?v=xp8z7pconzw",
+                                          "duration_sec":  131
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Famous",
+                                          "youtube_id":  "Lq2TmRzg19k",
+                                          "url":  "https://www.youtube.com/watch?v=Lq2TmRzg19k",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Feedback",
+                                          "youtube_id":  "Q-fluWQ6zW8",
+                                          "url":  "https://www.youtube.com/watch?v=Q-fluWQ6zW8",
+                                          "duration_sec":  148
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Low Lights",
+                                          "youtube_id":  "wj0C2oet2r0",
+                                          "url":  "https://www.youtube.com/watch?v=wj0C2oet2r0",
+                                          "duration_sec":  132
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Highlights",
+                                          "youtube_id":  "AXz78NYL4r4",
+                                          "url":  "https://www.youtube.com/watch?v=AXz78NYL4r4",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Freestyle 4",
+                                          "youtube_id":  "yt3rfHIijZQ",
+                                          "url":  "https://www.youtube.com/watch?v=yt3rfHIijZQ",
+                                          "duration_sec":  124
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Love Kanye",
+                                          "youtube_id":  "ch8g-sJb6ow",
+                                          "url":  "https://www.youtube.com/watch?v=ch8g-sJb6ow",
+                                          "duration_sec":  45
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Waves",
+                                          "youtube_id":  "ML8Yq1Rd6I0",
+                                          "url":  "https://www.youtube.com/watch?v=ML8Yq1Rd6I0",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "FML",
+                                          "youtube_id":  "SHfB5HBFeTc",
+                                          "url":  "https://www.youtube.com/watch?v=SHfB5HBFeTc",
+                                          "duration_sec":  237
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Real Friends",
+                                          "youtube_id":  "fWD9GF-Ogf4",
+                                          "url":  "https://www.youtube.com/watch?v=fWD9GF-Ogf4",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Wolves (Balmain Campaign)",
+                                          "youtube_id":  "LsA84bXrBZw",
+                                          "url":  "https://www.youtube.com/watch?v=LsA84bXrBZw",
+                                          "duration_sec":  421
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Frank\u0027s Track",
+                                          "youtube_id":  "6oaaKNXuUv4",
+                                          "url":  "https://www.youtube.com/watch?v=6oaaKNXuUv4",
+                                          "duration_sec":  39
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Siiiiiiiiilver Surffffeeeeer Intermission",
+                                          "youtube_id":  "SeeP7YhFy0Q",
+                                          "url":  "https://www.youtube.com/watch?v=SeeP7YhFy0Q",
+                                          "duration_sec":  57
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "30 Hours",
+                                          "youtube_id":  "OH3bNgA1rkE",
+                                          "url":  "https://www.youtube.com/watch?v=OH3bNgA1rkE",
+                                          "duration_sec":  324
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "No More Parties In LA",
+                                          "youtube_id":  "NnMuFqsmYSE",
+                                          "url":  "https://www.youtube.com/watch?v=NnMuFqsmYSE",
+                                          "duration_sec":  375
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Facts (Charlie Heat Version)",
+                                          "youtube_id":  "yiwDWKg9AMA",
+                                          "url":  "https://www.youtube.com/watch?v=yiwDWKg9AMA",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Fade (Explicit)",
+                                          "youtube_id":  "IxGvm6btP1A",
+                                          "url":  "https://www.youtube.com/watch?v=IxGvm6btP1A",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Saint Pablo",
+                                          "youtube_id":  "w9rzz4pDFwA",
+                                          "url":  "https://www.youtube.com/watch?v=w9rzz4pDFwA",
+                                          "duration_sec":  373
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Yeezus",
+                       "album_id":  "OLAK5uy_m6VFZd8KNhbFoHGRhtzFakGNVSkMMGvbU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "On Sight",
+                                          "youtube_id":  "uU9Fe-WXew4",
+                                          "url":  "https://www.youtube.com/watch?v=uU9Fe-WXew4",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - BLKKK SKKKN HEAD (Explicit)",
+                                          "youtube_id":  "q604eed4ad0",
+                                          "url":  "https://www.youtube.com/watch?v=q604eed4ad0",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Am A God",
+                                          "youtube_id":  "KuQoQgL63Xo",
+                                          "url":  "https://www.youtube.com/watch?v=KuQoQgL63Xo",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "New Slaves",
+                                          "youtube_id":  "vQ0u09mFodw",
+                                          "url":  "https://www.youtube.com/watch?v=vQ0u09mFodw",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hold My Liquor",
+                                          "youtube_id":  "bvBfiRWLj_0",
+                                          "url":  "https://www.youtube.com/watch?v=bvBfiRWLj_0",
+                                          "duration_sec":  327
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027m In It",
+                                          "youtube_id":  "_jZuz3NEr18",
+                                          "url":  "https://www.youtube.com/watch?v=_jZuz3NEr18",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blood On The Leaves",
+                                          "youtube_id":  "KEA0btSNkpw",
+                                          "url":  "https://www.youtube.com/watch?v=KEA0btSNkpw",
+                                          "duration_sec":  360
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Guilt Trip",
+                                          "youtube_id":  "5hthMeEqf40",
+                                          "url":  "https://www.youtube.com/watch?v=5hthMeEqf40",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Send It Up",
+                                          "youtube_id":  "vUFiVwa6U_c",
+                                          "url":  "https://www.youtube.com/watch?v=vUFiVwa6U_c",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Bound 2",
+                                          "youtube_id":  "BBAtAM7vtgc",
+                                          "url":  "https://www.youtube.com/watch?v=BBAtAM7vtgc",
+                                          "duration_sec":  254
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Watch The Throne",
+                       "album_id":  "OLAK5uy_l4zMpi9YRUQdxliVxA1oI_tfGxdwvAxzA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Jay-Z \u0026 Kanye West - No Church In The Wild ft. Frank Ocean, The-Dream",
+                                          "youtube_id":  "FJt7gNi3Nr4",
+                                          "url":  "https://www.youtube.com/watch?v=FJt7gNi3Nr4",
+                                          "duration_sec":  304
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lift Off",
+                                          "youtube_id":  "eCGu-RGy2cs",
+                                          "url":  "https://www.youtube.com/watch?v=eCGu-RGy2cs",
+                                          "duration_sec":  267
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ni**as In Paris",
+                                          "youtube_id":  "gTDCMd-O2Yk",
+                                          "url":  "https://www.youtube.com/watch?v=gTDCMd-O2Yk",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "JAŸ-Z, Kanye West - Otis ft. Otis Redding",
+                                          "youtube_id":  "BoEKWtgJQAU",
+                                          "url":  "https://www.youtube.com/watch?v=BoEKWtgJQAU",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gotta Have It",
+                                          "youtube_id":  "EfXmkigOyYg",
+                                          "url":  "https://www.youtube.com/watch?v=EfXmkigOyYg",
+                                          "duration_sec":  141
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "New Day",
+                                          "youtube_id":  "ynv6w5L9y-w",
+                                          "url":  "https://www.youtube.com/watch?v=ynv6w5L9y-w",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "That\u0027s My Bitch",
+                                          "youtube_id":  "qtixPO6-P4E",
+                                          "url":  "https://www.youtube.com/watch?v=qtixPO6-P4E",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Welcome To The Jungle",
+                                          "youtube_id":  "4xstfDb78OQ",
+                                          "url":  "https://www.youtube.com/watch?v=4xstfDb78OQ",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Who Gon Stop Me",
+                                          "youtube_id":  "MAhI_yhj86Q",
+                                          "url":  "https://www.youtube.com/watch?v=MAhI_yhj86Q",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Murder To Excellence",
+                                          "youtube_id":  "ZR3hCLydmwE",
+                                          "url":  "https://www.youtube.com/watch?v=ZR3hCLydmwE",
+                                          "duration_sec":  301
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Made In America",
+                                          "youtube_id":  "mwLvc1Y3bhw",
+                                          "url":  "https://www.youtube.com/watch?v=mwLvc1Y3bhw",
+                                          "duration_sec":  293
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Why I Love You",
+                                          "youtube_id":  "vm8EVQErmg8",
+                                          "url":  "https://www.youtube.com/watch?v=vm8EVQErmg8",
+                                          "duration_sec":  202
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "My Beautiful Dark Twisted Fantasy",
+                       "album_id":  "OLAK5uy_mRFuqe0IIrexXkU7JOxo4rOb0WLEcwuz8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dark Fantasy",
+                                          "youtube_id":  "UTH1VNHLjng",
+                                          "url":  "https://www.youtube.com/watch?v=UTH1VNHLjng",
+                                          "duration_sec":  281
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gorgeous",
+                                          "youtube_id":  "miJAfs7jhak",
+                                          "url":  "https://www.youtube.com/watch?v=miJAfs7jhak",
+                                          "duration_sec":  358
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - POWER",
+                                          "youtube_id":  "L53gjP-TtGE",
+                                          "url":  "https://www.youtube.com/watch?v=L53gjP-TtGE",
+                                          "duration_sec":  103
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All Of The Lights (Interlude)",
+                                          "youtube_id":  "WHxRd_va950",
+                                          "url":  "https://www.youtube.com/watch?v=WHxRd_va950",
+                                          "duration_sec":  63
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - All Of The Lights ft. Rihanna, Kid Cudi",
+                                          "youtube_id":  "HAfFfqiYLp0",
+                                          "url":  "https://www.youtube.com/watch?v=HAfFfqiYLp0",
+                                          "duration_sec":  328
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Monster",
+                                          "youtube_id":  "pS6HRKZQLFA",
+                                          "url":  "https://www.youtube.com/watch?v=pS6HRKZQLFA",
+                                          "duration_sec":  379
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "So Appalled",
+                                          "youtube_id":  "0o9HzQ3zAcE",
+                                          "url":  "https://www.youtube.com/watch?v=0o9HzQ3zAcE",
+                                          "duration_sec":  398
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Devil In A New Dress",
+                                          "youtube_id":  "sk3rpYkiHe8",
+                                          "url":  "https://www.youtube.com/watch?v=sk3rpYkiHe8",
+                                          "duration_sec":  352
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Runaway (Video Version) ft. Pusha T",
+                                          "youtube_id":  "Bm5iA4Zupek",
+                                          "url":  "https://www.youtube.com/watch?v=Bm5iA4Zupek",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hell Of A Life",
+                                          "youtube_id":  "tJKNcI6jC6A",
+                                          "url":  "https://www.youtube.com/watch?v=tJKNcI6jC6A",
+                                          "duration_sec":  328
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blame Game",
+                                          "youtube_id":  "6mp72xUirfs",
+                                          "url":  "https://www.youtube.com/watch?v=6mp72xUirfs",
+                                          "duration_sec":  470
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Lost In The World (Explicit) ft. Bon Iver",
+                                          "youtube_id":  "ofaRvNOV4SI",
+                                          "url":  "https://www.youtube.com/watch?v=ofaRvNOV4SI",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Who Will Survive In America",
+                                          "youtube_id":  "UB6sXiZ1ldw",
+                                          "url":  "https://www.youtube.com/watch?v=UB6sXiZ1ldw",
+                                          "duration_sec":  99
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "808s \u0026 Heartbreak",
+                       "album_id":  "OLAK5uy_nhrmFsJ8c44jdVUkW4oFRSv_ScIeUqSyw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Say You Will",
+                                          "youtube_id":  "d9BMPmfxaoM",
+                                          "url":  "https://www.youtube.com/watch?v=d9BMPmfxaoM",
+                                          "duration_sec":  378
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Welcome To Heartbreak ft. Kid Cudi",
+                                          "youtube_id":  "wMH0e8kIZtE",
+                                          "url":  "https://www.youtube.com/watch?v=wMH0e8kIZtE",
+                                          "duration_sec":  271
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Heartless",
+                                          "youtube_id":  "Co0tTeuUVhU",
+                                          "url":  "https://www.youtube.com/watch?v=Co0tTeuUVhU",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Amazing ft. Young Jeezy",
+                                          "youtube_id":  "PH4JPgVD2SM",
+                                          "url":  "https://www.youtube.com/watch?v=PH4JPgVD2SM",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Love Lockdown",
+                                          "youtube_id":  "HZwMX6T5Jhk",
+                                          "url":  "https://www.youtube.com/watch?v=HZwMX6T5Jhk",
+                                          "duration_sec":  276
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Paranoid",
+                                          "youtube_id":  "CiY8-LYkCEk",
+                                          "url":  "https://www.youtube.com/watch?v=CiY8-LYkCEk",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "RoboCop",
+                                          "youtube_id":  "kVl__NgDAdw",
+                                          "url":  "https://www.youtube.com/watch?v=kVl__NgDAdw",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Street Lights",
+                                          "youtube_id":  "TUfuDKKGQxU",
+                                          "url":  "https://www.youtube.com/watch?v=TUfuDKKGQxU",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bad News",
+                                          "youtube_id":  "1BlH1JZBeXI",
+                                          "url":  "https://www.youtube.com/watch?v=1BlH1JZBeXI",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "See You In My Nightmares",
+                                          "youtube_id":  "T5e-nhk4HTQ",
+                                          "url":  "https://www.youtube.com/watch?v=T5e-nhk4HTQ",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Coldest Winter",
+                                          "youtube_id":  "tpT7H7qIHIo",
+                                          "url":  "https://www.youtube.com/watch?v=tpT7H7qIHIo",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pinocchio Story",
+                                          "youtube_id":  "OeCdG0Mzrkw",
+                                          "url":  "https://www.youtube.com/watch?v=OeCdG0Mzrkw",
+                                          "duration_sec":  362
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Graduation",
+                       "album_id":  "OLAK5uy_nc43MhHfperN5ZrIST7rsl0o5NOURZISk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Good Morning",
+                                          "youtube_id":  "6CHs4x2uqcQ",
+                                          "url":  "https://www.youtube.com/watch?v=6CHs4x2uqcQ",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Champion",
+                                          "youtube_id":  "jKT4ArZCkso",
+                                          "url":  "https://www.youtube.com/watch?v=jKT4ArZCkso",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Stronger",
+                                          "youtube_id":  "PsO6ZnUZI0g",
+                                          "url":  "https://www.youtube.com/watch?v=PsO6ZnUZI0g",
+                                          "duration_sec":  267
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Wonder",
+                                          "youtube_id":  "MxEjnYdfLXU",
+                                          "url":  "https://www.youtube.com/watch?v=MxEjnYdfLXU",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Good Life ft. T-Pain",
+                                          "youtube_id":  "FEKEjpTzB0Q",
+                                          "url":  "https://www.youtube.com/watch?v=FEKEjpTzB0Q",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Can\u0027t Tell Me Nothing",
+                                          "youtube_id":  "hqvcww4ydh8",
+                                          "url":  "https://www.youtube.com/watch?v=hqvcww4ydh8",
+                                          "duration_sec":  272
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Barry Bonds",
+                                          "youtube_id":  "LYa5q2AjWNQ",
+                                          "url":  "https://www.youtube.com/watch?v=LYa5q2AjWNQ",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drunk and Hot Girls",
+                                          "youtube_id":  "9uOg6LyIAUo",
+                                          "url":  "https://www.youtube.com/watch?v=9uOg6LyIAUo",
+                                          "duration_sec":  314
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Flashing Lights ft. Dwele",
+                                          "youtube_id":  "ila-hAUXR5U",
+                                          "url":  "https://www.youtube.com/watch?v=ila-hAUXR5U",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Everything I Am",
+                                          "youtube_id":  "ZtkNfC5Oymw",
+                                          "url":  "https://www.youtube.com/watch?v=ZtkNfC5Oymw",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Glory",
+                                          "youtube_id":  "e-IAGmTuUmw",
+                                          "url":  "https://www.youtube.com/watch?v=e-IAGmTuUmw",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Homecoming",
+                                          "youtube_id":  "LQ488QrqGE4",
+                                          "url":  "https://www.youtube.com/watch?v=LQ488QrqGE4",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Big Brother",
+                                          "youtube_id":  "HInIGGXhJHs",
+                                          "url":  "https://www.youtube.com/watch?v=HInIGGXhJHs",
+                                          "duration_sec":  288
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Good Night",
+                                          "youtube_id":  "_J-OaFVdTKE",
+                                          "url":  "https://www.youtube.com/watch?v=_J-OaFVdTKE",
+                                          "duration_sec":  186
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Late Registration",
+                       "album_id":  "OLAK5uy_mS2sPIJinRK2fIXN9Ce756lZFRX2KT21o",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wake Up Mr. West",
+                                          "youtube_id":  "Bwyu-SZ7g_E",
+                                          "url":  "https://www.youtube.com/watch?v=Bwyu-SZ7g_E",
+                                          "duration_sec":  42
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Heard \u0027Em Say ft. Adam Levine",
+                                          "youtube_id":  "elVF7oG0pQs",
+                                          "url":  "https://www.youtube.com/watch?v=elVF7oG0pQs",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Touch The Sky (MTV Version) ft. Lupe Fiasco",
+                                          "youtube_id":  "YkwQbuAGLj4",
+                                          "url":  "https://www.youtube.com/watch?v=YkwQbuAGLj4",
+                                          "duration_sec":  326
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Gold Digger ft. Jamie Foxx",
+                                          "youtube_id":  "6vwNcNOTVzY",
+                                          "url":  "https://www.youtube.com/watch?v=6vwNcNOTVzY",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Skit #1",
+                                          "youtube_id":  "G4qTNRbAp-c",
+                                          "url":  "https://www.youtube.com/watch?v=G4qTNRbAp-c",
+                                          "duration_sec":  34
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drive Slow",
+                                          "youtube_id":  "Q1ViJEYNki4",
+                                          "url":  "https://www.youtube.com/watch?v=Q1ViJEYNki4",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Way Home",
+                                          "youtube_id":  "TgAomHGqKUM",
+                                          "url":  "https://www.youtube.com/watch?v=TgAomHGqKUM",
+                                          "duration_sec":  104
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Crack Music",
+                                          "youtube_id":  "2tmPSK-w90o",
+                                          "url":  "https://www.youtube.com/watch?v=2tmPSK-w90o",
+                                          "duration_sec":  271
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Roses",
+                                          "youtube_id":  "Qxlnb1lEdEs",
+                                          "url":  "https://www.youtube.com/watch?v=Qxlnb1lEdEs",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bring Me Down",
+                                          "youtube_id":  "CZ_-O31R3p4",
+                                          "url":  "https://www.youtube.com/watch?v=CZ_-O31R3p4",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Addiction",
+                                          "youtube_id":  "YuCwP-NbY0s",
+                                          "url":  "https://www.youtube.com/watch?v=YuCwP-NbY0s",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Skit #2",
+                                          "youtube_id":  "vRBOIbTyTnU",
+                                          "url":  "https://www.youtube.com/watch?v=vRBOIbTyTnU",
+                                          "duration_sec":  32
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Diamonds From Sierra Leone (Remix)",
+                                          "youtube_id":  "4q7OpvvfjWs",
+                                          "url":  "https://www.youtube.com/watch?v=4q7OpvvfjWs",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "We Major",
+                                          "youtube_id":  "_fr4SV4fGAw",
+                                          "url":  "https://www.youtube.com/watch?v=_fr4SV4fGAw",
+                                          "duration_sec":  448
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Skit #3",
+                                          "youtube_id":  "HyXEzp85RGE",
+                                          "url":  "https://www.youtube.com/watch?v=HyXEzp85RGE",
+                                          "duration_sec":  25
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hey Mama",
+                                          "youtube_id":  "B3NmMKfl3Ic",
+                                          "url":  "https://www.youtube.com/watch?v=B3NmMKfl3Ic",
+                                          "duration_sec":  306
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Celebration",
+                                          "youtube_id":  "FZjlP-N7Hl4",
+                                          "url":  "https://www.youtube.com/watch?v=FZjlP-N7Hl4",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Skit #4",
+                                          "youtube_id":  "Y4r6lS04RpQ",
+                                          "url":  "https://www.youtube.com/watch?v=Y4r6lS04RpQ",
+                                          "duration_sec":  79
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gone",
+                                          "youtube_id":  "TwPCaWQIJME",
+                                          "url":  "https://www.youtube.com/watch?v=TwPCaWQIJME",
+                                          "duration_sec":  334
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Diamonds From Sierra Leone",
+                                          "youtube_id":  "92FCRmggNqQ",
+                                          "url":  "https://www.youtube.com/watch?v=92FCRmggNqQ",
+                                          "duration_sec":  302
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Late",
+                                          "youtube_id":  "YRwTaWWK3dI",
+                                          "url":  "https://www.youtube.com/watch?v=YRwTaWWK3dI",
+                                          "duration_sec":  231
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The College Dropout",
+                       "album_id":  "OLAK5uy_l139P2p521JCZVZX8S_PuGFUKyD1brXWY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Intro",
+                                          "youtube_id":  "OTZzjAU0Kg0",
+                                          "url":  "https://www.youtube.com/watch?v=OTZzjAU0Kg0",
+                                          "duration_sec":  20
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "We Don\u0027t Care",
+                                          "youtube_id":  "0Tdpq3FRGhY",
+                                          "url":  "https://www.youtube.com/watch?v=0Tdpq3FRGhY",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Graduation Day",
+                                          "youtube_id":  "tbmNuB7spmA",
+                                          "url":  "https://www.youtube.com/watch?v=tbmNuB7spmA",
+                                          "duration_sec":  82
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - All Falls Down ft. Syleena Johnson",
+                                          "youtube_id":  "8kyWDhB_QeI",
+                                          "url":  "https://www.youtube.com/watch?v=8kyWDhB_QeI",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027ll Fly Away",
+                                          "youtube_id":  "psb2dFToHLA",
+                                          "url":  "https://www.youtube.com/watch?v=psb2dFToHLA",
+                                          "duration_sec":  70
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Spaceship",
+                                          "youtube_id":  "mn77gzjBl1U",
+                                          "url":  "https://www.youtube.com/watch?v=mn77gzjBl1U",
+                                          "duration_sec":  325
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Jesus Walks (Version 2)",
+                                          "youtube_id":  "MYF7H_fpc-g",
+                                          "url":  "https://www.youtube.com/watch?v=MYF7H_fpc-g",
+                                          "duration_sec":  247
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Never Let Me Down",
+                                          "youtube_id":  "p4NvOKy7GOU",
+                                          "url":  "https://www.youtube.com/watch?v=p4NvOKy7GOU",
+                                          "duration_sec":  325
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Get Em High",
+                                          "youtube_id":  "UHpaLbhk8vM",
+                                          "url":  "https://www.youtube.com/watch?v=UHpaLbhk8vM",
+                                          "duration_sec":  290
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Workout Plan",
+                                          "youtube_id":  "hLeS2By_zPE",
+                                          "url":  "https://www.youtube.com/watch?v=hLeS2By_zPE",
+                                          "duration_sec":  47
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - The New Workout Plan (Short Version)",
+                                          "youtube_id":  "Ua61XY84gGg",
+                                          "url":  "https://www.youtube.com/watch?v=Ua61XY84gGg",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Slow Jamz",
+                                          "youtube_id":  "pwkYUhePecQ",
+                                          "url":  "https://www.youtube.com/watch?v=pwkYUhePecQ",
+                                          "duration_sec":  317
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Breathe In Breathe Out",
+                                          "youtube_id":  "E3dWKq3s6u0",
+                                          "url":  "https://www.youtube.com/watch?v=E3dWKq3s6u0",
+                                          "duration_sec":  247
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "School Spirit Skit 1",
+                                          "youtube_id":  "g9xopViBKOQ",
+                                          "url":  "https://www.youtube.com/watch?v=g9xopViBKOQ",
+                                          "duration_sec":  79
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "School Spirit",
+                                          "youtube_id":  "-MOIPnu50O4",
+                                          "url":  "https://www.youtube.com/watch?v=-MOIPnu50O4",
+                                          "duration_sec":  183
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "School Spirit Skit 2",
+                                          "youtube_id":  "7xL9VLARq8k",
+                                          "url":  "https://www.youtube.com/watch?v=7xL9VLARq8k",
+                                          "duration_sec":  44
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Jimmy Skit",
+                                          "youtube_id":  "ufN8MxyMlEQ",
+                                          "url":  "https://www.youtube.com/watch?v=ufN8MxyMlEQ",
+                                          "duration_sec":  54
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Two Words ft. Mos Def, Freeway, The Boys Choir Of Harlem",
+                                          "youtube_id":  "tkFOBx6j0l8",
+                                          "url":  "https://www.youtube.com/watch?v=tkFOBx6j0l8",
+                                          "duration_sec":  284
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Through The Wire",
+                                          "youtube_id":  "AE8y25CcE6s",
+                                          "url":  "https://www.youtube.com/watch?v=AE8y25CcE6s",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Family Business",
+                                          "youtube_id":  "JwAjANmjajc",
+                                          "url":  "https://www.youtube.com/watch?v=JwAjANmjajc",
+                                          "duration_sec":  279
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Last Call",
+                                          "youtube_id":  "cpbeS15sHZ0",
+                                          "url":  "https://www.youtube.com/watch?v=cpbeS15sHZ0",
+                                          "duration_sec":  761
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "CARNIVAL PACK (feat. Rich The Kid, Playboi Carti)",
+                       "album_id":  "OLAK5uy_lbpB5q9Ti5rzOBBGY90nOuuLp0equVbgg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "¥$, Ye, Ty Dolla $ign - CARNIVAL ft. Playboi Carti \u0026 Rich The Kid",
+                                          "youtube_id":  "pEskP0ulPlA",
+                                          "url":  "https://www.youtube.com/watch?v=pEskP0ulPlA",
+                                          "duration_sec":  262
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "¥$, Ye, Ty Dolla $ign - CARNIVAL ft. Playboi Carti \u0026 Rich The Kid",
+                                          "youtube_id":  "pEskP0ulPlA",
+                                          "url":  "https://www.youtube.com/watch?v=pEskP0ulPlA",
+                                          "duration_sec":  262
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "CARNIVAL (HOOLIGANS Version)",
+                                          "youtube_id":  "-r8-Ipi17Uk",
+                                          "url":  "https://www.youtube.com/watch?v=-r8-Ipi17Uk",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "CARNIVAL (INSTRUMENTAL)",
+                                          "youtube_id":  "3TX6xZ0TMCQ",
+                                          "url":  "https://www.youtube.com/watch?v=3TX6xZ0TMCQ",
+                                          "duration_sec":  265
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "CARNIVAL (feat. Rich The Kid, Playboi Carti)",
+                                          "youtube_id":  "IS8xCRxARrI",
+                                          "url":  "https://www.youtube.com/watch?v=IS8xCRxARrI",
+                                          "duration_sec":  265
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "GEMINI SEASON",
+                       "album_id":  "OLAK5uy_lmhd10t0yeGGEViHGzlxV1WrObcxbhheM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "GEMINI SEASON",
+                                          "youtube_id":  "PRWqgogm8TE",
+                                          "url":  "https://www.youtube.com/watch?v=PRWqgogm8TE",
+                                          "duration_sec":  93
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "BULLY",
+                       "album_id":  "OLAK5uy_muifmVrsAN944fKS_p1pzcCDToVkXKvKQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "LAST BREATH",
+                                          "youtube_id":  "UsR2wmgwPz4",
+                                          "url":  "https://www.youtube.com/watch?v=UsR2wmgwPz4",
+                                          "duration_sec":  143
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "LOSING YOUR MIND",
+                                          "youtube_id":  "xuOkuuFeE5A",
+                                          "url":  "https://www.youtube.com/watch?v=xuOkuuFeE5A",
+                                          "duration_sec":  207
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "BULLY",
+                       "album_id":  "OLAK5uy_nGyM-XMXSnrytqS_cwVLYLFpI1eg44w8s",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "YE - PREACHER MAN",
+                                          "youtube_id":  "zDjpcmvZbTM",
+                                          "url":  "https://www.youtube.com/watch?v=zDjpcmvZbTM",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "YE - BEAUTY AND THE BEAST",
+                                          "youtube_id":  "0PtGHr3o5hc",
+                                          "url":  "https://www.youtube.com/watch?v=0PtGHr3o5hc",
+                                          "duration_sec":  106
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "YE - DAMN",
+                                          "youtube_id":  "lqzR7yMmQYs",
+                                          "url":  "https://www.youtube.com/watch?v=lqzR7yMmQYs",
+                                          "duration_sec":  123
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "SLIDE",
+                       "album_id":  "OLAK5uy_mgJgB8z5G4MC4VRJtkOtamdQH70isaO2Y",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "¥$, Ye, Ty Dolla $ign - SLIDE",
+                                          "youtube_id":  "IAh3r5egwzA",
+                                          "url":  "https://www.youtube.com/watch?v=IAh3r5egwzA",
+                                          "duration_sec":  209
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "No Apologies",
+                       "album_id":  "OLAK5uy_mgifuxIhlllnWbrxkIWkBo40ayo_TmZ90",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "No Apologies",
+                                          "youtube_id":  "KJHB-o5CdyI",
+                                          "url":  "https://www.youtube.com/watch?v=KJHB-o5CdyI",
+                                          "duration_sec":  158
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "No Face",
+                       "album_id":  "OLAK5uy_k62uKgWK0f5YuhY_qXSVNO6LZhRQkP8qc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "No Face",
+                                          "youtube_id":  "D9mF9jsovvs",
+                                          "url":  "https://www.youtube.com/watch?v=D9mF9jsovvs",
+                                          "duration_sec":  276
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "CARNIVAL",
+                       "album_id":  "OLAK5uy_na6YTjENTeIiBKtwwwLlD9deir4BG774w",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "¥$, Ye, Ty Dolla $ign - CARNIVAL ft. Playboi Carti \u0026 Rich The Kid",
+                                          "youtube_id":  "pEskP0ulPlA",
+                                          "url":  "https://www.youtube.com/watch?v=pEskP0ulPlA",
+                                          "duration_sec":  262
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "CARNIVAL (INSTRUMENTAL)",
+                       "album_id":  "OLAK5uy_mjVH1O5S-0QooNVEIXEKe9W_WGM6VJ7y0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "CARNIVAL (INSTRUMENTAL)",
+                                          "youtube_id":  "_s3j_CZFBuk",
+                                          "url":  "https://www.youtube.com/watch?v=_s3j_CZFBuk",
+                                          "duration_sec":  265
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "CARNIVAL",
+                       "album_id":  "OLAK5uy_k8Gc-4Thr7WwUrgTMtEV4b6R0BM5WsIcQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "¥$, Ye, Ty Dolla $ign - CARNIVAL ft. Playboi Carti \u0026 Rich The Kid",
+                                          "youtube_id":  "pEskP0ulPlA",
+                                          "url":  "https://www.youtube.com/watch?v=pEskP0ulPlA",
+                                          "duration_sec":  262
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "CARNIVAL - HOOLIGANS VERSION",
+                       "album_id":  "OLAK5uy_mcm2z__JYCx4QiFDCFOgF8vY2684wdQb0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "CARNIVAL - HOOLIGANS VERSION",
+                                          "youtube_id":  "i9ANERVHEqs",
+                                          "url":  "https://www.youtube.com/watch?v=i9ANERVHEqs",
+                                          "duration_sec":  260
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "TALKING",
+                       "album_id":  "OLAK5uy_lnuiXd8fQ8jTSJzJnf-qK58UnXpGqZfBo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "¥$, Ye, Ty Dolla $ign - Talking / Once Again (feat. North West)",
+                                          "youtube_id":  "Tqlw87XV4kU",
+                                          "url":  "https://www.youtube.com/watch?v=Tqlw87XV4kU",
+                                          "duration_sec":  187
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "VULTURES PACK",
+                       "album_id":  "OLAK5uy_n5kh1dTZzmkF-A9LDr2s0cCoOTF-LUWkM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "¥$, Ye, Ty Dolla $ign - Vultures (Havoc Version) feat. Bump J \u0026 Lil Durk",
+                                          "youtube_id":  "GQEcxrY0CWA",
+                                          "url":  "https://www.youtube.com/watch?v=GQEcxrY0CWA",
+                                          "duration_sec":  265
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "¥$, Ye, Ty Dolla $ign - VULTURES (Juice Version) feat. Bump J \u0026 Lil Durk",
+                                          "youtube_id":  "kCMz7HW6O-g",
+                                          "url":  "https://www.youtube.com/watch?v=kCMz7HW6O-g",
+                                          "duration_sec":  265
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "¥$, Ye, Ty Dolla $ign - VULTURES (Juice Version) feat. Bump J \u0026 Lil Durk",
+                                          "youtube_id":  "kCMz7HW6O-g",
+                                          "url":  "https://www.youtube.com/watch?v=kCMz7HW6O-g",
+                                          "duration_sec":  265
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "VULTURES",
+                       "album_id":  "OLAK5uy_lE0axL-_fBJxr98Jt8CXlTguNHPkzYwXs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "¥$, Ye, Ty Dolla $ign - VULTURES (Juice Version) feat. Bump J \u0026 Lil Durk",
+                                          "youtube_id":  "kCMz7HW6O-g",
+                                          "url":  "https://www.youtube.com/watch?v=kCMz7HW6O-g",
+                                          "duration_sec":  265
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "VULTURES",
+                       "album_id":  "OLAK5uy_mdAxpTGpbx1qoR0J8eMfngDFH9CSmx3O4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "¥$, Ye, Ty Dolla $ign - VULTURES (Juice Version) feat. Bump J \u0026 Lil Durk",
+                                          "youtube_id":  "kCMz7HW6O-g",
+                                          "url":  "https://www.youtube.com/watch?v=kCMz7HW6O-g",
+                                          "duration_sec":  265
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Where They At",
+                       "album_id":  "OLAK5uy_ntBOps60VhZ46HX7NawVy5-U1JNKbY1d8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Where They At",
+                                          "youtube_id":  "InIqdZH19ek",
+                                          "url":  "https://www.youtube.com/watch?v=InIqdZH19ek",
+                                          "duration_sec":  174
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Stand United",
+                       "album_id":  "OLAK5uy_l7_u5ym-z8uNLSUemNtuG7u-ZfKWd9E8A",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "French Montana x Ye x Buju Banton x SAINt JHN - Stand United",
+                                          "youtube_id":  "fP-k3Kft50U",
+                                          "url":  "https://www.youtube.com/watch?v=fP-k3Kft50U",
+                                          "duration_sec":  170
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Freestyle 4 RT Now",
+                       "album_id":  "OLAK5uy_mrbH4cYjyO7qVQ8KI83UxIbgVCgyPt5Dg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Freestyle 4 RT Now",
+                                          "youtube_id":  "6KyQXvq7wjY",
+                                          "url":  "https://www.youtube.com/watch?v=6KyQXvq7wjY",
+                                          "duration_sec":  184
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "True Love",
+                       "album_id":  "OLAK5uy_kGAF5CCmwBuHf3j2-ZjsH4okZqlINBIYU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "XXXTENTACION \u0026 YE - True Love (Official Audio)",
+                                          "youtube_id":  "k7H2C5L8X7I",
+                                          "url":  "https://www.youtube.com/watch?v=k7H2C5L8X7I",
+                                          "duration_sec":  149
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "City of Gods",
+                       "album_id":  "OLAK5uy_k3FZBOfUY3rSNeIzFNhXBNq7xzUSpcv58",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fivio Foreign, Kanye West, Alicia Keys - City of Gods (Official Video)",
+                                          "youtube_id":  "0yVdBlGSgRw",
+                                          "url":  "https://www.youtube.com/watch?v=0yVdBlGSgRw",
+                                          "duration_sec":  277
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Eazy",
+                       "album_id":  "OLAK5uy_k3BpONQ6-493Bw2uaP8CPzDWsvBxFT9hY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Game, Kanye West - Eazy (Official Music Video)",
+                                          "youtube_id":  "qy7sci2az88",
+                                          "url":  "https://www.youtube.com/watch?v=qy7sci2az88",
+                                          "duration_sec":  235
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Life Of The Party",
+                       "album_id":  "OLAK5uy_lZKU8GwyNv7pO3eHpDKvdv0-D_FZbnRCI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Life Of The Party",
+                                          "youtube_id":  "401hZy6Hipw",
+                                          "url":  "https://www.youtube.com/watch?v=401hZy6Hipw",
+                                          "duration_sec":  160
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Hurricane",
+                       "album_id":  "OLAK5uy_mm9i9xyTFvCSKPVnIW81eATHfXZqYNkTE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Hurricane",
+                                          "youtube_id":  "VRJiK-kdDb4",
+                                          "url":  "https://www.youtube.com/watch?v=VRJiK-kdDb4",
+                                          "duration_sec":  252
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Wash Us In The Blood",
+                       "album_id":  "OLAK5uy_kgEYxldOUgSp9j4LdJmXk9d1Vlx9urWIM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West – Wash Us In The Blood feat. Travis Scott (Official Video)",
+                                          "youtube_id":  "h0U2QUGKbSE",
+                                          "url":  "https://www.youtube.com/watch?v=h0U2QUGKbSE",
+                                          "duration_sec":  222
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "I Love It",
+                       "album_id":  "OLAK5uy_l8M7i91RBrRG4iS0kKyxVR5z9G37nz9FY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West \u0026 Lil Pump - I Love It feat. Adele Givens [Official Music Video]",
+                                          "youtube_id":  "cwQgjq0mCdE",
+                                          "url":  "https://www.youtube.com/watch?v=cwQgjq0mCdE",
+                                          "duration_sec":  131
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "I Love It (Freaky Girl Edit)",
+                       "album_id":  "OLAK5uy_lRRPvGlLnczuY4oS7BacfrlSaSDvH9IfE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West \u0026 Lil Pump - I Love It feat. Adele Givens [Official Music Video]",
+                                          "youtube_id":  "cwQgjq0mCdE",
+                                          "url":  "https://www.youtube.com/watch?v=cwQgjq0mCdE",
+                                          "duration_sec":  131
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "XTCY",
+                       "album_id":  "OLAK5uy_ko-Fi2wVB_QtHhx6VFzKx9ooVjFZ0BPqA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "XTCY",
+                                          "youtube_id":  "x_z3oahqCLA",
+                                          "url":  "https://www.youtube.com/watch?v=x_z3oahqCLA",
+                                          "duration_sec":  177
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Lift Yourself",
+                       "album_id":  "OLAK5uy_lSG3QbSzrlpDivH4k90ckY1aqSNMgX3cg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lift Yourself",
+                                          "youtube_id":  "8fbyfDbi-MI",
+                                          "url":  "https://www.youtube.com/watch?v=8fbyfDbi-MI",
+                                          "duration_sec":  148
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Ye vs. the People (starring TI as the People)",
+                       "album_id":  "OLAK5uy_mdOycwCDYVF_lq-e9pGbTyHk7NehdZass",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Ye vs. the People (starring TI as the People) (Audio)",
+                                          "youtube_id":  "qc_8jcHYBis",
+                                          "url":  "https://www.youtube.com/watch?v=qc_8jcHYBis",
+                                          "duration_sec":  204
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "All Day",
+                       "album_id":  "OLAK5uy_mUbzLcuSaCc-HukghS8AlUPmSnsvHtowk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All Day",
+                                          "youtube_id":  "mc-ccZXsIm4",
+                                          "url":  "https://www.youtube.com/watch?v=mc-ccZXsIm4",
+                                          "duration_sec":  311
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "FourFiveSeconds",
+                       "album_id":  "OLAK5uy_n9iYmm2cxLXO528QnQlaEvZXQzmebqbPk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rihanna, Kanye West, Paul McCartney - FourFiveSeconds",
+                                          "youtube_id":  "kt0g4dWxEBo",
+                                          "url":  "https://www.youtube.com/watch?v=kt0g4dWxEBo",
+                                          "duration_sec":  192
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Only One",
+                       "album_id":  "OLAK5uy_mR3-NXU0B3M-UvFOJMmw16LDa557RfPVM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Only One ft. Paul McCartney",
+                                          "youtube_id":  "WibQR0tQ0P8",
+                                          "url":  "https://www.youtube.com/watch?v=WibQR0tQ0P8",
+                                          "duration_sec":  183
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Mercy",
+                       "album_id":  "OLAK5uy_kbm-IKyz_AsXXLyxqnHpLobWICbV0mSL8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kanye West - Mercy (Explicit) ft. Big Sean, Pusha T, 2 Chainz",
+                                          "youtube_id":  "7Dqgr0wNyPo",
+                                          "url":  "https://www.youtube.com/watch?v=7Dqgr0wNyPo",
+                                          "duration_sec":  334
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "New God Flow",
+                       "album_id":  "OLAK5uy_mVGnPU5BMVjnoN3MxY4AG3YO0O0bRqTtg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "New God Flow",
+                                          "youtube_id":  "GjuhKczCgSI",
+                                          "url":  "https://www.youtube.com/watch?v=GjuhKczCgSI",
+                                          "duration_sec":  295
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Cold",
+                       "album_id":  "OLAK5uy_mmp0VCwrobUXjzNfJvGJdeQmYiPrAgVeY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cold (Explicit Version)",
+                                          "youtube_id":  "o0ADLHIlopE",
+                                          "url":  "https://www.youtube.com/watch?v=o0ADLHIlopE",
+                                          "duration_sec":  220
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Christmas In Harlem",
+                       "album_id":  "OLAK5uy_kAYq3WvxugPtradUi8Rsg-L448Xo6Dnno",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Christmas In Harlem",
+                                          "youtube_id":  "Emz2ciGhsXM",
+                                          "url":  "https://www.youtube.com/watch?v=Emz2ciGhsXM",
+                                          "duration_sec":  237
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Forever",
+                       "album_id":  "OLAK5uy_mTeqQJIpRyHat5FZCPtuuarWADXkD9mnw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drake, Kanye West, Lil Wayne, Eminem - Forever (Explicit Version) (Official Music Video)",
+                                          "youtube_id":  "eDuRoPIOBjE",
+                                          "url":  "https://www.youtube.com/watch?v=eDuRoPIOBjE",
+                                          "duration_sec":  374
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Impossible (Radio Edit)",
+                       "album_id":  "OLAK5uy_n7txrCXtNJ0BXges4-MPuRZOf9FrlXC70",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Impossible (Radio Edit)",
+                                          "youtube_id":  "YU62UnpsoSo",
+                                          "url":  "https://www.youtube.com/watch?v=YU62UnpsoSo",
+                                          "duration_sec":  203
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Hold On",
+                       "album_id":  "OLAK5uy_ncTpqdRAGMStXC00k8gZxkiEOY8Yt_RX8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hold On (Radio Edit)",
+                                          "youtube_id":  "or0N5EjJ17s",
+                                          "url":  "https://www.youtube.com/watch?v=or0N5EjJ17s",
+                                          "duration_sec":  208
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Selfish",
+                       "album_id":  "OLAK5uy_lqTKNCMxOs-y7Y4LkwsE5xEHN3FcehEwk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Selfish",
+                                          "youtube_id":  "IEscLcU66nM",
+                                          "url":  "https://www.youtube.com/watch?v=IEscLcU66nM",
+                                          "duration_sec":  228
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Spaceships (Live Version)",
+                       "album_id":  "OLAK5uy_m6nA-3zB_uxI6a0OTpFYqv-dBYMHgdCsw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Spaceship (Live Version)",
+                                          "youtube_id":  "YjiUH0oxQ8I",
+                                          "url":  "https://www.youtube.com/watch?v=YjiUH0oxQ8I",
+                                          "duration_sec":  237
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Jesus Walks (Live Version)",
+                       "album_id":  "OLAK5uy_nL-VUsahsT4Syg3lC0M91s5_6Hzu5COKs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Jesus Walks (Live Version)",
+                                          "youtube_id":  "8vEkBpsg66w",
+                                          "url":  "https://www.youtube.com/watch?v=8vEkBpsg66w",
+                                          "duration_sec":  211
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The New Workout Plan (Live)",
+                       "album_id":  "OLAK5uy_kgLhyHzDN8jnQS7Yk2s8EmGHSTgjRW6iY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The New Workout Plan (Live Version)",
+                                          "youtube_id":  "uMybGQ9WO9A",
+                                          "url":  "https://www.youtube.com/watch?v=uMybGQ9WO9A",
+                                          "duration_sec":  195
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "We Don\u0027t Care (Live Version)",
+                       "album_id":  "OLAK5uy_mIEMGpxeBIBhXyxKIZ41aQIundSbBE8h8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "We Don\u0027t Care (Live Version)",
+                                          "youtube_id":  "kD_zZmspNVY",
+                                          "url":  "https://www.youtube.com/watch?v=kD_zZmspNVY",
+                                          "duration_sec":  175
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "All Falls Down (Live From The House of Blues)",
+                       "album_id":  "OLAK5uy_njw5Iu5JwysH3DUsTtyXRaEKGeFsF1s0c",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All Falls Down (Live From The House of Blues/2004)",
+                                          "youtube_id":  "vNlAzh24-dk",
+                                          "url":  "https://www.youtube.com/watch?v=vNlAzh24-dk",
+                                          "duration_sec":  233
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Send It Up (Them Lost Boys X Nomster Remix)",
+                       "album_id":  "OLAK5uy_k5H4ivIZTOxOtC4P0MsFfy5tLhscriC08",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Send It Up (Them Lost Boys X Nomster Remix)",
+                                          "youtube_id":  "MVpMUpNWqJw",
+                                          "url":  "https://www.youtube.com/watch?v=MVpMUpNWqJw",
+                                          "duration_sec":  205
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Wouldn\u0027t You Like to Ride (S\u0026S Remixes)",
+                       "album_id":  "OLAK5uy_nmjWTQM2QPIRkbRLXKQwCyoru6FiKcD4U",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wouldn\u0027t You Like to Ride (S \u0026 S Remixes)",
+                                          "youtube_id":  "vPM0sMSahPQ",
+                                          "url":  "https://www.youtube.com/watch?v=vPM0sMSahPQ",
+                                          "duration_sec":  325
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wouldn\u0027t You Like to Ride (S \u0026 S Remixes)",
+                                          "youtube_id":  "574h4LDR8qY",
+                                          "url":  "https://www.youtube.com/watch?v=574h4LDR8qY",
+                                          "duration_sec":  426
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wouldn\u0027t You Like to Ride (S \u0026 S Remixes)",
+                                          "youtube_id":  "8PETKKwYJhU",
+                                          "url":  "https://www.youtube.com/watch?v=8PETKKwYJhU",
+                                          "duration_sec":  332
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wouldn\u0027t You Like to Ride (S \u0026 S Remixes)",
+                                          "youtube_id":  "7CGDLb3JACA",
+                                          "url":  "https://www.youtube.com/watch?v=7CGDLb3JACA",
+                                          "duration_sec":  441
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wouldn\u0027t You Like to Ride (S \u0026 S Remixes)",
+                                          "youtube_id":  "FiNZ22nx72k",
+                                          "url":  "https://www.youtube.com/watch?v=FiNZ22nx72k",
+                                          "duration_sec":  325
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wouldn\u0027t You Like to Ride (S \u0026 S Remixes)",
+                                          "youtube_id":  "jJZMK51ibUo",
+                                          "url":  "https://www.youtube.com/watch?v=jJZMK51ibUo",
+                                          "duration_sec":  434
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Stronger (Remixes)",
+                       "album_id":  "OLAK5uy_knXWa_8H8ZejtGrhsmm_dAbfeZbZ9gKX8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stronger (A-Trak Remix (Explicit))",
+                                          "youtube_id":  "TVGfG2UASh8",
+                                          "url":  "https://www.youtube.com/watch?v=TVGfG2UASh8",
+                                          "duration_sec":  277
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stronger (Andrew Dawson Remix (Explicit))",
+                                          "youtube_id":  "MSAHAMKgKYg",
+                                          "url":  "https://www.youtube.com/watch?v=MSAHAMKgKYg",
+                                          "duration_sec":  287
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Diamonds from Sierra Leone (Remix)",
+                       "album_id":  "OLAK5uy_nAQHJQVviU8XT_gzZecCm1fuzhNE31Y1w",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Diamonds From Sierra Leone (Remix)",
+                                          "youtube_id":  "D6H6uaw4NFM",
+                                          "url":  "https://www.youtube.com/watch?v=D6H6uaw4NFM",
+                                          "duration_sec":  216
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Diamonds From Sierra Leone (Remix)",
+                       "album_id":  "OLAK5uy_lmeHOH_6vmqzbgXJW45REYUvnjn1RbVPk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Diamonds From Sierra Leone (Remix feat. Jay-Z)",
+                                          "youtube_id":  "7T3jSZUpiis",
+                                          "url":  "https://www.youtube.com/watch?v=7T3jSZUpiis",
+                                          "duration_sec":  215
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Hold On (Remix / Extended Version)",
+                       "album_id":  "OLAK5uy_mTMmiPQilJaoCvANw9GOMJzxJDjbJdZes",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hold On (Remix / Extended Version)",
+                                          "youtube_id":  "1s-vkpE7zMQ",
+                                          "url":  "https://www.youtube.com/watch?v=1s-vkpE7zMQ",
+                                          "duration_sec":  274
+                                      }
+                                  ]
+                   }
+               ]
+}

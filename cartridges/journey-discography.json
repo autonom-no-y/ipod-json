@@ -1,0 +1,2988 @@
+﻿{
+    "cartridge_title":  " discography",
+    "artist":  null,
+    "albums":  [
+                   {
+                       "album_title":  "Only the Young (Steve Perry \u0026 Bryce Miller Remix)",
+                       "album_id":  "OLAK5uy_nB2vVnBFxmFnpgIJdEDrpFiPDXWSIu_NM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Only the Young (Steve Perry \u0026 Bryce Miller Remix - Official Lyric Video)",
+                                          "youtube_id":  "bLaFMWHN-rw",
+                                          "url":  "https://www.youtube.com/watch?v=bLaFMWHN-rw",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey, Steve Perry - Separate Ways (Worlds Apart) (Steve Perry \u0026 Bryce Miller Extended Remix)",
+                                          "youtube_id":  "Y0JepxudChw",
+                                          "url":  "https://www.youtube.com/watch?v=Y0JepxudChw",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Only The Young (Official Audio)",
+                                          "youtube_id":  "AzWGWQ0jUY0",
+                                          "url":  "https://www.youtube.com/watch?v=AzWGWQ0jUY0",
+                                          "duration_sec":  247
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Ask the Lonely (Official Audio)",
+                                          "youtube_id":  "4UQrcMVAkOI",
+                                          "url":  "https://www.youtube.com/watch?v=4UQrcMVAkOI",
+                                          "duration_sec":  239
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Freedom",
+                       "album_id":  "OLAK5uy_lj55WeA2WGD_b0BPnP4q1sK_SaPz-bPB0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - \"Together We Run\" [Visualizer]",
+                                          "youtube_id":  "QVVqSP1maYM",
+                                          "url":  "https://www.youtube.com/watch?v=QVVqSP1maYM",
+                                          "duration_sec":  290
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - \"Don\u0027t Give Up On Us\" [Visualizer]",
+                                          "youtube_id":  "fiZtygiepP0",
+                                          "url":  "https://www.youtube.com/watch?v=fiZtygiepP0",
+                                          "duration_sec":  323
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - “Still Believe In Love” [Visualizer]",
+                                          "youtube_id":  "d1PJqYSdPgI",
+                                          "url":  "https://www.youtube.com/watch?v=d1PJqYSdPgI",
+                                          "duration_sec":  317
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - \"You Got The Best Of Me\" (Official Music Video)",
+                                          "youtube_id":  "UzMstMO4dw0",
+                                          "url":  "https://www.youtube.com/watch?v=UzMstMO4dw0",
+                                          "duration_sec":  331
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - “Live To Love Again\" [Visualizer]",
+                                          "youtube_id":  "ccvwTB_rt7s",
+                                          "url":  "https://www.youtube.com/watch?v=ccvwTB_rt7s",
+                                          "duration_sec":  331
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - The Way We Used To Be [Official Video]",
+                                          "youtube_id":  "ioRSxki0dV8",
+                                          "url":  "https://www.youtube.com/watch?v=ioRSxki0dV8",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - “Come Away With Me” [Visualizer]",
+                                          "youtube_id":  "iDIqCUYApgU",
+                                          "url":  "https://www.youtube.com/watch?v=iDIqCUYApgU",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - “After Glow” [Visualizer]",
+                                          "youtube_id":  "i7dIvk5h9B8",
+                                          "url":  "https://www.youtube.com/watch?v=i7dIvk5h9B8",
+                                          "duration_sec":  323
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - \"Let It Rain\" [Visualizer]",
+                                          "youtube_id":  "yMDpx-jcdKA",
+                                          "url":  "https://www.youtube.com/watch?v=yMDpx-jcdKA",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - “Holdin On” [Visualizer]",
+                                          "youtube_id":  "4e5WAtD-b7o",
+                                          "url":  "https://www.youtube.com/watch?v=4e5WAtD-b7o",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - “All Day and All Night” [Visualizer]",
+                                          "youtube_id":  "fVa2Oqi1fsU",
+                                          "url":  "https://www.youtube.com/watch?v=fVa2Oqi1fsU",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - “Don\u0027t Go” [Visualizer]",
+                                          "youtube_id":  "Mf-0WXF3PUE",
+                                          "url":  "https://www.youtube.com/watch?v=Mf-0WXF3PUE",
+                                          "duration_sec":  299
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - \"United We Stand\" [Visualizer]",
+                                          "youtube_id":  "DVOKRy3yxe4",
+                                          "url":  "https://www.youtube.com/watch?v=DVOKRy3yxe4",
+                                          "duration_sec":  305
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - “Life Rolls On” [Visualizer]",
+                                          "youtube_id":  "hs1_wCD6CSc",
+                                          "url":  "https://www.youtube.com/watch?v=hs1_wCD6CSc",
+                                          "duration_sec":  298
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - \"Beautiful As You Are\" (Official Lyric Video)",
+                                          "youtube_id":  "lC8M-rqz198",
+                                          "url":  "https://www.youtube.com/watch?v=lC8M-rqz198",
+                                          "duration_sec":  430
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Legendary FM Broadcasts - Corniskey Park, Chicago 9th August 1979",
+                       "album_id":  "OLAK5uy_mJH5kWCa98ZjZ3PsBOhxS70dlm_TT5Thk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Majestic (Live Studio Jam-FM Broadcast Remastered) (Studio Jam-FM Broadcast Corniskey Park,...",
+                                          "youtube_id":  "OOQd7kQMlXY",
+                                          "url":  "https://www.youtube.com/watch?v=OOQd7kQMlXY",
+                                          "duration_sec":  70
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "La Do Da (Live Studio Jam-FM Broadcast Remastered) (Studio Jam-FM Broadcast Corniskey Park,...",
+                                          "youtube_id":  "XFiSerDCGHI",
+                                          "url":  "https://www.youtube.com/watch?v=XFiSerDCGHI",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Next (Live Studio Jam-FM Broadcast Remastered) (Studio Jam-FM Broadcast Corniskey Park, Chicago...",
+                                          "youtube_id":  "bn4xUUkiKvU",
+                                          "url":  "https://www.youtube.com/watch?v=bn4xUUkiKvU",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Feeling That Way (Live Studio Jam-FM Broadcast Remastered) (Studio Jam-FM Broadcast Corniskey...",
+                                          "youtube_id":  "XtliHdDzlkg",
+                                          "url":  "https://www.youtube.com/watch?v=XtliHdDzlkg",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Anytime (Live Studio Jam-FM Broadcast Remastered) (Studio Jam-FM Broadcast Corniskey Park,...",
+                                          "youtube_id":  "yOQoTxjHB3U",
+                                          "url":  "https://www.youtube.com/watch?v=yOQoTxjHB3U",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lights (Live Studio Jam-FM Broadcast Remastered) (Studio Jam-FM Broadcast Corniskey Park,...",
+                                          "youtube_id":  "EPdX6TjbL8Q",
+                                          "url":  "https://www.youtube.com/watch?v=EPdX6TjbL8Q",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lady Luck (Live Studio Jam-FM Broadcast Remastered) (Studio Jam-FM Broadcast Corniskey Park,...",
+                                          "youtube_id":  "P5FZ4lh2lQM",
+                                          "url":  "https://www.youtube.com/watch?v=P5FZ4lh2lQM",
+                                          "duration_sec":  224
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Too Late (Live Studio Jam-FM Broadcast Remastered) (Studio Jam-FM Broadcast Corniskey Park,...",
+                                          "youtube_id":  "yeFPCIINahk",
+                                          "url":  "https://www.youtube.com/watch?v=yeFPCIINahk",
+                                          "duration_sec":  148
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kohoutek (Live Studio Jam-FM Broadcast Remastered) (Studio Jam-FM Broadcast Corniskey Park,...",
+                                          "youtube_id":  "1IsH8gK71Vw",
+                                          "url":  "https://www.youtube.com/watch?v=1IsH8gK71Vw",
+                                          "duration_sec":  299
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Winds Of March (Live Studio Jam-FM Broadcast Remastered) (Studio Jam-FM Broadcast Corniskey...",
+                                          "youtube_id":  "G583RChPY9k",
+                                          "url":  "https://www.youtube.com/watch?v=G583RChPY9k",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lovin\u0027 Touchin\u0027 Squeezin\u0027 (Live Studio Jam-FM Broadcast Remastered) (Studio Jam-FM Broadcast...",
+                                          "youtube_id":  "2UZP82fkS8M",
+                                          "url":  "https://www.youtube.com/watch?v=2UZP82fkS8M",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Just The Same Way (Live Studio Jam-FM Broadcast Remastered) (Studio Jam-FM Broadcast Corniskey...",
+                                          "youtube_id":  "zJbG9p9SqPg",
+                                          "url":  "https://www.youtube.com/watch?v=zJbG9p9SqPg",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lovin\u0027 You Is Easy (Live Studio Jam-FM Broadcast Remastered) (Studio Jam-FM Broadcast Corniskey...",
+                                          "youtube_id":  "HoEt3J-69QM",
+                                          "url":  "https://www.youtube.com/watch?v=HoEt3J-69QM",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Guitar Solo (Live Studio Jam-FM Broadcast Remastered) (Studio Jam-FM Broadcast Corniskey Park,...",
+                                          "youtube_id":  "7uOb5KL1TuI",
+                                          "url":  "https://www.youtube.com/watch?v=7uOb5KL1TuI",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wheel In The Sky (Live Studio Jam-FM Broadcast Remastered) (Studio Jam-FM Broadcast Corniskey...",
+                                          "youtube_id":  "3eXcQmmkrJY",
+                                          "url":  "https://www.youtube.com/watch?v=3eXcQmmkrJY",
+                                          "duration_sec":  377
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "She Makes Me Feel (Alright) (Live Studio Jam-FM Broadcast Remastered) (Studio Jam-FM Broadcast...",
+                                          "youtube_id":  "MDMuYm9kZ4w",
+                                          "url":  "https://www.youtube.com/watch?v=MDMuYm9kZ4w",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Patiently (Live Studio Jam-FM Broadcast Remastered) (Studio Jam-FM Broadcast Corniskey Park,...",
+                                          "youtube_id":  "u-7KejHXAvA",
+                                          "url":  "https://www.youtube.com/watch?v=u-7KejHXAvA",
+                                          "duration_sec":  337
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Opened The Door (Live Studio Jam-FM Broadcast Remastered) (Studio Jam-FM Broadcast Corniskey...",
+                                          "youtube_id":  "j3NMvQ9FJR8",
+                                          "url":  "https://www.youtube.com/watch?v=j3NMvQ9FJR8",
+                                          "duration_sec":  378
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Alive in America",
+                       "album_id":  "OLAK5uy_nCThihl5xNlWgSFgC1EyLY9e5-P6jo2z8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "La Do Da",
+                                          "youtube_id":  "41F2rzWg8gY",
+                                          "url":  "https://www.youtube.com/watch?v=41F2rzWg8gY",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Next",
+                                          "youtube_id":  "ZvjEBDpt00A",
+                                          "url":  "https://www.youtube.com/watch?v=ZvjEBDpt00A",
+                                          "duration_sec":  339
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Feeling That Way",
+                                          "youtube_id":  "_YCVl7PvYxE",
+                                          "url":  "https://www.youtube.com/watch?v=_YCVl7PvYxE",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Anytime",
+                                          "youtube_id":  "7em4Kc10FNQ",
+                                          "url":  "https://www.youtube.com/watch?v=7em4Kc10FNQ",
+                                          "duration_sec":  242
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lights",
+                                          "youtube_id":  "onVaFHwCImU",
+                                          "url":  "https://www.youtube.com/watch?v=onVaFHwCImU",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Too Late",
+                                          "youtube_id":  "PqzfbuQoWQ4",
+                                          "url":  "https://www.youtube.com/watch?v=PqzfbuQoWQ4",
+                                          "duration_sec":  444
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "On a Saturday Nite",
+                                          "youtube_id":  "SK6oYC5X8ag",
+                                          "url":  "https://www.youtube.com/watch?v=SK6oYC5X8ag",
+                                          "duration_sec":  370
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lovin\u0027, Touchin\u0027, Squeezin\u0027",
+                                          "youtube_id":  "QEyeF8M0_r4",
+                                          "url":  "https://www.youtube.com/watch?v=QEyeF8M0_r4",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "City of the Angels",
+                                          "youtube_id":  "0oJI5gHAQo0",
+                                          "url":  "https://www.youtube.com/watch?v=0oJI5gHAQo0",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Do You Recall",
+                                          "youtube_id":  "DRa03EgxtAA",
+                                          "url":  "https://www.youtube.com/watch?v=DRa03EgxtAA",
+                                          "duration_sec":  470
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lady Luck",
+                                          "youtube_id":  "O5YDfASGKUE",
+                                          "url":  "https://www.youtube.com/watch?v=O5YDfASGKUE",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Just the Same Way",
+                                          "youtube_id":  "kDnAEYoJbjw",
+                                          "url":  "https://www.youtube.com/watch?v=kDnAEYoJbjw",
+                                          "duration_sec":  301
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wheel in the Sky",
+                                          "youtube_id":  "Uwt0RDqOt7E",
+                                          "url":  "https://www.youtube.com/watch?v=Uwt0RDqOt7E",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Patiently",
+                                          "youtube_id":  "ASCdKcWsdy0",
+                                          "url":  "https://www.youtube.com/watch?v=ASCdKcWsdy0",
+                                          "duration_sec":  297
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Opened the Door",
+                                          "youtube_id":  "rY2q5G523pU",
+                                          "url":  "https://www.youtube.com/watch?v=rY2q5G523pU",
+                                          "duration_sec":  369
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "She Makes Me (Feel Alright)",
+                                          "youtube_id":  "tO0XjLYl42Y",
+                                          "url":  "https://www.youtube.com/watch?v=tO0XjLYl42Y",
+                                          "duration_sec":  277
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Eclipse",
+                       "album_id":  "OLAK5uy_mt1m00O7X9jGpXoQViBIuhXQLOSY5h4vg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - City of Hope (Official Video)",
+                                          "youtube_id":  "IN8FB5YXUfk",
+                                          "url":  "https://www.youtube.com/watch?v=IN8FB5YXUfk",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Edge of the Moment",
+                                          "youtube_id":  "pJG3wQtdkpg",
+                                          "url":  "https://www.youtube.com/watch?v=pJG3wQtdkpg",
+                                          "duration_sec":  327
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Chain of Love",
+                                          "youtube_id":  "D7vnZojrq_c",
+                                          "url":  "https://www.youtube.com/watch?v=D7vnZojrq_c",
+                                          "duration_sec":  371
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Tantra",
+                                          "youtube_id":  "G6fNN27Fx4g",
+                                          "url":  "https://www.youtube.com/watch?v=G6fNN27Fx4g",
+                                          "duration_sec":  388
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Anything Is Possible",
+                                          "youtube_id":  "RPh7UBuy6vU",
+                                          "url":  "https://www.youtube.com/watch?v=RPh7UBuy6vU",
+                                          "duration_sec":  322
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Resonate",
+                                          "youtube_id":  "780dd0xYa6Q",
+                                          "url":  "https://www.youtube.com/watch?v=780dd0xYa6Q",
+                                          "duration_sec":  312
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "She\u0027s a Mystery",
+                                          "youtube_id":  "LaPgfFCsVhg",
+                                          "url":  "https://www.youtube.com/watch?v=LaPgfFCsVhg",
+                                          "duration_sec":  401
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Human Feel",
+                                          "youtube_id":  "6v73IV5rUs4",
+                                          "url":  "https://www.youtube.com/watch?v=6v73IV5rUs4",
+                                          "duration_sec":  404
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ritual",
+                                          "youtube_id":  "UFjzuFJpWhA",
+                                          "url":  "https://www.youtube.com/watch?v=UFjzuFJpWhA",
+                                          "duration_sec":  297
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "To Whom It May Concern",
+                                          "youtube_id":  "MY5It4RAbM4",
+                                          "url":  "https://www.youtube.com/watch?v=MY5It4RAbM4",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Someone",
+                                          "youtube_id":  "cXppfb8Tqcg",
+                                          "url":  "https://www.youtube.com/watch?v=cXppfb8Tqcg",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Venus",
+                                          "youtube_id":  "ofScjMzMV_M",
+                                          "url":  "https://www.youtube.com/watch?v=ofScjMzMV_M",
+                                          "duration_sec":  215
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Revelation",
+                       "album_id":  "OLAK5uy_k5a39FTlBs4t9NjFO02YKVWg-Q8UiShkk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Never Walk Away",
+                                          "youtube_id":  "UG7C6-veLTw",
+                                          "url":  "https://www.youtube.com/watch?v=UG7C6-veLTw",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Like a Sunshower",
+                                          "youtube_id":  "SWMtcy2LqAg",
+                                          "url":  "https://www.youtube.com/watch?v=SWMtcy2LqAg",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Change for the Better",
+                                          "youtube_id":  "ZpItT6X_ofw",
+                                          "url":  "https://www.youtube.com/watch?v=ZpItT6X_ofw",
+                                          "duration_sec":  353
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wildest Dream",
+                                          "youtube_id":  "51eueWaeqzs",
+                                          "url":  "https://www.youtube.com/watch?v=51eueWaeqzs",
+                                          "duration_sec":  303
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Faith in the Heartland",
+                                          "youtube_id":  "-tD0BOA3KFM",
+                                          "url":  "https://www.youtube.com/watch?v=-tD0BOA3KFM",
+                                          "duration_sec":  379
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "After All These Years",
+                                          "youtube_id":  "OZr_1Lcqul8",
+                                          "url":  "https://www.youtube.com/watch?v=OZr_1Lcqul8",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Where Did I Lose Your Love",
+                                          "youtube_id":  "iF0bpakv2so",
+                                          "url":  "https://www.youtube.com/watch?v=iF0bpakv2so",
+                                          "duration_sec":  303
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "What I Needed",
+                                          "youtube_id":  "QymKPcKlV2Q",
+                                          "url":  "https://www.youtube.com/watch?v=QymKPcKlV2Q",
+                                          "duration_sec":  329
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "What It Takes to Win",
+                                          "youtube_id":  "_oJjo5-Y__s",
+                                          "url":  "https://www.youtube.com/watch?v=_oJjo5-Y__s",
+                                          "duration_sec":  324
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Turn Down the World Tonight",
+                                          "youtube_id":  "6-xaGpXY1FI",
+                                          "url":  "https://www.youtube.com/watch?v=6-xaGpXY1FI",
+                                          "duration_sec":  297
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Journey (Revelation)",
+                                          "youtube_id":  "vW8isT8uNI4",
+                                          "url":  "https://www.youtube.com/watch?v=vW8isT8uNI4",
+                                          "duration_sec":  326
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Only the Young",
+                                          "youtube_id":  "NM33SpvV6b4",
+                                          "url":  "https://www.youtube.com/watch?v=NM33SpvV6b4",
+                                          "duration_sec":  255
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Stop Believin\u0027",
+                                          "youtube_id":  "FJEsurcGkB8",
+                                          "url":  "https://www.youtube.com/watch?v=FJEsurcGkB8",
+                                          "duration_sec":  296
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wheel in the Sky",
+                                          "youtube_id":  "Gmf4OVHhc9g",
+                                          "url":  "https://www.youtube.com/watch?v=Gmf4OVHhc9g",
+                                          "duration_sec":  302
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Faithfully",
+                                          "youtube_id":  "2gUyjsHwhGs",
+                                          "url":  "https://www.youtube.com/watch?v=2gUyjsHwhGs",
+                                          "duration_sec":  288
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Any Way You Want It",
+                                          "youtube_id":  "tU-8Ma9iHZg",
+                                          "url":  "https://www.youtube.com/watch?v=tU-8Ma9iHZg",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Who\u0027s Crying Now",
+                                          "youtube_id":  "vlw5MqGI7xQ",
+                                          "url":  "https://www.youtube.com/watch?v=vlw5MqGI7xQ",
+                                          "duration_sec":  317
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Separate Ways (Worlds Apart)",
+                                          "youtube_id":  "iJIIDYDs4s8",
+                                          "url":  "https://www.youtube.com/watch?v=iJIIDYDs4s8",
+                                          "duration_sec":  328
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lights",
+                                          "youtube_id":  "iCNXf1HR9C8",
+                                          "url":  "https://www.youtube.com/watch?v=iCNXf1HR9C8",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Open Arms (Live)",
+                                          "youtube_id":  "UhxXUCjh13o",
+                                          "url":  "https://www.youtube.com/watch?v=UhxXUCjh13o",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Be Good to Yourself",
+                                          "youtube_id":  "eHpYqW05gok",
+                                          "url":  "https://www.youtube.com/watch?v=eHpYqW05gok",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stone in Love",
+                                          "youtube_id":  "9_sr6SS23J0",
+                                          "url":  "https://www.youtube.com/watch?v=9_sr6SS23J0",
+                                          "duration_sec":  268
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Arrival",
+                       "album_id":  "OLAK5uy_lkrmAYRRRePkLzV-PAR-rzgkZqTAHnI0k",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Higher Place",
+                                          "youtube_id":  "V7wtIJ745u4",
+                                          "url":  "https://www.youtube.com/watch?v=V7wtIJ745u4",
+                                          "duration_sec":  310
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All the Way",
+                                          "youtube_id":  "MbYDkW-VyV4",
+                                          "url":  "https://www.youtube.com/watch?v=MbYDkW-VyV4",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Signs of Life",
+                                          "youtube_id":  "Jh-Y9IGj1D8",
+                                          "url":  "https://www.youtube.com/watch?v=Jh-Y9IGj1D8",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All the Things",
+                                          "youtube_id":  "nMbmn2cmVHg",
+                                          "url":  "https://www.youtube.com/watch?v=nMbmn2cmVHg",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Loved by You",
+                                          "youtube_id":  "X1-fVnjjse4",
+                                          "url":  "https://www.youtube.com/watch?v=X1-fVnjjse4",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Livin\u0027 to Do",
+                                          "youtube_id":  "Z2ZDlBur4Hk",
+                                          "url":  "https://www.youtube.com/watch?v=Z2ZDlBur4Hk",
+                                          "duration_sec":  385
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "World Gone Wild",
+                                          "youtube_id":  "Z3T1ZA97orU",
+                                          "url":  "https://www.youtube.com/watch?v=Z3T1ZA97orU",
+                                          "duration_sec":  361
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Got a Reason",
+                                          "youtube_id":  "ULWaZHXrTS8",
+                                          "url":  "https://www.youtube.com/watch?v=ULWaZHXrTS8",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "With Your Love",
+                                          "youtube_id":  "xnKryCsxCJw",
+                                          "url":  "https://www.youtube.com/watch?v=xnKryCsxCJw",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lifetime of Dreams",
+                                          "youtube_id":  "WVHt4Bj5iuw",
+                                          "url":  "https://www.youtube.com/watch?v=WVHt4Bj5iuw",
+                                          "duration_sec":  330
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Live and Breathe",
+                                          "youtube_id":  "uUk5ALKxiEE",
+                                          "url":  "https://www.youtube.com/watch?v=uUk5ALKxiEE",
+                                          "duration_sec":  316
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Nothin\u0027 Comes Close",
+                                          "youtube_id":  "rJyqOLSM52U",
+                                          "url":  "https://www.youtube.com/watch?v=rJyqOLSM52U",
+                                          "duration_sec":  342
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "To Be Alive Again",
+                                          "youtube_id":  "H9OM7V5m-Cw",
+                                          "url":  "https://www.youtube.com/watch?v=H9OM7V5m-Cw",
+                                          "duration_sec":  262
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kiss Me Softly",
+                                          "youtube_id":  "lp3F3GSTEVY",
+                                          "url":  "https://www.youtube.com/watch?v=lp3F3GSTEVY",
+                                          "duration_sec":  288
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "We Will Meet Again",
+                                          "youtube_id":  "ebWxVcmRfrM",
+                                          "url":  "https://www.youtube.com/watch?v=ebWxVcmRfrM",
+                                          "duration_sec":  306
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Trial By Fire",
+                       "album_id":  "OLAK5uy_mdRUXb59ElpNvV4NdmoPeBydomSWLLegs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Message of Love (Official Audio)",
+                                          "youtube_id":  "SwTFZkEdK1k",
+                                          "url":  "https://www.youtube.com/watch?v=SwTFZkEdK1k",
+                                          "duration_sec":  338
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "One More",
+                                          "youtube_id":  "z5siw9VNyME",
+                                          "url":  "https://www.youtube.com/watch?v=z5siw9VNyME",
+                                          "duration_sec":  328
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - When You Love A Woman (Official Video - 1996)",
+                                          "youtube_id":  "idE1lsqG2Vc",
+                                          "url":  "https://www.youtube.com/watch?v=idE1lsqG2Vc",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "If He Should Break Your Heart",
+                                          "youtube_id":  "65YfrmhvLco",
+                                          "url":  "https://www.youtube.com/watch?v=65YfrmhvLco",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Forever in Blue",
+                                          "youtube_id":  "mVrFxlA6FDM",
+                                          "url":  "https://www.youtube.com/watch?v=mVrFxlA6FDM",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Castles Burning",
+                                          "youtube_id":  "W-1gMt73aRU",
+                                          "url":  "https://www.youtube.com/watch?v=W-1gMt73aRU",
+                                          "duration_sec":  359
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Be Down On Me Baby",
+                                          "youtube_id":  "DwaVMM1rbXs",
+                                          "url":  "https://www.youtube.com/watch?v=DwaVMM1rbXs",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Still She Cries",
+                                          "youtube_id":  "tdtYj-4X_Hs",
+                                          "url":  "https://www.youtube.com/watch?v=tdtYj-4X_Hs",
+                                          "duration_sec":  304
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Colors of the Spirit",
+                                          "youtube_id":  "beBoBSo-4PY",
+                                          "url":  "https://www.youtube.com/watch?v=beBoBSo-4PY",
+                                          "duration_sec":  341
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "When I Think of You",
+                                          "youtube_id":  "_hbGX28ctfI",
+                                          "url":  "https://www.youtube.com/watch?v=_hbGX28ctfI",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Easy to Fall",
+                                          "youtube_id":  "WDYcep9umts",
+                                          "url":  "https://www.youtube.com/watch?v=WDYcep9umts",
+                                          "duration_sec":  314
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Can\u0027t Tame the Lion",
+                                          "youtube_id":  "WJu4Gno7MMY",
+                                          "url":  "https://www.youtube.com/watch?v=WJu4Gno7MMY",
+                                          "duration_sec":  271
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Just the Rain",
+                                          "youtube_id":  "NqZfDBGqUU8",
+                                          "url":  "https://www.youtube.com/watch?v=NqZfDBGqUU8",
+                                          "duration_sec":  320
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Trial by Fire",
+                                          "youtube_id":  "FIGA5uFr9aQ",
+                                          "url":  "https://www.youtube.com/watch?v=FIGA5uFr9aQ",
+                                          "duration_sec":  281
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Baby I\u0027m a Leavin\u0027 You",
+                                          "youtube_id":  "QMeSheRemtc",
+                                          "url":  "https://www.youtube.com/watch?v=QMeSheRemtc",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Can See It in Your Eyes",
+                                          "youtube_id":  "veinHwrIHxk",
+                                          "url":  "https://www.youtube.com/watch?v=veinHwrIHxk",
+                                          "duration_sec":  253
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Raised On Radio",
+                       "album_id":  "OLAK5uy_n8d9lMzqW_4c5NKU6X9pTNgktjHb-NARU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Girl Can\u0027t Help It (Official Audio)",
+                                          "youtube_id":  "WHYu2jBrVCQ",
+                                          "url":  "https://www.youtube.com/watch?v=WHYu2jBrVCQ",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Positive Touch (Official Audio)",
+                                          "youtube_id":  "TTe_bzLE3nI",
+                                          "url":  "https://www.youtube.com/watch?v=TTe_bzLE3nI",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Suzanne (Official Audio)",
+                                          "youtube_id":  "BadJL9YoMmM",
+                                          "url":  "https://www.youtube.com/watch?v=BadJL9YoMmM",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Be Good to Yourself",
+                                          "youtube_id":  "KhsRulRxCas",
+                                          "url":  "https://www.youtube.com/watch?v=KhsRulRxCas",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Once You Love Somebody",
+                                          "youtube_id":  "580APM5xHI8",
+                                          "url":  "https://www.youtube.com/watch?v=580APM5xHI8",
+                                          "duration_sec":  281
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Happy to Give (Official Audio)",
+                                          "youtube_id":  "igO-XKRaVxs",
+                                          "url":  "https://www.youtube.com/watch?v=igO-XKRaVxs",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Raised on Radio",
+                                          "youtube_id":  "ksq-9i4PcDM",
+                                          "url":  "https://www.youtube.com/watch?v=ksq-9i4PcDM",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - I\u0027ll Be Alright Without You (Official Audio)",
+                                          "youtube_id":  "vSXdxM2WoWs",
+                                          "url":  "https://www.youtube.com/watch?v=vSXdxM2WoWs",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It Could Have Been You",
+                                          "youtube_id":  "i0uEeFy_DYM",
+                                          "url":  "https://www.youtube.com/watch?v=i0uEeFy_DYM",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - The Eyes of a Woman (Official Audio)",
+                                          "youtube_id":  "8kIgguaU62M",
+                                          "url":  "https://www.youtube.com/watch?v=8kIgguaU62M",
+                                          "duration_sec":  279
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Why Can\u0027t This Night Go On Forever (Official Video - 1987)",
+                                          "youtube_id":  "J9vuGWjAIzQ",
+                                          "url":  "https://www.youtube.com/watch?v=J9vuGWjAIzQ",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Girl Can\u0027t Help It (Official HD Video - 1986)",
+                                          "youtube_id":  "h9TgWj2Kln4",
+                                          "url":  "https://www.youtube.com/watch?v=h9TgWj2Kln4",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027ll Be Alright Without You (Live Video Mix)",
+                                          "youtube_id":  "bLNJEHaDjT8",
+                                          "url":  "https://www.youtube.com/watch?v=bLNJEHaDjT8",
+                                          "duration_sec":  302
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Frontiers (2023 Remaster)",
+                       "album_id":  "OLAK5uy_l8b6L21sOriASpmnlmuJnbl8OXWKJSyKM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Separate Ways (Worlds Apart) (Official HD Video)",
+                                          "youtube_id":  "LatorN4P9aA",
+                                          "url":  "https://www.youtube.com/watch?v=LatorN4P9aA",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Send Her My Love (Official HD Video)",
+                                          "youtube_id":  "InyWhQLfO7A",
+                                          "url":  "https://www.youtube.com/watch?v=InyWhQLfO7A",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Chain Reaction (Official Video - 1983)",
+                                          "youtube_id":  "Xw4AV_BeE24",
+                                          "url":  "https://www.youtube.com/watch?v=Xw4AV_BeE24",
+                                          "duration_sec":  255
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - After The Fall (Official HD Video)",
+                                          "youtube_id":  "fvtO91wpdLQ",
+                                          "url":  "https://www.youtube.com/watch?v=fvtO91wpdLQ",
+                                          "duration_sec":  281
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Faithfully (Official HD Video)",
+                                          "youtube_id":  "OMD8hBsA-RI",
+                                          "url":  "https://www.youtube.com/watch?v=OMD8hBsA-RI",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Edge of the Blade (2023 Remaster)",
+                                          "youtube_id":  "euFNO4xWx3U",
+                                          "url":  "https://www.youtube.com/watch?v=euFNO4xWx3U",
+                                          "duration_sec":  271
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Troubled Child (2023 Remaster)",
+                                          "youtube_id":  "h-xss5kf0DM",
+                                          "url":  "https://www.youtube.com/watch?v=h-xss5kf0DM",
+                                          "duration_sec":  269
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Back Talk (2023 Remaster)",
+                                          "youtube_id":  "8-X2r6Yaxxc",
+                                          "url":  "https://www.youtube.com/watch?v=8-X2r6Yaxxc",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Frontiers (2023 Remaster)",
+                                          "youtube_id":  "ry1roGs4Xig",
+                                          "url":  "https://www.youtube.com/watch?v=ry1roGs4Xig",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rubicon (2023 Remaster)",
+                                          "youtube_id":  "gGFuQGiqyWY",
+                                          "url":  "https://www.youtube.com/watch?v=gGFuQGiqyWY",
+                                          "duration_sec":  258
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Escape (2022 Remaster)",
+                       "album_id":  "OLAK5uy_mzf2i1nQ-hTI4lNXUIMwMQCrbPccDzRUU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Don\u0027t Stop Believin\u0027 (Official Audio)",
+                                          "youtube_id":  "1k8craCGpgs",
+                                          "url":  "https://www.youtube.com/watch?v=1k8craCGpgs",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Stone in Love (Official Audio)",
+                                          "youtube_id":  "4fKOzeUBIMI",
+                                          "url":  "https://www.youtube.com/watch?v=4fKOzeUBIMI",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Who\u0027s Crying Now (Official Audio)",
+                                          "youtube_id":  "bdfYJdpB-HA",
+                                          "url":  "https://www.youtube.com/watch?v=bdfYJdpB-HA",
+                                          "duration_sec":  303
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Keep on Runnin\u0027 (2022 Remaster)",
+                                          "youtube_id":  "RW9O56XqDMI",
+                                          "url":  "https://www.youtube.com/watch?v=RW9O56XqDMI",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Still They Ride (Audio) (Official Audio)",
+                                          "youtube_id":  "thlMu_aKtog",
+                                          "url":  "https://www.youtube.com/watch?v=thlMu_aKtog",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Escape (Official Audio)",
+                                          "youtube_id":  "-GlUFI6iWdU",
+                                          "url":  "https://www.youtube.com/watch?v=-GlUFI6iWdU",
+                                          "duration_sec":  319
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lay It Down (2022 Remaster)",
+                                          "youtube_id":  "Ky67z1Om2M8",
+                                          "url":  "https://www.youtube.com/watch?v=Ky67z1Om2M8",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dead or Alive (2022 Remaster)",
+                                          "youtube_id":  "0WdWH30SLCM",
+                                          "url":  "https://www.youtube.com/watch?v=0WdWH30SLCM",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mother, Father (2022 Remaster)",
+                                          "youtube_id":  "p0QV8oyoPo4",
+                                          "url":  "https://www.youtube.com/watch?v=p0QV8oyoPo4",
+                                          "duration_sec":  329
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Open Arms (Official Audio)",
+                                          "youtube_id":  "3ByIYof4mqo",
+                                          "url":  "https://www.youtube.com/watch?v=3ByIYof4mqo",
+                                          "duration_sec":  200
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Dream, After Dream",
+                       "album_id":  "OLAK5uy_n3RiGdWYyyU6tUunQ9bEnTBrsAcgABd3Y",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Destiny",
+                                          "youtube_id":  "CoPduiXnKYI",
+                                          "url":  "https://www.youtube.com/watch?v=CoPduiXnKYI",
+                                          "duration_sec":  536
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Snow Theme",
+                                          "youtube_id":  "MChaHuY5GaI",
+                                          "url":  "https://www.youtube.com/watch?v=MChaHuY5GaI",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sandcastles",
+                                          "youtube_id":  "ElqIyxJygbM",
+                                          "url":  "https://www.youtube.com/watch?v=ElqIyxJygbM",
+                                          "duration_sec":  283
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "A Few Coins",
+                                          "youtube_id":  "j7BGDKMrhec",
+                                          "url":  "https://www.youtube.com/watch?v=j7BGDKMrhec",
+                                          "duration_sec":  43
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Moon Theme",
+                                          "youtube_id":  "JH5SgHjo1Vc",
+                                          "url":  "https://www.youtube.com/watch?v=JH5SgHjo1Vc",
+                                          "duration_sec":  277
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "When The Love Has Gone",
+                                          "youtube_id":  "ZUOsXsnEzr4",
+                                          "url":  "https://www.youtube.com/watch?v=ZUOsXsnEzr4",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Festival Dance",
+                                          "youtube_id":  "FjjxJ2D5WnE",
+                                          "url":  "https://www.youtube.com/watch?v=FjjxJ2D5WnE",
+                                          "duration_sec":  60
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Rape",
+                                          "youtube_id":  "7PWSrKWBHQ8",
+                                          "url":  "https://www.youtube.com/watch?v=7PWSrKWBHQ8",
+                                          "duration_sec":  133
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Little Girl",
+                                          "youtube_id":  "T2aqX8r61Q8",
+                                          "url":  "https://www.youtube.com/watch?v=T2aqX8r61Q8",
+                                          "duration_sec":  350
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Departure",
+                       "album_id":  "OLAK5uy_leZhKBvkp-BQyjQ8WxffHDN5OyZZCH2fI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Any Way You Want It (Official HD Video - 1980)",
+                                          "youtube_id":  "atxUuldUcfI",
+                                          "url":  "https://www.youtube.com/watch?v=atxUuldUcfI",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Walks Like A Lady (Audio) (Official Audio)",
+                                          "youtube_id":  "ZeQ8L2AjUmY",
+                                          "url":  "https://www.youtube.com/watch?v=ZeQ8L2AjUmY",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Someday Soon",
+                                          "youtube_id":  "JD3LpplMiUM",
+                                          "url":  "https://www.youtube.com/watch?v=JD3LpplMiUM",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "People and Places",
+                                          "youtube_id":  "ICKaIJpJH8s",
+                                          "url":  "https://www.youtube.com/watch?v=ICKaIJpJH8s",
+                                          "duration_sec":  305
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Precious Time",
+                                          "youtube_id":  "e0qIe-SJvNc",
+                                          "url":  "https://www.youtube.com/watch?v=e0qIe-SJvNc",
+                                          "duration_sec":  290
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Where Were You",
+                                          "youtube_id":  "JvG05wFxWNQ",
+                                          "url":  "https://www.youtube.com/watch?v=JvG05wFxWNQ",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027m Cryin\u0027",
+                                          "youtube_id":  "5l1Tg4IrSU8",
+                                          "url":  "https://www.youtube.com/watch?v=5l1Tg4IrSU8",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Line of Fire",
+                                          "youtube_id":  "SBCfvRP0iFY",
+                                          "url":  "https://www.youtube.com/watch?v=SBCfvRP0iFY",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Departure",
+                                          "youtube_id":  "tDbz3xwJ3ZI",
+                                          "url":  "https://www.youtube.com/watch?v=tDbz3xwJ3ZI",
+                                          "duration_sec":  39
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Good Morning Girl",
+                                          "youtube_id":  "IIB9qOsT5SU",
+                                          "url":  "https://www.youtube.com/watch?v=IIB9qOsT5SU",
+                                          "duration_sec":  104
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Stay Awhile (Official Audio)",
+                                          "youtube_id":  "BUKBoGEHCVo",
+                                          "url":  "https://www.youtube.com/watch?v=BUKBoGEHCVo",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Homemade Love",
+                                          "youtube_id":  "V7YmGYg9pA8",
+                                          "url":  "https://www.youtube.com/watch?v=V7YmGYg9pA8",
+                                          "duration_sec":  173
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Natural Thing",
+                                          "youtube_id":  "4LD1Apm5Mmk",
+                                          "url":  "https://www.youtube.com/watch?v=4LD1Apm5Mmk",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Little Girl",
+                                          "youtube_id":  "Koxdn5TX1v4",
+                                          "url":  "https://www.youtube.com/watch?v=Koxdn5TX1v4",
+                                          "duration_sec":  348
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Evolution",
+                       "album_id":  "OLAK5uy_k7d_4uxtNcb2060kIm7ki7KJbkAB3nvrg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Majestic",
+                                          "youtube_id":  "Tt9UlU1zXUU",
+                                          "url":  "https://www.youtube.com/watch?v=Tt9UlU1zXUU",
+                                          "duration_sec":  76
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Too Late",
+                                          "youtube_id":  "CV7CwbNs_Wg",
+                                          "url":  "https://www.youtube.com/watch?v=CV7CwbNs_Wg",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Lovin\u0027, Touchin\u0027, Squeezin\u0027 (Official HD Video - 1979)",
+                                          "youtube_id":  "fTkHFQC3wow",
+                                          "url":  "https://www.youtube.com/watch?v=fTkHFQC3wow",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - City of the Angels (Official Audio)",
+                                          "youtube_id":  "SiWUIv4ePe4",
+                                          "url":  "https://www.youtube.com/watch?v=SiWUIv4ePe4",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "When You\u0027re Alone (It Ain\u0027t Easy)",
+                                          "youtube_id":  "usCRJXnhPXk",
+                                          "url":  "https://www.youtube.com/watch?v=usCRJXnhPXk",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Sweet and Simple (Official Audio)",
+                                          "youtube_id":  "C1qpTtbtgwI",
+                                          "url":  "https://www.youtube.com/watch?v=C1qpTtbtgwI",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lovin\u0027 You Is Easy",
+                                          "youtube_id":  "DWW60-RQipU",
+                                          "url":  "https://www.youtube.com/watch?v=DWW60-RQipU",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Just The Same Way (Official Video - 1979)",
+                                          "youtube_id":  "twC6FvDubLk",
+                                          "url":  "https://www.youtube.com/watch?v=twC6FvDubLk",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Do You Recall",
+                                          "youtube_id":  "5d935Tz6EJ8",
+                                          "url":  "https://www.youtube.com/watch?v=5d935Tz6EJ8",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Daydream",
+                                          "youtube_id":  "YOVnlcmVAro",
+                                          "url":  "https://www.youtube.com/watch?v=YOVnlcmVAro",
+                                          "duration_sec":  282
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lady Luck",
+                                          "youtube_id":  "4IK1gdnJGts",
+                                          "url":  "https://www.youtube.com/watch?v=4IK1gdnJGts",
+                                          "duration_sec":  215
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Infinity",
+                       "album_id":  "OLAK5uy_nXaVrTJaduzi9fm7tak1iN_GJ_OmpiZ0I",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Lights (Official HD Video - 1978)",
+                                          "youtube_id":  "tNG62fULYgI",
+                                          "url":  "https://www.youtube.com/watch?v=tNG62fULYgI",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Feeling That Way (Official Video - 1978)",
+                                          "youtube_id":  "vg5vziU-qIs",
+                                          "url":  "https://www.youtube.com/watch?v=vg5vziU-qIs",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Anytime (Official Audio)",
+                                          "youtube_id":  "88T131rQCUc",
+                                          "url":  "https://www.youtube.com/watch?v=88T131rQCUc",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "La Do Da",
+                                          "youtube_id":  "AKyYE4Hagr8",
+                                          "url":  "https://www.youtube.com/watch?v=AKyYE4Hagr8",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Patiently (Official Audio)",
+                                          "youtube_id":  "8qLY4JJEvgQ",
+                                          "url":  "https://www.youtube.com/watch?v=8qLY4JJEvgQ",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Wheel in the Sky (Official HD Video - 1978)",
+                                          "youtube_id":  "MxGEVIvSFeY",
+                                          "url":  "https://www.youtube.com/watch?v=MxGEVIvSFeY",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Somethin\u0027 to Hide (Official Audio)",
+                                          "youtube_id":  "YdhFpBO1Dy0",
+                                          "url":  "https://www.youtube.com/watch?v=YdhFpBO1Dy0",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Winds of March (Official Audio)",
+                                          "youtube_id":  "rMPKlejYzPM",
+                                          "url":  "https://www.youtube.com/watch?v=rMPKlejYzPM",
+                                          "duration_sec":  306
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Can Do",
+                                          "youtube_id":  "yHlJHJAASNI",
+                                          "url":  "https://www.youtube.com/watch?v=yHlJHJAASNI",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Opened the Door",
+                                          "youtube_id":  "V9q8tVAutT4",
+                                          "url":  "https://www.youtube.com/watch?v=V9q8tVAutT4",
+                                          "duration_sec":  278
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Next",
+                       "album_id":  "OLAK5uy_kR1drtJPZZD_vK7NqVAtR8xl8OcFlZrZc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Spaceman",
+                                          "youtube_id":  "zhwbEj7bSyo",
+                                          "url":  "https://www.youtube.com/watch?v=zhwbEj7bSyo",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "People",
+                                          "youtube_id":  "D1A9zj0vV54",
+                                          "url":  "https://www.youtube.com/watch?v=D1A9zj0vV54",
+                                          "duration_sec":  320
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Would Find You",
+                                          "youtube_id":  "_obHn3TMz-8",
+                                          "url":  "https://www.youtube.com/watch?v=_obHn3TMz-8",
+                                          "duration_sec":  353
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Here We Are",
+                                          "youtube_id":  "AiMgR08a7fU",
+                                          "url":  "https://www.youtube.com/watch?v=AiMgR08a7fU",
+                                          "duration_sec":  257
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hustler",
+                                          "youtube_id":  "1aUZYpHbeZk",
+                                          "url":  "https://www.youtube.com/watch?v=1aUZYpHbeZk",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Next",
+                                          "youtube_id":  "Tx_PLqJl1_0",
+                                          "url":  "https://www.youtube.com/watch?v=Tx_PLqJl1_0",
+                                          "duration_sec":  328
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Nickel \u0026 Dime",
+                                          "youtube_id":  "VLNsWfOx8es",
+                                          "url":  "https://www.youtube.com/watch?v=VLNsWfOx8es",
+                                          "duration_sec":  254
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Karma",
+                                          "youtube_id":  "udZpQHm17WI",
+                                          "url":  "https://www.youtube.com/watch?v=udZpQHm17WI",
+                                          "duration_sec":  308
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Look Into The Future",
+                       "album_id":  "OLAK5uy_ktv9FGaVSCFMnR5n-qbyg8u9bkAIYHZfw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "On a Saturday Nite",
+                                          "youtube_id":  "nhtNRpwUxPA",
+                                          "url":  "https://www.youtube.com/watch?v=nhtNRpwUxPA",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s All Too Much",
+                                          "youtube_id":  "O4kY06mz9fg",
+                                          "url":  "https://www.youtube.com/watch?v=O4kY06mz9fg",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Anyway",
+                                          "youtube_id":  "PN_uvud_AMk",
+                                          "url":  "https://www.youtube.com/watch?v=PN_uvud_AMk",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "She Makes Me (Feel Alright)",
+                                          "youtube_id":  "lWkI5EMUb_4",
+                                          "url":  "https://www.youtube.com/watch?v=lWkI5EMUb_4",
+                                          "duration_sec":  192
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You\u0027re On Your Own",
+                                          "youtube_id":  "lk2U6MROKCU",
+                                          "url":  "https://www.youtube.com/watch?v=lk2U6MROKCU",
+                                          "duration_sec":  353
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Look into the Future",
+                                          "youtube_id":  "1l22HM-d5Zo",
+                                          "url":  "https://www.youtube.com/watch?v=1l22HM-d5Zo",
+                                          "duration_sec":  491
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Midnight Dreamer",
+                                          "youtube_id":  "kLg5n342GiU",
+                                          "url":  "https://www.youtube.com/watch?v=kLg5n342GiU",
+                                          "duration_sec":  314
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027m Gonna Leave You",
+                                          "youtube_id":  "jTkEtdP_YSI",
+                                          "url":  "https://www.youtube.com/watch?v=jTkEtdP_YSI",
+                                          "duration_sec":  420
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Journey",
+                       "album_id":  "OLAK5uy_kPdWfumaTTwn-9t7bDrEIX4CTT7Kshn74",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Of a Lifetime",
+                                          "youtube_id":  "hc_q_zb7nts",
+                                          "url":  "https://www.youtube.com/watch?v=hc_q_zb7nts",
+                                          "duration_sec":  410
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "In the Morning Day",
+                                          "youtube_id":  "6mObkCh7x04",
+                                          "url":  "https://www.youtube.com/watch?v=6mObkCh7x04",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kohoutek",
+                                          "youtube_id":  "GqeQw7yAWo0",
+                                          "url":  "https://www.youtube.com/watch?v=GqeQw7yAWo0",
+                                          "duration_sec":  402
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "To Play Some Music",
+                                          "youtube_id":  "riX_qDc9cGE",
+                                          "url":  "https://www.youtube.com/watch?v=riX_qDc9cGE",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Topaz",
+                                          "youtube_id":  "z0v69bbzeec",
+                                          "url":  "https://www.youtube.com/watch?v=z0v69bbzeec",
+                                          "duration_sec":  372
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "In My Lonely Feeling / Conversations",
+                                          "youtube_id":  "scwfew13O-Y",
+                                          "url":  "https://www.youtube.com/watch?v=scwfew13O-Y",
+                                          "duration_sec":  296
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mystery Mountain",
+                                          "youtube_id":  "4lEqN_JAmnU",
+                                          "url":  "https://www.youtube.com/watch?v=4lEqN_JAmnU",
+                                          "duration_sec":  263
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Live In Houston 1981: The Escape Tour (2022 Remaster)",
+                       "album_id":  "OLAK5uy_nvVNRXA3NJ7i0LYk_tmtTDFhBgXU_mtW0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Escape (Escape Tour 1981: Live In Houston)",
+                                          "youtube_id":  "F-hDh_0wN8w",
+                                          "url":  "https://www.youtube.com/watch?v=F-hDh_0wN8w",
+                                          "duration_sec":  329
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Line of Fire (Escape Tour 1981: Live In Houston)",
+                                          "youtube_id":  "Aip0cTK3ZYg",
+                                          "url":  "https://www.youtube.com/watch?v=Aip0cTK3ZYg",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Lights (Live 1981: Escape Tour - 2022 HD Remaster)",
+                                          "youtube_id":  "iAuEqVEImkU",
+                                          "url":  "https://www.youtube.com/watch?v=iAuEqVEImkU",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Stay Awhile (Live 1981: Escape Tour - 2022 HD Remaster)",
+                                          "youtube_id":  "V_XYZtjlP4s",
+                                          "url":  "https://www.youtube.com/watch?v=V_XYZtjlP4s",
+                                          "duration_sec":  146
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Open Arms [2022 Remaster] (Live at The Summit, Houston, Texas, November 6, 1981)",
+                                          "youtube_id":  "2kUZoYtRXww",
+                                          "url":  "https://www.youtube.com/watch?v=2kUZoYtRXww",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Mother, Father (Live 1981: Escape Tour - 2022 HD Remaster)",
+                                          "youtube_id":  "3kx24YtwPKA",
+                                          "url":  "https://www.youtube.com/watch?v=3kx24YtwPKA",
+                                          "duration_sec":  434
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Jonathan Cain Solo [2022 Remaster] (Live at The Summit, Houston, Texas, November 6, 1981)",
+                                          "youtube_id":  "Q2fI_VUiauw",
+                                          "url":  "https://www.youtube.com/watch?v=Q2fI_VUiauw",
+                                          "duration_sec":  115
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Who\u0027s Crying Now (Live 1981: Escape Tour - 2022 HD Remaster)",
+                                          "youtube_id":  "2q4RwTIkYk0",
+                                          "url":  "https://www.youtube.com/watch?v=2q4RwTIkYk0",
+                                          "duration_sec":  337
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Where Were You [2022 Remaster] (Live at The Summit, Houston, Texas, November 6, 1981)",
+                                          "youtube_id":  "d3h2i_KEOa4",
+                                          "url":  "https://www.youtube.com/watch?v=d3h2i_KEOa4",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Steve Smith Solo [2022 Remaster] (Live at The Summit, Houston, Texas, November 6, 1981)",
+                                          "youtube_id":  "PE4-vriFYDw",
+                                          "url":  "https://www.youtube.com/watch?v=PE4-vriFYDw",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Dead or Alive (Escape Tour 1981: Live In Houston)",
+                                          "youtube_id":  "HKiaj3NVDKY",
+                                          "url":  "https://www.youtube.com/watch?v=HKiaj3NVDKY",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Don\u0027t Stop Believin\u0027 (Escape Tour 1981: Live In Houston)",
+                                          "youtube_id":  "VcjzHMhBtf0",
+                                          "url":  "https://www.youtube.com/watch?v=VcjzHMhBtf0",
+                                          "duration_sec":  252
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Stone In Love (Escape Tour 1981: Live In Houston)",
+                                          "youtube_id":  "E_zfDAOCT84",
+                                          "url":  "https://www.youtube.com/watch?v=E_zfDAOCT84",
+                                          "duration_sec":  310
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Keep on Runnin\u0027 (Live 1981: Escape Tour - 2022 HD Remaster)",
+                                          "youtube_id":  "ZDpr6TrR4Dg",
+                                          "url":  "https://www.youtube.com/watch?v=ZDpr6TrR4Dg",
+                                          "duration_sec":  364
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Neal Schon Solo [2022 Remaster] (Live at The Summit, Houston, Texas, November 6, 1981)",
+                                          "youtube_id":  "kqZiP67ncNE",
+                                          "url":  "https://www.youtube.com/watch?v=kqZiP67ncNE",
+                                          "duration_sec":  120
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Wheel In the Sky (Live 1981: Escape Tour - 2022 HD Remaster)",
+                                          "youtube_id":  "Q7f5za5tz3w",
+                                          "url":  "https://www.youtube.com/watch?v=Q7f5za5tz3w",
+                                          "duration_sec":  335
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Lovin\u0027, Touchin\u0027, Squeezin\u0027 (Live 1981: Escape Tour - 2022 HD Remaster)",
+                                          "youtube_id":  "xhfN3gjf3jI",
+                                          "url":  "https://www.youtube.com/watch?v=xhfN3gjf3jI",
+                                          "duration_sec":  279
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Any Way You Want It (Live 1981: Escape Tour - 2022 HD Remaster)",
+                                          "youtube_id":  "RgJ7dBx_oCc",
+                                          "url":  "https://www.youtube.com/watch?v=RgJ7dBx_oCc",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Party\u0027s Over (Hopelessly in Love) [2022 Remaster] (Live at The Summit, Houston, Texas,...",
+                                          "youtube_id":  "t626l0Bknes",
+                                          "url":  "https://www.youtube.com/watch?v=t626l0Bknes",
+                                          "duration_sec":  248
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Greatest Hits Live",
+                       "album_id":  "OLAK5uy_kPHNqfIPfwJ_aNzArl6leabNqDk9oSEIU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Stop Believin\u0027 (Live at The Summit, Houston, Texas, November 5, 1981)",
+                                          "youtube_id":  "X6G9wQiftTQ",
+                                          "url":  "https://www.youtube.com/watch?v=X6G9wQiftTQ",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Separate Ways (Worlds Apart) (Live at The Budokan, Tokyo, Japan, March 2, 1983)",
+                                          "youtube_id":  "SKIZBr7WAFg",
+                                          "url":  "https://www.youtube.com/watch?v=SKIZBr7WAFg",
+                                          "duration_sec":  320
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "After the Fall (Live at The Budokan, Tokyo, Japan, March 2, 1983)",
+                                          "youtube_id":  "CY_caNrFqWQ",
+                                          "url":  "https://www.youtube.com/watch?v=CY_caNrFqWQ",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lovin\u0027, Touchin\u0027, Squeezin\u0027 (Live at The Budokan, Tokyo, Japan, March 2, 1983)",
+                                          "youtube_id":  "mzYQrtyXlrI",
+                                          "url":  "https://www.youtube.com/watch?v=mzYQrtyXlrI",
+                                          "duration_sec":  431
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Faithfully (Live at The Budokan, Tokyo, Japan, March 2, 1983)",
+                                          "youtube_id":  "QXtYAEQqGps",
+                                          "url":  "https://www.youtube.com/watch?v=QXtYAEQqGps",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Who\u0027s Crying Now (Live at The Summit, Houston, Texas, November 5, 1981)",
+                                          "youtube_id":  "vS83WlroYZ0",
+                                          "url":  "https://www.youtube.com/watch?v=vS83WlroYZ0",
+                                          "duration_sec":  336
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Any Way You Want It (Live at The Summit, Houston, Texas, November 5, 1981)",
+                                          "youtube_id":  "iJei1QFH3tc",
+                                          "url":  "https://www.youtube.com/watch?v=iJei1QFH3tc",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lights (Live at The Summit, Houston, Texas, November 5, 1981)",
+                                          "youtube_id":  "i4J3y2Kso9w",
+                                          "url":  "https://www.youtube.com/watch?v=i4J3y2Kso9w",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stay Awhile (Live at The Summit, Houston, Texas, November 5, 1981)",
+                                          "youtube_id":  "22ZRe6jOSBA",
+                                          "url":  "https://www.youtube.com/watch?v=22ZRe6jOSBA",
+                                          "duration_sec":  147
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Open Arms (Live at The Summit, Houston, Texas, November 5, 1981)",
+                                          "youtube_id":  "Qrj-UcnItNc",
+                                          "url":  "https://www.youtube.com/watch?v=Qrj-UcnItNc",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Send Her My Love (Live at Lloyd Noble Center, Norman, OK, July 19, 1983)",
+                                          "youtube_id":  "T583XtFdDHA",
+                                          "url":  "https://www.youtube.com/watch?v=T583XtFdDHA",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Still They Ride (Live at Lloyd Noble Center, Norman, OK, July 19, 1983)",
+                                          "youtube_id":  "pNDlmjacgFU",
+                                          "url":  "https://www.youtube.com/watch?v=pNDlmjacgFU",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stone in Love (Live at The Summit, Houston, Texas, November 5, 1981)",
+                                          "youtube_id":  "uYD4XX-4q3g",
+                                          "url":  "https://www.youtube.com/watch?v=uYD4XX-4q3g",
+                                          "duration_sec":  279
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Escape (Live at The Summit, Houston, Texas, November 5, 1981)",
+                                          "youtube_id":  "8I7DQUlMDVY",
+                                          "url":  "https://www.youtube.com/watch?v=8I7DQUlMDVY",
+                                          "duration_sec":  326
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Line of Fire (Live at The Summit, Houston, Texas, November 5, 1981)",
+                                          "youtube_id":  "YhfYhiIP4Y4",
+                                          "url":  "https://www.youtube.com/watch?v=YhfYhiIP4Y4",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wheel in the Sky (Live at The Summit, Houston, Texas, November 5, 1981)",
+                                          "youtube_id":  "lEQvwdYiTz4",
+                                          "url":  "https://www.youtube.com/watch?v=lEQvwdYiTz4",
+                                          "duration_sec":  335
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fireworks \u0026 Crowd (Live)",
+                                          "youtube_id":  "VvsfgGYSwa4",
+                                          "url":  "https://www.youtube.com/watch?v=VvsfgGYSwa4",
+                                          "duration_sec":  42
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Captured",
+                       "album_id":  "OLAK5uy_lf8hyCAnu0fAZmzZA5ELq385spQ07ofbA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Majestic (Live at The Forum in Montreal, Quebec, Canada, August 1980)",
+                                          "youtube_id":  "Ig1ZSpZVN58",
+                                          "url":  "https://www.youtube.com/watch?v=Ig1ZSpZVN58",
+                                          "duration_sec":  41
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Where Were You (Live at The Forum in Montreal, Quebec, Canada, August 1980)",
+                                          "youtube_id":  "32-YAGZahWk",
+                                          "url":  "https://www.youtube.com/watch?v=32-YAGZahWk",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Just the Same Way (Live at The Forum in Montreal, Quebec, Canada, August 1980)",
+                                          "youtube_id":  "yyfsV7Jf538",
+                                          "url":  "https://www.youtube.com/watch?v=yyfsV7Jf538",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Line of Fire (Live at The Forum in Montreal, Quebec, Canada, August 1980)",
+                                          "youtube_id":  "koY_Lxtn2Gs",
+                                          "url":  "https://www.youtube.com/watch?v=koY_Lxtn2Gs",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Lights (Official Video - 1992)",
+                                          "youtube_id":  "dIRkowObTQM",
+                                          "url":  "https://www.youtube.com/watch?v=dIRkowObTQM",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stay Awhile (Live at Koseinenkin Hall, Shinjyuku, Tokyo, Japan, October 13, 1980)",
+                                          "youtube_id":  "xNWQos-MT-s",
+                                          "url":  "https://www.youtube.com/watch?v=xNWQos-MT-s",
+                                          "duration_sec":  138
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Too Late (Live at Cobo Hall in Detroit, Michigan, August 1980)",
+                                          "youtube_id":  "Bl4ylOYBJz4",
+                                          "url":  "https://www.youtube.com/watch?v=Bl4ylOYBJz4",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dixie Highway (Live at Cobo Hall in Detroit, Michigan, August 1980)",
+                                          "youtube_id":  "vDYH96U9FnM",
+                                          "url":  "https://www.youtube.com/watch?v=vDYH96U9FnM",
+                                          "duration_sec":  413
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Feeling That Way (Live at Cobo Hall in Detroit, Michigan, August 1980)",
+                                          "youtube_id":  "j5ManlF3wjM",
+                                          "url":  "https://www.youtube.com/watch?v=j5ManlF3wjM",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Anytime (Live at Cobo Hall in Detroit, Michigan, August 1980)",
+                                          "youtube_id":  "JjR46npvmiM",
+                                          "url":  "https://www.youtube.com/watch?v=JjR46npvmiM",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Do You Recall (Live at Cobo Hall in Detroit, Michigan, August 1980)",
+                                          "youtube_id":  "VcgmPTCi_tQ",
+                                          "url":  "https://www.youtube.com/watch?v=VcgmPTCi_tQ",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Walk Like a Lady (Live at Cobo Hall in Detroit, Michigan, August 1980)",
+                                          "youtube_id":  "UDiXJUCqeqI",
+                                          "url":  "https://www.youtube.com/watch?v=UDiXJUCqeqI",
+                                          "duration_sec":  427
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "La Do Da (Live at Cobo Hall in Detroit, Michigan, August 1980)",
+                                          "youtube_id":  "yDjOTC2U5Ic",
+                                          "url":  "https://www.youtube.com/watch?v=yDjOTC2U5Ic",
+                                          "duration_sec":  423
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lovin\u0027 Touchin\u0027 Squeezin\u0027 (Live at Cobo Hall in Detroit, Michigan, August 1980)",
+                                          "youtube_id":  "Fh3r1ji2Bq0",
+                                          "url":  "https://www.youtube.com/watch?v=Fh3r1ji2Bq0",
+                                          "duration_sec":  310
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wheel in the Sky (Live at Cobo Hall in Detroit, Michigan, August 1980)",
+                                          "youtube_id":  "kjOT6JuYKvs",
+                                          "url":  "https://www.youtube.com/watch?v=kjOT6JuYKvs",
+                                          "duration_sec":  302
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Any Way You Want It",
+                                          "youtube_id":  "c7y13V7x8nI",
+                                          "url":  "https://www.youtube.com/watch?v=c7y13V7x8nI",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - The Party\u0027s Over (Hopelessly In Love) (Official Audio)",
+                                          "youtube_id":  "jXnS7Dv07ro",
+                                          "url":  "https://www.youtube.com/watch?v=jXnS7Dv07ro",
+                                          "duration_sec":  222
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Greatest Hits 2",
+                       "album_id":  "OLAK5uy_k4Tb_GswvKBqb2_qSOxoWaUCdYOpkXTRE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Stone in Love (Official Audio)",
+                                          "youtube_id":  "4fKOzeUBIMI",
+                                          "url":  "https://www.youtube.com/watch?v=4fKOzeUBIMI",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - After The Fall (Official HD Video)",
+                                          "youtube_id":  "fvtO91wpdLQ",
+                                          "url":  "https://www.youtube.com/watch?v=fvtO91wpdLQ",
+                                          "duration_sec":  281
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Chain Reaction (Official Video - 1983)",
+                                          "youtube_id":  "Xw4AV_BeE24",
+                                          "url":  "https://www.youtube.com/watch?v=Xw4AV_BeE24",
+                                          "duration_sec":  255
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - The Party\u0027s Over (Hopelessly In Love) (Official Audio)",
+                                          "youtube_id":  "jXnS7Dv07ro",
+                                          "url":  "https://www.youtube.com/watch?v=jXnS7Dv07ro",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Escape (Official Audio)",
+                                          "youtube_id":  "-GlUFI6iWdU",
+                                          "url":  "https://www.youtube.com/watch?v=-GlUFI6iWdU",
+                                          "duration_sec":  319
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Still They Ride (Audio) (Official Audio)",
+                                          "youtube_id":  "thlMu_aKtog",
+                                          "url":  "https://www.youtube.com/watch?v=thlMu_aKtog",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Good Morning Girl",
+                                          "youtube_id":  "j-DaZoqmkY4",
+                                          "url":  "https://www.youtube.com/watch?v=j-DaZoqmkY4",
+                                          "duration_sec":  104
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Stay Awhile (Official Audio)",
+                                          "youtube_id":  "BUKBoGEHCVo",
+                                          "url":  "https://www.youtube.com/watch?v=BUKBoGEHCVo",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Suzanne (Official Audio)",
+                                          "youtube_id":  "BadJL9YoMmM",
+                                          "url":  "https://www.youtube.com/watch?v=BadJL9YoMmM",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Feeling That Way (Official Video - 1978)",
+                                          "youtube_id":  "vg5vziU-qIs",
+                                          "url":  "https://www.youtube.com/watch?v=vg5vziU-qIs",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Anytime (Official Audio)",
+                                          "youtube_id":  "88T131rQCUc",
+                                          "url":  "https://www.youtube.com/watch?v=88T131rQCUc",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Walks Like A Lady (Audio) (Official Audio)",
+                                          "youtube_id":  "ZeQ8L2AjUmY",
+                                          "url":  "https://www.youtube.com/watch?v=ZeQ8L2AjUmY",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Little Girl",
+                                          "youtube_id":  "sqcnSgDo_oA",
+                                          "url":  "https://www.youtube.com/watch?v=sqcnSgDo_oA",
+                                          "duration_sec":  347
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Just The Same Way (Official Video - 1979)",
+                                          "youtube_id":  "twC6FvDubLk",
+                                          "url":  "https://www.youtube.com/watch?v=twC6FvDubLk",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Patiently (Official Audio)",
+                                          "youtube_id":  "8qLY4JJEvgQ",
+                                          "url":  "https://www.youtube.com/watch?v=8qLY4JJEvgQ",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "When I Think of You",
+                                          "youtube_id":  "OV2AWyf-nrk",
+                                          "url":  "https://www.youtube.com/watch?v=OV2AWyf-nrk",
+                                          "duration_sec":  262
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Mother, Father (Live 1981: Escape Tour - 2022 HD Remaster)",
+                                          "youtube_id":  "3kx24YtwPKA",
+                                          "url":  "https://www.youtube.com/watch?v=3kx24YtwPKA",
+                                          "duration_sec":  434
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Essential Journey",
+                       "album_id":  "OLAK5uy_n-881wekmxpKxtWaCpJbE_MlHJr_LGy_s",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Only The Young (Official Audio)",
+                                          "youtube_id":  "AzWGWQ0jUY0",
+                                          "url":  "https://www.youtube.com/watch?v=AzWGWQ0jUY0",
+                                          "duration_sec":  247
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Don\u0027t Stop Believin\u0027 (Official Audio)",
+                                          "youtube_id":  "1k8craCGpgs",
+                                          "url":  "https://www.youtube.com/watch?v=1k8craCGpgs",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Wheel in the Sky (Official HD Video - 1978)",
+                                          "youtube_id":  "MxGEVIvSFeY",
+                                          "url":  "https://www.youtube.com/watch?v=MxGEVIvSFeY",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Faithfully (Official HD Video)",
+                                          "youtube_id":  "OMD8hBsA-RI",
+                                          "url":  "https://www.youtube.com/watch?v=OMD8hBsA-RI",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Any Way You Want It (Official HD Video - 1980)",
+                                          "youtube_id":  "atxUuldUcfI",
+                                          "url":  "https://www.youtube.com/watch?v=atxUuldUcfI",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Ask the Lonely (Official Audio)",
+                                          "youtube_id":  "4UQrcMVAkOI",
+                                          "url":  "https://www.youtube.com/watch?v=4UQrcMVAkOI",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Who\u0027s Crying Now (Official Audio)",
+                                          "youtube_id":  "bdfYJdpB-HA",
+                                          "url":  "https://www.youtube.com/watch?v=bdfYJdpB-HA",
+                                          "duration_sec":  303
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Separate Ways (Worlds Apart) (Official HD Video)",
+                                          "youtube_id":  "LatorN4P9aA",
+                                          "url":  "https://www.youtube.com/watch?v=LatorN4P9aA",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Lights (Official HD Video - 1978)",
+                                          "youtube_id":  "tNG62fULYgI",
+                                          "url":  "https://www.youtube.com/watch?v=tNG62fULYgI",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Lovin\u0027, Touchin\u0027, Squeezin\u0027 (Official HD Video - 1979)",
+                                          "youtube_id":  "fTkHFQC3wow",
+                                          "url":  "https://www.youtube.com/watch?v=fTkHFQC3wow",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Open Arms (Official Audio)",
+                                          "youtube_id":  "3ByIYof4mqo",
+                                          "url":  "https://www.youtube.com/watch?v=3ByIYof4mqo",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Girl Can\u0027t Help It (Official Audio)",
+                                          "youtube_id":  "WHYu2jBrVCQ",
+                                          "url":  "https://www.youtube.com/watch?v=WHYu2jBrVCQ",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Send Her My Love (Official HD Video)",
+                                          "youtube_id":  "InyWhQLfO7A",
+                                          "url":  "https://www.youtube.com/watch?v=InyWhQLfO7A",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - When You Love A Woman (Official Video - 1996)",
+                                          "youtube_id":  "idE1lsqG2Vc",
+                                          "url":  "https://www.youtube.com/watch?v=idE1lsqG2Vc",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - I\u0027ll Be Alright Without You (Official Audio)",
+                                          "youtube_id":  "vSXdxM2WoWs",
+                                          "url":  "https://www.youtube.com/watch?v=vSXdxM2WoWs",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - After The Fall (Official HD Video)",
+                                          "youtube_id":  "fvtO91wpdLQ",
+                                          "url":  "https://www.youtube.com/watch?v=fvtO91wpdLQ",
+                                          "duration_sec":  281
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Chain Reaction (Official Video - 1983)",
+                                          "youtube_id":  "Xw4AV_BeE24",
+                                          "url":  "https://www.youtube.com/watch?v=Xw4AV_BeE24",
+                                          "duration_sec":  255
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Message of Love (Official Audio)",
+                                          "youtube_id":  "SwTFZkEdK1k",
+                                          "url":  "https://www.youtube.com/watch?v=SwTFZkEdK1k",
+                                          "duration_sec":  338
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Somethin\u0027 to Hide (Official Audio)",
+                                          "youtube_id":  "YdhFpBO1Dy0",
+                                          "url":  "https://www.youtube.com/watch?v=YdhFpBO1Dy0",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Line of Fire (Live at The Forum in Montreal, Quebec, Canada, August 1980)",
+                                          "youtube_id":  "NMzqx64m8jE",
+                                          "url":  "https://www.youtube.com/watch?v=NMzqx64m8jE",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Anytime (Official Audio)",
+                                          "youtube_id":  "88T131rQCUc",
+                                          "url":  "https://www.youtube.com/watch?v=88T131rQCUc",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Stone in Love (Official Audio)",
+                                          "youtube_id":  "4fKOzeUBIMI",
+                                          "url":  "https://www.youtube.com/watch?v=4fKOzeUBIMI",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Patiently (Official Audio)",
+                                          "youtube_id":  "8qLY4JJEvgQ",
+                                          "url":  "https://www.youtube.com/watch?v=8qLY4JJEvgQ",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Good Morning Girl",
+                                          "youtube_id":  "LDPnKuH8Nxk",
+                                          "url":  "https://www.youtube.com/watch?v=LDPnKuH8Nxk",
+                                          "duration_sec":  104
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - The Eyes of a Woman (Official Audio)",
+                                          "youtube_id":  "8kIgguaU62M",
+                                          "url":  "https://www.youtube.com/watch?v=8kIgguaU62M",
+                                          "duration_sec":  279
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Be Good to Yourself",
+                                          "youtube_id":  "UQVsNv4KfAg",
+                                          "url":  "https://www.youtube.com/watch?v=UQVsNv4KfAg",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Still They Ride (Audio) (Official Audio)",
+                                          "youtube_id":  "thlMu_aKtog",
+                                          "url":  "https://www.youtube.com/watch?v=thlMu_aKtog",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Baby I\u0027m a Leavin\u0027 You",
+                                          "youtube_id":  "qwKuJfqlqvI",
+                                          "url":  "https://www.youtube.com/watch?v=qwKuJfqlqvI",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mother, Father",
+                                          "youtube_id":  "1om444Ci0qM",
+                                          "url":  "https://www.youtube.com/watch?v=1om444Ci0qM",
+                                          "duration_sec":  329
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Just The Same Way (Official Video - 1979)",
+                                          "youtube_id":  "twC6FvDubLk",
+                                          "url":  "https://www.youtube.com/watch?v=twC6FvDubLk",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Escape (Official Audio)",
+                                          "youtube_id":  "-GlUFI6iWdU",
+                                          "url":  "https://www.youtube.com/watch?v=-GlUFI6iWdU",
+                                          "duration_sec":  319
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - The Party\u0027s Over (Hopelessly In Love) (Official Audio)",
+                                          "youtube_id":  "jXnS7Dv07ro",
+                                          "url":  "https://www.youtube.com/watch?v=jXnS7Dv07ro",
+                                          "duration_sec":  222
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Time3",
+                       "album_id":  "OLAK5uy_lBFbT2n0_I-qEFh6xK_wCOREkOv5CGnlQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Of a Lifetime",
+                                          "youtube_id":  "oUYhZ5YgyH8",
+                                          "url":  "https://www.youtube.com/watch?v=oUYhZ5YgyH8",
+                                          "duration_sec":  411
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kohoutek",
+                                          "youtube_id":  "IHMzxCPJ6xk",
+                                          "url":  "https://www.youtube.com/watch?v=IHMzxCPJ6xk",
+                                          "duration_sec":  404
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027m Gonna Leave You",
+                                          "youtube_id":  "uYpKGOKn_9U",
+                                          "url":  "https://www.youtube.com/watch?v=uYpKGOKn_9U",
+                                          "duration_sec":  419
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cookie Duster",
+                                          "youtube_id":  "oJeLItRGM6g",
+                                          "url":  "https://www.youtube.com/watch?v=oJeLItRGM6g",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Nickel \u0026 Dime",
+                                          "youtube_id":  "HKYIwWJ0QTg",
+                                          "url":  "https://www.youtube.com/watch?v=HKYIwWJ0QTg",
+                                          "duration_sec":  255
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "For You",
+                                          "youtube_id":  "DbxNLQy6av8",
+                                          "url":  "https://www.youtube.com/watch?v=DbxNLQy6av8",
+                                          "duration_sec":  238
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Feeling That Way (Official Video - 1978)",
+                                          "youtube_id":  "vg5vziU-qIs",
+                                          "url":  "https://www.youtube.com/watch?v=vg5vziU-qIs",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Anytime (Official Audio)",
+                                          "youtube_id":  "88T131rQCUc",
+                                          "url":  "https://www.youtube.com/watch?v=88T131rQCUc",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Patiently (Official Audio)",
+                                          "youtube_id":  "8qLY4JJEvgQ",
+                                          "url":  "https://www.youtube.com/watch?v=8qLY4JJEvgQ",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Good Times",
+                                          "youtube_id":  "HSfnIVM0lIM",
+                                          "url":  "https://www.youtube.com/watch?v=HSfnIVM0lIM",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Majestic",
+                                          "youtube_id":  "gIhliApqUD8",
+                                          "url":  "https://www.youtube.com/watch?v=gIhliApqUD8",
+                                          "duration_sec":  76
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Too Late",
+                                          "youtube_id":  "nBuf2ZlSbsk",
+                                          "url":  "https://www.youtube.com/watch?v=nBuf2ZlSbsk",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Sweet and Simple (Official Audio)",
+                                          "youtube_id":  "C1qpTtbtgwI",
+                                          "url":  "https://www.youtube.com/watch?v=C1qpTtbtgwI",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Just The Same Way (Official Video - 1979)",
+                                          "youtube_id":  "twC6FvDubLk",
+                                          "url":  "https://www.youtube.com/watch?v=twC6FvDubLk",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Little Girl",
+                                          "youtube_id":  "MdAuL9q9XAs",
+                                          "url":  "https://www.youtube.com/watch?v=MdAuL9q9XAs",
+                                          "duration_sec":  349
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Any Way You Want It (Official HD Video - 1980)",
+                                          "youtube_id":  "atxUuldUcfI",
+                                          "url":  "https://www.youtube.com/watch?v=atxUuldUcfI",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Someday Soon",
+                                          "youtube_id":  "1Cs0oV7A5OM",
+                                          "url":  "https://www.youtube.com/watch?v=1Cs0oV7A5OM",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Good Morning Girl",
+                                          "youtube_id":  "687HluqgTr4",
+                                          "url":  "https://www.youtube.com/watch?v=687HluqgTr4",
+                                          "duration_sec":  105
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Where Were You",
+                                          "youtube_id":  "vVU-GwkOP9g",
+                                          "url":  "https://www.youtube.com/watch?v=vVU-GwkOP9g",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Line of Fire",
+                                          "youtube_id":  "RE3QQRlbjFI",
+                                          "url":  "https://www.youtube.com/watch?v=RE3QQRlbjFI",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Homemade Love",
+                                          "youtube_id":  "-I25VFGeJVE",
+                                          "url":  "https://www.youtube.com/watch?v=-I25VFGeJVE",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Natural Thing",
+                                          "youtube_id":  "aZIK4qIrtF0",
+                                          "url":  "https://www.youtube.com/watch?v=aZIK4qIrtF0",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Lights (Official Video - 1992)",
+                                          "youtube_id":  "dIRkowObTQM",
+                                          "url":  "https://www.youtube.com/watch?v=dIRkowObTQM",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stay Awhile",
+                                          "youtube_id":  "scUgxLh6Bt0",
+                                          "url":  "https://www.youtube.com/watch?v=scUgxLh6Bt0",
+                                          "duration_sec":  134
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Walks Like a Lady",
+                                          "youtube_id":  "rf69IMJtzxU",
+                                          "url":  "https://www.youtube.com/watch?v=rf69IMJtzxU",
+                                          "duration_sec":  433
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lovin\u0027, Touchin\u0027 Squeezin\u0027",
+                                          "youtube_id":  "HHMRCAgzuN8",
+                                          "url":  "https://www.youtube.com/watch?v=HHMRCAgzuN8",
+                                          "duration_sec":  297
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dixie Highway",
+                                          "youtube_id":  "6-ubD5zH8Hs",
+                                          "url":  "https://www.youtube.com/watch?v=6-ubD5zH8Hs",
+                                          "duration_sec":  409
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wheel in the Sky",
+                                          "youtube_id":  "aray8Oq_mbY",
+                                          "url":  "https://www.youtube.com/watch?v=aray8Oq_mbY",
+                                          "duration_sec":  313
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - The Party\u0027s Over (Hopelessly In Love) (Official Audio)",
+                                          "youtube_id":  "jXnS7Dv07ro",
+                                          "url":  "https://www.youtube.com/watch?v=jXnS7Dv07ro",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Don\u0027t Stop Believin\u0027 (Official Audio)",
+                                          "youtube_id":  "1k8craCGpgs",
+                                          "url":  "https://www.youtube.com/watch?v=1k8craCGpgs",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Stone in Love (Official Audio)",
+                                          "youtube_id":  "4fKOzeUBIMI",
+                                          "url":  "https://www.youtube.com/watch?v=4fKOzeUBIMI",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Keep On Runnin\u0027",
+                                          "youtube_id":  "tK3OIXKs94g",
+                                          "url":  "https://www.youtube.com/watch?v=tK3OIXKs94g",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Who\u0027s Crying Now (Official Audio)",
+                                          "youtube_id":  "bdfYJdpB-HA",
+                                          "url":  "https://www.youtube.com/watch?v=bdfYJdpB-HA",
+                                          "duration_sec":  303
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Still They Ride (Audio) (Official Audio)",
+                                          "youtube_id":  "thlMu_aKtog",
+                                          "url":  "https://www.youtube.com/watch?v=thlMu_aKtog",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Open Arms (Official Audio)",
+                                          "youtube_id":  "3ByIYof4mqo",
+                                          "url":  "https://www.youtube.com/watch?v=3ByIYof4mqo",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mother, Father",
+                                          "youtube_id":  "6pwm_XGqbBw",
+                                          "url":  "https://www.youtube.com/watch?v=6pwm_XGqbBw",
+                                          "duration_sec":  328
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "La Raza del Sol (Alternate Version)",
+                                          "youtube_id":  "IfVg2Pankwg",
+                                          "url":  "https://www.youtube.com/watch?v=IfVg2Pankwg",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Only Solutions",
+                                          "youtube_id":  "YwM9EAEUvA0",
+                                          "url":  "https://www.youtube.com/watch?v=YwM9EAEUvA0",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Liberty",
+                                          "youtube_id":  "zV_f8swYE98",
+                                          "url":  "https://www.youtube.com/watch?v=zV_f8swYE98",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Separate Ways (Worlds Apart) (Official HD Video)",
+                                          "youtube_id":  "LatorN4P9aA",
+                                          "url":  "https://www.youtube.com/watch?v=LatorN4P9aA",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Send Her My Love (Official HD Video)",
+                                          "youtube_id":  "InyWhQLfO7A",
+                                          "url":  "https://www.youtube.com/watch?v=InyWhQLfO7A",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Faithfully (Official HD Video)",
+                                          "youtube_id":  "OMD8hBsA-RI",
+                                          "url":  "https://www.youtube.com/watch?v=OMD8hBsA-RI",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - After The Fall (Official HD Video)",
+                                          "youtube_id":  "fvtO91wpdLQ",
+                                          "url":  "https://www.youtube.com/watch?v=fvtO91wpdLQ",
+                                          "duration_sec":  281
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All That Really Matters",
+                                          "youtube_id":  "i6I0metFx5g",
+                                          "url":  "https://www.youtube.com/watch?v=i6I0metFx5g",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - The Eyes of a Woman (Official Audio)",
+                                          "youtube_id":  "8kIgguaU62M",
+                                          "url":  "https://www.youtube.com/watch?v=8kIgguaU62M",
+                                          "duration_sec":  279
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Why Can\u0027t This Night Go On Forever (Official Video - 1987)",
+                                          "youtube_id":  "J9vuGWjAIzQ",
+                                          "url":  "https://www.youtube.com/watch?v=J9vuGWjAIzQ",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Once You Love Somebody",
+                                          "youtube_id":  "LosMfmRIcJY",
+                                          "url":  "https://www.youtube.com/watch?v=LosMfmRIcJY",
+                                          "duration_sec":  281
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Happy to Give (Official Audio)",
+                                          "youtube_id":  "igO-XKRaVxs",
+                                          "url":  "https://www.youtube.com/watch?v=igO-XKRaVxs",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Be Good to Yourself",
+                                          "youtube_id":  "Xklm1OX2TnA",
+                                          "url":  "https://www.youtube.com/watch?v=Xklm1OX2TnA",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Only The Young (Official Audio)",
+                                          "youtube_id":  "AzWGWQ0jUY0",
+                                          "url":  "https://www.youtube.com/watch?v=AzWGWQ0jUY0",
+                                          "duration_sec":  247
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Ask the Lonely (Official Audio)",
+                                          "youtube_id":  "4UQrcMVAkOI",
+                                          "url":  "https://www.youtube.com/watch?v=4UQrcMVAkOI",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "With a Tear",
+                                          "youtube_id":  "XTGDvcM8aLo",
+                                          "url":  "https://www.youtube.com/watch?v=XTGDvcM8aLo",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Into Your Arms",
+                                          "youtube_id":  "ZsyU1FN88Pg",
+                                          "url":  "https://www.youtube.com/watch?v=ZsyU1FN88Pg",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Girl Can\u0027t Help It (Official HD Video - 1986)",
+                                          "youtube_id":  "h9TgWj2Kln4",
+                                          "url":  "https://www.youtube.com/watch?v=h9TgWj2Kln4",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027ll Be Alright Without You (Live Video Mix)",
+                                          "youtube_id":  "oH4Wv4ipQJM",
+                                          "url":  "https://www.youtube.com/watch?v=oH4Wv4ipQJM",
+                                          "duration_sec":  300
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Greatest Hits (2024 Remaster)",
+                       "album_id":  "OLAK5uy_nYkrgeyUs3cWNNVHYrmyaroH5cvmb72YA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Only The Young (Official Audio)",
+                                          "youtube_id":  "AzWGWQ0jUY0",
+                                          "url":  "https://www.youtube.com/watch?v=AzWGWQ0jUY0",
+                                          "duration_sec":  247
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Don\u0027t Stop Believin\u0027 (Official Audio)",
+                                          "youtube_id":  "1k8craCGpgs",
+                                          "url":  "https://www.youtube.com/watch?v=1k8craCGpgs",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Wheel in the Sky (Official HD Video - 1978)",
+                                          "youtube_id":  "MxGEVIvSFeY",
+                                          "url":  "https://www.youtube.com/watch?v=MxGEVIvSFeY",
+                                          "duration_sec":  212
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Faithfully (Official HD Video)",
+                                          "youtube_id":  "OMD8hBsA-RI",
+                                          "url":  "https://www.youtube.com/watch?v=OMD8hBsA-RI",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - I\u0027ll Be Alright Without You (Official Audio)",
+                                          "youtube_id":  "vSXdxM2WoWs",
+                                          "url":  "https://www.youtube.com/watch?v=vSXdxM2WoWs",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Any Way You Want It (Official HD Video - 1980)",
+                                          "youtube_id":  "atxUuldUcfI",
+                                          "url":  "https://www.youtube.com/watch?v=atxUuldUcfI",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Ask the Lonely (Official Audio)",
+                                          "youtube_id":  "4UQrcMVAkOI",
+                                          "url":  "https://www.youtube.com/watch?v=4UQrcMVAkOI",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Who\u0027s Crying Now (Official Audio)",
+                                          "youtube_id":  "bdfYJdpB-HA",
+                                          "url":  "https://www.youtube.com/watch?v=bdfYJdpB-HA",
+                                          "duration_sec":  303
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Separate Ways (Worlds Apart) (Official HD Video)",
+                                          "youtube_id":  "LatorN4P9aA",
+                                          "url":  "https://www.youtube.com/watch?v=LatorN4P9aA",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Lights (Official HD Video - 1978)",
+                                          "youtube_id":  "tNG62fULYgI",
+                                          "url":  "https://www.youtube.com/watch?v=tNG62fULYgI",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Lovin\u0027, Touchin\u0027, Squeezin\u0027 (Official HD Video - 1979)",
+                                          "youtube_id":  "fTkHFQC3wow",
+                                          "url":  "https://www.youtube.com/watch?v=fTkHFQC3wow",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Open Arms (Official Audio)",
+                                          "youtube_id":  "3ByIYof4mqo",
+                                          "url":  "https://www.youtube.com/watch?v=3ByIYof4mqo",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Girl Can\u0027t Help It (Official Audio)",
+                                          "youtube_id":  "WHYu2jBrVCQ",
+                                          "url":  "https://www.youtube.com/watch?v=WHYu2jBrVCQ",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Send Her My Love (Official HD Video)",
+                                          "youtube_id":  "InyWhQLfO7A",
+                                          "url":  "https://www.youtube.com/watch?v=InyWhQLfO7A",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Be Good to Yourself (2024 Remaster)",
+                                          "youtube_id":  "ACURh9kK4vk",
+                                          "url":  "https://www.youtube.com/watch?v=ACURh9kK4vk",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - When You Love A Woman (Official Video - 1996)",
+                                          "youtube_id":  "idE1lsqG2Vc",
+                                          "url":  "https://www.youtube.com/watch?v=idE1lsqG2Vc",
+                                          "duration_sec":  246
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "United We Stand",
+                       "album_id":  "OLAK5uy_nU1ggRMpGinzW2sHul5N9ERVBSXUML09I",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - \"United We Stand\" [Visualizer]",
+                                          "youtube_id":  "DVOKRy3yxe4",
+                                          "url":  "https://www.youtube.com/watch?v=DVOKRy3yxe4",
+                                          "duration_sec":  305
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Don\u0027t Give Up On Us",
+                       "album_id":  "OLAK5uy_lOqYe99XHNCUmyW4PzPGbBAbZWMJ6fZqs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - \"Don\u0027t Give Up On Us\" [Visualizer]",
+                                          "youtube_id":  "fiZtygiepP0",
+                                          "url":  "https://www.youtube.com/watch?v=fiZtygiepP0",
+                                          "duration_sec":  323
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Let It Rain",
+                       "album_id":  "OLAK5uy_m05MbfXFedaSbjdAqUz5qXkLEAmtMbUpU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - \"Let It Rain\" [Visualizer]",
+                                          "youtube_id":  "yMDpx-jcdKA",
+                                          "url":  "https://www.youtube.com/watch?v=yMDpx-jcdKA",
+                                          "duration_sec":  280
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Way We Used to Be",
+                       "album_id":  "OLAK5uy_mvTn6ZI9q87bhoXgh9Tm8D_S77QJjdQTQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - The Way We Used To Be [Official Video]",
+                                          "youtube_id":  "ioRSxki0dV8",
+                                          "url":  "https://www.youtube.com/watch?v=ioRSxki0dV8",
+                                          "duration_sec":  213
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Separate Ways (Worlds Apart) (Bryce Miller/Alloy Tracks Remix)",
+                       "album_id":  "OLAK5uy_nTr3pCww1qXVCKBOxqH1vC5wiFDUI3HJ4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Journey - Separate Ways (Worlds Apart) (Bryce Miller/Alloy Tracks Remix)",
+                                          "youtube_id":  "fJmzY8CFSG0",
+                                          "url":  "https://www.youtube.com/watch?v=fJmzY8CFSG0",
+                                          "duration_sec":  168
+                                      }
+                                  ]
+                   }
+               ]
+}

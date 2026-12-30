@@ -1,0 +1,797 @@
+﻿{
+    "cartridge_title":  " discography",
+    "artist":  null,
+    "albums":  [
+                   {
+                       "album_title":  "INTRO (HIT ME HARD AND SOFT TOUR)",
+                       "album_id":  "OLAK5uy_kr4NDGIq06tSKzax9y6UIGS4KNu9GgaS4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - INTRO (HIT ME HARD AND SOFT TOUR) [Official Visualizer]",
+                                          "youtube_id":  "MUmBAa6tODo",
+                                          "url":  "https://www.youtube.com/watch?v=MUmBAa6tODo",
+                                          "duration_sec":  117
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "HIT ME HARD AND SOFT",
+                       "album_id":  "OLAK5uy_m1WZWUtrntyrrtCUSATYfs84K3ZnZl9P0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - SKINNY (BILLIE BY FINNEAS)",
+                                          "youtube_id":  "GcY-5alayP8",
+                                          "url":  "https://www.youtube.com/watch?v=GcY-5alayP8",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - LUNCH (Official Music Video)",
+                                          "youtube_id":  "MB3VkzPdgLA",
+                                          "url":  "https://www.youtube.com/watch?v=MB3VkzPdgLA",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - CHIHIRO (Official Music Video)",
+                                          "youtube_id":  "BY_XwvKogC8",
+                                          "url":  "https://www.youtube.com/watch?v=BY_XwvKogC8",
+                                          "duration_sec":  324
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - BIRDS OF A FEATHER (Official Music Video)",
+                                          "youtube_id":  "V9PVRfjEBTI",
+                                          "url":  "https://www.youtube.com/watch?v=V9PVRfjEBTI",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - WILDFLOWER (BILLIE BY FINNEAS)",
+                                          "youtube_id":  "IWKyykQBRKo",
+                                          "url":  "https://www.youtube.com/watch?v=IWKyykQBRKo",
+                                          "duration_sec":  262
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - THE GREATEST (BILLIE BY FINNEAS)",
+                                          "youtube_id":  "xozgvccBHk8",
+                                          "url":  "https://www.youtube.com/watch?v=xozgvccBHk8",
+                                          "duration_sec":  286
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - L’AMOUR DE MA VIE (BILLIE BY FINNEAS)",
+                                          "youtube_id":  "lWzjDk5sJRc",
+                                          "url":  "https://www.youtube.com/watch?v=lWzjDk5sJRc",
+                                          "duration_sec":  334
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - THE DINER (BILLIE BY FINNEAS)",
+                                          "youtube_id":  "UKkObvtycq8",
+                                          "url":  "https://www.youtube.com/watch?v=UKkObvtycq8",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - BITTERSUITE (BILLIE BY FINNEAS)",
+                                          "youtube_id":  "5qIUoTIHwac",
+                                          "url":  "https://www.youtube.com/watch?v=5qIUoTIHwac",
+                                          "duration_sec":  299
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - BLUE (BILLIE BY FINNEAS)",
+                                          "youtube_id":  "mZqiawnNCQg",
+                                          "url":  "https://www.youtube.com/watch?v=mZqiawnNCQg",
+                                          "duration_sec":  346
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Happier Than Ever",
+                       "album_id":  "OLAK5uy_lkHngwJMHlqHsz7ckye6lwrhYmyFTMvM4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - Getting Older (Official Lyric Video)",
+                                          "youtube_id":  "7AS9r_E0PY4",
+                                          "url":  "https://www.youtube.com/watch?v=7AS9r_E0PY4",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - I Didn’t Change My Number (Official Lyric Video)",
+                                          "youtube_id":  "FP-IopSHomc",
+                                          "url":  "https://www.youtube.com/watch?v=FP-IopSHomc",
+                                          "duration_sec":  159
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - Billie Bossa Nova (Official Lyric Video)",
+                                          "youtube_id":  "4tZ969oc-yI",
+                                          "url":  "https://www.youtube.com/watch?v=4tZ969oc-yI",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - my future",
+                                          "youtube_id":  "Dm9Zf1WYQ_A",
+                                          "url":  "https://www.youtube.com/watch?v=Dm9Zf1WYQ_A",
+                                          "duration_sec":  230
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - Oxytocin (Official Lyric Video)",
+                                          "youtube_id":  "Fcd8UbutjIg",
+                                          "url":  "https://www.youtube.com/watch?v=Fcd8UbutjIg",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - GOLDWING (Official Lyric Video)",
+                                          "youtube_id":  "JpL7scu-EmY",
+                                          "url":  "https://www.youtube.com/watch?v=JpL7scu-EmY",
+                                          "duration_sec":  152
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - Lost Cause (Official Music Video)",
+                                          "youtube_id":  "S2dRcipMCpw",
+                                          "url":  "https://www.youtube.com/watch?v=S2dRcipMCpw",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - Halley’s Comet (Official Lyric Video)",
+                                          "youtube_id":  "geUYm3f6ZA4",
+                                          "url":  "https://www.youtube.com/watch?v=geUYm3f6ZA4",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - NOT MY RESPONSIBILITY - a short film",
+                                          "youtube_id":  "ZlvfYmfefSI",
+                                          "url":  "https://www.youtube.com/watch?v=ZlvfYmfefSI",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - OverHeated (Official Lyric Video)",
+                                          "youtube_id":  "vg6V2UWSjiM",
+                                          "url":  "https://www.youtube.com/watch?v=vg6V2UWSjiM",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - Everybody Dies (Official Lyric Video)",
+                                          "youtube_id":  "FpeZsTo5hZw",
+                                          "url":  "https://www.youtube.com/watch?v=FpeZsTo5hZw",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - Your Power (Official Music Video)",
+                                          "youtube_id":  "fzeWc3zh01g",
+                                          "url":  "https://www.youtube.com/watch?v=fzeWc3zh01g",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - NDA (Official Music Video)",
+                                          "youtube_id":  "OORBa32WFcM",
+                                          "url":  "https://www.youtube.com/watch?v=OORBa32WFcM",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - Therefore I Am (Official Music Video)",
+                                          "youtube_id":  "RUQl6YcMalg",
+                                          "url":  "https://www.youtube.com/watch?v=RUQl6YcMalg",
+                                          "duration_sec":  299
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - Happier Than Ever (Official Music Video)",
+                                          "youtube_id":  "5GJWxDKyk3A",
+                                          "url":  "https://www.youtube.com/watch?v=5GJWxDKyk3A",
+                                          "duration_sec":  316
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - Male Fantasy (Official Music Video)",
+                                          "youtube_id":  "G_BhUxx-cwk",
+                                          "url":  "https://www.youtube.com/watch?v=G_BhUxx-cwk",
+                                          "duration_sec":  219
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+                       "album_id":  "OLAK5uy_kQbMBLWm9sUrVNnooayU8ilISrC7KintI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "!!!!!!!",
+                                          "youtube_id":  "XJBUWZsT38c",
+                                          "url":  "https://www.youtube.com/watch?v=XJBUWZsT38c",
+                                          "duration_sec":  14
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - bad guy",
+                                          "youtube_id":  "DyDfgMOUjCI",
+                                          "url":  "https://www.youtube.com/watch?v=DyDfgMOUjCI",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - xanny",
+                                          "youtube_id":  "LZyybvVx-js",
+                                          "url":  "https://www.youtube.com/watch?v=LZyybvVx-js",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - you should see me in a crown (Vertical Video)",
+                                          "youtube_id":  "Ah0Ys50CqO8",
+                                          "url":  "https://www.youtube.com/watch?v=Ah0Ys50CqO8",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - all the good girls go to hell",
+                                          "youtube_id":  "-PZsSWwc9xA",
+                                          "url":  "https://www.youtube.com/watch?v=-PZsSWwc9xA",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "wish you were gay",
+                                          "youtube_id":  "z0_zOC20jbM",
+                                          "url":  "https://www.youtube.com/watch?v=z0_zOC20jbM",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - when the party\u0027s over",
+                                          "youtube_id":  "pbMwTqkKSps",
+                                          "url":  "https://www.youtube.com/watch?v=pbMwTqkKSps",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "8",
+                                          "youtube_id":  "OZYd9JxithE",
+                                          "url":  "https://www.youtube.com/watch?v=OZYd9JxithE",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "my strange addiction",
+                                          "youtube_id":  "k1ATPhkVWi0",
+                                          "url":  "https://www.youtube.com/watch?v=k1ATPhkVWi0",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - bury a friend",
+                                          "youtube_id":  "HUHC9tYz8ik",
+                                          "url":  "https://www.youtube.com/watch?v=HUHC9tYz8ik",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - ilomilo (Audio)",
+                                          "youtube_id":  "-e7wiyNO2us",
+                                          "url":  "https://www.youtube.com/watch?v=-e7wiyNO2us",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "listen before i go",
+                                          "youtube_id":  "P4z1O3miesI",
+                                          "url":  "https://www.youtube.com/watch?v=P4z1O3miesI",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "i love you",
+                                          "youtube_id":  "WiinVuzh4DA",
+                                          "url":  "https://www.youtube.com/watch?v=WiinVuzh4DA",
+                                          "duration_sec":  292
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "goodbye",
+                                          "youtube_id":  "vciZvVJyNYU",
+                                          "url":  "https://www.youtube.com/watch?v=vciZvVJyNYU",
+                                          "duration_sec":  120
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "dont smile at me",
+                       "album_id":  "OLAK5uy_mYmH6NFnJ6IaH3Ln3wGeVimrFk8FXKzcA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - COPYCAT (Official Audio)",
+                                          "youtube_id":  "ebb5AinKxWI",
+                                          "url":  "https://www.youtube.com/watch?v=ebb5AinKxWI",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - idontwannabeyouanymore (Official Vertical Video)",
+                                          "youtube_id":  "-tn2S3kJlyU",
+                                          "url":  "https://www.youtube.com/watch?v=-tn2S3kJlyU",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - my boy (Official Audio)",
+                                          "youtube_id":  "dVUmSgzgOqs",
+                                          "url":  "https://www.youtube.com/watch?v=dVUmSgzgOqs",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - watch (Official Music Video)",
+                                          "youtube_id":  "9dobJDxPEzM",
+                                          "url":  "https://www.youtube.com/watch?v=9dobJDxPEzM",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - party favor (Official Audio)",
+                                          "youtube_id":  "tGHTOVw6F4Q",
+                                          "url":  "https://www.youtube.com/watch?v=tGHTOVw6F4Q",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - Bellyache (Official Music Video)",
+                                          "youtube_id":  "gBRi6aZJGj4",
+                                          "url":  "https://www.youtube.com/watch?v=gBRi6aZJGj4",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - ocean eyes (Official Music Video)",
+                                          "youtube_id":  "viimfQi_pUw",
+                                          "url":  "https://www.youtube.com/watch?v=viimfQi_pUw",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - hostage",
+                                          "youtube_id":  "skHbZBsS7hM",
+                                          "url":  "https://www.youtube.com/watch?v=skHbZBsS7hM",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish, Vince Staples - \u0026burn (Official Audio)",
+                                          "youtube_id":  "BbQlBOHwZz8",
+                                          "url":  "https://www.youtube.com/watch?v=BbQlBOHwZz8",
+                                          "duration_sec":  181
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Guess featuring billie eilish",
+                       "album_id":  "OLAK5uy_lXgnMDYztETJvQdaU2exiZi8NZ4t7jsNQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Charli xcx - Guess featuring billie eilish (official video)",
+                                          "youtube_id":  "huGd4efgdPA",
+                                          "url":  "https://www.youtube.com/watch?v=huGd4efgdPA",
+                                          "duration_sec":  161
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "L’AMOUR DE MA VIE [OVER NOW EXTENDED EDIT]",
+                       "album_id":  "OLAK5uy_marRxSvArDSbj0XMcde2Ns9z4uj7KQPCY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - L’AMOUR DE MA VIE [OVER NOW EXTENDED EDIT] (Official Lyric Video)",
+                                          "youtube_id":  "_sy-aQ9HSq0",
+                                          "url":  "https://www.youtube.com/watch?v=_sy-aQ9HSq0",
+                                          "duration_sec":  272
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "What Was I Made For? [From The Motion Picture \"Barbie\"]",
+                       "album_id":  "OLAK5uy_k56WebC8Xhha8Bg-atCy_KefQ7GrLdrIc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - What Was I Made For? (Official Music Video)",
+                                          "youtube_id":  "cW8VLC9nnTo",
+                                          "url":  "https://www.youtube.com/watch?v=cW8VLC9nnTo",
+                                          "duration_sec":  249
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "hotline (edit)",
+                       "album_id":  "OLAK5uy_nVxmXSrFp7p5fxVOQc4VweDmMzY3Di5rQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - hotline (edit)",
+                                          "youtube_id":  "VpEITQDQRec",
+                                          "url":  "https://www.youtube.com/watch?v=VpEITQDQRec",
+                                          "duration_sec":  61
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Guitar Songs",
+                       "album_id":  "OLAK5uy_lyzo1qGnNnLuJjLpTXA0XwSbOZxu7bKbI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - TV (Official Lyric Video)",
+                                          "youtube_id":  "_JGGLJMpVks",
+                                          "url":  "https://www.youtube.com/watch?v=_JGGLJMpVks",
+                                          "duration_sec":  282
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - The 30th (Official Lyric Video)",
+                                          "youtube_id":  "onT3z0lCZz8",
+                                          "url":  "https://www.youtube.com/watch?v=onT3z0lCZz8",
+                                          "duration_sec":  217
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Happier Than Ever (Edit)",
+                       "album_id":  "OLAK5uy_mE3yZpjsfW-Cd7voHjKZrFP7NrLAh4Z0I",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - Happier Than Ever (Official Music Video)",
+                                          "youtube_id":  "5GJWxDKyk3A",
+                                          "url":  "https://www.youtube.com/watch?v=5GJWxDKyk3A",
+                                          "duration_sec":  316
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Lo Vas A Olvidar",
+                       "album_id":  "OLAK5uy_mwFvh81pitvjmBIR7uLJXGdZZxLCQ00HI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish, ROSALÍA - Lo Vas A Olvidar (Official Music Video)",
+                                          "youtube_id":  "8TsWkuWWXgc",
+                                          "url":  "https://www.youtube.com/watch?v=8TsWkuWWXgc",
+                                          "duration_sec":  233
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Therefore I Am",
+                       "album_id":  "OLAK5uy_luI09pvWrBrd7TtMM_MuLLB-JSbJxo1lo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - Therefore I Am (Official Music Video)",
+                                          "youtube_id":  "RUQl6YcMalg",
+                                          "url":  "https://www.youtube.com/watch?v=RUQl6YcMalg",
+                                          "duration_sec":  299
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "my future",
+                       "album_id":  "OLAK5uy_mHZVIFukRSbn4DCA3l36WWxv3iT55sfbU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - my future",
+                                          "youtube_id":  "Dm9Zf1WYQ_A",
+                                          "url":  "https://www.youtube.com/watch?v=Dm9Zf1WYQ_A",
+                                          "duration_sec":  230
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "No Time To Die",
+                       "album_id":  "OLAK5uy_mvAGsv58ivZ2fw5eJVASWs7YgN6ZpBB0M",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - No Time To Die",
+                                          "youtube_id":  "BboMpayJomw",
+                                          "url":  "https://www.youtube.com/watch?v=BboMpayJomw",
+                                          "duration_sec":  240
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "everything i wanted",
+                       "album_id":  "OLAK5uy_kJ0vvUqkvVnqqATOVCg-fFoPFu4zpZYUc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - everything i wanted",
+                                          "youtube_id":  "EgBJmlPo8Xw",
+                                          "url":  "https://www.youtube.com/watch?v=EgBJmlPo8Xw",
+                                          "duration_sec":  288
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "bad guy (with Justin Bieber)",
+                       "album_id":  "OLAK5uy_mCY48sCTHrVODLQTRl_g2bJTxr2_UNQDI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - bad guy (with Justin Bieber) [Audio]",
+                                          "youtube_id":  "2pnXjQCegVc",
+                                          "url":  "https://www.youtube.com/watch?v=2pnXjQCegVc",
+                                          "duration_sec":  195
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "come out and play",
+                       "album_id":  "OLAK5uy_lTAHU8aBz06rPW_4VroufsyCT9diAFGlU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - come out and play (Official Audio)",
+                                          "youtube_id":  "xXFdnHiGwos",
+                                          "url":  "https://www.youtube.com/watch?v=xXFdnHiGwos",
+                                          "duration_sec":  212
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "lovely",
+                       "album_id":  "OLAK5uy_l2qsL0yWAY0s4ilVpbK5xoLY3c5l5KHZY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish, Khalid - lovely",
+                                          "youtube_id":  "V1Pl8CzNzCw",
+                                          "url":  "https://www.youtube.com/watch?v=V1Pl8CzNzCw",
+                                          "duration_sec":  201
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "bitches broken hearts",
+                       "album_id":  "OLAK5uy_kl1cSypK1Kb-n_ELu9oGDN228UiQCGmBY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - bitches broken hearts (Official Audio)",
+                                          "youtube_id":  "qpQSjf-0Lc8",
+                                          "url":  "https://www.youtube.com/watch?v=qpQSjf-0Lc8",
+                                          "duration_sec":  178
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "\u0026burn",
+                       "album_id":  "OLAK5uy_k1lLeVd8TUSXUlIyc9IfGrEthkVBQx1Ls",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish, Vince Staples - \u0026burn (Official Audio)",
+                                          "youtube_id":  "BbQlBOHwZz8",
+                                          "url":  "https://www.youtube.com/watch?v=BbQlBOHwZz8",
+                                          "duration_sec":  181
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Bellyache",
+                       "album_id":  "OLAK5uy_ltao1KX3GCzt5hVvPuSeH_xsfyqpCIroY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - Bellyache (Official Music Video)",
+                                          "youtube_id":  "gBRi6aZJGj4",
+                                          "url":  "https://www.youtube.com/watch?v=gBRi6aZJGj4",
+                                          "duration_sec":  211
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Ocean Eyes",
+                       "album_id":  "OLAK5uy_lHqd622WgMPTEtnFMbkln9qhpPo7kyDd8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - ocean eyes (Official Music Video)",
+                                          "youtube_id":  "viimfQi_pUw",
+                                          "url":  "https://www.youtube.com/watch?v=viimfQi_pUw",
+                                          "duration_sec":  201
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Six Feet Under",
+                       "album_id":  "OLAK5uy_lwauIX54QWGK4U8RWwsFn-0slTGiBG2Rc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - Six Feet Under",
+                                          "youtube_id":  "FQ0iq10ULNA",
+                                          "url":  "https://www.youtube.com/watch?v=FQ0iq10ULNA",
+                                          "duration_sec":  194
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "ilomilo (Live From \"Billie Eilish: The World’s A Little Blurry\")",
+                       "album_id":  "OLAK5uy_lmC81jKZgQR3Zywvw2oQhgaxbD3E560h8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - ilomilo (Live From The Film – Billie Eilish: The World’s A Little Blurry)",
+                                          "youtube_id":  "ZTwu9CRnAO0",
+                                          "url":  "https://www.youtube.com/watch?v=ZTwu9CRnAO0",
+                                          "duration_sec":  165
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "MyBoi (TroyBoi Remix)",
+                       "album_id":  "OLAK5uy_lgl0ZP-GAQ2Odyrgc6h-dNgIC7G5BwgPU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - MyBoi (TroyBoi Remix/Official Audio)",
+                                          "youtube_id":  "7AocLuDCQjY",
+                                          "url":  "https://www.youtube.com/watch?v=7AocLuDCQjY",
+                                          "duration_sec":  213
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "COPYCAT (Sofi Tukker Remix)",
+                       "album_id":  "OLAK5uy_k4ZWmGZzbpq_1p7k3qE2kc1Ww28QdxC3E",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - COPYCAT (Sofi Tukker Remix/Official Audio)",
+                                          "youtube_id":  "QhWE0wvkPnY",
+                                          "url":  "https://www.youtube.com/watch?v=QhWE0wvkPnY",
+                                          "duration_sec":  200
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Bellyache (Marian Hill Remix)",
+                       "album_id":  "OLAK5uy_mb8fIHZ0hQJePyn7gGwxggQp4O9K3dKy8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - Bellyache (Marian Hill Remix/Official Audio)",
+                                          "youtube_id":  "EouSUGJ7OLQ",
+                                          "url":  "https://www.youtube.com/watch?v=EouSUGJ7OLQ",
+                                          "duration_sec":  218
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Six Feet Under (The Remixes)",
+                       "album_id":  "OLAK5uy_nhJnlOMM-q3LvzjPOPc8mHsBIzI1wtJl8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Six Feet Under (BLU J Remix)",
+                                          "youtube_id":  "8r9N9omLYxs",
+                                          "url":  "https://www.youtube.com/watch?v=8r9N9omLYxs",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Six Feet Under (Gazzo Remix)",
+                                          "youtube_id":  "BisXaDZ-Ut0",
+                                          "url":  "https://www.youtube.com/watch?v=BisXaDZ-Ut0",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Six Feet Under (Jerry Folk Remix)",
+                                          "youtube_id":  "cAdpRw_xU_c",
+                                          "url":  "https://www.youtube.com/watch?v=cAdpRw_xU_c",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Six Feet Under (Aire Atlantica Remix)",
+                                          "youtube_id":  "cJXoMbFg8Bs",
+                                          "url":  "https://www.youtube.com/watch?v=cJXoMbFg8Bs",
+                                          "duration_sec":  222
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "What Was I Made For? (from \"Barbie\")",
+                       "album_id":  "OLAK5uy_mbPZcNOeAkPf1cSEdEa5Ke58swatrVcX4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "HAUSER - What Was I Made For? (from Barbie)",
+                                          "youtube_id":  "2ffauPRxc6I",
+                                          "url":  "https://www.youtube.com/watch?v=2ffauPRxc6I",
+                                          "duration_sec":  225
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "WHEN I WAS OLDER (Music Inspired By The Film ROMA)",
+                       "album_id":  "OLAK5uy_mDqXV4mUPKvbXSTnz9IN0BChUbEGRDAK0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - WHEN I WAS OLDER (Music Inspired By The Film ROMA/Audio)",
+                                          "youtube_id":  "0I4fD49Gbck",
+                                          "url":  "https://www.youtube.com/watch?v=0I4fD49Gbck",
+                                          "duration_sec":  272
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Bored",
+                       "album_id":  "OLAK5uy_kNmZmX802lyhtA_mcWJYJEwmTCoKlUFsE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Billie Eilish - Bored (Official Music Video)",
+                                          "youtube_id":  "cnGW8NR-toE",
+                                          "url":  "https://www.youtube.com/watch?v=cnGW8NR-toE",
+                                          "duration_sec":  196
+                                      }
+                                  ]
+                   }
+               ]
+}

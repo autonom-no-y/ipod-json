@@ -1,0 +1,1854 @@
+﻿{
+    "cartridge_title":  " discography",
+    "artist":  null,
+    "albums":  [
+                   {
+                       "album_title":  "Grab Your Popcorn (Remix)",
+                       "album_id":  "OLAK5uy_nN5PGcS4v0XeFbJ2RI1LSgaNb-SlFeUmo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Grab Your Popcorn (Remix)",
+                                          "youtube_id":  "guaw3TgWWmo",
+                                          "url":  "https://www.youtube.com/watch?v=guaw3TgWWmo",
+                                          "duration_sec":  267
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Eternal Atake 2",
+                       "album_id":  "OLAK5uy_khoCylYY1MgYQeQlt9W-6u43WE9vzWy14",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - We Good [Official Audio]",
+                                          "youtube_id":  "DrSfBULAsek",
+                                          "url":  "https://www.youtube.com/watch?v=DrSfBULAsek",
+                                          "duration_sec":  126
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Light Year (Practice)  [Official Audio]",
+                                          "youtube_id":  "_7nCyNDcxvQ",
+                                          "url":  "https://www.youtube.com/watch?v=_7nCyNDcxvQ",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Meteor Man [Official Audio]",
+                                          "youtube_id":  "PdfDzwEhr5E",
+                                          "url":  "https://www.youtube.com/watch?v=PdfDzwEhr5E",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Paars In The Mars [Official Audio]",
+                                          "youtube_id":  "GBJsCG4ppc4",
+                                          "url":  "https://www.youtube.com/watch?v=GBJsCG4ppc4",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - The Rush (feat. Big Time Rush) [Official Audio]",
+                                          "youtube_id":  "GAIikK47WDI",
+                                          "url":  "https://www.youtube.com/watch?v=GAIikK47WDI",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Not An Option [Official Audio]",
+                                          "youtube_id":  "dqWDYMc0CVw",
+                                          "url":  "https://www.youtube.com/watch?v=dqWDYMc0CVw",
+                                          "duration_sec":  151
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - She Stank [Official Audio]",
+                                          "youtube_id":  "xWdJsQZaA_I",
+                                          "url":  "https://www.youtube.com/watch?v=xWdJsQZaA_I",
+                                          "duration_sec":  126
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Mr Chow [Official Audio]",
+                                          "youtube_id":  "uVmzKBJM3mQ",
+                                          "url":  "https://www.youtube.com/watch?v=uVmzKBJM3mQ",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Lyft Em Up [Official Audio]",
+                                          "youtube_id":  "netKct6idII",
+                                          "url":  "https://www.youtube.com/watch?v=netKct6idII",
+                                          "duration_sec":  165
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Chips and Dip [Official Audio]",
+                                          "youtube_id":  "ljqCyxqmtUE",
+                                          "url":  "https://www.youtube.com/watch?v=ljqCyxqmtUE",
+                                          "duration_sec":  167
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Black Hole [Official Audio]",
+                                          "youtube_id":  "LFpsHDjKkqk",
+                                          "url":  "https://www.youtube.com/watch?v=LFpsHDjKkqk",
+                                          "duration_sec":  169
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Chill Bae",
+                                          "youtube_id":  "dg6YYVvLTb4",
+                                          "url":  "https://www.youtube.com/watch?v=dg6YYVvLTb4",
+                                          "duration_sec":  139
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Goddard Song [Official Audio]",
+                                          "youtube_id":  "Gprs078PlkI",
+                                          "url":  "https://www.youtube.com/watch?v=Gprs078PlkI",
+                                          "duration_sec":  140
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - PerkySex [Official Audio]",
+                                          "youtube_id":  "kmTexLFCUkE",
+                                          "url":  "https://www.youtube.com/watch?v=kmTexLFCUkE",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Conceited [Official Audio]",
+                                          "youtube_id":  "HUA91srRwJA",
+                                          "url":  "https://www.youtube.com/watch?v=HUA91srRwJA",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Space High [Official Audio]",
+                                          "youtube_id":  "8UjRvPu32XE",
+                                          "url":  "https://www.youtube.com/watch?v=8UjRvPu32XE",
+                                          "duration_sec":  132
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Pink Tape",
+                       "album_id":  "OLAK5uy_nnaZR4A_S0Xvojpadf5SJcybIkFJ-m0EE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Flooded The Face [Official Audio]",
+                                          "youtube_id":  "_yBh_I5BLRM",
+                                          "url":  "https://www.youtube.com/watch?v=_yBh_I5BLRM",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Suicide Doors [Official Audio]",
+                                          "youtube_id":  "9Wd2Lphh78A",
+                                          "url":  "https://www.youtube.com/watch?v=9Wd2Lphh78A",
+                                          "duration_sec":  260
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Aye (Feat. Travis Scott) [Official Audio]",
+                                          "youtube_id":  "JrxY_GiciGM",
+                                          "url":  "https://www.youtube.com/watch?v=JrxY_GiciGM",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Crush Em [Official Audio]",
+                                          "youtube_id":  "Sy7P_JXx7qw",
+                                          "url":  "https://www.youtube.com/watch?v=Sy7P_JXx7qw",
+                                          "duration_sec":  166
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Amped [Official Audio]",
+                                          "youtube_id":  "jOn6qVrh7iE",
+                                          "url":  "https://www.youtube.com/watch?v=jOn6qVrh7iE",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - x2 [Official Audio]",
+                                          "youtube_id":  "ZrIUMxLmVAM",
+                                          "url":  "https://www.youtube.com/watch?v=ZrIUMxLmVAM",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Died and Came Back [Official Audio]",
+                                          "youtube_id":  "pr-aXv92UnQ",
+                                          "url":  "https://www.youtube.com/watch?v=pr-aXv92UnQ",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Spin Again  [Official Audio]",
+                                          "youtube_id":  "q4qVnLrtm4k",
+                                          "url":  "https://www.youtube.com/watch?v=q4qVnLrtm4k",
+                                          "duration_sec":  98
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - That Fiya [Official Audio]",
+                                          "youtube_id":  "Ke6UfN7CIb0",
+                                          "url":  "https://www.youtube.com/watch?v=Ke6UfN7CIb0",
+                                          "duration_sec":  155
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - I Gotta [Official Audio]",
+                                          "youtube_id":  "NA5kbUQD8JI",
+                                          "url":  "https://www.youtube.com/watch?v=NA5kbUQD8JI",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Endless Fashion (Feat. Nicki Minaj) [Official Audio]",
+                                          "youtube_id":  "11DoZ4Fl928",
+                                          "url":  "https://www.youtube.com/watch?v=11DoZ4Fl928",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Mama, I\u0027m Sorry [Official Audio]",
+                                          "youtube_id":  "eEjT3v6xvZA",
+                                          "url":  "https://www.youtube.com/watch?v=eEjT3v6xvZA",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - All Alone [Official Audio]",
+                                          "youtube_id":  "pcLXqUTLLd0",
+                                          "url":  "https://www.youtube.com/watch?v=pcLXqUTLLd0",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Nakamura [Official Audio]",
+                                          "youtube_id":  "4ZsgnFE7icg",
+                                          "url":  "https://www.youtube.com/watch?v=4ZsgnFE7icg",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Just Wanna Rock [Official Visualizer]",
+                                          "youtube_id":  "hqunRm_dSHw",
+                                          "url":  "https://www.youtube.com/watch?v=hqunRm_dSHw",
+                                          "duration_sec":  124
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Fire Alarm [Official Audio]",
+                                          "youtube_id":  "clAsC-e0k5Y",
+                                          "url":  "https://www.youtube.com/watch?v=clAsC-e0k5Y",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - CS [Official Audio]",
+                                          "youtube_id":  "k6KSGv0xuIw",
+                                          "url":  "https://www.youtube.com/watch?v=k6KSGv0xuIw",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Werewolf (Feat. Bring Me The Horizon) [Official Visualizer]",
+                                          "youtube_id":  "2yQnmSFwW7k",
+                                          "url":  "https://www.youtube.com/watch?v=2yQnmSFwW7k",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Pluto to Mars [Official Audio]",
+                                          "youtube_id":  "qTnoWCM2-VU",
+                                          "url":  "https://www.youtube.com/watch?v=qTnoWCM2-VU",
+                                          "duration_sec":  247
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Patience (Feat. Don Toliver) [Official Audio]",
+                                          "youtube_id":  "dDfCl-qRubQ",
+                                          "url":  "https://www.youtube.com/watch?v=dDfCl-qRubQ",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Days Come and Go [Official Audio]",
+                                          "youtube_id":  "PCCahdkXRVE",
+                                          "url":  "https://www.youtube.com/watch?v=PCCahdkXRVE",
+                                          "duration_sec":  258
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Rehab [Official Audio]",
+                                          "youtube_id":  "fC0CkG1ovZU",
+                                          "url":  "https://www.youtube.com/watch?v=fC0CkG1ovZU",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - The End (Feat. BABYMETAL) [Official Audio]",
+                                          "youtube_id":  "v_w2iP-mIwc",
+                                          "url":  "https://www.youtube.com/watch?v=v_w2iP-mIwc",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Zoom (Bonus Track) [Official Audio]",
+                                          "youtube_id":  "9mm2-1dOjB4",
+                                          "url":  "https://www.youtube.com/watch?v=9mm2-1dOjB4",
+                                          "duration_sec":  167
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Of Course (Bonus Track) [Official Audio]",
+                                          "youtube_id":  "AiV5p5k5rnk",
+                                          "url":  "https://www.youtube.com/watch?v=AiV5p5k5rnk",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Shardai (Bonus Track) [Official Audio]",
+                                          "youtube_id":  "j2gw9qcwheA",
+                                          "url":  "https://www.youtube.com/watch?v=j2gw9qcwheA",
+                                          "duration_sec":  202
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Pluto x Baby Pluto",
+                       "album_id":  "OLAK5uy_lDooQ1aT_j7odOrAxLXeUTHxxohV_7XoI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Future \u0026 Lil Uzi Vert - Stripes Like Burberry [Official Audio]",
+                                          "youtube_id":  "udukDC0LFFQ",
+                                          "url":  "https://www.youtube.com/watch?v=udukDC0LFFQ",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Future \u0026 Lil Uzi Vert - Marni On Me [Official Audio]",
+                                          "youtube_id":  "7n4qbmHUuoE",
+                                          "url":  "https://www.youtube.com/watch?v=7n4qbmHUuoE",
+                                          "duration_sec":  134
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Future \u0026 Lil Uzi Vert - Sleeping On The Floor [Official Audio]",
+                                          "youtube_id":  "weJ-1gdOkds",
+                                          "url":  "https://www.youtube.com/watch?v=weJ-1gdOkds",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Future \u0026 Lil Uzi Vert - Real Baby Pluto [Official Audio]",
+                                          "youtube_id":  "1cKhixPQyLw",
+                                          "url":  "https://www.youtube.com/watch?v=1cKhixPQyLw",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Future \u0026 Lil Uzi Vert - Drankin N Smokin [Official Music Video]",
+                                          "youtube_id":  "x8FZXaBXJK0",
+                                          "url":  "https://www.youtube.com/watch?v=x8FZXaBXJK0",
+                                          "duration_sec":  357
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Future \u0026 Lil Uzi Vert - Million Dollar Play [Official Audio]",
+                                          "youtube_id":  "E4_QFJF7DQ8",
+                                          "url":  "https://www.youtube.com/watch?v=E4_QFJF7DQ8",
+                                          "duration_sec":  167
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Future \u0026 Lil Uzi Vert - Plastic [Official Audio]",
+                                          "youtube_id":  "PWATTVHylYI",
+                                          "url":  "https://www.youtube.com/watch?v=PWATTVHylYI",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Future \u0026 Lil Uzi Vert - That\u0027s It [Official Music Video]",
+                                          "youtube_id":  "PmQsZNery80",
+                                          "url":  "https://www.youtube.com/watch?v=PmQsZNery80",
+                                          "duration_sec":  223
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Future \u0026 Lil Uzi Vert - Bought A Bad Bitch [Official Audio]",
+                                          "youtube_id":  "xjL520cVPq8",
+                                          "url":  "https://www.youtube.com/watch?v=xjL520cVPq8",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Rockstar Chainz",
+                                          "youtube_id":  "j4w4kC4idT0",
+                                          "url":  "https://www.youtube.com/watch?v=j4w4kC4idT0",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Lullaby [Official Audio]",
+                                          "youtube_id":  "F-svhfiMscM",
+                                          "url":  "https://www.youtube.com/watch?v=F-svhfiMscM",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Future \u0026 Lil Uzi Vert - She Never Been To Pluto [Official Audio]",
+                                          "youtube_id":  "gzJGwuuR_Ew",
+                                          "url":  "https://www.youtube.com/watch?v=gzJGwuuR_Ew",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Future \u0026 Lil Uzi Vert - Off Dat [Official Audio]",
+                                          "youtube_id":  "UlbZGHE-km0",
+                                          "url":  "https://www.youtube.com/watch?v=UlbZGHE-km0",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Future \u0026 Lil Uzi Vert - I Don\u0027t Wanna Break Up [Official Audio]",
+                                          "youtube_id":  "yupn5ulKV4k",
+                                          "url":  "https://www.youtube.com/watch?v=yupn5ulKV4k",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Future \u0026 Lil Uzi Vert - Bankroll [Official Audio]",
+                                          "youtube_id":  "fBa8B4tEyY8",
+                                          "url":  "https://www.youtube.com/watch?v=fBa8B4tEyY8",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Future \u0026 Lil Uzi Vert - Moment of Clarity [Official Audio]",
+                                          "youtube_id":  "Ix3pK-AU1tg",
+                                          "url":  "https://www.youtube.com/watch?v=Ix3pK-AU1tg",
+                                          "duration_sec":  223
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Eternal Atake (Deluxe) - LUV vs. The World 2",
+                       "album_id":  "OLAK5uy_mZGRGZGmXyMnKsc0Botu96w_UDDHLl2EQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Myron [Official Lyric Video]",
+                                          "youtube_id":  "u7YcgwpeauA",
+                                          "url":  "https://www.youtube.com/watch?v=u7YcgwpeauA",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Lotus [Official Lyric Video]",
+                                          "youtube_id":  "UWi1tbAXV-0",
+                                          "url":  "https://www.youtube.com/watch?v=UWi1tbAXV-0",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Bean (Kobe) feat. Chief Keef [Official Lyric Video]",
+                                          "youtube_id":  "fRKTyGTDepY",
+                                          "url":  "https://www.youtube.com/watch?v=fRKTyGTDepY",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Yessirskii [Official Lyric Video]",
+                                          "youtube_id":  "3xsZnMLrH2U",
+                                          "url":  "https://www.youtube.com/watch?v=3xsZnMLrH2U",
+                                          "duration_sec":  221
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Wassup (feat. Future) [Official Lyric Video]",
+                                          "youtube_id":  "Ac6kDNMQK3c",
+                                          "url":  "https://www.youtube.com/watch?v=Ac6kDNMQK3c",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Strawberry Peels (feat. Young Thug \u0026 Gunna)",
+                                          "youtube_id":  "oW5BrkdkO4c",
+                                          "url":  "https://www.youtube.com/watch?v=oW5BrkdkO4c",
+                                          "duration_sec":  116
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - I Can Show You [Official Lyric Video]",
+                                          "youtube_id":  "vcq3QDfcgik",
+                                          "url":  "https://www.youtube.com/watch?v=vcq3QDfcgik",
+                                          "duration_sec":  120
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Moon Relate [Official Lyric Video]",
+                                          "youtube_id":  "mNOtrHOiJ0E",
+                                          "url":  "https://www.youtube.com/watch?v=mNOtrHOiJ0E",
+                                          "duration_sec":  183
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Come This Way [Official Lyric Video]",
+                                          "youtube_id":  "dnPCnmT0E7k",
+                                          "url":  "https://www.youtube.com/watch?v=dnPCnmT0E7k",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Trap This Way (This Way) [Official Audio]",
+                                          "youtube_id":  "6YANlXehOpo",
+                                          "url":  "https://www.youtube.com/watch?v=6YANlXehOpo",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - No Auto (feat. Lil Durk) [Official Lyric Video]",
+                                          "youtube_id":  "IQfIR0tUFcQ",
+                                          "url":  "https://www.youtube.com/watch?v=IQfIR0tUFcQ",
+                                          "duration_sec":  136
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Money Spread feat. Young Nudy [Official Audio]",
+                                          "youtube_id":  "HBeEwDfU8RI",
+                                          "url":  "https://www.youtube.com/watch?v=HBeEwDfU8RI",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Got The Guap feat. Young Thug [Official Audio]",
+                                          "youtube_id":  "o9MMZCS9usw",
+                                          "url":  "https://www.youtube.com/watch?v=o9MMZCS9usw",
+                                          "duration_sec":  177
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Leaders [Official Lyric Video]",
+                                          "youtube_id":  "Uj1fF7NtFiU",
+                                          "url":  "https://www.youtube.com/watch?v=Uj1fF7NtFiU",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Baby Pluto [Official Lyric Video]",
+                                          "youtube_id":  "7TShiiztsh8",
+                                          "url":  "https://www.youtube.com/watch?v=7TShiiztsh8",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Lo Mein [Official Lyric Video]",
+                                          "youtube_id":  "MdwdHL8-RKk",
+                                          "url":  "https://www.youtube.com/watch?v=MdwdHL8-RKk",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Silly Watch [Official Lyric Video]",
+                                          "youtube_id":  "9UD_AUkH1w8",
+                                          "url":  "https://www.youtube.com/watch?v=9UD_AUkH1w8",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - POP [Official Lyric Video]",
+                                          "youtube_id":  "-KYqM66uvVg",
+                                          "url":  "https://www.youtube.com/watch?v=-KYqM66uvVg",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - You Better Move [Official Lyric Video]",
+                                          "youtube_id":  "uDRu8KYQhcg",
+                                          "url":  "https://www.youtube.com/watch?v=uDRu8KYQhcg",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Homecoming [Official Lyric Video]",
+                                          "youtube_id":  "f3Bm2nlk8pU",
+                                          "url":  "https://www.youtube.com/watch?v=f3Bm2nlk8pU",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - I\u0027m Sorry [Official Audio]",
+                                          "youtube_id":  "6y4Ww4rKRSU",
+                                          "url":  "https://www.youtube.com/watch?v=6y4Ww4rKRSU",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Celebration Station [Official Audio]",
+                                          "youtube_id":  "XLNbskqZml0",
+                                          "url":  "https://www.youtube.com/watch?v=XLNbskqZml0",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Bigger Than Life [Official Audio]",
+                                          "youtube_id":  "AsTnj-kLfJw",
+                                          "url":  "https://www.youtube.com/watch?v=AsTnj-kLfJw",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Chrome Heart Tags [Official Lyric Video]",
+                                          "youtube_id":  "TnTtuwLB9aU",
+                                          "url":  "https://www.youtube.com/watch?v=TnTtuwLB9aU",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Bust Me [Official Audio]",
+                                          "youtube_id":  "SnfipWGQfAk",
+                                          "url":  "https://www.youtube.com/watch?v=SnfipWGQfAk",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Prices [Official Audio]",
+                                          "youtube_id":  "unW5KdvSMZw",
+                                          "url":  "https://www.youtube.com/watch?v=unW5KdvSMZw",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Urgency feat. SYD [Official Audio]",
+                                          "youtube_id":  "XP9M8OB0Rlw",
+                                          "url":  "https://www.youtube.com/watch?v=XP9M8OB0Rlw",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Venetia [Official Audio]",
+                                          "youtube_id":  "hihYATpt9oo",
+                                          "url":  "https://www.youtube.com/watch?v=hihYATpt9oo",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Secure the Bag [Official Lyric Video]",
+                                          "youtube_id":  "7HTAF8sHDXU",
+                                          "url":  "https://www.youtube.com/watch?v=7HTAF8sHDXU",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - P2 [Official Lyric Video]",
+                                          "youtube_id":  "mY1kE35nFNM",
+                                          "url":  "https://www.youtube.com/watch?v=mY1kE35nFNM",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Futsal Shuffle 2020 [Official Music Video]",
+                                          "youtube_id":  "nwE_BsjBSUw",
+                                          "url":  "https://www.youtube.com/watch?v=nwE_BsjBSUw",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - That Way [Official Lyric Video]",
+                                          "youtube_id":  "WdcqcF_4s8U",
+                                          "url":  "https://www.youtube.com/watch?v=WdcqcF_4s8U",
+                                          "duration_sec":  211
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Eternal Atake",
+                       "album_id":  "OLAK5uy_mZ1EaZRbTVvWNl_LZKNSzI3hviTLYUmmM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Baby Pluto [Official Lyric Video]",
+                                          "youtube_id":  "7TShiiztsh8",
+                                          "url":  "https://www.youtube.com/watch?v=7TShiiztsh8",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Lo Mein [Official Lyric Video]",
+                                          "youtube_id":  "MdwdHL8-RKk",
+                                          "url":  "https://www.youtube.com/watch?v=MdwdHL8-RKk",
+                                          "duration_sec":  187
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Silly Watch [Official Lyric Video]",
+                                          "youtube_id":  "9UD_AUkH1w8",
+                                          "url":  "https://www.youtube.com/watch?v=9UD_AUkH1w8",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - POP [Official Lyric Video]",
+                                          "youtube_id":  "-KYqM66uvVg",
+                                          "url":  "https://www.youtube.com/watch?v=-KYqM66uvVg",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - You Better Move [Official Lyric Video]",
+                                          "youtube_id":  "uDRu8KYQhcg",
+                                          "url":  "https://www.youtube.com/watch?v=uDRu8KYQhcg",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Homecoming [Official Lyric Video]",
+                                          "youtube_id":  "f3Bm2nlk8pU",
+                                          "url":  "https://www.youtube.com/watch?v=f3Bm2nlk8pU",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - I\u0027m Sorry [Official Audio]",
+                                          "youtube_id":  "6y4Ww4rKRSU",
+                                          "url":  "https://www.youtube.com/watch?v=6y4Ww4rKRSU",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Celebration Station [Official Audio]",
+                                          "youtube_id":  "XLNbskqZml0",
+                                          "url":  "https://www.youtube.com/watch?v=XLNbskqZml0",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Bigger Than Life [Official Audio]",
+                                          "youtube_id":  "AsTnj-kLfJw",
+                                          "url":  "https://www.youtube.com/watch?v=AsTnj-kLfJw",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Chrome Heart Tags [Official Lyric Video]",
+                                          "youtube_id":  "TnTtuwLB9aU",
+                                          "url":  "https://www.youtube.com/watch?v=TnTtuwLB9aU",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Bust Me [Official Audio]",
+                                          "youtube_id":  "SnfipWGQfAk",
+                                          "url":  "https://www.youtube.com/watch?v=SnfipWGQfAk",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Prices [Official Audio]",
+                                          "youtube_id":  "unW5KdvSMZw",
+                                          "url":  "https://www.youtube.com/watch?v=unW5KdvSMZw",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Urgency feat. SYD [Official Audio]",
+                                          "youtube_id":  "XP9M8OB0Rlw",
+                                          "url":  "https://www.youtube.com/watch?v=XP9M8OB0Rlw",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Venetia [Official Audio]",
+                                          "youtube_id":  "hihYATpt9oo",
+                                          "url":  "https://www.youtube.com/watch?v=hihYATpt9oo",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Secure the Bag [Official Lyric Video]",
+                                          "youtube_id":  "7HTAF8sHDXU",
+                                          "url":  "https://www.youtube.com/watch?v=7HTAF8sHDXU",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - P2 [Official Lyric Video]",
+                                          "youtube_id":  "mY1kE35nFNM",
+                                          "url":  "https://www.youtube.com/watch?v=mY1kE35nFNM",
+                                          "duration_sec":  235
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Futsal Shuffle 2020 [Official Music Video]",
+                                          "youtube_id":  "nwE_BsjBSUw",
+                                          "url":  "https://www.youtube.com/watch?v=nwE_BsjBSUw",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - That Way [Official Lyric Video]",
+                                          "youtube_id":  "WdcqcF_4s8U",
+                                          "url":  "https://www.youtube.com/watch?v=WdcqcF_4s8U",
+                                          "duration_sec":  211
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Luv Is Rage 2",
+                       "album_id":  "OLAK5uy_k_q0nGqWm3lkR8Snf2mzJVnHryMj3_kyU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Two [Official Visualizer]",
+                                          "youtube_id":  "Qg-JRPYbHXg",
+                                          "url":  "https://www.youtube.com/watch?v=Qg-JRPYbHXg",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "LUV is Rage 2 - OUT NOW",
+                                          "youtube_id":  "0NjMF2J9nug",
+                                          "url":  "https://www.youtube.com/watch?v=0NjMF2J9nug",
+                                          "duration_sec":  150
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sauce It Up",
+                                          "youtube_id":  "EPxlmiggCp4",
+                                          "url":  "https://www.youtube.com/watch?v=EPxlmiggCp4",
+                                          "duration_sec":  208
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - No Sleep Leak [Official Visualizer]",
+                                          "youtube_id":  "dcfraTNIfyE",
+                                          "url":  "https://www.youtube.com/watch?v=dcfraTNIfyE",
+                                          "duration_sec":  266
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Way Life Goes (feat. Oh Wonder)",
+                                          "youtube_id":  "-E1e2yGmmSw",
+                                          "url":  "https://www.youtube.com/watch?v=-E1e2yGmmSw",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - For Real [Official Visualizer]",
+                                          "youtube_id":  "r9wZjlhPjjs",
+                                          "url":  "https://www.youtube.com/watch?v=r9wZjlhPjjs",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Feelings Mutual [Official Visualizer]",
+                                          "youtube_id":  "BA5VK0Z_GQ0",
+                                          "url":  "https://www.youtube.com/watch?v=BA5VK0Z_GQ0",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Neon Guts (feat. Pharrell Williams)",
+                                          "youtube_id":  "j6Rz5Awhzqc",
+                                          "url":  "https://www.youtube.com/watch?v=j6Rz5Awhzqc",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Early 20 Rager [Official Visualizer]",
+                                          "youtube_id":  "nXaStXaEBpA",
+                                          "url":  "https://www.youtube.com/watch?v=nXaStXaEBpA",
+                                          "duration_sec":  275
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - UnFazed feat. The Weeknd [Official Visualizer]",
+                                          "youtube_id":  "fFWYTGtRmEE",
+                                          "url":  "https://www.youtube.com/watch?v=fFWYTGtRmEE",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Pretty Mami [Official Visualizer]",
+                                          "youtube_id":  "T-W95e_sxaM",
+                                          "url":  "https://www.youtube.com/watch?v=T-W95e_sxaM",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - How To Talk [Official Visualizer]",
+                                          "youtube_id":  "FgkqsBiudrc",
+                                          "url":  "https://www.youtube.com/watch?v=FgkqsBiudrc",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - X [Official Visualizer]",
+                                          "youtube_id":  "oajSLJGxDnQ",
+                                          "url":  "https://www.youtube.com/watch?v=oajSLJGxDnQ",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Malfunction [Official Visualizer]",
+                                          "youtube_id":  "rkDjiqnArBA",
+                                          "url":  "https://www.youtube.com/watch?v=rkDjiqnArBA",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Dark Queen",
+                                          "youtube_id":  "HQHpygX3vfs",
+                                          "url":  "https://www.youtube.com/watch?v=HQHpygX3vfs",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - XO Tour Llif3 (Official Music Video)",
+                                          "youtube_id":  "WrsFXgQk5UI",
+                                          "url":  "https://www.youtube.com/watch?v=WrsFXgQk5UI",
+                                          "duration_sec":  257
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Perfect LUV Tape",
+                       "album_id":  "OLAK5uy_ko0izqmWwCWnoWmRfcLak_GL4gO90LDUg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Do What I Want [Official Music Video]",
+                                          "youtube_id":  "zqflC-as2Qo",
+                                          "url":  "https://www.youtube.com/watch?v=zqflC-as2Qo",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Of Course We Ghetto Flowers Ft. Playboi Carti \u0026 Offset [Produced By Maaly Raw]",
+                                          "youtube_id":  "ruwgaLd83g4",
+                                          "url":  "https://www.youtube.com/watch?v=ruwgaLd83g4",
+                                          "duration_sec":  263
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Original Uzi(4 Of Us) [Produced By Maaly Raw + Ike Beatz]",
+                                          "youtube_id":  "dL3zRH-S0Wo",
+                                          "url":  "https://www.youtube.com/watch?v=dL3zRH-S0Wo",
+                                          "duration_sec":  167
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Money Mitch [Produced By Zaytoven]",
+                                          "youtube_id":  "iAeLmXNHw90",
+                                          "url":  "https://www.youtube.com/watch?v=iAeLmXNHw90",
+                                          "duration_sec":  248
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - SideLine Watching (Hold Up) [Produced By Zaytoven]",
+                                          "youtube_id":  "kIwU-nOueWw",
+                                          "url":  "https://www.youtube.com/watch?v=kIwU-nOueWw",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Alfa Romeo AW30 (I Can Drive) [Produced By DP Beatz]",
+                                          "youtube_id":  "-TCyicBnCm4",
+                                          "url":  "https://www.youtube.com/watch?v=-TCyicBnCm4",
+                                          "duration_sec":  155
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - You\u0027re Lost [Produced By Don Cannon + Slade Da Monsta]",
+                                          "youtube_id":  "7JUqYK9VeTQ",
+                                          "url":  "https://www.youtube.com/watch?v=7JUqYK9VeTQ",
+                                          "duration_sec":  159
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Erase Your Social [Produced By Don Cannon + Lyle LeDuff]",
+                                          "youtube_id":  "WxL2au41cnk",
+                                          "url":  "https://www.youtube.com/watch?v=WxL2au41cnk",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Ronda (Winners) [Produced By Metro Boomin + CuBeatz]",
+                                          "youtube_id":  "g5S9iEnUJeU",
+                                          "url":  "https://www.youtube.com/watch?v=g5S9iEnUJeU",
+                                          "duration_sec":  217
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Seven Million Ft. Future [Produced By Nard \u0026 B/XL + Don Cannon]",
+                                          "youtube_id":  "pgBWelhhxmY",
+                                          "url":  "https://www.youtube.com/watch?v=pgBWelhhxmY",
+                                          "duration_sec":  183
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Lil Uzi Vert vs. The World",
+                       "album_id":  "OLAK5uy_nr4Rh5dNAWgpUtGAJVCmmxBZXK4LLZGYc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Canadian Goose [Official Audio]",
+                                          "youtube_id":  "2g-lAExcH7Y",
+                                          "url":  "https://www.youtube.com/watch?v=2g-lAExcH7Y",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Hi Roller [Official Audio]",
+                                          "youtube_id":  "t6_jhYL9Vqg",
+                                          "url":  "https://www.youtube.com/watch?v=t6_jhYL9Vqg",
+                                          "duration_sec":  277
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Money Longer [Official Music Video]",
+                                          "youtube_id":  "1eoSanFCU-M",
+                                          "url":  "https://www.youtube.com/watch?v=1eoSanFCU-M",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Grab The Wheel [Official Audio]",
+                                          "youtube_id":  "dIZdq-mo0bI",
+                                          "url":  "https://www.youtube.com/watch?v=dIZdq-mo0bI",
+                                          "duration_sec":  296
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - You Was Right [Official Music Video]",
+                                          "youtube_id":  "55iN4H6kRN4",
+                                          "url":  "https://www.youtube.com/watch?v=55iN4H6kRN4",
+                                          "duration_sec":  164
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Baby Are You Home [Official Audio]",
+                                          "youtube_id":  "d2a6vVF2SWg",
+                                          "url":  "https://www.youtube.com/watch?v=d2a6vVF2SWg",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Ps \u0026 Qs [Official Music Video]",
+                                          "youtube_id":  "x0fFzqX_Xgo",
+                                          "url":  "https://www.youtube.com/watch?v=x0fFzqX_Xgo",
+                                          "duration_sec":  285
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Team Rocket [Official Audio]",
+                                          "youtube_id":  "UaFYMI6VxWg",
+                                          "url":  "https://www.youtube.com/watch?v=UaFYMI6VxWg",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Scott And Ramona [Official Audio]",
+                                          "youtube_id":  "pmeRP_siKv8",
+                                          "url":  "https://www.youtube.com/watch?v=pmeRP_siKv8",
+                                          "duration_sec":  223
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Luv Is Rage",
+                       "album_id":  "OLAK5uy_lfmL0gT5r7CvoxQBaNySi7Oc5BcvSKIys",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert \"Safe House\" (WSHH Exclusive - Official Music Video)",
+                                          "youtube_id":  "G8-Xja-Tuxs",
+                                          "url":  "https://www.youtube.com/watch?v=G8-Xja-Tuxs",
+                                          "duration_sec":  243
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Banned From TV",
+                                          "youtube_id":  "3lulNu_txcg",
+                                          "url":  "https://www.youtube.com/watch?v=3lulNu_txcg",
+                                          "duration_sec":  178
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Super Saiyan Trunks (Prod. By Slade Da Monsta)",
+                                          "youtube_id":  "gtuDAr8Oe7g",
+                                          "url":  "https://www.youtube.com/watch?v=gtuDAr8Oe7g",
+                                          "duration_sec":  150
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - 7AM",
+                                          "youtube_id":  "ixDvq80wZps",
+                                          "url":  "https://www.youtube.com/watch?v=ixDvq80wZps",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Yamborghini Dream Ft. Young Thug",
+                                          "youtube_id":  "oexUQpbbHS8",
+                                          "url":  "https://www.youtube.com/watch?v=oexUQpbbHS8",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Right Now",
+                                          "youtube_id":  "65QQwBrfznc",
+                                          "url":  "https://www.youtube.com/watch?v=65QQwBrfznc",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Top",
+                                          "youtube_id":  "0XBr6ZqWTeI",
+                                          "url":  "https://www.youtube.com/watch?v=0XBr6ZqWTeI",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi - All My Chains (Official Video)",
+                                          "youtube_id":  "D_CWV1HKNTo",
+                                          "url":  "https://www.youtube.com/watch?v=D_CWV1HKNTo",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Belly",
+                                          "youtube_id":  "XMzOAKvmaLY",
+                                          "url":  "https://www.youtube.com/watch?v=XMzOAKvmaLY",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Enemies",
+                                          "youtube_id":  "JgS6voNRepc",
+                                          "url":  "https://www.youtube.com/watch?v=JgS6voNRepc",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Ballin To The End",
+                                          "youtube_id":  "hyrxp9xy-Fw",
+                                          "url":  "https://www.youtube.com/watch?v=hyrxp9xy-Fw",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Paradise",
+                                          "youtube_id":  "IzziKZ4S0W4",
+                                          "url":  "https://www.youtube.com/watch?v=IzziKZ4S0W4",
+                                          "duration_sec":  173
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Maverick “Almost Forever” EP",
+                       "album_id":  "OLAK5uy_lCUgJw-H-COynfA1voUsqzXInAgeBmNYM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Maverick Intro - [Official Visualizer]",
+                                          "youtube_id":  "jp4qSe8cRrY",
+                                          "url":  "https://www.youtube.com/watch?v=jp4qSe8cRrY",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Go ! - [Official Visualizer]",
+                                          "youtube_id":  "rtiFDiNPQL4",
+                                          "url":  "https://www.youtube.com/watch?v=rtiFDiNPQL4",
+                                          "duration_sec":  183
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Poured - [Official Visualizer]",
+                                          "youtube_id":  "trUbRz0RwYU",
+                                          "url":  "https://www.youtube.com/watch?v=trUbRz0RwYU",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - 223 - [Official Visualizer]",
+                                          "youtube_id":  "3kqRYlin4rI",
+                                          "url":  "https://www.youtube.com/watch?v=3kqRYlin4rI",
+                                          "duration_sec":  151
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Yoko - [Official Visualizer]",
+                                          "youtube_id":  "tU4xn_ATR84",
+                                          "url":  "https://www.youtube.com/watch?v=tU4xn_ATR84",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Gas. Brake. - [Official Visualizer]",
+                                          "youtube_id":  "zsb_lNrfOAk",
+                                          "url":  "https://www.youtube.com/watch?v=zsb_lNrfOAk",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Say It Was - [Official Visualizer]",
+                                          "youtube_id":  "i6S8D2ECgjY",
+                                          "url":  "https://www.youtube.com/watch?v=i6S8D2ECgjY",
+                                          "duration_sec":  160
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - London (Bonus) - [Official Visualizer]",
+                                          "youtube_id":  "JlFTAp1z9Ko",
+                                          "url":  "https://www.youtube.com/watch?v=JlFTAp1z9Ko",
+                                          "duration_sec":  192
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "RED \u0026 WHITE",
+                       "album_id":  "OLAK5uy_mM0x2eITQHZIhqSbzabn7F3zNxWYK3kw4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Space Cadet [Official Visualizer]",
+                                          "youtube_id":  "amozNvoQr-4",
+                                          "url":  "https://www.youtube.com/watch?v=amozNvoQr-4",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - I Know [Official Audio]",
+                                          "youtube_id":  "S4gg73Vu3XQ",
+                                          "url":  "https://www.youtube.com/watch?v=S4gg73Vu3XQ",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Flex Up [Official Audio]",
+                                          "youtube_id":  "dK1EAUT9EtE",
+                                          "url":  "https://www.youtube.com/watch?v=dK1EAUT9EtE",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Httin My Shoulder [Official Audio]",
+                                          "youtube_id":  "mywzufE8D_c",
+                                          "url":  "https://www.youtube.com/watch?v=mywzufE8D_c",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - For Fun [Official Audio]",
+                                          "youtube_id":  "Q8fl2tLKAlo",
+                                          "url":  "https://www.youtube.com/watch?v=Q8fl2tLKAlo",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert -Cigarette [Official Audio]",
+                                          "youtube_id":  "ExO4JYEZYmA",
+                                          "url":  "https://www.youtube.com/watch?v=ExO4JYEZYmA",
+                                          "duration_sec":  183
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Issa Hit [Official Audio]",
+                                          "youtube_id":  "-F30cUlJRm4",
+                                          "url":  "https://www.youtube.com/watch?v=-F30cUlJRm4",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Glock In My Purse [Official Audio]",
+                                          "youtube_id":  "4_Fbn4hkWjk",
+                                          "url":  "https://www.youtube.com/watch?v=4_Fbn4hkWjk",
+                                          "duration_sec":  244
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert  - Final Fantasy  [Official Audio]",
+                                          "youtube_id":  "O6raiBJbktA",
+                                          "url":  "https://www.youtube.com/watch?v=O6raiBJbktA",
+                                          "duration_sec":  191
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "What You Saying",
+                       "album_id":  "OLAK5uy_mF8WAoXfASeDa0J76IUZ9gGGLP-wTZ3mM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - What You Saying - [Official Music Video]",
+                                          "youtube_id":  "s_TUESTU7_4",
+                                          "url":  "https://www.youtube.com/watch?v=s_TUESTU7_4",
+                                          "duration_sec":  183
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Regular",
+                       "album_id":  "OLAK5uy_mw-QAQFnrdT-F-kTcfFauQhbhPekC_TpE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Regular - [Official Music Video]",
+                                          "youtube_id":  "YokvSdIrA_g",
+                                          "url":  "https://www.youtube.com/watch?v=YokvSdIrA_g",
+                                          "duration_sec":  153
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Relevant",
+                       "album_id":  "OLAK5uy_kw2Xjq81aRbpV9OD8JPQquugnLhsVpS3c",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Relevant - [Official Music Video]",
+                                          "youtube_id":  "cp8WkT0kHQg",
+                                          "url":  "https://www.youtube.com/watch?v=cp8WkT0kHQg",
+                                          "duration_sec":  127
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Chanel Boy",
+                       "album_id":  "OLAK5uy_kUkYl6KNT3IKzD70o6bBQjId7YJ5u3dPU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Chanel Boy - [Official Music Video]",
+                                          "youtube_id":  "RKI_HbGSquU",
+                                          "url":  "https://www.youtube.com/watch?v=RKI_HbGSquU",
+                                          "duration_sec":  169
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Red Moon",
+                       "album_id":  "OLAK5uy_kSoUlj1kA5iDNCgFgcUYZpnLF8R6Pwhto",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Red Moon [Official Music Video]",
+                                          "youtube_id":  "2NzuR5OLvnQ",
+                                          "url":  "https://www.youtube.com/watch?v=2NzuR5OLvnQ",
+                                          "duration_sec":  197
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "NFL",
+                       "album_id":  "OLAK5uy_lBAp8pJFvC7T5axHVhQuXhalLN7Uv1ZlE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - NFL",
+                                          "youtube_id":  "H8ILRJHVXg0",
+                                          "url":  "https://www.youtube.com/watch?v=H8ILRJHVXg0",
+                                          "duration_sec":  204
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Endless Fashion (Versions)",
+                       "album_id":  "OLAK5uy_mHQBACOhyYBVAICiq3rYR5hMnJrDHFQU0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "lil uzi vert, nicki minaj - endless fashion [ sped up ] lyrics",
+                                          "youtube_id":  "vLjx8sYa6oc",
+                                          "url":  "https://www.youtube.com/watch?v=vLjx8sYa6oc",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Endless Fashion (with Nicki Minaj) (slowed down Version)",
+                                          "youtube_id":  "DFmTIo3dq1Y",
+                                          "url":  "https://www.youtube.com/watch?v=DFmTIo3dq1Y",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "lil uzi vert, nicki minaj - endless fashion [ sped up ] lyrics",
+                                          "youtube_id":  "vLjx8sYa6oc",
+                                          "url":  "https://www.youtube.com/watch?v=vLjx8sYa6oc",
+                                          "duration_sec":  181
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Endless Fashion (with Nicki Minaj) (slowed down Version)",
+                                          "youtube_id":  "8cOfxuewD3c",
+                                          "url":  "https://www.youtube.com/watch?v=8cOfxuewD3c",
+                                          "duration_sec":  251
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Just Wanna Rock",
+                       "album_id":  "OLAK5uy_n5N8KS80LdWsYb1bVU2A6BFnsvC8l52XM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Just Wanna Rock [Official Music Video]",
+                                          "youtube_id":  "UhbixyxgsiU",
+                                          "url":  "https://www.youtube.com/watch?v=UhbixyxgsiU",
+                                          "duration_sec":  145
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "SPACE CADET",
+                       "album_id":  "OLAK5uy_lzj6n_CR6brdvquVba4Nxq4wSxZbMW8EI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Space Cadet [Official Visualizer]",
+                                          "youtube_id":  "amozNvoQr-4",
+                                          "url":  "https://www.youtube.com/watch?v=amozNvoQr-4",
+                                          "duration_sec":  172
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "FLEX UP",
+                       "album_id":  "OLAK5uy_ljzcMPj3ahZzvS-_y0OTneEcffiqWm3L4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Flex Up [Official Audio]",
+                                          "youtube_id":  "dK1EAUT9EtE",
+                                          "url":  "https://www.youtube.com/watch?v=dK1EAUT9EtE",
+                                          "duration_sec":  168
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "I KNOW",
+                       "album_id":  "OLAK5uy_m9Cr8IGalLAFE-toBplD6BtfK_bscPIDk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - I Know [Official Audio]",
+                                          "youtube_id":  "S4gg73Vu3XQ",
+                                          "url":  "https://www.youtube.com/watch?v=S4gg73Vu3XQ",
+                                          "duration_sec":  193
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "HITTIN MY SHOULDER",
+                       "album_id":  "OLAK5uy_mLeGuL_mEEqHaViaphx0HYqjLQn8dWKHw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Httin My Shoulder [Official Audio]",
+                                          "youtube_id":  "mywzufE8D_c",
+                                          "url":  "https://www.youtube.com/watch?v=mywzufE8D_c",
+                                          "duration_sec":  168
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Heavy",
+                       "album_id":  "OLAK5uy_n6EqkNqKkoGx1xvsE4qpjZ2kLQ-GVkZbs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Nigo \u0026 Lil Uzi Vert - Heavy (Official Music Video)",
+                                          "youtube_id":  "Vx-SmmbzEAQ",
+                                          "url":  "https://www.youtube.com/watch?v=Vx-SmmbzEAQ",
+                                          "duration_sec":  234
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "bbycakes",
+                       "album_id":  "OLAK5uy_nWctTexjBaK0sNRiWji38QCPc3BeZKdDk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mura Masa - bbycakes with Lil Uzi Vert, PinkPantheress and Shygirl (Official Visualiser)",
+                                          "youtube_id":  "sBXtJGLhSk8",
+                                          "url":  "https://www.youtube.com/watch?v=sBXtJGLhSk8",
+                                          "duration_sec":  173
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Demon High",
+                       "album_id":  "OLAK5uy_lnl48oHG2f_i-q2tuIFwv-jd6aHZdV8ZU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Demon High [Official Music Video]",
+                                          "youtube_id":  "yF20KOqJg4E",
+                                          "url":  "https://www.youtube.com/watch?v=yF20KOqJg4E",
+                                          "duration_sec":  209
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Teenage Dream 2",
+                       "album_id":  "OLAK5uy_nwFmbZIQfEpQwYPKel2ee246jjDVx5pCs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Kidd G ft. Lil Uzi Vert - Teenage Dream 2 (Official Video)",
+                                          "youtube_id":  "w9lXnsbJ1LU",
+                                          "url":  "https://www.youtube.com/watch?v=w9lXnsbJ1LU",
+                                          "duration_sec":  183
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "BADASS",
+                       "album_id":  "OLAK5uy_mXM0984Kg4vrxHZFkH82wZjeb4RLcDl6s",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "BADASS",
+                                          "youtube_id":  "mZl6iPo2_V0",
+                                          "url":  "https://www.youtube.com/watch?v=mZl6iPo2_V0",
+                                          "duration_sec":  187
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Over Your Head",
+                       "album_id":  "OLAK5uy_nqJ8WMi6Le4xxW9KE48D3r1ljjcV-EBgI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Future \u0026 Lil Uzi Vert - Over Your Head [Official Music Video]",
+                                          "youtube_id":  "8dAqV6pNaaU",
+                                          "url":  "https://www.youtube.com/watch?v=8dAqV6pNaaU",
+                                          "duration_sec":  200
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Patek",
+                       "album_id":  "OLAK5uy_nCbecEIl14f_nIO6w0e5IjC9M5nYxBj2w",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Future \u0026 Lil Uzi Vert - Patek [Official Audio]",
+                                          "youtube_id":  "GiqoknOr4z4",
+                                          "url":  "https://www.youtube.com/watch?v=GiqoknOr4z4",
+                                          "duration_sec":  281
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Sasuke",
+                       "album_id":  "OLAK5uy_n9P-RQNDvZ89Ksy_eEF9dGQj11Ems0UOE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Sasuke [Official Audio]",
+                                          "youtube_id":  "N_aTpyR1TBY",
+                                          "url":  "https://www.youtube.com/watch?v=N_aTpyR1TBY",
+                                          "duration_sec":  252
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "That Way",
+                       "album_id":  "OLAK5uy_l3aP9ofMl_n4P3saL0f1rK26NJ__3iDZs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - That Way [Official Lyric Video]",
+                                          "youtube_id":  "WdcqcF_4s8U",
+                                          "url":  "https://www.youtube.com/watch?v=WdcqcF_4s8U",
+                                          "duration_sec":  211
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Futsal Shuffle",
+                       "album_id":  "OLAK5uy_nQqyKdDVUgenxr9E6-v2sqRM9Qem_9Bh0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Futsal Shuffle 2020 [Official Music Video]",
+                                          "youtube_id":  "nwE_BsjBSUw",
+                                          "url":  "https://www.youtube.com/watch?v=nwE_BsjBSUw",
+                                          "duration_sec":  199
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "That\u0027s a Rack",
+                       "album_id":  "OLAK5uy_kuKxu74zCEXrc-n07CSEQihno1AEvsfQQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - That\u0027s A Rack [Official Music Video]",
+                                          "youtube_id":  "SNUHSfVIh5A",
+                                          "url":  "https://www.youtube.com/watch?v=SNUHSfVIh5A",
+                                          "duration_sec":  235
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Sanguine Paradise",
+                       "album_id":  "OLAK5uy_l2Kc-BYtJqBhKicoudaL-2jIxUxjFu9EE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Sanguine Paradise [Official Music Video]",
+                                          "youtube_id":  "Je2OItlb4pY",
+                                          "url":  "https://www.youtube.com/watch?v=Je2OItlb4pY",
+                                          "duration_sec":  254
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "420 in London",
+                       "album_id":  "OLAK5uy_nQ18yovENcla6rjhHcdBPCqC8BOlpUWXE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "420 in London",
+                                          "youtube_id":  "KdtPohjHYzg",
+                                          "url":  "https://www.youtube.com/watch?v=KdtPohjHYzg",
+                                          "duration_sec":  220
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "New Patek",
+                       "album_id":  "OLAK5uy_nE8JDfBJrFpbkvvrClkXrDMWJk3FqTR-0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - New Patek [Official Audio]",
+                                          "youtube_id":  "PczuoZJ-PtM",
+                                          "url":  "https://www.youtube.com/watch?v=PczuoZJ-PtM",
+                                          "duration_sec":  344
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  ".223",
+                       "album_id":  "OLAK5uy_lI5nyE20enPetxRZS1Yfef83bWCDPiNMo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  ".223",
+                                          "youtube_id":  "0WVOvxxIkac",
+                                          "url":  "https://www.youtube.com/watch?v=0WVOvxxIkac",
+                                          "duration_sec":  166
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Everything Lit",
+                       "album_id":  "OLAK5uy_k-_nBfpl66LoNtr9BJQ_aqNnA-bNZ4B1c",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Everything Lit",
+                                          "youtube_id":  "ASDdeLXaEKA",
+                                          "url":  "https://www.youtube.com/watch?v=ASDdeLXaEKA",
+                                          "duration_sec":  231
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Zambamafoo",
+                       "album_id":  "OLAK5uy_mz-JzNc4bsc5b0LYfzyHIQIvOTc4AkHrk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Zambamafoo",
+                                          "youtube_id":  "k6DetDzn_Gg",
+                                          "url":  "https://www.youtube.com/watch?v=k6DetDzn_Gg",
+                                          "duration_sec":  174
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "XO Tour Llif3",
+                       "album_id":  "OLAK5uy_kr-YZttIujY9xhLuTKNx8snAvvrdXN3wY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - XO Tour Llif3 (Official Music Video)",
+                                          "youtube_id":  "WrsFXgQk5UI",
+                                          "url":  "https://www.youtube.com/watch?v=WrsFXgQk5UI",
+                                          "duration_sec":  257
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Go Off",
+                       "album_id":  "OLAK5uy_mP_4Dd8oF8iDDtR5RmQXPzpO0K1HZgPzU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert, Quavo \u0026 Travis Scott - Go Off (from The Fate of the Furious: The Album) [MUSIC VIDEO]",
+                                          "youtube_id":  "0TxcJ3Ud-To",
+                                          "url":  "https://www.youtube.com/watch?v=0TxcJ3Ud-To",
+                                          "duration_sec":  220
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Buy It",
+                       "album_id":  "OLAK5uy_knyDZswPB2CCNK-sY0QG5cOxZoBgXg92E",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert \"Buy It\" (WSHH Exclusive - Official Audio)",
+                                          "youtube_id":  "EpV_WbjyY00",
+                                          "url":  "https://www.youtube.com/watch?v=EpV_WbjyY00",
+                                          "duration_sec":  164
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Money Longer",
+                       "album_id":  "OLAK5uy_m7VUN3efl9kfW7-NOATkguSAvqbSlXIQs",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - Money Longer [Official Music Video]",
+                                          "youtube_id":  "1eoSanFCU-M",
+                                          "url":  "https://www.youtube.com/watch?v=1eoSanFCU-M",
+                                          "duration_sec":  241
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Count Dem Rolls (feat. Uzi Gang)",
+                       "album_id":  "OLAK5uy_kwrfF_XyP_c94SICiE_unDQCMa4tbGGdU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Count Dem Rolls (feat. Uzi Gang)",
+                                          "youtube_id":  "_Aov65dTyMQ",
+                                          "url":  "https://www.youtube.com/watch?v=_Aov65dTyMQ",
+                                          "duration_sec":  231
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "XO (Remix)",
+                       "album_id":  "OLAK5uy_n0CsuFBH93fAhyC3L3b07YzU4O8_Gitp0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "XO (Remix)",
+                                          "youtube_id":  "GDIPCGSiXxM",
+                                          "url":  "https://www.youtube.com/watch?v=GDIPCGSiXxM",
+                                          "duration_sec":  152
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Watch This (ARIZONATEARS Pluggnb Remix) (Slowed Down Version)",
+                       "album_id":  "OLAK5uy_k6VIQcZxGnXLIbsKd1VgALDVVrbGTxGi0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Watch This (ARIZONATEARS Pluggnb Remix) (Slowed Down Version)",
+                                          "youtube_id":  "eu6xoHhsuU4",
+                                          "url":  "https://www.youtube.com/watch?v=eu6xoHhsuU4",
+                                          "duration_sec":  182
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Watch This (ARIZONATEARS Pluggnb Remix)",
+                       "album_id":  "OLAK5uy_l4e8y0C6vHMfLE6Tul0LZ2twmcu1mvTTc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Watch This (ARIZONATEARS Pluggnb Remix)",
+                                          "youtube_id":  "oetfu7omm28",
+                                          "url":  "https://www.youtube.com/watch?v=oetfu7omm28",
+                                          "duration_sec":  164
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Way Life Goes (Remix)",
+                       "album_id":  "OLAK5uy_mC4Ib2MtBXUcuVh0gKzRpOah4wxBZhf2U",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lil Uzi Vert - The Way Life Goes Remix (Feat. Nicki Minaj) [Official Music Video]",
+                                          "youtube_id":  "SxAp27sFaIM",
+                                          "url":  "https://www.youtube.com/watch?v=SxAp27sFaIM",
+                                          "duration_sec":  287
+                                      }
+                                  ]
+                   }
+               ]
+}

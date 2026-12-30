@@ -1,0 +1,1553 @@
+﻿{
+    "cartridge_title":  " discography",
+    "artist":  null,
+    "albums":  [
+                   {
+                       "album_title":  "Someone Out There Loves You (Live from Hoboken)",
+                       "album_id":  "OLAK5uy_ns4FYkllsAo7mu82VFfKteJv14rMjmtIw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Someone Out There Loves You (Live from Hoboken) [HD]",
+                                          "youtube_id":  "OSztD8nDbxs",
+                                          "url":  "https://www.youtube.com/watch?v=OSztD8nDbxs",
+                                          "duration_sec":  202
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Danger Days: The True Lives of the Fabulous Killjoys (Deluxe Edition)",
+                       "album_id":  "OLAK5uy_mqLOQvru7ssSEJFa8PSDWKRIZ6jwCmklg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Na Na Na [Official Music Video]",
+                                          "youtube_id":  "egG7fiE89IU",
+                                          "url":  "https://www.youtube.com/watch?v=egG7fiE89IU",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Bulletproof Heart (Official Visualizer)",
+                                          "youtube_id":  "TGcLoEqL1es",
+                                          "url":  "https://www.youtube.com/watch?v=TGcLoEqL1es",
+                                          "duration_sec":  298
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - SING (Official Music Video) [4K]",
+                                          "youtube_id":  "hTgnDLWeeaM",
+                                          "url":  "https://www.youtube.com/watch?v=hTgnDLWeeaM",
+                                          "duration_sec":  296
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Planetary (GO!) [Official Music Video] [HD]",
+                                          "youtube_id":  "UvfNmXbVHi4",
+                                          "url":  "https://www.youtube.com/watch?v=UvfNmXbVHi4",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - The Only Hope For Me Is You (Official Visualizer)",
+                                          "youtube_id":  "xd4pUfqt-Ko",
+                                          "url":  "https://www.youtube.com/watch?v=xd4pUfqt-Ko",
+                                          "duration_sec":  274
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Party Poison (Official Visualizer)",
+                                          "youtube_id":  "Uer6BqLjZek",
+                                          "url":  "https://www.youtube.com/watch?v=Uer6BqLjZek",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Save Yourself, I\u0027ll Hold Them Back (Official Visualizer)",
+                                          "youtube_id":  "EKGEuu83nRg",
+                                          "url":  "https://www.youtube.com/watch?v=EKGEuu83nRg",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - S/C/A/R/E/C/R/O/W (Official Visualizer)",
+                                          "youtube_id":  "FRDgaJJE670",
+                                          "url":  "https://www.youtube.com/watch?v=FRDgaJJE670",
+                                          "duration_sec":  269
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Summertime (Official Visualizer)",
+                                          "youtube_id":  "oj1q7iQ1v2s",
+                                          "url":  "https://www.youtube.com/watch?v=oj1q7iQ1v2s",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - DESTROYA (Official Visualizer)",
+                                          "youtube_id":  "I4WgPi1hc6M",
+                                          "url":  "https://www.youtube.com/watch?v=I4WgPi1hc6M",
+                                          "duration_sec":  274
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - The Kids From Yesterday [Official Music Video]",
+                                          "youtube_id":  "YXiLHIYqb_Y",
+                                          "url":  "https://www.youtube.com/watch?v=YXiLHIYqb_Y",
+                                          "duration_sec":  335
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Vampire Money (Official Visualizer)",
+                                          "youtube_id":  "OPS1Qb9ap8A",
+                                          "url":  "https://www.youtube.com/watch?v=OPS1Qb9ap8A",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Zero Percent (Official Video)",
+                                          "youtube_id":  "Y8Q8N1d8yus",
+                                          "url":  "https://www.youtube.com/watch?v=Y8Q8N1d8yus",
+                                          "duration_sec":  167
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - We Don\u0027t Need Another Song About California (Official Visualizer)",
+                                          "youtube_id":  "Fn8ZhgBGUZg",
+                                          "url":  "https://www.youtube.com/watch?v=Fn8ZhgBGUZg",
+                                          "duration_sec":  268
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - F.T.W.W.W. (Official Visualizer)",
+                                          "youtube_id":  "chpcd1Q4udg",
+                                          "url":  "https://www.youtube.com/watch?v=chpcd1Q4udg",
+                                          "duration_sec":  147
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Mastas of Ravenkroft (Official Visualizer)",
+                                          "youtube_id":  "C2VaVdx4Ju0",
+                                          "url":  "https://www.youtube.com/watch?v=C2VaVdx4Ju0",
+                                          "duration_sec":  104
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Black Dragon Fighting Society (Official Visualizer)",
+                                          "youtube_id":  "rJFDurmKh2w",
+                                          "url":  "https://www.youtube.com/watch?v=rJFDurmKh2w",
+                                          "duration_sec":  97
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Common People (Recorded for BBC Radio 1) [HD]",
+                                          "youtube_id":  "isZxoavAuCc",
+                                          "url":  "https://www.youtube.com/watch?v=isZxoavAuCc",
+                                          "duration_sec":  338
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - SING (iTunes Festival \u002711) [Official Visualizer]",
+                                          "youtube_id":  "hK5aFKaTy1c",
+                                          "url":  "https://www.youtube.com/watch?v=hK5aFKaTy1c",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - The Kids from Yesterday (iTunes Festival \u002711) [Official Visualizer]",
+                                          "youtube_id":  "au85ftf2z_U",
+                                          "url":  "https://www.youtube.com/watch?v=au85ftf2z_U",
+                                          "duration_sec":  364
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Na Na Na (Recorded for BBC Radio 1) [Official Visualizer]",
+                                          "youtube_id":  "D0L89x_BkCo",
+                                          "url":  "https://www.youtube.com/watch?v=D0L89x_BkCo",
+                                          "duration_sec":  197
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Danger Days: The True Lives of the Fabulous Killjoys",
+                       "album_id":  "OLAK5uy_lLgCAf5Fj7oMiB2Qlefez3iEXWDK0g4Qc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Look Alive, Sunshine",
+                                          "youtube_id":  "bKzU9N_eM4c",
+                                          "url":  "https://www.youtube.com/watch?v=bKzU9N_eM4c",
+                                          "duration_sec":  30
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Na Na Na [Official Music Video]",
+                                          "youtube_id":  "egG7fiE89IU",
+                                          "url":  "https://www.youtube.com/watch?v=egG7fiE89IU",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Bulletproof Heart (Official Visualizer)",
+                                          "youtube_id":  "TGcLoEqL1es",
+                                          "url":  "https://www.youtube.com/watch?v=TGcLoEqL1es",
+                                          "duration_sec":  298
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - SING (Official Music Video) [4K]",
+                                          "youtube_id":  "hTgnDLWeeaM",
+                                          "url":  "https://www.youtube.com/watch?v=hTgnDLWeeaM",
+                                          "duration_sec":  296
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Planetary (GO!) [Official Music Video] [HD]",
+                                          "youtube_id":  "UvfNmXbVHi4",
+                                          "url":  "https://www.youtube.com/watch?v=UvfNmXbVHi4",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - The Only Hope For Me Is You (Official Visualizer)",
+                                          "youtube_id":  "xd4pUfqt-Ko",
+                                          "url":  "https://www.youtube.com/watch?v=xd4pUfqt-Ko",
+                                          "duration_sec":  274
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Jet-Star and the Kobra Kid / Traffic Report",
+                                          "youtube_id":  "nssuxGUpT08",
+                                          "url":  "https://www.youtube.com/watch?v=nssuxGUpT08",
+                                          "duration_sec":  27
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Party Poison (Official Visualizer)",
+                                          "youtube_id":  "Uer6BqLjZek",
+                                          "url":  "https://www.youtube.com/watch?v=Uer6BqLjZek",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Save Yourself, I\u0027ll Hold Them Back (Official Visualizer)",
+                                          "youtube_id":  "EKGEuu83nRg",
+                                          "url":  "https://www.youtube.com/watch?v=EKGEuu83nRg",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - S/C/A/R/E/C/R/O/W (Official Visualizer)",
+                                          "youtube_id":  "FRDgaJJE670",
+                                          "url":  "https://www.youtube.com/watch?v=FRDgaJJE670",
+                                          "duration_sec":  269
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Summertime (Official Visualizer)",
+                                          "youtube_id":  "oj1q7iQ1v2s",
+                                          "url":  "https://www.youtube.com/watch?v=oj1q7iQ1v2s",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - DESTROYA (Official Visualizer)",
+                                          "youtube_id":  "I4WgPi1hc6M",
+                                          "url":  "https://www.youtube.com/watch?v=I4WgPi1hc6M",
+                                          "duration_sec":  274
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - The Kids From Yesterday [Official Music Video]",
+                                          "youtube_id":  "YXiLHIYqb_Y",
+                                          "url":  "https://www.youtube.com/watch?v=YXiLHIYqb_Y",
+                                          "duration_sec":  335
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Goodnite, Dr. Death",
+                                          "youtube_id":  "xixHwMFWIBA",
+                                          "url":  "https://www.youtube.com/watch?v=xixHwMFWIBA",
+                                          "duration_sec":  120
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Vampire Money (Official Visualizer)",
+                                          "youtube_id":  "OPS1Qb9ap8A",
+                                          "url":  "https://www.youtube.com/watch?v=OPS1Qb9ap8A",
+                                          "duration_sec":  218
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Black Parade (20th Anniversary Deluxe Edition)",
+                       "album_id":  "OLAK5uy_nGgFxcUJnBZgVpgAt8W8lXRJQkslOldbE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - The End",
+                                          "youtube_id":  "XkCA2XqUJ4o",
+                                          "url":  "https://www.youtube.com/watch?v=XkCA2XqUJ4o",
+                                          "duration_sec":  113
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Dead!",
+                                          "youtube_id":  "H48kOqqaWv0",
+                                          "url":  "https://www.youtube.com/watch?v=H48kOqqaWv0",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - This Is How I Disappear",
+                                          "youtube_id":  "3df8CooYnSs",
+                                          "url":  "https://www.youtube.com/watch?v=3df8CooYnSs",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - The Sharpest Lives",
+                                          "youtube_id":  "73Y_x30uKQg",
+                                          "url":  "https://www.youtube.com/watch?v=73Y_x30uKQg",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Welcome To The Black Parade [Official Music Video] [HD]",
+                                          "youtube_id":  "RRKJiM9Njr8",
+                                          "url":  "https://www.youtube.com/watch?v=RRKJiM9Njr8",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - I Don\u0027t Love You [Official Music Video] [HD]",
+                                          "youtube_id":  "pyi0ZfuIIvo",
+                                          "url":  "https://www.youtube.com/watch?v=pyi0ZfuIIvo",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - House of Wolves",
+                                          "youtube_id":  "woalhgxmnDo",
+                                          "url":  "https://www.youtube.com/watch?v=woalhgxmnDo",
+                                          "duration_sec":  184
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Cancer",
+                                          "youtube_id":  "wc2s9skF_58",
+                                          "url":  "https://www.youtube.com/watch?v=wc2s9skF_58",
+                                          "duration_sec":  143
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Mama",
+                                          "youtube_id":  "zaWGjwOTnzY",
+                                          "url":  "https://www.youtube.com/watch?v=zaWGjwOTnzY",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Sleep",
+                                          "youtube_id":  "RSAoJJzVXYY",
+                                          "url":  "https://www.youtube.com/watch?v=RSAoJJzVXYY",
+                                          "duration_sec":  284
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Teenagers [Official Music Video] [4K]",
+                                          "youtube_id":  "k6EQAOmJrbw",
+                                          "url":  "https://www.youtube.com/watch?v=k6EQAOmJrbw",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Disenchanted",
+                                          "youtube_id":  "j_MlBCb9-m8",
+                                          "url":  "https://www.youtube.com/watch?v=j_MlBCb9-m8",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Famous Last Words [Official Music Video] [HD]",
+                                          "youtube_id":  "8bbTtPL1jRs",
+                                          "url":  "https://www.youtube.com/watch?v=8bbTtPL1jRs",
+                                          "duration_sec":  262
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Blood [Official Music Video] [4K]",
+                                          "youtube_id":  "uX3Gw82f6GU",
+                                          "url":  "https://www.youtube.com/watch?v=uX3Gw82f6GU",
+                                          "duration_sec":  86
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Heaven Help Us (Official Visualizer)",
+                                          "youtube_id":  "gqG7AEKVEHg",
+                                          "url":  "https://www.youtube.com/watch?v=gqG7AEKVEHg",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Kill All Your Friends (Official Visualizer)",
+                                          "youtube_id":  "qZ1irTyKCdc",
+                                          "url":  "https://www.youtube.com/watch?v=qZ1irTyKCdc",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - My Way Home Is Through You (Official Visualizer)",
+                                          "youtube_id":  "FSLVgz_jXmc",
+                                          "url":  "https://www.youtube.com/watch?v=FSLVgz_jXmc",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Dead! (Live from Hoboken) [HD]",
+                                          "youtube_id":  "o48ISurl1AE",
+                                          "url":  "https://www.youtube.com/watch?v=o48ISurl1AE",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - The Sharpest Lives (Live from Hoboken) [HD]",
+                                          "youtube_id":  "oqSfOvrNzZQ",
+                                          "url":  "https://www.youtube.com/watch?v=oqSfOvrNzZQ",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Someone Out There Loves You (Live from Hoboken) [HD]",
+                                          "youtube_id":  "OSztD8nDbxs",
+                                          "url":  "https://www.youtube.com/watch?v=OSztD8nDbxs",
+                                          "duration_sec":  202
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Black Parade",
+                       "album_id":  "OLAK5uy_kf2mr4s7G3ErS-ruCXgDFFwY8HyHQijfA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - The End",
+                                          "youtube_id":  "XkCA2XqUJ4o",
+                                          "url":  "https://www.youtube.com/watch?v=XkCA2XqUJ4o",
+                                          "duration_sec":  113
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Dead!",
+                                          "youtube_id":  "H48kOqqaWv0",
+                                          "url":  "https://www.youtube.com/watch?v=H48kOqqaWv0",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - This Is How I Disappear",
+                                          "youtube_id":  "3df8CooYnSs",
+                                          "url":  "https://www.youtube.com/watch?v=3df8CooYnSs",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - The Sharpest Lives",
+                                          "youtube_id":  "73Y_x30uKQg",
+                                          "url":  "https://www.youtube.com/watch?v=73Y_x30uKQg",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Welcome To The Black Parade [Official Music Video] [HD]",
+                                          "youtube_id":  "RRKJiM9Njr8",
+                                          "url":  "https://www.youtube.com/watch?v=RRKJiM9Njr8",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - I Don\u0027t Love You [Official Music Video] [HD]",
+                                          "youtube_id":  "pyi0ZfuIIvo",
+                                          "url":  "https://www.youtube.com/watch?v=pyi0ZfuIIvo",
+                                          "duration_sec":  239
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - House of Wolves",
+                                          "youtube_id":  "woalhgxmnDo",
+                                          "url":  "https://www.youtube.com/watch?v=woalhgxmnDo",
+                                          "duration_sec":  184
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Cancer",
+                                          "youtube_id":  "wc2s9skF_58",
+                                          "url":  "https://www.youtube.com/watch?v=wc2s9skF_58",
+                                          "duration_sec":  143
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Mama",
+                                          "youtube_id":  "GEvLye15sq0",
+                                          "url":  "https://www.youtube.com/watch?v=GEvLye15sq0",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Sleep",
+                                          "youtube_id":  "RSAoJJzVXYY",
+                                          "url":  "https://www.youtube.com/watch?v=RSAoJJzVXYY",
+                                          "duration_sec":  284
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Teenagers [Official Music Video] [4K]",
+                                          "youtube_id":  "k6EQAOmJrbw",
+                                          "url":  "https://www.youtube.com/watch?v=k6EQAOmJrbw",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Disenchanted",
+                                          "youtube_id":  "j_MlBCb9-m8",
+                                          "url":  "https://www.youtube.com/watch?v=j_MlBCb9-m8",
+                                          "duration_sec":  295
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Famous Last Words [Official Music Video] [HD]",
+                                          "youtube_id":  "8bbTtPL1jRs",
+                                          "url":  "https://www.youtube.com/watch?v=8bbTtPL1jRs",
+                                          "duration_sec":  262
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Blood [Official Music Video] [4K]",
+                                          "youtube_id":  "uX3Gw82f6GU",
+                                          "url":  "https://www.youtube.com/watch?v=uX3Gw82f6GU",
+                                          "duration_sec":  86
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "I Brought You My Bullets, You Brought Me Your Love",
+                       "album_id":  "OLAK5uy_lsmUgLd5wSOVo4LbA6mmIekQGEwGJ4amo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Romance",
+                                          "youtube_id":  "wum629s8SNg",
+                                          "url":  "https://www.youtube.com/watch?v=wum629s8SNg",
+                                          "duration_sec":  63
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Honey, This Mirror Isn\u0027t Big Enough for the Two of Us",
+                                          "youtube_id":  "1luXLPkqsUI",
+                                          "url":  "https://www.youtube.com/watch?v=1luXLPkqsUI",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Vampires Will Never Hurt You",
+                                          "youtube_id":  "Gyu_hqpxj8M",
+                                          "url":  "https://www.youtube.com/watch?v=Gyu_hqpxj8M",
+                                          "duration_sec":  327
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Drowning Lessons",
+                                          "youtube_id":  "c0Z6HyYSYwA",
+                                          "url":  "https://www.youtube.com/watch?v=c0Z6HyYSYwA",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Our Lady of Sorrows",
+                                          "youtube_id":  "HSAXVVl9BUU",
+                                          "url":  "https://www.youtube.com/watch?v=HSAXVVl9BUU",
+                                          "duration_sec":  126
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Headfirst for Halos",
+                                          "youtube_id":  "6yRKLNnTr7E",
+                                          "url":  "https://www.youtube.com/watch?v=6yRKLNnTr7E",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Skylines and Turnstiles",
+                                          "youtube_id":  "ugaQQB8LmKc",
+                                          "url":  "https://www.youtube.com/watch?v=ugaQQB8LmKc",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Early Sunsets Over Monroeville",
+                                          "youtube_id":  "fOLfblOB2e8",
+                                          "url":  "https://www.youtube.com/watch?v=fOLfblOB2e8",
+                                          "duration_sec":  306
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "This Is the Best Day Ever",
+                                          "youtube_id":  "0zY0Ax6bijI",
+                                          "url":  "https://www.youtube.com/watch?v=0zY0Ax6bijI",
+                                          "duration_sec":  133
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cubicles",
+                                          "youtube_id":  "ueT0J2OLYbY",
+                                          "url":  "https://www.youtube.com/watch?v=ueT0J2OLYbY",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Demolition Lovers",
+                                          "youtube_id":  "GaLaMd_EAo4",
+                                          "url":  "https://www.youtube.com/watch?v=GaLaMd_EAo4",
+                                          "duration_sec":  367
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Three Cheers for Sweet Revenge",
+                       "album_id":  "OLAK5uy_mfLCgPM8m2vNx8o5G9_9YDZ4MHifSvvLw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Helena [Official Music Video - 4K Film Restored]",
+                                          "youtube_id":  "UCCyoocDxBA",
+                                          "url":  "https://www.youtube.com/watch?v=UCCyoocDxBA",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Give \u0027Em Hell, Kid",
+                                          "youtube_id":  "7xdi-QDMdW0",
+                                          "url":  "https://www.youtube.com/watch?v=7xdi-QDMdW0",
+                                          "duration_sec":  139
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "To the End",
+                                          "youtube_id":  "rWwJLm1R1W4",
+                                          "url":  "https://www.youtube.com/watch?v=rWwJLm1R1W4",
+                                          "duration_sec":  182
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Know What They Do to Guys Like Us in Prison",
+                                          "youtube_id":  "ShQdOf2zAzc",
+                                          "url":  "https://www.youtube.com/watch?v=ShQdOf2zAzc",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - I\u0027m Not Okay (I Promise) [Official Music Video - 4K Film Restored]",
+                                          "youtube_id":  "dhZTNgAs4Fc",
+                                          "url":  "https://www.youtube.com/watch?v=dhZTNgAs4Fc",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - The Ghost Of You [Official Music Video - 4K Film Restored]",
+                                          "youtube_id":  "uCUpvTMis-Y",
+                                          "url":  "https://www.youtube.com/watch?v=uCUpvTMis-Y",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Jetset Life Is Gonna Kill You",
+                                          "youtube_id":  "4PtEg7czIJA",
+                                          "url":  "https://www.youtube.com/watch?v=4PtEg7czIJA",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Interlude",
+                                          "youtube_id":  "bYL5Kl1BsSE",
+                                          "url":  "https://www.youtube.com/watch?v=bYL5Kl1BsSE",
+                                          "duration_sec":  58
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Thank You for the Venom",
+                                          "youtube_id":  "ktpr-HxGJ0E",
+                                          "url":  "https://www.youtube.com/watch?v=ktpr-HxGJ0E",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hang \u0027Em High",
+                                          "youtube_id":  "e2h3z08Ps0w",
+                                          "url":  "https://www.youtube.com/watch?v=e2h3z08Ps0w",
+                                          "duration_sec":  168
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "It\u0027s Not a Fashion Statement, It\u0027s a Deathwish",
+                                          "youtube_id":  "uPMDRsH1YRU",
+                                          "url":  "https://www.youtube.com/watch?v=uPMDRsH1YRU",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cemetery Drive",
+                                          "youtube_id":  "02W8DAnKvlA",
+                                          "url":  "https://www.youtube.com/watch?v=02W8DAnKvlA",
+                                          "duration_sec":  189
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Never Told You What I Do for a Living",
+                                          "youtube_id":  "RXXi_wCri4w",
+                                          "url":  "https://www.youtube.com/watch?v=RXXi_wCri4w",
+                                          "duration_sec":  233
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Black Parade Is Dead!",
+                       "album_id":  "OLAK5uy_mUMPHWsuxeqSQichy4Yh65yseONOmLYdo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - The End. [Live In Mexico]",
+                                          "youtube_id":  "eK1Fn1MWLYc",
+                                          "url":  "https://www.youtube.com/watch?v=eK1Fn1MWLYc",
+                                          "duration_sec":  143
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - \"Dead!\" [Live In Mexico]",
+                                          "youtube_id":  "YPq1mRORMTA",
+                                          "url":  "https://www.youtube.com/watch?v=YPq1mRORMTA",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "This Is How I Disappear [Live In Mexico]",
+                                          "youtube_id":  "RZKhISx3POo",
+                                          "url":  "https://www.youtube.com/watch?v=RZKhISx3POo",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Sharpest Lives (Live in Mexico City)",
+                                          "youtube_id":  "dqvUAK1oM2g",
+                                          "url":  "https://www.youtube.com/watch?v=dqvUAK1oM2g",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - \"Welcome To The Black Parade\" [Live In Mexico]",
+                                          "youtube_id":  "LGh_lV6pmV4",
+                                          "url":  "https://www.youtube.com/watch?v=LGh_lV6pmV4",
+                                          "duration_sec":  333
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Don\u0027t Love You (Live in Mexico City)",
+                                          "youtube_id":  "J8sE0M50EPo",
+                                          "url":  "https://www.youtube.com/watch?v=J8sE0M50EPo",
+                                          "duration_sec":  228
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "House of Wolves (Live in Mexico City)",
+                                          "youtube_id":  "bH__aFzw7bE",
+                                          "url":  "https://www.youtube.com/watch?v=bH__aFzw7bE",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Interlude (Live in Mexico City)",
+                                          "youtube_id":  "EkgJToUxkO8",
+                                          "url":  "https://www.youtube.com/watch?v=EkgJToUxkO8",
+                                          "duration_sec":  62
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cancer (Live in Mexico City)",
+                                          "youtube_id":  "haHJxfzRIAI",
+                                          "url":  "https://www.youtube.com/watch?v=haHJxfzRIAI",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Mama [Live In Mexico]",
+                                          "youtube_id":  "B8liy0pDq5Y",
+                                          "url":  "https://www.youtube.com/watch?v=B8liy0pDq5Y",
+                                          "duration_sec":  320
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Sleep (Live in Mexico City)",
+                                          "youtube_id":  "yk6X65vEWdo",
+                                          "url":  "https://www.youtube.com/watch?v=yk6X65vEWdo",
+                                          "duration_sec":  332
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Teenagers (Live in Mexico City)",
+                                          "youtube_id":  "_oVQp3e4U2s",
+                                          "url":  "https://www.youtube.com/watch?v=_oVQp3e4U2s",
+                                          "duration_sec":  184
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Black Parade Is Dead (Live in Mexico City)",
+                                          "youtube_id":  "m7T8RYzmV5Q",
+                                          "url":  "https://www.youtube.com/watch?v=m7T8RYzmV5Q",
+                                          "duration_sec":  61
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Disenchanted (Live in Mexico City)",
+                                          "youtube_id":  "Ehk1uJutfNY",
+                                          "url":  "https://www.youtube.com/watch?v=Ehk1uJutfNY",
+                                          "duration_sec":  299
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Famous Last Words (Live in Mexico City)",
+                                          "youtube_id":  "lFH91B5kz3A",
+                                          "url":  "https://www.youtube.com/watch?v=lFH91B5kz3A",
+                                          "duration_sec":  308
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Blood [Official Music Video] [4K]",
+                                          "youtube_id":  "uX3Gw82f6GU",
+                                          "url":  "https://www.youtube.com/watch?v=uX3Gw82f6GU",
+                                          "duration_sec":  86
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Life on the Murder Scene",
+                       "album_id":  "OLAK5uy_kAjYYPVOQlxFcaHxbE55bS3QhD9Bv3Bfc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Thank You for the Venom (Live On MTV2 2$Bill)",
+                                          "youtube_id":  "O_9JG-WnlqI",
+                                          "url":  "https://www.youtube.com/watch?v=O_9JG-WnlqI",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cemetery Drive (Live on MTV2 2$Bill)",
+                                          "youtube_id":  "VGrbATeCIbo",
+                                          "url":  "https://www.youtube.com/watch?v=VGrbATeCIbo",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Give \u0027Em Hell, Kid (Live on MTV2 2$Bill)",
+                                          "youtube_id":  "AlAW-NJFDXI",
+                                          "url":  "https://www.youtube.com/watch?v=AlAW-NJFDXI",
+                                          "duration_sec":  139
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Headfirst for Halos (Live at Starland Ballroom)",
+                                          "youtube_id":  "rGdM10hhWhE",
+                                          "url":  "https://www.youtube.com/watch?v=rGdM10hhWhE",
+                                          "duration_sec":  161
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Helena (Live from Sessions@AOL)",
+                                          "youtube_id":  "gFXDJbeiTds",
+                                          "url":  "https://www.youtube.com/watch?v=gFXDJbeiTds",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Know What They Do to Guys Like Us in Prison (Live from Sessions@AOL)",
+                                          "youtube_id":  "SlA5hqu6L68",
+                                          "url":  "https://www.youtube.com/watch?v=SlA5hqu6L68",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Ghost of You (Live from Sessions@AOL)",
+                                          "youtube_id":  "ZuQ5v4EjPZo",
+                                          "url":  "https://www.youtube.com/watch?v=ZuQ5v4EjPZo",
+                                          "duration_sec":  203
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027m Not Okay (I Promise) (Live from Sessions@AOL)",
+                                          "youtube_id":  "RaP3Wkyh3ys",
+                                          "url":  "https://www.youtube.com/watch?v=RaP3Wkyh3ys",
+                                          "duration_sec":  185
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Never Told You What I Do for a Living (Demo)",
+                                          "youtube_id":  "u1fpjkR3JUw",
+                                          "url":  "https://www.youtube.com/watch?v=u1fpjkR3JUw",
+                                          "duration_sec":  222
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Bury Me in Black (Demo)",
+                                          "youtube_id":  "v-_ZteifZWw",
+                                          "url":  "https://www.youtube.com/watch?v=v-_ZteifZWw",
+                                          "duration_sec":  157
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Desert Song",
+                                          "youtube_id":  "NxQVElXpTVg",
+                                          "url":  "https://www.youtube.com/watch?v=NxQVElXpTVg",
+                                          "duration_sec":  231
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "May Death Never Stop You",
+                       "album_id":  "OLAK5uy_lQJq-K1feXFiF6d_7pLNngvpB9ZPqJAmY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance \"Greatest Hits\" Trailer (Featuring the song \u0027Fake Your Death\u0027)",
+                                          "youtube_id":  "tiJzCahaN8w",
+                                          "url":  "https://www.youtube.com/watch?v=tiJzCahaN8w",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Honey, This Mirror Isn\u0027t Big Enough for the Two of Us",
+                                          "youtube_id":  "yPKm9kAiJFA",
+                                          "url":  "https://www.youtube.com/watch?v=yPKm9kAiJFA",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Vampires Will Never Hurt You",
+                                          "youtube_id":  "oVnVS9yXpv4",
+                                          "url":  "https://www.youtube.com/watch?v=oVnVS9yXpv4",
+                                          "duration_sec":  327
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Helena [Official Music Video - 4K Film Restored]",
+                                          "youtube_id":  "UCCyoocDxBA",
+                                          "url":  "https://www.youtube.com/watch?v=UCCyoocDxBA",
+                                          "duration_sec":  210
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "You Know What They Do to Guys Like Us in Prison",
+                                          "youtube_id":  "Wa6ovFyIHiU",
+                                          "url":  "https://www.youtube.com/watch?v=Wa6ovFyIHiU",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - I\u0027m Not Okay (I Promise) [Official Music Video - 4K Film Restored]",
+                                          "youtube_id":  "dhZTNgAs4Fc",
+                                          "url":  "https://www.youtube.com/watch?v=dhZTNgAs4Fc",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - The Ghost Of You [Official Music Video - 4K Film Restored]",
+                                          "youtube_id":  "uCUpvTMis-Y",
+                                          "url":  "https://www.youtube.com/watch?v=uCUpvTMis-Y",
+                                          "duration_sec":  206
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Welcome To The Black Parade [Official Music Video] [HD]",
+                                          "youtube_id":  "RRKJiM9Njr8",
+                                          "url":  "https://www.youtube.com/watch?v=RRKJiM9Njr8",
+                                          "duration_sec":  315
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Cancer",
+                                          "youtube_id":  "wc2s9skF_58",
+                                          "url":  "https://www.youtube.com/watch?v=wc2s9skF_58",
+                                          "duration_sec":  143
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Mama",
+                                          "youtube_id":  "GEvLye15sq0",
+                                          "url":  "https://www.youtube.com/watch?v=GEvLye15sq0",
+                                          "duration_sec":  280
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Teenagers [Official Music Video] [4K]",
+                                          "youtube_id":  "k6EQAOmJrbw",
+                                          "url":  "https://www.youtube.com/watch?v=k6EQAOmJrbw",
+                                          "duration_sec":  172
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Famous Last Words [Official Music Video] [HD]",
+                                          "youtube_id":  "8bbTtPL1jRs",
+                                          "url":  "https://www.youtube.com/watch?v=8bbTtPL1jRs",
+                                          "duration_sec":  262
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Na Na Na [Official Music Video]",
+                                          "youtube_id":  "egG7fiE89IU",
+                                          "url":  "https://www.youtube.com/watch?v=egG7fiE89IU",
+                                          "duration_sec":  253
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - SING (Official Music Video) [4K]",
+                                          "youtube_id":  "hTgnDLWeeaM",
+                                          "url":  "https://www.youtube.com/watch?v=hTgnDLWeeaM",
+                                          "duration_sec":  296
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Planetary (GO!) [Official Music Video] [HD]",
+                                          "youtube_id":  "UvfNmXbVHi4",
+                                          "url":  "https://www.youtube.com/watch?v=UvfNmXbVHi4",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - The Kids From Yesterday [Official Music Video]",
+                                          "youtube_id":  "YXiLHIYqb_Y",
+                                          "url":  "https://www.youtube.com/watch?v=YXiLHIYqb_Y",
+                                          "duration_sec":  335
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Skylines and Turnstiles (Demo)",
+                                          "youtube_id":  "v5PGffif-z0",
+                                          "url":  "https://www.youtube.com/watch?v=v5PGffif-z0",
+                                          "duration_sec":  211
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Knives / Sorrow (Demo)",
+                                          "youtube_id":  "Mx4kga54CHY",
+                                          "url":  "https://www.youtube.com/watch?v=Mx4kga54CHY",
+                                          "duration_sec":  135
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cubicles (Demo)",
+                                          "youtube_id":  "BgiqHfN_Oio",
+                                          "url":  "https://www.youtube.com/watch?v=BgiqHfN_Oio",
+                                          "duration_sec":  240
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Mad Gear and Missile Kid EP",
+                       "album_id":  "OLAK5uy_kHTQWjMxmAaIf3qAIdbLAmOTvkZ90TcS4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - F.T.W.W.W. (Official Visualizer)",
+                                          "youtube_id":  "chpcd1Q4udg",
+                                          "url":  "https://www.youtube.com/watch?v=chpcd1Q4udg",
+                                          "duration_sec":  147
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Mastas of Ravenkroft (Official Visualizer)",
+                                          "youtube_id":  "C2VaVdx4Ju0",
+                                          "url":  "https://www.youtube.com/watch?v=C2VaVdx4Ju0",
+                                          "duration_sec":  104
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Black Dragon Fighting Society (Official Visualizer)",
+                                          "youtube_id":  "rJFDurmKh2w",
+                                          "url":  "https://www.youtube.com/watch?v=rJFDurmKh2w",
+                                          "duration_sec":  97
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Black Parade: The B-Sides",
+                       "album_id":  "OLAK5uy_m8FJOyTjtVwGeOcne86ygveyU4TwWSD8M",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - My Way Home Is Through You (Official Visualizer)",
+                                          "youtube_id":  "FSLVgz_jXmc",
+                                          "url":  "https://www.youtube.com/watch?v=FSLVgz_jXmc",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Famous Last Words (Live at O2 Music-Flash, E-Werk, Berlin, Germany, 10/14/2006)",
+                                          "youtube_id":  "PG2K6vLFlLg",
+                                          "url":  "https://www.youtube.com/watch?v=PG2K6vLFlLg",
+                                          "duration_sec":  294
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Kill All Your Friends (Official Visualizer)",
+                                          "youtube_id":  "qZ1irTyKCdc",
+                                          "url":  "https://www.youtube.com/watch?v=qZ1irTyKCdc",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Welcome to the Black Parade (Live)",
+                                          "youtube_id":  "qEjC7JAzEco",
+                                          "url":  "https://www.youtube.com/watch?v=qEjC7JAzEco",
+                                          "duration_sec":  330
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Heaven Help Us (Official Visualizer)",
+                                          "youtube_id":  "gqG7AEKVEHg",
+                                          "url":  "https://www.youtube.com/watch?v=gqG7AEKVEHg",
+                                          "duration_sec":  176
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Common People (Recorded For BBC Radio 1)",
+                       "album_id":  "OLAK5uy_l0-0qIZdf_VfXZbTZwoEEFuCJJRjRHX7Q",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Common People (Recorded for BBC Radio 1) [HD]",
+                                          "youtube_id":  "isZxoavAuCc",
+                                          "url":  "https://www.youtube.com/watch?v=isZxoavAuCc",
+                                          "duration_sec":  338
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Save Yourself, I\u0027ll Hold Them Back / S/C/A/R/E/C/R/O/W / Summertime",
+                       "album_id":  "OLAK5uy_mSOXQaysMQnZKotzrmwBgH6RnA8tYm60I",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Save Yourself, I\u0027ll Hold Them Back (Official Visualizer)",
+                                          "youtube_id":  "EKGEuu83nRg",
+                                          "url":  "https://www.youtube.com/watch?v=EKGEuu83nRg",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - S/C/A/R/E/C/R/O/W (Official Visualizer)",
+                                          "youtube_id":  "FRDgaJJE670",
+                                          "url":  "https://www.youtube.com/watch?v=FRDgaJJE670",
+                                          "duration_sec":  269
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Summertime (Official Visualizer)",
+                                          "youtube_id":  "oj1q7iQ1v2s",
+                                          "url":  "https://www.youtube.com/watch?v=oj1q7iQ1v2s",
+                                          "duration_sec":  246
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Na Na Na (Na Na Na Na Na Na Na Na Na) (Recorded For BBC Radio 1)",
+                       "album_id":  "OLAK5uy_nZZ2CdDpsnXFHDG7J26vrjixwlIjGjNwU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Na Na Na (Recorded for BBC Radio 1) [Official Visualizer]",
+                                          "youtube_id":  "D0L89x_BkCo",
+                                          "url":  "https://www.youtube.com/watch?v=D0L89x_BkCo",
+                                          "duration_sec":  197
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Foundations of Decay",
+                       "album_id":  "OLAK5uy_ktjKN0-tUzbG40vN_JW8mDEf_P8_RurS8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - The Foundations of Decay",
+                                          "youtube_id":  "V2kWUJkRvVs",
+                                          "url":  "https://www.youtube.com/watch?v=V2kWUJkRvVs",
+                                          "duration_sec":  361
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Number Five",
+                       "album_id":  "OLAK5uy_lwXzx-9_-99IkUna2YJ_lWwngwFzzEVyk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Surrender the Night [Official Audio]",
+                                          "youtube_id":  "6_kCpzMJ1Wo",
+                                          "url":  "https://www.youtube.com/watch?v=6_kCpzMJ1Wo",
+                                          "duration_sec":  216
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Burn Bright [Official Audio]",
+                                          "youtube_id":  "d9ClqIzZwYw",
+                                          "url":  "https://www.youtube.com/watch?v=d9ClqIzZwYw",
+                                          "duration_sec":  256
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Number Four",
+                       "album_id":  "OLAK5uy_nJwUaoKbSHY06GjxT9NUsRvN539odNbI4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Kiss The Ring [Official Audio]",
+                                          "youtube_id":  "rYtWnSfdSOc",
+                                          "url":  "https://www.youtube.com/watch?v=rYtWnSfdSOc",
+                                          "duration_sec":  198
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Make Room!!!! [Official Audio]",
+                                          "youtube_id":  "jq0GmUaJM-w",
+                                          "url":  "https://www.youtube.com/watch?v=jq0GmUaJM-w",
+                                          "duration_sec":  231
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Number Three",
+                       "album_id":  "OLAK5uy_kYRTm2EeqaqpNydO61BNDJ5xujEmpkyNI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - The World Is Ugly [Official Audio]",
+                                          "youtube_id":  "Sfmzkj5QSto",
+                                          "url":  "https://www.youtube.com/watch?v=Sfmzkj5QSto",
+                                          "duration_sec":  302
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - The Light Behind Your Eyes [Official Audio]",
+                                          "youtube_id":  "ZSg-eHng52E",
+                                          "url":  "https://www.youtube.com/watch?v=ZSg-eHng52E",
+                                          "duration_sec":  317
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Number Two",
+                       "album_id":  "OLAK5uy_k2ZiAxiU5qkXmro6Xueu0tKUx1I4b7R-Q",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - AMBULANCE [Official Audio]",
+                                          "youtube_id":  "i0Ocgk902kA",
+                                          "url":  "https://www.youtube.com/watch?v=i0Ocgk902kA",
+                                          "duration_sec":  245
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Gun. [Official Audio]",
+                                          "youtube_id":  "lil4CSo9LXs",
+                                          "url":  "https://www.youtube.com/watch?v=lil4CSo9LXs",
+                                          "duration_sec":  232
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Number One",
+                       "album_id":  "OLAK5uy_mJ-xEcCODT-X-lt9YvRkT_94c7cGXWjRY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Boy Division [Official Audio]",
+                                          "youtube_id":  "93C6_X49ZoI",
+                                          "url":  "https://www.youtube.com/watch?v=93C6_X49ZoI",
+                                          "duration_sec":  196
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Tomorrow\u0027s Money [Official Audio]",
+                                          "youtube_id":  "NkMdWLK5RPg",
+                                          "url":  "https://www.youtube.com/watch?v=NkMdWLK5RPg",
+                                          "duration_sec":  207
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "#SINGItForJapan",
+                       "album_id":  "OLAK5uy_md5fEiCNK2U310DVRpxSTC2Sm_3_WCAFI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "#SINGItForJapan",
+                                          "youtube_id":  "GRpkrjtyp1U",
+                                          "url":  "https://www.youtube.com/watch?v=GRpkrjtyp1U",
+                                          "duration_sec":  228
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Vampire Money / Planetary (GO!) / SING",
+                       "album_id":  "OLAK5uy_nmudRcnLemwFpuqqYt1_x2AwYlMLbvHQ4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Vampire Money (Official Visualizer)",
+                                          "youtube_id":  "OPS1Qb9ap8A",
+                                          "url":  "https://www.youtube.com/watch?v=OPS1Qb9ap8A",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Planetary (GO!) [Official Music Video] [HD]",
+                                          "youtube_id":  "UvfNmXbVHi4",
+                                          "url":  "https://www.youtube.com/watch?v=UvfNmXbVHi4",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - SING (Official Music Video) [4K]",
+                                          "youtube_id":  "hTgnDLWeeaM",
+                                          "url":  "https://www.youtube.com/watch?v=hTgnDLWeeaM",
+                                          "duration_sec":  296
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Only Hope for Me Is You",
+                       "album_id":  "OLAK5uy_mOjgq9l38M9ZCzn2dPtvIBwYGrPZLenxw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - The Only Hope For Me Is You (Official Visualizer)",
+                                          "youtube_id":  "xd4pUfqt-Ko",
+                                          "url":  "https://www.youtube.com/watch?v=xd4pUfqt-Ko",
+                                          "duration_sec":  274
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Na Na Na (Na Na Na Na Na Na Na Na Na) (Single Version)",
+                       "album_id":  "OLAK5uy_l6ce2FTMRipGhcx_SKEpLJJqOPnQkHrTw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Na Na Na [Official Music Video]",
+                                          "youtube_id":  "egG7fiE89IU",
+                                          "url":  "https://www.youtube.com/watch?v=egG7fiE89IU",
+                                          "duration_sec":  253
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Famous Last Words",
+                       "album_id":  "OLAK5uy_lqvEREIWs3qJeuCiw8GXoxYxMrxJU1Vtc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Famous Last Words (Live at O2 Music-Flash, E-Werk, Berlin, Germany, 10/14/2006)",
+                                          "youtube_id":  "F8RXb42QKQc",
+                                          "url":  "https://www.youtube.com/watch?v=F8RXb42QKQc",
+                                          "duration_sec":  294
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - My Way Home Is Through You (Official Visualizer)",
+                                          "youtube_id":  "FSLVgz_jXmc",
+                                          "url":  "https://www.youtube.com/watch?v=FSLVgz_jXmc",
+                                          "duration_sec":  179
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Kill All Your Friends (Official Visualizer)",
+                                          "youtube_id":  "qZ1irTyKCdc",
+                                          "url":  "https://www.youtube.com/watch?v=qZ1irTyKCdc",
+                                          "duration_sec":  270
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Under Pressure",
+                       "album_id":  "OLAK5uy_lqyCTvDTXxiLg8c0WE0YLHtV8p-b8WNZE",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Under Pressure",
+                                          "youtube_id":  "ksba_WnMpuo",
+                                          "url":  "https://www.youtube.com/watch?v=ksba_WnMpuo",
+                                          "duration_sec":  212
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Dead! (Live from Hoboken)",
+                       "album_id":  "OLAK5uy_nV0Bu5wEnNC-qB0m9CzZ-1QkW6pp_jIvY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Dead! (Live from Hoboken) [HD]",
+                                          "youtube_id":  "o48ISurl1AE",
+                                          "url":  "https://www.youtube.com/watch?v=o48ISurl1AE",
+                                          "duration_sec":  194
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Sharpest Lives (Live from Hoboken)",
+                       "album_id":  "OLAK5uy_kquVipbp5PW0GqJyvlYPbt287TZut9Zb8",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - The Sharpest Lives (Live from Hoboken) [HD]",
+                                          "youtube_id":  "oqSfOvrNzZQ",
+                                          "url":  "https://www.youtube.com/watch?v=oqSfOvrNzZQ",
+                                          "duration_sec":  199
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Helena (Live for BBC Radio 1\u0027s \"The Lock Up\", 2005)",
+                       "album_id":  "OLAK5uy_kJXKK9V396Se1S1e5vmZ9DRDRASe-pi-c",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Helena [Live for BBC Radio 1\u0027s \"The Lock Up\", 2005] (Audio)",
+                                          "youtube_id":  "VvN5kAjz7bI",
+                                          "url":  "https://www.youtube.com/watch?v=VvN5kAjz7bI",
+                                          "duration_sec":  202
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "I Don\u0027t Love You (Live from Sessions@AOL)",
+                       "album_id":  "OLAK5uy_nSndHAkPK4skzUBUwzZO_dlpoEx1TFkgg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Don\u0027t Love You (Live from Sessions@AOL)",
+                                          "youtube_id":  "RSNeNsApcRg",
+                                          "url":  "https://www.youtube.com/watch?v=RSNeNsApcRg",
+                                          "duration_sec":  236
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Cancer / House of Wolves (Live at O2 Music-Flash, E-Werk, Berlin, Germany, 10/14/2006) [B-Sides]",
+                       "album_id":  "OLAK5uy_lmOKq1WNXciB5aFFE8NKtK3N9iXRG0_F0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Cancer (Live at O2 Music-Flash, E-Werk, Berlin, Germany, 10/14/2006)",
+                                          "youtube_id":  "pGH7bwGRWmQ",
+                                          "url":  "https://www.youtube.com/watch?v=pGH7bwGRWmQ",
+                                          "duration_sec":  158
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "House of Wolves (Live at O2 Music-Flash, E-Werk, Berlin, Germany, 10/14/2006)",
+                                          "youtube_id":  "TIdn7Z_f8XU",
+                                          "url":  "https://www.youtube.com/watch?v=TIdn7Z_f8XU",
+                                          "duration_sec":  177
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Welcome to the Black Parade (Steve Aoki 10th Anniversary Remix)",
+                       "album_id":  "OLAK5uy_k45RvaUefR7qfLvTKmE947W0Im9Whrn3A",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Welcome to the Black Parade (Steve Aoki 10th Anniversary Remix)",
+                                          "youtube_id":  "d8cQhKUmaHs",
+                                          "url":  "https://www.youtube.com/watch?v=d8cQhKUmaHs",
+                                          "duration_sec":  210
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Five of Us Are Dying (Rough Mix)",
+                       "album_id":  "OLAK5uy_lwCf7l9GGVBjN8MruSok3D-x7h07ZizIM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - The Five Of Us Are Dying (Rough Mix) [Official Audio]",
+                                          "youtube_id":  "aPYh-RL6Lu8",
+                                          "url":  "https://www.youtube.com/watch?v=aPYh-RL6Lu8",
+                                          "duration_sec":  230
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "I\u0027m Not Okay (I Promise) (Live for BBC Radio 1\u0027s \"The Lock Up\", 2005)",
+                       "album_id":  "OLAK5uy_l1Povl2eBmUXpsa6TcfetR02KSl7qX8IM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - I\u0027m Not Okay (I Promise) [Live for BBC Radio 1\u0027s \"The Lock Up\", 2005] (Audio)",
+                                          "youtube_id":  "HeO1faumZUc",
+                                          "url":  "https://www.youtube.com/watch?v=HeO1faumZUc",
+                                          "duration_sec":  200
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Desolation Row [From \"Watchmen\"]",
+                       "album_id":  "OLAK5uy_nFQlTyMRELOu1aiLjUgVIgoNDe7kMQVqM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Chemical Romance - Desolation Row [Official Music Video]",
+                                          "youtube_id":  "FOuSxal8pf4",
+                                          "url":  "https://www.youtube.com/watch?v=FOuSxal8pf4",
+                                          "duration_sec":  191
+                                      }
+                                  ]
+                   }
+               ]
+}

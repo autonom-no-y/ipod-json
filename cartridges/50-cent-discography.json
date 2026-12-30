@@ -1,0 +1,1686 @@
+﻿{
+    "cartridge_title":  " discography",
+    "artist":  null,
+    "albums":  [
+                   {
+                       "album_title":  "Fightland",
+                       "album_id":  "OLAK5uy_k6JBgmIPxgUkKRl_ivBEpYOiiDdY_jt0E",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent feat. Sheff G, Sleepy Hallow \u0026 Jeremih - \"Fight Land\" | Official Music Video",
+                                          "youtube_id":  "Ue2toXGKQ00",
+                                          "url":  "https://www.youtube.com/watch?v=Ue2toXGKQ00",
+                                          "duration_sec":  127
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Animal Ambition: An Untamed Desire to Win",
+                       "album_id":  "OLAK5uy_kzj-0iXI53dUFE3eswgkuBQUcp0vlb6_w",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hold On",
+                                          "youtube_id":  "shbQo8LVLM8",
+                                          "url":  "https://www.youtube.com/watch?v=shbQo8LVLM8",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Don\u0027t Worry \u0027Bout It (Explicit)",
+                                          "youtube_id":  "bAlGoMGubYM",
+                                          "url":  "https://www.youtube.com/watch?v=bAlGoMGubYM",
+                                          "duration_sec":  171
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Animal Ambition",
+                                          "youtube_id":  "x3A0IlXpHNc",
+                                          "url":  "https://www.youtube.com/watch?v=x3A0IlXpHNc",
+                                          "duration_sec":  188
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Pilot",
+                                          "youtube_id":  "6Da3wPO85cM",
+                                          "url":  "https://www.youtube.com/watch?v=6Da3wPO85cM",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Smoke",
+                                          "youtube_id":  "Cj_ZitVCBrM",
+                                          "url":  "https://www.youtube.com/watch?v=Cj_ZitVCBrM",
+                                          "duration_sec":  231
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Everytime I Come Around",
+                                          "youtube_id":  "hpvSg6meCKk",
+                                          "url":  "https://www.youtube.com/watch?v=hpvSg6meCKk",
+                                          "duration_sec":  191
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Irregular Heartbeat",
+                                          "youtube_id":  "vkylzbsx4ns",
+                                          "url":  "https://www.youtube.com/watch?v=vkylzbsx4ns",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hustler",
+                                          "youtube_id":  "rCoOU9Esg-g",
+                                          "url":  "https://www.youtube.com/watch?v=rCoOU9Esg-g",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Twisted",
+                                          "youtube_id":  "jc4kQVwWYYA",
+                                          "url":  "https://www.youtube.com/watch?v=jc4kQVwWYYA",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Winners Circle",
+                                          "youtube_id":  "HmpvMyO3hXw",
+                                          "url":  "https://www.youtube.com/watch?v=HmpvMyO3hXw",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Chase The Paper",
+                                          "youtube_id":  "hgxDlruPwLI",
+                                          "url":  "https://www.youtube.com/watch?v=hgxDlruPwLI",
+                                          "duration_sec":  258
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Before I Self-Destruct",
+                       "album_id":  "OLAK5uy_mPa6jv1k1-zES4BlQNGSP2dt9Jli2uDvA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "The Invitation",
+                                          "youtube_id":  "Cdz_ZHsGpuE",
+                                          "url":  "https://www.youtube.com/watch?v=Cdz_ZHsGpuE",
+                                          "duration_sec":  175
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Then Days Went By",
+                                          "youtube_id":  "E07eMzL3pe0",
+                                          "url":  "https://www.youtube.com/watch?v=E07eMzL3pe0",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Death To My Enemies",
+                                          "youtube_id":  "JOTHblk2jCM",
+                                          "url":  "https://www.youtube.com/watch?v=JOTHblk2jCM",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "So Disrespectful",
+                                          "youtube_id":  "c4IPGVRl_NI",
+                                          "url":  "https://www.youtube.com/watch?v=c4IPGVRl_NI",
+                                          "duration_sec":  220
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Psycho",
+                                          "youtube_id":  "Q1qZRUQt_4c",
+                                          "url":  "https://www.youtube.com/watch?v=Q1qZRUQt_4c",
+                                          "duration_sec":  286
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hold Me Down",
+                                          "youtube_id":  "fvW84aVorH8",
+                                          "url":  "https://www.youtube.com/watch?v=fvW84aVorH8",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Crime Wave by 50 Cent (DIRTY) [CDQ High Quality] | 50 Cent Music",
+                                          "youtube_id":  "lu0amNoo1y0",
+                                          "url":  "https://www.youtube.com/watch?v=lu0amNoo1y0",
+                                          "duration_sec":  226
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Stretch (Crime Wave Pt 2) by 50 Cent - Official Movie Music Video HD | 50 Cent Music",
+                                          "youtube_id":  "7DBJ0LufsHg",
+                                          "url":  "https://www.youtube.com/watch?v=7DBJ0LufsHg",
+                                          "duration_sec":  481
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Strong Enough",
+                                          "youtube_id":  "LApemXqzxjc",
+                                          "url":  "https://www.youtube.com/watch?v=LApemXqzxjc",
+                                          "duration_sec":  183
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Get It Hot",
+                                          "youtube_id":  "Q9GPEnxooxI",
+                                          "url":  "https://www.youtube.com/watch?v=Q9GPEnxooxI",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gangsta’s Delight",
+                                          "youtube_id":  "PR7cyqm_Iiw",
+                                          "url":  "https://www.youtube.com/watch?v=PR7cyqm_Iiw",
+                                          "duration_sec":  195
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Got Swag",
+                                          "youtube_id":  "O__ZS_8mTlo",
+                                          "url":  "https://www.youtube.com/watch?v=O__ZS_8mTlo",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Baby By Me (Official Music Video) ft. Ne-Yo",
+                                          "youtube_id":  "lpxpHQ9ggUE",
+                                          "url":  "https://www.youtube.com/watch?v=lpxpHQ9ggUE",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Do You Think About Me (Official Music Video)",
+                                          "youtube_id":  "EX8sjbsJj-I",
+                                          "url":  "https://www.youtube.com/watch?v=EX8sjbsJj-I",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - OK, You\u0027re Right (Official Music Video)",
+                                          "youtube_id":  "h3rdQnZ_mV8",
+                                          "url":  "https://www.youtube.com/watch?v=h3rdQnZ_mV8",
+                                          "duration_sec":  264
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Could\u0027ve Been You",
+                                          "youtube_id":  "Q2fqveDAEP8",
+                                          "url":  "https://www.youtube.com/watch?v=Q2fqveDAEP8",
+                                          "duration_sec":  261
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Flight 187 by 50 Cent | 50 Cent Music",
+                                          "youtube_id":  "3wle7aaKAF0",
+                                          "url":  "https://www.youtube.com/watch?v=3wle7aaKAF0",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Man\u0027s World",
+                                          "youtube_id":  "HYAwJbNd1n8",
+                                          "url":  "https://www.youtube.com/watch?v=HYAwJbNd1n8",
+                                          "duration_sec":  172
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Curtis",
+                       "album_id":  "OLAK5uy_mc_HEWmgp1a3CInha71gJriQ1iMQR9aQ0",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Intro (Album Version (Explicit))",
+                                          "youtube_id":  "LjWqQOhM5yw",
+                                          "url":  "https://www.youtube.com/watch?v=LjWqQOhM5yw",
+                                          "duration_sec":  51
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Gun Go Off (Album Version (Explicit))",
+                                          "youtube_id":  "HaKrLi6QJwA",
+                                          "url":  "https://www.youtube.com/watch?v=HaKrLi6QJwA",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Man Down (Censored) (Album Version (Explicit))",
+                                          "youtube_id":  "KzCRsW9rrq0",
+                                          "url":  "https://www.youtube.com/watch?v=KzCRsW9rrq0",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Still Will (Official Music Video) ft. Akon",
+                                          "youtube_id":  "Hw3H7dS64-A",
+                                          "url":  "https://www.youtube.com/watch?v=Hw3H7dS64-A",
+                                          "duration_sec":  285
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - I Get Money (Official Music Video)",
+                                          "youtube_id":  "GO22Z0T3qPE",
+                                          "url":  "https://www.youtube.com/watch?v=GO22Z0T3qPE",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Come \u0026 Go (Album Version (Explicit))",
+                                          "youtube_id":  "fdh_NxDyPMQ",
+                                          "url":  "https://www.youtube.com/watch?v=fdh_NxDyPMQ",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Follow My Lead ft. Robin Thicke",
+                                          "youtube_id":  "t5efq9V4RFk",
+                                          "url":  "https://www.youtube.com/watch?v=t5efq9V4RFk",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Movin On Up (Album Version (Explicit))",
+                                          "youtube_id":  "_TL-fUxof7w",
+                                          "url":  "https://www.youtube.com/watch?v=_TL-fUxof7w",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Straight To The Bank (Official Music Video)",
+                                          "youtube_id":  "ZTEfInwgxVs",
+                                          "url":  "https://www.youtube.com/watch?v=ZTEfInwgxVs",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Amusement Park (Official Music Video)",
+                                          "youtube_id":  "TulMjeExtgk",
+                                          "url":  "https://www.youtube.com/watch?v=TulMjeExtgk",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fully Loaded Clip (Album Version (Explicit))",
+                                          "youtube_id":  "CM-hp3rSjUA",
+                                          "url":  "https://www.youtube.com/watch?v=CM-hp3rSjUA",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Peep Show (Album Version (Explicit))",
+                                          "youtube_id":  "K3SE5wpLa6A",
+                                          "url":  "https://www.youtube.com/watch?v=K3SE5wpLa6A",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fire (Album Version (Explicit))",
+                                          "youtube_id":  "qJ0UVagCzSo",
+                                          "url":  "https://www.youtube.com/watch?v=qJ0UVagCzSo",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All Of Me (Album Version (Explicit))",
+                                          "youtube_id":  "je1tsyMeIqc",
+                                          "url":  "https://www.youtube.com/watch?v=je1tsyMeIqc",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Curtis 187 (Album Version (Explicit))",
+                                          "youtube_id":  "ODiDHVvUNas",
+                                          "url":  "https://www.youtube.com/watch?v=ODiDHVvUNas",
+                                          "duration_sec":  238
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Touch The Sky (Album Version (Explicit))",
+                                          "youtube_id":  "hDRuTAwL3Dc",
+                                          "url":  "https://www.youtube.com/watch?v=hDRuTAwL3Dc",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Smile (I\u0027m Leavin) (Album Version (Explicit))",
+                                          "youtube_id":  "HI6KuKb_fEk",
+                                          "url":  "https://www.youtube.com/watch?v=HI6KuKb_fEk",
+                                          "duration_sec":  270
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Curtis",
+                       "album_id":  "OLAK5uy_lfKPKmu80eo_tFAeZMmhTFh4VC_s8HWYQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Intro (Album Version (Explicit))",
+                                          "youtube_id":  "Dp8BxoPf17Q",
+                                          "url":  "https://www.youtube.com/watch?v=Dp8BxoPf17Q",
+                                          "duration_sec":  51
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Gun Go Off (Album Version (Explicit))",
+                                          "youtube_id":  "FbA7Uj6Qk3A",
+                                          "url":  "https://www.youtube.com/watch?v=FbA7Uj6Qk3A",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Man Down (Censored) (Album Version (Explicit))",
+                                          "youtube_id":  "KRgqZ_coEi4",
+                                          "url":  "https://www.youtube.com/watch?v=KRgqZ_coEi4",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Still Will (Official Music Video) ft. Akon",
+                                          "youtube_id":  "Hw3H7dS64-A",
+                                          "url":  "https://www.youtube.com/watch?v=Hw3H7dS64-A",
+                                          "duration_sec":  285
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - I Get Money (Official Music Video)",
+                                          "youtube_id":  "GO22Z0T3qPE",
+                                          "url":  "https://www.youtube.com/watch?v=GO22Z0T3qPE",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Come \u0026 Go (Album Version (Explicit))",
+                                          "youtube_id":  "eKqnDX1-Cv8",
+                                          "url":  "https://www.youtube.com/watch?v=eKqnDX1-Cv8",
+                                          "duration_sec":  209
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Ayo Technology (Official Music Video) ft. Justin Timberlake",
+                                          "youtube_id":  "5RDSkR8_AQ0",
+                                          "url":  "https://www.youtube.com/watch?v=5RDSkR8_AQ0",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Follow My Lead ft. Robin Thicke",
+                                          "youtube_id":  "t5efq9V4RFk",
+                                          "url":  "https://www.youtube.com/watch?v=t5efq9V4RFk",
+                                          "duration_sec":  278
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Movin On Up (Album Version (Explicit))",
+                                          "youtube_id":  "rm9T_fIgCIM",
+                                          "url":  "https://www.youtube.com/watch?v=rm9T_fIgCIM",
+                                          "duration_sec":  205
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Straight To The Bank (Official Music Video)",
+                                          "youtube_id":  "ZTEfInwgxVs",
+                                          "url":  "https://www.youtube.com/watch?v=ZTEfInwgxVs",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Amusement Park (Official Music Video)",
+                                          "youtube_id":  "TulMjeExtgk",
+                                          "url":  "https://www.youtube.com/watch?v=TulMjeExtgk",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fully Loaded Clip (Album Version (Explicit))",
+                                          "youtube_id":  "ScMPKljtp5g",
+                                          "url":  "https://www.youtube.com/watch?v=ScMPKljtp5g",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Peep Show (Album Version (Explicit))",
+                                          "youtube_id":  "w9kd5hLqQ1g",
+                                          "url":  "https://www.youtube.com/watch?v=w9kd5hLqQ1g",
+                                          "duration_sec":  233
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Fire (Album Version (Explicit))",
+                                          "youtube_id":  "Jf9sHtoBpoY",
+                                          "url":  "https://www.youtube.com/watch?v=Jf9sHtoBpoY",
+                                          "duration_sec":  170
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "All Of Me (Album Version (Explicit))",
+                                          "youtube_id":  "DtBGtEYSpQY",
+                                          "url":  "https://www.youtube.com/watch?v=DtBGtEYSpQY",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Curtis 187 (Album Version (Explicit))",
+                                          "youtube_id":  "nfNzUvZE98A",
+                                          "url":  "https://www.youtube.com/watch?v=nfNzUvZE98A",
+                                          "duration_sec":  238
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Touch The Sky (Album Version (Explicit))",
+                                          "youtube_id":  "QQnhfARXb48",
+                                          "url":  "https://www.youtube.com/watch?v=QQnhfARXb48",
+                                          "duration_sec":  190
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Get Money (Forbes 1,2,3 Remix)",
+                                          "youtube_id":  "Lpt2f_xCUxA",
+                                          "url":  "https://www.youtube.com/watch?v=Lpt2f_xCUxA",
+                                          "duration_sec":  272
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "The Massacre",
+                       "album_id":  "OLAK5uy_nNyJbCeF967kQEkzTKr_ODQCSqk_XTKJQ",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Intro/ 50 Cent / The Massacre",
+                                          "youtube_id":  "XMjWFfh9EhE",
+                                          "url":  "https://www.youtube.com/watch?v=XMjWFfh9EhE",
+                                          "duration_sec":  42
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "In My Hood",
+                                          "youtube_id":  "JJfBWgXSAYg",
+                                          "url":  "https://www.youtube.com/watch?v=JJfBWgXSAYg",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - This Is 50",
+                                          "youtube_id":  "LzrKZkdK23k",
+                                          "url":  "https://www.youtube.com/watch?v=LzrKZkdK23k",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027m Supposed To Die Tonight",
+                                          "youtube_id":  "0xBBW4xRlpA",
+                                          "url":  "https://www.youtube.com/watch?v=0xBBW4xRlpA",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Piggy Bank",
+                                          "youtube_id":  "3dmtR9ao2r4",
+                                          "url":  "https://www.youtube.com/watch?v=3dmtR9ao2r4",
+                                          "duration_sec":  273
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - GATman And Robbin ft. Eminem",
+                                          "youtube_id":  "vhjEfkrESJc",
+                                          "url":  "https://www.youtube.com/watch?v=vhjEfkrESJc",
+                                          "duration_sec":  219
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Candy Shop (Official Music Video) ft. Olivia",
+                                          "youtube_id":  "SRcnnId15BA",
+                                          "url":  "https://www.youtube.com/watch?v=SRcnnId15BA",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Outta Control",
+                                          "youtube_id":  "SbhDo1AsKEA",
+                                          "url":  "https://www.youtube.com/watch?v=SbhDo1AsKEA",
+                                          "duration_sec":  202
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Get In My Car",
+                                          "youtube_id":  "ibX81eF7vyc",
+                                          "url":  "https://www.youtube.com/watch?v=ibX81eF7vyc",
+                                          "duration_sec":  246
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ski Mask Way",
+                                          "youtube_id":  "g5tTHbqV74Y",
+                                          "url":  "https://www.youtube.com/watch?v=g5tTHbqV74Y",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "A Baltimore Love Thing",
+                                          "youtube_id":  "OHqPhmGLBOg",
+                                          "url":  "https://www.youtube.com/watch?v=OHqPhmGLBOg",
+                                          "duration_sec":  258
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ryder Music",
+                                          "youtube_id":  "1XDovrRnDN4",
+                                          "url":  "https://www.youtube.com/watch?v=1XDovrRnDN4",
+                                          "duration_sec":  232
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Disco Inferno (Official Music Video)",
+                                          "youtube_id":  "GNqYWkiBHHw",
+                                          "url":  "https://www.youtube.com/watch?v=GNqYWkiBHHw",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Just A Lil Bit",
+                                          "youtube_id":  "GllEDACUbNo",
+                                          "url":  "https://www.youtube.com/watch?v=GllEDACUbNo",
+                                          "duration_sec":  258
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gunz Come Out",
+                                          "youtube_id":  "tTG_jdS_pHk",
+                                          "url":  "https://www.youtube.com/watch?v=tTG_jdS_pHk",
+                                          "duration_sec":  265
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "My Toy Soldier",
+                                          "youtube_id":  "HQuek68S6XE",
+                                          "url":  "https://www.youtube.com/watch?v=HQuek68S6XE",
+                                          "duration_sec":  225
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Position Of Power",
+                                          "youtube_id":  "ACJ8L66iCGI",
+                                          "url":  "https://www.youtube.com/watch?v=ACJ8L66iCGI",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Build You Up",
+                                          "youtube_id":  "UVpt5O6egeM",
+                                          "url":  "https://www.youtube.com/watch?v=UVpt5O6egeM",
+                                          "duration_sec":  176
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - God Gave Me Style",
+                                          "youtube_id":  "FgHrdRUwtfY",
+                                          "url":  "https://www.youtube.com/watch?v=FgHrdRUwtfY",
+                                          "duration_sec":  183
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "So Amazing",
+                                          "youtube_id":  "9feQ635FkSM",
+                                          "url":  "https://www.youtube.com/watch?v=9feQ635FkSM",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - I Don\u0027t Need \u0027Em",
+                                          "youtube_id":  "gT8PiISaPFQ",
+                                          "url":  "https://www.youtube.com/watch?v=gT8PiISaPFQ",
+                                          "duration_sec":  193
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Hate It Or Love It (G-Unit Remix)",
+                                          "youtube_id":  "LcrnbWhlE0c",
+                                          "url":  "https://www.youtube.com/watch?v=LcrnbWhlE0c",
+                                          "duration_sec":  264
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Get Rich Or Die Tryin\u0027",
+                       "album_id":  "OLAK5uy_ku8RrNFOUJi3tE3pw5qa2wptcCHf1hvRY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Intro",
+                                          "youtube_id":  "fT0C-imC3Ug",
+                                          "url":  "https://www.youtube.com/watch?v=fT0C-imC3Ug",
+                                          "duration_sec":  7
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "What Up Gangsta",
+                                          "youtube_id":  "94UmYrW5oto",
+                                          "url":  "https://www.youtube.com/watch?v=94UmYrW5oto",
+                                          "duration_sec":  180
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Patiently Waiting",
+                                          "youtube_id":  "AeHzHNGdLAU",
+                                          "url":  "https://www.youtube.com/watch?v=AeHzHNGdLAU",
+                                          "duration_sec":  289
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Many Men (Wish Death) (Dirty Version)",
+                                          "youtube_id":  "5D3crqpClPY",
+                                          "url":  "https://www.youtube.com/watch?v=5D3crqpClPY",
+                                          "duration_sec":  298
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - In Da Club (Official Music Video)",
+                                          "youtube_id":  "5qm8PH4xAss",
+                                          "url":  "https://www.youtube.com/watch?v=5qm8PH4xAss",
+                                          "duration_sec":  248
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "High All The Time",
+                                          "youtube_id":  "RVc5-GDnztI",
+                                          "url":  "https://www.youtube.com/watch?v=RVc5-GDnztI",
+                                          "duration_sec":  270
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Heat (Official Music Video)",
+                                          "youtube_id":  "LZIc8VSonVY",
+                                          "url":  "https://www.youtube.com/watch?v=LZIc8VSonVY",
+                                          "duration_sec":  262
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "If I Can\u0027t",
+                                          "youtube_id":  "JaM83rCSB7k",
+                                          "url":  "https://www.youtube.com/watch?v=JaM83rCSB7k",
+                                          "duration_sec":  197
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Blood Hound",
+                                          "youtube_id":  "467eniyf5NY",
+                                          "url":  "https://www.youtube.com/watch?v=467eniyf5NY",
+                                          "duration_sec":  240
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Back Down (Official Music Video)",
+                                          "youtube_id":  "4iPJ3gSaPrI",
+                                          "url":  "https://www.youtube.com/watch?v=4iPJ3gSaPrI",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "P.I.M.P.",
+                                          "youtube_id":  "N3xU63cBj0U",
+                                          "url":  "https://www.youtube.com/watch?v=N3xU63cBj0U",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Like My Style",
+                                          "youtube_id":  "O3m2BPZjCVU",
+                                          "url":  "https://www.youtube.com/watch?v=O3m2BPZjCVU",
+                                          "duration_sec":  194
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Poor Lil Rich",
+                                          "youtube_id":  "kj-lgYpA6qk",
+                                          "url":  "https://www.youtube.com/watch?v=kj-lgYpA6qk",
+                                          "duration_sec":  200
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - 21 Questions (Official Music Video) ft. Nate Dogg",
+                                          "youtube_id":  "cDMhlvbOFaM",
+                                          "url":  "https://www.youtube.com/watch?v=cDMhlvbOFaM",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Don\u0027t Push Me",
+                                          "youtube_id":  "0ukAb08vTzY",
+                                          "url":  "https://www.youtube.com/watch?v=0ukAb08vTzY",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Gotta Make It To Heaven",
+                                          "youtube_id":  "eCSvRxlgaD0",
+                                          "url":  "https://www.youtube.com/watch?v=eCSvRxlgaD0",
+                                          "duration_sec":  241
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Wanksta (Official Music Video)",
+                                          "youtube_id":  "ShOQQOy5pf8",
+                                          "url":  "https://www.youtube.com/watch?v=ShOQQOy5pf8",
+                                          "duration_sec":  229
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "U Not Like Me",
+                                          "youtube_id":  "0s-B8P1rE-A",
+                                          "url":  "https://www.youtube.com/watch?v=0s-B8P1rE-A",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Lifes On The Line",
+                                          "youtube_id":  "NoMB9qtmJMU",
+                                          "url":  "https://www.youtube.com/watch?v=NoMB9qtmJMU",
+                                          "duration_sec":  219
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Best Of 50 Cent",
+                       "album_id":  "OLAK5uy_ntBPU369aRKdlRPAEAn86Zcyp0U2cFS3c",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - In Da Club (Official Music Video)",
+                                          "youtube_id":  "5qm8PH4xAss",
+                                          "url":  "https://www.youtube.com/watch?v=5qm8PH4xAss",
+                                          "duration_sec":  248
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - 21 Questions (Official Music Video) ft. Nate Dogg",
+                                          "youtube_id":  "cDMhlvbOFaM",
+                                          "url":  "https://www.youtube.com/watch?v=cDMhlvbOFaM",
+                                          "duration_sec":  259
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "P.I.M.P.",
+                                          "youtube_id":  "36izdmWF4aI",
+                                          "url":  "https://www.youtube.com/watch?v=36izdmWF4aI",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Disco Inferno (Official Music Video)",
+                                          "youtube_id":  "GNqYWkiBHHw",
+                                          "url":  "https://www.youtube.com/watch?v=GNqYWkiBHHw",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Candy Shop (Official Music Video) ft. Olivia",
+                                          "youtube_id":  "SRcnnId15BA",
+                                          "url":  "https://www.youtube.com/watch?v=SRcnnId15BA",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Just A Lil Bit",
+                                          "youtube_id":  "GllEDACUbNo",
+                                          "url":  "https://www.youtube.com/watch?v=GllEDACUbNo",
+                                          "duration_sec":  258
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Outta Control ft. Mobb Deep",
+                                          "youtube_id":  "Z3Oux1lN__4",
+                                          "url":  "https://www.youtube.com/watch?v=Z3Oux1lN__4",
+                                          "duration_sec":  267
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Hustler\u0027s Ambition",
+                                          "youtube_id":  "juoggmbU1qw",
+                                          "url":  "https://www.youtube.com/watch?v=juoggmbU1qw",
+                                          "duration_sec":  293
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Best Friend (Official Music Video) ft. Olivia",
+                                          "youtube_id":  "b-Zw5A5NDLI",
+                                          "url":  "https://www.youtube.com/watch?v=b-Zw5A5NDLI",
+                                          "duration_sec":  251
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Window Shopper (Official Music Video)",
+                                          "youtube_id":  "bFLow5StvvU",
+                                          "url":  "https://www.youtube.com/watch?v=bFLow5StvvU",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Ayo Technology (Official Music Video) ft. Justin Timberlake",
+                                          "youtube_id":  "5RDSkR8_AQ0",
+                                          "url":  "https://www.youtube.com/watch?v=5RDSkR8_AQ0",
+                                          "duration_sec":  249
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - I Get Money (Official Music Video)",
+                                          "youtube_id":  "GO22Z0T3qPE",
+                                          "url":  "https://www.youtube.com/watch?v=GO22Z0T3qPE",
+                                          "duration_sec":  234
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Straight To The Bank (Official Music Video)",
+                                          "youtube_id":  "ZTEfInwgxVs",
+                                          "url":  "https://www.youtube.com/watch?v=ZTEfInwgxVs",
+                                          "duration_sec":  207
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Still Will (Official Music Video) ft. Akon",
+                                          "youtube_id":  "Hw3H7dS64-A",
+                                          "url":  "https://www.youtube.com/watch?v=Hw3H7dS64-A",
+                                          "duration_sec":  285
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Get Up (Official Music Video)",
+                                          "youtube_id":  "rSg4m1hpEFI",
+                                          "url":  "https://www.youtube.com/watch?v=rSg4m1hpEFI",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Get It In",
+                                          "youtube_id":  "6TsAEHC-epA",
+                                          "url":  "https://www.youtube.com/watch?v=6TsAEHC-epA",
+                                          "duration_sec":  201
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Baby By Me (Official Music Video) ft. Ne-Yo",
+                                          "youtube_id":  "lpxpHQ9ggUE",
+                                          "url":  "https://www.youtube.com/watch?v=lpxpHQ9ggUE",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "How To Rob",
+                                          "youtube_id":  "AasW2Lz8nt0",
+                                          "url":  "https://www.youtube.com/watch?v=AasW2Lz8nt0",
+                                          "duration_sec":  265
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Live At The Hard Rock",
+                       "album_id":  "OLAK5uy_nxd3DxPu_Vac3hJYIJUuVQBs4SQFlyTv4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Ayo Technology (Live At The Hard Rock)",
+                                          "youtube_id":  "6REpu5VhP64",
+                                          "url":  "https://www.youtube.com/watch?v=6REpu5VhP64",
+                                          "duration_sec":  117
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Get Money (Live At The Hard Rock)",
+                                          "youtube_id":  "NtPucP0j910",
+                                          "url":  "https://www.youtube.com/watch?v=NtPucP0j910",
+                                          "duration_sec":  101
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "In Da Club (Live At The Hard Rock)",
+                                          "youtube_id":  "dow6WiI6cdo",
+                                          "url":  "https://www.youtube.com/watch?v=dow6WiI6cdo",
+                                          "duration_sec":  106
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Candy Shop (LIve At The Hard Rock)",
+                                          "youtube_id":  "QytEaej0_H0",
+                                          "url":  "https://www.youtube.com/watch?v=QytEaej0_H0",
+                                          "duration_sec":  186
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Follow My Lead (Live At The Hard Rock)",
+                                          "youtube_id":  "Izwc_llTJCA",
+                                          "url":  "https://www.youtube.com/watch?v=Izwc_llTJCA",
+                                          "duration_sec":  147
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Straight To The Bank (Live At The Hard Rock)",
+                                          "youtube_id":  "34DdYMc1Ch4",
+                                          "url":  "https://www.youtube.com/watch?v=34DdYMc1Ch4",
+                                          "duration_sec":  174
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Just A Lil Bit (Live At The Hard Rock)",
+                                          "youtube_id":  "OwqWz_rUJjE",
+                                          "url":  "https://www.youtube.com/watch?v=OwqWz_rUJjE",
+                                          "duration_sec":  94
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Amusement Park (Live At The Hard Rock)",
+                                          "youtube_id":  "DOcQDiFm0KI",
+                                          "url":  "https://www.youtube.com/watch?v=DOcQDiFm0KI",
+                                          "duration_sec":  108
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Prayed Up",
+                       "album_id":  "OLAK5uy_noE4A7j4npaRsWC9FwkuHPWEF1z45yI50",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Prayed Up",
+                                          "youtube_id":  "4DNyoz7kt3Q",
+                                          "url":  "https://www.youtube.com/watch?v=4DNyoz7kt3Q",
+                                          "duration_sec":  193
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Wish Me Luck (Extended Version)",
+                       "album_id":  "OLAK5uy_l9fEyCDKTsLITbKbjeFEdTMZveaMPfuVk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent feat. Snoop Dogg, Moneybagg Yo \u0026 Charlie Wilson - \"Wish Me Luck\" | Official Lyric Video",
+                                          "youtube_id":  "lZYX8nvSNPc",
+                                          "url":  "https://www.youtube.com/watch?v=lZYX8nvSNPc",
+                                          "duration_sec":  180
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Part of The Game",
+                       "album_id":  "OLAK5uy_mUnf7_yXzub9-czIpRSlzWUU9u8pWJSXA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Extended Version | 50 Cent feat. NLE Choppa \u0026 Rileyy Lanez - \"Part of the Game\" | Video",
+                                          "youtube_id":  "Y4FLdCE-g7A",
+                                          "url":  "https://www.youtube.com/watch?v=Y4FLdCE-g7A",
+                                          "duration_sec":  260
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Crazy (feat. PnB Rock)",
+                       "album_id":  "OLAK5uy_mez00k6Me0a8kVzaXZVEbT6Wyb5U4fAfI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Crazy (feat. PnB Rock) - Official Audio!",
+                                          "youtube_id":  "owrjSDwOSk0",
+                                          "url":  "https://www.youtube.com/watch?v=owrjSDwOSk0",
+                                          "duration_sec":  253
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Faded",
+                       "album_id":  "OLAK5uy_lNTUMg3-oT77uNtDWBUTUMx3wHHFpNvgA",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Faded",
+                                          "youtube_id":  "bEimQ6BE074",
+                                          "url":  "https://www.youtube.com/watch?v=bEimQ6BE074",
+                                          "duration_sec":  204
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Háblame Bajito",
+                       "album_id":  "OLAK5uy_n0CjFp_3o0CKGZCuE_IcVKcaw3WQj1zDo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Abraham Mateo, 50 Cent, Austin Mahone - Háblame Bajito (Video Oficial)",
+                                          "youtube_id":  "5gVIQVlX8x4",
+                                          "url":  "https://www.youtube.com/watch?v=5gVIQVlX8x4",
+                                          "duration_sec":  271
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Still Think I\u0027m Nothing (feat. Jeremih)",
+                       "album_id":  "OLAK5uy_k8ZwEEXeSEKOJcI4OLcbnkIQM5o40IALg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - \"Still Think Im Nothing\" Feat Jeremih - OFFICIAL VIDEO!",
+                                          "youtube_id":  "HFd6zNZoa6w",
+                                          "url":  "https://www.youtube.com/watch?v=HFd6zNZoa6w",
+                                          "duration_sec":  211
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "No Romeo No Juliet",
+                       "album_id":  "OLAK5uy_m7YhuOPLN325MNGnKnQbzUu4yKHJjzI3M",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - No Romeo No Juliet ft. Chris Brown (Official Music Video)",
+                                          "youtube_id":  "UFTyeXVQ0Ko",
+                                          "url":  "https://www.youtube.com/watch?v=UFTyeXVQ0Ko",
+                                          "duration_sec":  294
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "I\u0027m The Man",
+                       "album_id":  "OLAK5uy_mA0o2cnPUQzk7254cOJMIxzVjaG0lH3yM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - I\u0027m The Man (ft. Sonny Digital)",
+                                          "youtube_id":  "p5XtvhR4oUY",
+                                          "url":  "https://www.youtube.com/watch?v=p5XtvhR4oUY",
+                                          "duration_sec":  236
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Too Rich For The Bitch",
+                       "album_id":  "OLAK5uy_n3zU2J46ZP4HvagW6y-RGMKIen30gjqZc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Too Rich (Official Music Video)",
+                                          "youtube_id":  "__s3L7yZCzc",
+                                          "url":  "https://www.youtube.com/watch?v=__s3L7yZCzc",
+                                          "duration_sec":  180
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "9 Shots",
+                       "album_id":  "OLAK5uy_lmRtbkNyRXVQZj3TRu26DKbA4XpOyetVU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "9 Shots",
+                                          "youtube_id":  "JVPsMt-t98M",
+                                          "url":  "https://www.youtube.com/watch?v=JVPsMt-t98M",
+                                          "duration_sec":  134
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Get Low",
+                       "album_id":  "OLAK5uy_n5cIER6yui8LN6x4NXvy-X2PGqic9gq2o",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Get Low (Lyric Video) ft. Jeremih, T.I., 2 Chainz",
+                                          "youtube_id":  "C3XWFJpeU4I",
+                                          "url":  "https://www.youtube.com/watch?v=C3XWFJpeU4I",
+                                          "duration_sec":  254
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Big Rich Town",
+                       "album_id":  "OLAK5uy_nKN5fby3fD4lkIHrHIXwF4lUakTSH8OQg",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent -  Big Rich Town (feat. Joe)",
+                                          "youtube_id":  "GK-FsdSMeno",
+                                          "url":  "https://www.youtube.com/watch?v=GK-FsdSMeno",
+                                          "duration_sec":  169
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "We Up",
+                       "album_id":  "OLAK5uy_k9Mje-2PfL50JIfMmSmVYBnGtc6pVttuI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - We Up (Explicit) ft. Kendrick Lamar",
+                                          "youtube_id":  "-6jhuhsG-7w",
+                                          "url":  "https://www.youtube.com/watch?v=-6jhuhsG-7w",
+                                          "duration_sec":  200
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Major Distribution",
+                       "album_id":  "OLAK5uy_nnxFKzm1RMBeBeyVJfpXjXROh3ofgZf24",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Major Distribution (Explicit) ft. Snoop Dogg, Young Jeezy",
+                                          "youtube_id":  "WDM4Xdnb9w4",
+                                          "url":  "https://www.youtube.com/watch?v=WDM4Xdnb9w4",
+                                          "duration_sec":  264
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "My Life",
+                       "album_id":  "OLAK5uy_nGZ8jBO74i3XsMWVtKF-NB9F86ATR0cNk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - My Life ft. Eminem, Adam Levine",
+                                          "youtube_id":  "cN4fNaUAMbA",
+                                          "url":  "https://www.youtube.com/watch?v=cN4fNaUAMbA",
+                                          "duration_sec":  245
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "I Just Wanna",
+                       "album_id":  "OLAK5uy_kF2ax1yDsCSryma4VclEjdHu_SEWdJ5Ms",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I Just Wanna feat. Tony Yayo by 50 Cent (Official Music Video) | 50 Cent Music",
+                                          "youtube_id":  "OxWMsxa5uVk",
+                                          "url":  "https://www.youtube.com/watch?v=OxWMsxa5uVk",
+                                          "duration_sec":  232
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "First Date",
+                       "album_id":  "OLAK5uy_n3mwmbBhu6wVWuUSUNDny6q6XHO8QBl90",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "First Date by 50 Cent (Official Music Video) | 50 Cent Music",
+                                          "youtube_id":  "GmVK6LJUL9E",
+                                          "url":  "https://www.youtube.com/watch?v=GmVK6LJUL9E",
+                                          "duration_sec":  193
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "New Day",
+                       "album_id":  "OLAK5uy_kGMx0b_jL5_qkyDmNbP6OJJkAeQ9sxqP4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "New Day by 50 Cent (Lyrics Video) | 50 Cent Music",
+                                          "youtube_id":  "la6Jq1Zj_vY",
+                                          "url":  "https://www.youtube.com/watch?v=la6Jq1Zj_vY",
+                                          "duration_sec":  266
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Wait Until Tonight",
+                       "album_id":  "OLAK5uy_nQeFZLrxJPQYPDUYB1lBjZrUhuDG4yORk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Wait Until Tonight by 50 Cent (Official Music Video) | 50 Cent Music",
+                                          "youtube_id":  "2uigFj59UTg",
+                                          "url":  "https://www.youtube.com/watch?v=2uigFj59UTg",
+                                          "duration_sec":  224
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Outlaw",
+                       "album_id":  "OLAK5uy_m1YtoisDftJgdEh5ZHSVCpNI0trC5JSmM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Outlaw by 50 Cent (Official | HQ | with Lyrics) | 50 Cent Music",
+                                          "youtube_id":  "XpcQNUxQ_fI",
+                                          "url":  "https://www.youtube.com/watch?v=XpcQNUxQ_fI",
+                                          "duration_sec":  197
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Baby By Me",
+                       "album_id":  "OLAK5uy_nprX7e8d-SXmk1gj8VP-MSNixKEVY3AEo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Baby By Me (Radio Edit)",
+                                          "youtube_id":  "eJKisqQlt8w",
+                                          "url":  "https://www.youtube.com/watch?v=eJKisqQlt8w",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Baby By Me",
+                                          "youtube_id":  "tQ9ez2KIZdI",
+                                          "url":  "https://www.youtube.com/watch?v=tQ9ez2KIZdI",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Baby By Me (A Cappella)",
+                                          "youtube_id":  "VtoEJ6sMk1o",
+                                          "url":  "https://www.youtube.com/watch?v=VtoEJ6sMk1o",
+                                          "duration_sec":  214
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Baby By Me (Instrumental)",
+                                          "youtube_id":  "mieRIXZsIzU",
+                                          "url":  "https://www.youtube.com/watch?v=mieRIXZsIzU",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Baby By Me (Official Music Video) ft. Ne-Yo",
+                                          "youtube_id":  "lpxpHQ9ggUE",
+                                          "url":  "https://www.youtube.com/watch?v=lpxpHQ9ggUE",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Baby By Me (Official Music Video) ft. Ne-Yo",
+                                          "youtube_id":  "lpxpHQ9ggUE",
+                                          "url":  "https://www.youtube.com/watch?v=lpxpHQ9ggUE",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Baby By Me (A Cappella)",
+                                          "youtube_id":  "m8-omTkCbYo",
+                                          "url":  "https://www.youtube.com/watch?v=m8-omTkCbYo",
+                                          "duration_sec":  218
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Baby By Me (Instrumental)",
+                                          "youtube_id":  "EsZqq17ssyE",
+                                          "url":  "https://www.youtube.com/watch?v=EsZqq17ssyE",
+                                          "duration_sec":  215
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "OK, You\u0027re Right",
+                       "album_id":  "OLAK5uy_k8fce3NYY5wwGmUU9LZqMopXPvGiPJm4o",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - OK, You\u0027re Right (Official Music Video)",
+                                          "youtube_id":  "h3rdQnZ_mV8",
+                                          "url":  "https://www.youtube.com/watch?v=h3rdQnZ_mV8",
+                                          "duration_sec":  264
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Baby By Me",
+                       "album_id":  "OLAK5uy_l793XRi0efY3tjmdzepdUuHj3FMRMf6o4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Baby By Me",
+                                          "youtube_id":  "MXOhvgOyJ98",
+                                          "url":  "https://www.youtube.com/watch?v=MXOhvgOyJ98",
+                                          "duration_sec":  213
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Baby By Me (Official Music Video) ft. Ne-Yo",
+                                          "youtube_id":  "lpxpHQ9ggUE",
+                                          "url":  "https://www.youtube.com/watch?v=lpxpHQ9ggUE",
+                                          "duration_sec":  236
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Get Up",
+                       "album_id":  "OLAK5uy_mNYwNbZ9hxhNP5RL28bJbqto-hI6yw-6k",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Get Up (Official Music Video)",
+                                          "youtube_id":  "rSg4m1hpEFI",
+                                          "url":  "https://www.youtube.com/watch?v=rSg4m1hpEFI",
+                                          "duration_sec":  201
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Ayo Technology (Radio Edit)",
+                       "album_id":  "OLAK5uy_kbCMSwsuSEI6X_tlA7q4QgqVqnSyb0kpw",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Ayo Technology (Official Music Video) ft. Justin Timberlake",
+                                          "youtube_id":  "5RDSkR8_AQ0",
+                                          "url":  "https://www.youtube.com/watch?v=5RDSkR8_AQ0",
+                                          "duration_sec":  249
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Still Will",
+                       "album_id":  "OLAK5uy_mvCxP4jyILJnha3sido2xHeUm4wke1drI",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Still Will (Official Music Video) ft. Akon",
+                                          "youtube_id":  "Hw3H7dS64-A",
+                                          "url":  "https://www.youtube.com/watch?v=Hw3H7dS64-A",
+                                          "duration_sec":  285
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Window Shopper",
+                       "album_id":  "OLAK5uy_kdJpqQRoGsQuRrM8H642jr3SJZOqaltHM",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Window Shopper (Official Music Video)",
+                                          "youtube_id":  "bFLow5StvvU",
+                                          "url":  "https://www.youtube.com/watch?v=bFLow5StvvU",
+                                          "duration_sec":  227
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027ll Whip Ya Head Boy",
+                                          "youtube_id":  "6SwFSPdARbM",
+                                          "url":  "https://www.youtube.com/watch?v=6SwFSPdARbM",
+                                          "duration_sec":  236
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Window Shopper (Instrumental)",
+                                          "youtube_id":  "6fSEYgyNvYQ",
+                                          "url":  "https://www.youtube.com/watch?v=6fSEYgyNvYQ",
+                                          "duration_sec":  192
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Outta Control",
+                       "album_id":  "OLAK5uy_nEc1daKMRnhqkiqsRn5J8FpF1xXhX2szo",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Outta Control ft. Mobb Deep",
+                                          "youtube_id":  "Z3Oux1lN__4",
+                                          "url":  "https://www.youtube.com/watch?v=Z3Oux1lN__4",
+                                          "duration_sec":  267
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Outta Control",
+                                          "youtube_id":  "rfCnXS_sl4s",
+                                          "url":  "https://www.youtube.com/watch?v=rfCnXS_sl4s",
+                                          "duration_sec":  204
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Outta Control (Remix / Instrumental)",
+                                          "youtube_id":  "ENt_HuJR_aA",
+                                          "url":  "https://www.youtube.com/watch?v=ENt_HuJR_aA",
+                                          "duration_sec":  250
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Candy Shop",
+                       "album_id":  "OLAK5uy_kaZy29jGfdiTmnnjZeUk3j5GyM9AwQ7Sk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Candy Shop (Official Music Video) ft. Olivia",
+                                          "youtube_id":  "SRcnnId15BA",
+                                          "url":  "https://www.youtube.com/watch?v=SRcnnId15BA",
+                                          "duration_sec":  250
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Candy Shop (Official Music Video) ft. Olivia",
+                                          "youtube_id":  "SRcnnId15BA",
+                                          "url":  "https://www.youtube.com/watch?v=SRcnnId15BA",
+                                          "duration_sec":  250
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Disco Inferno",
+                       "album_id":  "OLAK5uy_kYjialz0niQgph-viKae2eUFN9TsRVVy4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Disco Inferno (Official Music Video)",
+                                          "youtube_id":  "GNqYWkiBHHw",
+                                          "url":  "https://www.youtube.com/watch?v=GNqYWkiBHHw",
+                                          "duration_sec":  215
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Disco Inferno (Official Music Video)",
+                                          "youtube_id":  "GNqYWkiBHHw",
+                                          "url":  "https://www.youtube.com/watch?v=GNqYWkiBHHw",
+                                          "duration_sec":  215
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "If I Can\u0027t",
+                       "album_id":  "OLAK5uy_nlR8Lp56cUhHbqBoXMyVA8guZfRSQY2eU",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "If I Can\u0027t",
+                                          "youtube_id":  "gUoZ9D-Vlw0",
+                                          "url":  "https://www.youtube.com/watch?v=gUoZ9D-Vlw0",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "In Da Club (Live In New York City)",
+                                          "youtube_id":  "kLMflRDKyI0",
+                                          "url":  "https://www.youtube.com/watch?v=kLMflRDKyI0",
+                                          "duration_sec":  199
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "What Up Gangsta (Live In New York City)",
+                                          "youtube_id":  "ym1ApiAgKtg",
+                                          "url":  "https://www.youtube.com/watch?v=ym1ApiAgKtg",
+                                          "duration_sec":  117
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "I\u0027m The Man (Remix)",
+                       "album_id":  "OLAK5uy_nAAi8lM7rRh9NeJxLMI_1DnOh56xRGECk",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - I\u0027m The Man (Remix ft. Chris Brown) [CDQ / Dirty]",
+                                          "youtube_id":  "Yltq23WMK04",
+                                          "url":  "https://www.youtube.com/watch?v=Yltq23WMK04",
+                                          "duration_sec":  236
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Baby by Me (Digital Dog Club Remix)",
+                       "album_id":  "OLAK5uy_nmTR2BrS2rqDPc35yg0u-SxEd7mNtDdIc",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Baby By Me (Feat. Ne-Yo) (Digital Dog Club Remix)",
+                                          "youtube_id":  "rqIzWsCFxRc",
+                                          "url":  "https://www.youtube.com/watch?v=rqIzWsCFxRc",
+                                          "duration_sec":  360
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Baby By Me (Max Sanna \u0026 Steve Pitron Extended Remix)",
+                       "album_id":  "OLAK5uy_mBBKYjLYiPBkLxqI0IigdAtghKHf5wgj4",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "Baby By Me (Feat. Ne-Yo) (Max Sanna \u0026 Steve Pitron Extended)",
+                                          "youtube_id":  "QTjOlT2oA80",
+                                          "url":  "https://www.youtube.com/watch?v=QTjOlT2oA80",
+                                          "duration_sec":  348
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "I\u0027ll  Whip Ya Head Boy (Remix)",
+                       "album_id":  "OLAK5uy_n5bAfGjNrUv_7xNNekKfif0JtNHseNM9o",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027ll Whip Ya Head Boy (Remix (Edited Version))",
+                                          "youtube_id":  "OEraJPsOak0",
+                                          "url":  "https://www.youtube.com/watch?v=OEraJPsOak0",
+                                          "duration_sec":  298
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Best Friend (Remix)",
+                       "album_id":  "OLAK5uy_l_15-vJNDCQE3jIpv0VBYq6dtjYe2A97U",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Best Friend (Official Music Video) ft. Olivia",
+                                          "youtube_id":  "b-Zw5A5NDLI",
+                                          "url":  "https://www.youtube.com/watch?v=b-Zw5A5NDLI",
+                                          "duration_sec":  251
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "I\u0027ll  Whip Ya Head Boy",
+                       "album_id":  "OLAK5uy_nCDR1AtGvXAb5Wd2Jaa4Jbj6ar7DkVsrY",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "I\u0027ll Whip Ya Head Boy (Remix (Explicit Version))",
+                                          "youtube_id":  "e-7iuid-tgk",
+                                          "url":  "https://www.youtube.com/watch?v=e-7iuid-tgk",
+                                          "duration_sec":  299
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "Outta Control (Remix)",
+                       "album_id":  "OLAK5uy_nClBsoSV5MS9RP6qQa1gx558HRgG0TB5o",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Outta Control ft. Mobb Deep",
+                                          "youtube_id":  "Z3Oux1lN__4",
+                                          "url":  "https://www.youtube.com/watch?v=Z3Oux1lN__4",
+                                          "duration_sec":  267
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "50 Cent - Outta Control ft. Mobb Deep",
+                                          "youtube_id":  "Z3Oux1lN__4",
+                                          "url":  "https://www.youtube.com/watch?v=Z3Oux1lN__4",
+                                          "duration_sec":  267
+                                      }
+                                  ]
+                   },
+                   {
+                       "album_title":  "P.I.M.P.",
+                       "album_id":  "OLAK5uy_k6aqMTV7oeur5HIlhbS-4HCXLH3tUcQao",
+                       "artist":  null,
+                       "tracks":  [
+                                      {
+                                          "track_number":  null,
+                                          "title":  "P.I.M.P. (Snoop Dog Remix (Edited))",
+                                          "youtube_id":  "TbZ4EJO7SCc",
+                                          "url":  "https://www.youtube.com/watch?v=TbZ4EJO7SCc",
+                                          "duration_sec":  256
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "P.I.M.P.",
+                                          "youtube_id":  "KerJtlH5fts",
+                                          "url":  "https://www.youtube.com/watch?v=KerJtlH5fts",
+                                          "duration_sec":  288
+                                      },
+                                      {
+                                          "track_number":  null,
+                                          "title":  "P.I.M.P. (Snoop Dog Remix / Instrumental)",
+                                          "youtube_id":  "TDPxa-lwzec",
+                                          "url":  "https://www.youtube.com/watch?v=TDPxa-lwzec",
+                                          "duration_sec":  287
+                                      }
+                                  ]
+                   }
+               ]
+}
