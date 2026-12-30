@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Sam Cooke discography",
+    "artist":  "Sam Cooke",
     "albums":  [
                    {
                        "album_title":  null,
                        "album_id":  null,
-                       "artist":  null,
+                       "artist":  "Sam Cooke",
                        "tracks":  [
                                       {
                                           "track_number":  null,

@@ -1,11 +1,11 @@
 ﻿{
-    "cartridge_title":  " discography",
-    "artist":  null,
+    "cartridge_title":  "Dr Dre discography",
+    "artist":  "Dr Dre",
     "albums":  [
                    {
                        "album_title":  null,
                        "album_id":  null,
-                       "artist":  null,
+                       "artist":  "Dr Dre",
                        "tracks":  [
                                       {
                                           "track_number":  null,

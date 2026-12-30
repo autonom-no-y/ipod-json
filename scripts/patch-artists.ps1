@@ -1,15 +1,25 @@
 param(
     [string]$CartridgesPath = "cartridges",
-    [string]$CatalogPath = "catalog.json"
+    [string]$CatalogPath = "catalog.json",
+    [string]$CsvPath = "artists.csv"
 )
 
 function SlugToName($slug) {
-    # Remove trailing -discography, title-case each word
     $name = $slug -replace '-discography$', ''
     ($name -split '-' | ForEach-Object {
-        if ($_ -match '^\d+$') { $_ }  # keep numbers as-is
+        if ($_ -match '^\d+$') { $_ }
         else { $_.Substring(0,1).ToUpper() + $_.Substring(1) }
     }) -join ' '
+}
+
+# Build lookup: output_name -> artist
+$lookup = @{}
+if (Test-Path $CsvPath) {
+    Import-Csv $CsvPath | ForEach-Object {
+        if ($_.output_name -and $_.artist) {
+            $lookup[$_.output_name] = $_.artist
+        }
+    }
 }
 
 $files = Get-ChildItem $CartridgesPath -Filter '*.json'
@@ -18,10 +28,10 @@ $patched = 0
 foreach ($file in $files) {
     $json = Get-Content $file.FullName -Raw | ConvertFrom-Json
 
-    if ($json.artist -ne $null -and $json.cartridge_title -notmatch '^ discography') { continue }
+
 
     $slug = $file.BaseName
-    $artist = SlugToName $slug
+    $artist = if ($lookup.ContainsKey($slug)) { $lookup[$slug] } else { SlugToName $slug }
     $json.artist = $artist
     $json.cartridge_title = "$artist discography"
 
