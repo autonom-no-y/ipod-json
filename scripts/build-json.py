@@ -11,5 +11,4 @@ def csv_to_json(csv_path, json_path):
         json.dump(rows, f, ensure_ascii=False, indent=2)
     print(f"Written {len(rows)} rows -> {json_path}")
 
-csv_to_json(os.path.join(ROOT, "artists.csv"),       os.path.join(ROOT, "artists.json"))
-csv_to_json(os.path.join(ROOT, "topic-artists.csv"), os.path.join(ROOT, "topic-artists.json"))
+csv_to_json(os.path.join(ROOT, "artists.csv"), os.path.join(ROOT, "artists.json"))
