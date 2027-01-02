@@ -15,17 +15,16 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Download albums.csv from ipod-covers
-        env:
-          DISPATCH_TOKEN: ${{ secrets.DISPATCH_TOKEN }}
-        run: |
-          curl -s -L \
-            -H "Authorization: Bearer $DISPATCH_TOKEN" \
-            -H "Accept: application/vnd.github.raw+json" \
-            -H "Cache-Control: no-cache" \
-            -H "Pragma: no-cache" \
-            "https://api.github.com/repos/autonom-no-y/ipod-covers/git/blobs/$(curl -s -H 'Authorization: Bearer '$DISPATCH_TOKEN -H 'Accept: application/vnd.github+json' https://api.github.com/repos/autonom-no-y/ipod-covers/contents/albums.csv | python3 -c 'import sys,json; print(json.load(sys.stdin)["sha"])')" \
-            -o albums.csv
+      - name: Checkout ipod-covers for albums.csv
+        uses: actions/checkout@v4
+        with:
+          repository: autonom-no-y/ipod-covers
+          token: ${{ secrets.DISPATCH_TOKEN }}
+          path: ipod-covers
+          sparse-checkout: albums.csv
+          sparse-checkout-cone-mode: false
+      - name: Copy albums.csv
+        run: cp ipod-covers/albums.csv albums.csv
       - name: Patch artwork into cartridges
         shell: pwsh
         run: ./scripts/patch-artwork.ps1
