@@ -8,10 +8,16 @@ $i = 0
 
 foreach ($row in $artists) {
     $i++
-    $url = "https://www.youtube.com/@$($row.handle)/releases"
+    $url = $row.youtube_url
+    $type = $row.youtube_type
     $out = "cartridges/$($row.output_name).json"
 
-    Write-Host "[$i/$total] $($row.handle)"
+    Write-Host "[$i/$total] $($row.handle) ($type)"
+
+    if (-not $url) {
+        Write-Warning "  Skipping - no youtube_url"
+        continue
+    }
 
     if (Test-Path $out) {
         Write-Host "  Skipping - $out already exists"
@@ -19,7 +25,7 @@ foreach ($row in $artists) {
     }
 
     try {
-        ./scripts/export-releases.ps1 -ReleasesUrl $url -OutputPath $out
+        ./scripts/export-releases.ps1 -ReleasesUrl $url -OutputPath $out -YoutubeType $type
         ./scripts/update-catalog.ps1 -CartridgePath $out -OutputName $row.output_name
         Write-Host "  Done"
     } catch {
