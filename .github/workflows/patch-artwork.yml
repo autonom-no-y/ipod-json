@@ -3,6 +3,7 @@ name: Patch artwork URLs
 on:
   repository_dispatch:
     types: [patch-artwork]
+  workflow_dispatch:
 
 permissions:
   contents: write
