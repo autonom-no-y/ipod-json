@@ -3,6 +3,7 @@ name: Build artists JSON
 on:
   repository_dispatch:
     types: [build-json]
+  workflow_dispatch:
 
 permissions:
   contents: write
